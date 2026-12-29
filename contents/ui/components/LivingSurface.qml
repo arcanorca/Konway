@@ -12,6 +12,7 @@ Item {
     property vector2d gridSize: Qt.vector2d(1, 1)
     property bool colorFromKin: false
     property string dye: "Madder"
+    property string pattern: "Diamond"
     property bool smoothMotion: true
     property real stepsPerSecond: 3
     property real contrast: 1.0
@@ -122,6 +123,17 @@ Item {
                 smooth: true
                 live: false
             }
+            property var motifTexture: Image {
+                visible: false
+                smooth: false
+                source: {
+                    const file = Looks.patternFile(surface.pattern);
+                    return file ? Qt.resolvedUrl("../../textures/" + file) : "";
+                }
+            }
+            property vector2d motifSize: motifTexture.status === Image.Ready
+                ? Qt.vector2d(motifTexture.sourceSize.width, motifTexture.sourceSize.height)
+                : Qt.vector2d(0, 0)
             property real phase: surface.phase
             property vector2d texSize: surface.gridSize
             property real cellPx: surface.cellPx

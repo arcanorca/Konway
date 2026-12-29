@@ -14,11 +14,11 @@ made in Egypt in the 4th to 6th century.
 Changes: a plain part of the cloth was cropped, turned by 90 degrees, reduced to evenly
 lit grey tones, made to repeat without a seam and scaled to 512 x 512.
 
-## The pattern in the ground of Kilim
+## motif-*.png
 
-Drawn in `contents/shaders/kilim.frag`, no image is shipped. The stepped diamonds, the
-crosslets inside them and the small crosses between follow the red border of this kilim:
+Ground patterns of Kilim, drawn cell by cell in `tools/motifs` after two textiles in The
+Cleveland Museum of Art. No photograph of them is shipped; those used as reference are CC0 1.0.
 
-- Object: Carpet (Kilim), Turkey, Anatolia, late 19th to early 20th century, 1961.388
-- Collection: The Cleveland Museum of Art, https://clevelandart.org/art/1961.388
-- License of the photograph used as reference: CC0 1.0
+- Diamond, Comb, Hook, Branch, Hexagon, Cross: Carpet (Kilim), Turkey, Anatolia, late 19th
+  to early 20th century, 1961.388, https://clevelandart.org/art/1961.388
+- Dancers, Star: Blanket, Greece, Crete, 1800s, 1965.314, https://clevelandart.org/art/1965.314

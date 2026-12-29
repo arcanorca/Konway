@@ -182,6 +182,10 @@
       <label>Dye set used by Kilim: Madder, Indigo or Wool</label>
       <default>Madder</default>
     </entry>
+    <entry name="kilimPattern" type="String">
+      <label>Ground pattern of the Kilim look: Diamond, Comb, Hook, Branch, Hexagon, Cross, Dancers, Star or Plain</label>
+      <default>Diamond</default>
+    </entry>
     <entry name="smoothMotion" type="Bool">
       <label>Ease cells in and out between generations in Flow and Kilim</label>
       <default>true</default>
