@@ -39,8 +39,8 @@ Soft cells on a dark ground, with trails that fade slowly. The colors come from 
 
 <table>
   <tr>
-    <td width="50%" align="center"><img src="assets/themes/flow-place.gif" alt="Flow, colored by place"><br><sub><b>Place:</b> colors lie across the screen like light, and cells take the color of where they are</sub></td>
-    <td width="50%" align="center"><img src="assets/themes/flow-family.gif" alt="Flow, colored by family"><br><sub><b>Family:</b> cells inherit their color from the cells they were born from</sub></td>
+    <td width="50%" align="center"><img src="assets/themes/flow-place.gif" alt="Flow, colored by place"><br><sub><b>Place:</b> cells take the color of where they are</sub></td>
+    <td width="50%" align="center"><img src="assets/themes/flow-family.gif" alt="Flow, colored by family"><br><sub><b>Family:</b> cells inherit the color of their parents</sub></td>
   </tr>
 </table>
 
