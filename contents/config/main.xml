@@ -58,7 +58,7 @@
       <default>3</default>
     </entry>
     <entry name="stepsPerFrame" type="Int">
-      <label>Unused since 0.2.1, kept so older settings still load</label>
+      <label>Unused since 0.3.0, kept so older settings still load</label>
       <default>1</default>
     </entry>
     <entry name="wrapEdges" type="Bool">

@@ -4,11 +4,52 @@
   <img src="assets/konway-logo.svg" alt="Konway logo" width="220">
 </p>
 
-A lightweight Conway's Game of Life live wallpaper for KDE Plasma 6. The simulation runs on the GPU.
+Conway's Game of Life as a live wallpaper for KDE Plasma 6. The simulation runs on the GPU, and the code is free software (GPL-3.0-or-later).
 
-[demo.webm](https://github.com/user-attachments/assets/09198183-d5c2-430a-a4b2-1fdf05154a2e)
+<p align="center">
+  <img src="assets/demo.gif" alt="The same world on a Plasma desktop in three looks: Classic, Flow and Kilim" width="800">
+</p>
+
+Life has four short rules and no goal. A few cells can settle into a still shape within seconds, or keep a whole screen busy for an hour. Konway puts that on your desktop, and gently adds new cells when the screen goes quiet.
+
+All pictures here were recorded in a Plasma 6.6 session.
+
+## Looks
+
+- **Classic** draws crisp cells in the colors you choose, from 48 palettes or your own.
+- **Flow** lets colors drift slowly across the screen, or gives each family of cells its own.
+- **Kilim** weaves every cell as a knot of wool. Cells take the color of the family they were born into.
+
+<p align="center">
+  <img src="assets/kilim_patterns.gif" alt="The eight ground patterns of Kilim, one after another" width="800"><br>
+  <sub>Kilim has eight ground patterns, taken from an Anatolian kilim and a Cretan blanket, or a plain ground.</sub>
+</p>
+
+<table>
+  <tr>
+    <td width="33%" align="center"><img src="assets/kilim_indigo.jpg" alt="Kilim in the Indigo dye"><br><sub>Kilim, Indigo dye</sub></td>
+    <td width="33%" align="center"><img src="assets/kilim_wool.jpg" alt="Kilim in the Wool dye"><br><sub>Kilim, Wool dye</sub></td>
+    <td width="33%" align="center"><img src="assets/flow_clock.jpg" alt="Flow with the clock"><br><sub>Flow with the clock</sub></td>
+  </tr>
+</table>
+
+## Draw on it
+
+Click to place a glider, drag to paint cells.
+
+<p align="center">
+  <img src="assets/drawing.gif" alt="Painting a line of cells with the mouse and watching it come alive" width="800">
+</p>
+
+This needs the desktop layout **Desktop**. In **Folder View**, Plasma's default, the desktop icons take the mouse clicks. You can switch at the top of the wallpaper settings.
 
 ## Settings
+
+A small world at the top of the window shows every change at real size before you press Apply.
+
+<p align="center">
+  <img src="assets/settings.gif" alt="Choosing a look and a Kilim pattern in the settings window" width="800">
+</p>
 
 <table>
   <tr>
@@ -27,26 +68,22 @@ A lightweight Conway's Game of Life live wallpaper for KDE Plasma 6. The simulat
 
 ## Features
 
-- **GPU simulation:** the world lives in a texture and a shader computes each generation, so there is no per-cell CPU loop. It stays light even on older machines.
+- **GPU simulation:** the world lives in a texture and a shader computes each generation, so there is no per-cell CPU loop.
 - **Adaptive auto-injection:** classic Life settles into a few static blinkers and still lifes. Konway reduces the grid to a small activity map on the GPU, finds the areas that have gone quiet, and responds there: growth seeds (R-pentomino, Acorn and other long-lived patterns) in empty areas, gliders drifting across empty space, small random soups, and gliders aimed at leftover clusters that have stopped changing. One slider sets how busy the screen is kept. The older timer-based injector is still available, and injection can be switched off for a strictly deterministic run.
 - **Zen mode:** a relaxing profile with a slowly breathing tempo, long soft trails, gentle injections (mostly drifting gliders), and an optional evening dim on a schedule.
 - **Profiles:** Zen, Balanced and Lively set speed, cell size and activity together.
-- **Three looks:** Classic draws crisp cells in your colors. Flow lets colors drift across the screen, or gives each family of cells its own. Kilim weaves every cell as a knot in natural dyes.
 - **48 palettes:** Catppuccin, Dracula, Nord, Gruvbox, Tokyo Night, Rose Pine, Kanagawa, One Dark, Solarized Dark, Game Boy, Commodore 64 and more, plus fully custom colors and three cell shapes.
 - **Clock overlay:** 24-hour or 12-hour with optional AM/PM and leading zero, in seven sizes. Cells never grow into it, and it keeps ticking while the simulation is paused (can be turned off).
 - **Rules without the jargon:** pick a ready-made rule or build one by clicking pictures, and read in plain words what it does. Codes work too: Life (`B3/S23`), HighLife (`B36/S23`), Day & Night (`B3678/S34678`), Seeds (`B2/S`) and others.
-- **Mouse:** click places a glider, drag paints cells.
 - **Comfort options:** fading phosphor-style trails, contrast and saturation limits, and a speed limiter.
 - **Power:** pauses once windows cover most of the screen (90% by default), keeps the last frame visible while paused, and lowers detail automatically if the grid gets too dense.
 
 ## Settings tabs
 
-A small world at the top of the window shows every change at real size before you press Apply.
-
 | Tab | What it controls |
 | --- | --- |
-| Start | Profiles, new world, clock |
-| Look | Look, palette and own colors, cell size and shape, trails |
+| Start | Profiles, new world, clock, language |
+| Look | Look, Kilim dye and pattern, palette and own colors, cell size and shape, trails |
 | Life | Speed, new life and which patterns may appear, mouse, edges, cells at the start, pattern library |
 | Rules | When cells are born, stay alive and die |
 | Comfort | Zen mode, evening dim, reduced contrast and flicker |
@@ -98,13 +135,21 @@ kquitapp6 plasmashell && kstart plasmashell
 - Test the libraries and settings: `node tests/libraries.test.js`
 - Test what the wallpaper draws (needs `pip install PySide6`): `xvfb-run -s "-screen 0 1280x1024x24" python3 tests/test_wallpaper.py`
 
+## Contributing
+
+Bug reports, ideas and patches are welcome in the [issues](https://github.com/arcanorca/Konway/issues). Three things help most right now:
+
+- **Translations.** Correct a file in `po/`, even a single line.
+- **Reports from real hardware.** This release was tested on Plasma 6.6 and 6.3 under X11 with software OpenGL. How it runs on your graphics card or under Wayland is useful to know, also when it simply works.
+- **Patterns.** Add an `.rle` file under `contents/patterns/rle/` and rebuild the index.
+
 ## Changelog
 
-### 0.2.1
+### 0.3.0
 
 - New settings window: a live preview, picture cards for profiles, looks and rules, and an explanation for every option. Saved settings carry over.
 - New: rules are explained in pictures and plain words, and you can build your own.
-- New looks: Flow and Kilim.
+- New looks: Flow and Kilim. Kilim comes in three dyes and with eight ground patterns.
 - New: the settings in 65 languages, following the system or chosen by hand.
 - Fixed: scrolling through the settings changed sliders on the way.
 - Fixed: the wallpaper went blank as soon as any window had focus, however small. A paused world now keeps its last frame, and "Pause when inactive" is off by default.
