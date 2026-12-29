@@ -192,9 +192,15 @@ WallpaperItem {
     property bool pausedByCoverage: cfgPauseWhenCovered && !appActive
         && coveredFraction * 100.0 >= cfgPauseCoverPercent - 0.01
     property bool pausedByInactivity: cfgPauseWhenHidden && !appActive
-    property bool pauseRequested: pausedByCoverage || pausedByInactivity
+    // The desktop cannot be active behind a lock screen, so a missed unlock signal is harmless.
+    property bool pausedByLock: !!lockLoader.item && lockLoader.item.locked && !appActive
+    property bool pauseRequested: pausedByCoverage || pausedByInactivity || pausedByLock
     property bool graphicsSupported: GraphicsInfo.api !== GraphicsInfo.Software
     property bool renderRunning: sceneVisible && graphicsSupported && (!pauseRequested || !worldSettled)
+    // Nothing has been drawn for a while: on Wayland the screen is off, locked or hidden.
+    // No generation can pass, so nothing may be measured or queued for the next one either.
+    property bool frameStalled: false
+    property bool worldMoving: renderRunning && !frameStalled
     // A paused world keeps its last frame on screen.
     property bool worldVisible: simulationInitialized && graphicsSupported
     property bool clockModeEnabled: cfgClockMode === "Hybrid Local Time"
@@ -1416,7 +1422,7 @@ WallpaperItem {
     }
 
     function requestTileProbe() {
-        if (!simulationInitialized || !renderRunning || !cfgAutoInject || tileProbeInFlight) {
+        if (!simulationInitialized || !worldMoving || !cfgAutoInject || tileProbeInFlight) {
             return;
         }
         if (!activityState || activityState.cols !== activityCols || activityState.rows !== activityRows) {
@@ -2082,10 +2088,19 @@ WallpaperItem {
         }
     }
 
+    // Only X11 needs this: there, desktops keep drawing behind the lock screen.
+    Loader {
+        id: lockLoader
+        active: Qt.platform.pluginName === "xcb"
+        source: "LockMonitor.qml"
+    }
+
     Connections {
+        id: windowEvents
         target: root.Window.window
         function onFrameSwapped() {
             root.framePending = false;
+            root.frameStalled = false;
         }
         // The simulation lives in textures, which are lost with the graphics context.
         function onSceneGraphInvalidated() {
@@ -2099,7 +2114,10 @@ WallpaperItem {
         interval: 2000
         repeat: true
         running: framePending && renderRunning
-        onTriggered: root.awaitFrame()
+        onTriggered: {
+            root.frameStalled = true;
+            root.awaitFrame();
+        }
     }
 
     QQC2.Label {
@@ -2153,7 +2171,7 @@ WallpaperItem {
     Timer {
         id: injectorTimer
         repeat: true
-        running: renderRunning && cfgAutoInject
+        running: worldMoving && cfgAutoInject
         interval: adaptiveInjectionActive ? adaptiveTickMs : effectiveInjectIntervalMs
         onTriggered: root.runInjectorTick()
     }
@@ -2162,7 +2180,7 @@ WallpaperItem {
         id: tileProbeTimer
         repeat: true
         // While unhealthy the classic injector covers for us; keep retrying slowly.
-        running: renderRunning && simulationInitialized && cfgAutoInject
+        running: worldMoving && simulationInitialized && cfgAutoInject
         interval: tileProbeHealthy ? tileProbeIntervalMs : 10000
         onTriggered: root.requestTileProbe()
     }
@@ -2265,6 +2283,7 @@ WallpaperItem {
     onRenderRunningChanged: {
         logDebug("renderRunning=" + renderRunning
             + " appActive=" + appActive
+            + " locked=" + pausedByLock
             + " covered=" + coveredFraction.toFixed(2)
             + " pauseWhenHidden=" + cfgPauseWhenHidden);
         stepBudget = 0.0;
@@ -2285,6 +2304,7 @@ WallpaperItem {
         }
     }
 
+    onFrameStalledChanged: logDebug("frameStalled=" + frameStalled)
     onCoveredFractionChanged: logDebug("covered=" + coveredFraction.toFixed(3))
     onCfgChillModeChanged: updateChillState()
     onCfgChillBreathingChanged: updateChillState()
