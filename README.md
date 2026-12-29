@@ -7,29 +7,69 @@
 Conway's Game of Life as a live wallpaper for KDE Plasma 6. The simulation runs on the GPU, and the code is free software (GPL-3.0-or-later).
 
 <p align="center">
-  <img src="assets/demo.gif" alt="The same world on a Plasma desktop in three looks: Classic, Flow and Kilim" width="800">
+  <img src="assets/demo.gif" alt="Konway on a Plasma desktop, switching between Classic palettes, Flow and the Kilim dyes" width="800">
 </p>
 
 Life has four short rules and no goal. A few cells can settle into a still shape within seconds, or keep a whole screen busy for an hour. Konway puts that on your desktop, and gently adds new cells when the screen goes quiet.
 
-All pictures here were recorded in a Plasma 6.6 session.
+All pictures here were recorded in a Plasma 6.6 session. For the looks below, the cells are a little larger than the default.
 
 ## Looks
 
-- **Classic** draws crisp cells in the colors you choose, from 48 palettes or your own.
-- **Flow** lets colors drift slowly across the screen, or gives each family of cells its own.
-- **Kilim** weaves every cell as a knot of wool. Cells take the color of the family they were born into.
+### Classic
 
-<p align="center">
-  <img src="assets/kilim_patterns.gif" alt="The eight ground patterns of Kilim, one after another" width="800"><br>
-  <sub>Kilim has eight ground patterns, taken from an Anatolian kilim and a Cretan blanket, or a plain ground.</sub>
-</p>
+Crisp cells as squares, dots or stones on a grid. Pick one of 48 palettes or your own three colors.
 
 <table>
   <tr>
-    <td width="33%" align="center"><img src="assets/kilim_indigo.jpg" alt="Kilim in the Indigo dye"><br><sub>Kilim, Indigo dye</sub></td>
-    <td width="33%" align="center"><img src="assets/kilim_wool.jpg" alt="Kilim in the Wool dye"><br><sub>Kilim, Wool dye</sub></td>
-    <td width="33%" align="center"><img src="assets/flow_clock.jpg" alt="Flow with the clock"><br><sub>Flow with the clock</sub></td>
+    <td width="33%" align="center"><img src="assets/themes/classic-calm-dark.gif" alt="Calm Dark, the default"><br><sub>Calm Dark, the default</sub></td>
+    <td width="33%" align="center"><img src="assets/themes/classic-paper-light.gif" alt="Paper Light"><br><sub>Paper Light</sub></td>
+    <td width="33%" align="center"><img src="assets/themes/classic-synthwave-84.gif" alt="Synthwave 84"><br><sub>Synthwave 84</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" align="center"><img src="assets/themes/classic-amiga.gif" alt="Amiga"><br><sub>Amiga</sub></td>
+    <td width="33%" align="center"><img src="assets/themes/classic-gruvbox.gif" alt="Gruvbox"><br><sub>Gruvbox</sub></td>
+    <td width="33%" align="center"><img src="assets/themes/classic-nintendo-wii.gif" alt="Nintendo Wii"><br><sub>Nintendo Wii</sub></td>
+  </tr>
+</table>
+
+### Flow
+
+Soft cells on a dark ground, with trails that fade slowly. The colors come from one of two places.
+
+<table>
+  <tr>
+    <td width="50%" align="center"><img src="assets/themes/flow-place.gif" alt="Flow, colored by place"><br><sub><b>Place:</b> colors lie across the screen like light, and cells take the color of where they are</sub></td>
+    <td width="50%" align="center"><img src="assets/themes/flow-family.gif" alt="Flow, colored by family"><br><sub><b>Family:</b> cells inherit their color from the cells they were born from</sub></td>
+  </tr>
+</table>
+
+### Kilim
+
+Every cell is a knot of wool, colored by its family. There are three natural dyes.
+
+<table>
+  <tr>
+    <td width="33%" align="center"><img src="assets/themes/kilim-madder.gif" alt="Madder"><br><sub>Madder</sub></td>
+    <td width="33%" align="center"><img src="assets/themes/kilim-indigo.gif" alt="Indigo"><br><sub>Indigo</sub></td>
+    <td width="33%" align="center"><img src="assets/themes/kilim-wool.gif" alt="Wool"><br><sub>Wool</sub></td>
+  </tr>
+</table>
+
+The ground carries one of eight patterns, taken from an Anatolian kilim and a Cretan blanket, or stays plain. It keeps still while the cells live on top of it.
+
+<table>
+  <tr>
+    <td width="25%" align="center"><img src="assets/themes/pattern-diamonds.jpg" alt="Diamonds"><br><sub>Diamonds</sub></td>
+    <td width="25%" align="center"><img src="assets/themes/pattern-combs.jpg" alt="Combs"><br><sub>Combs</sub></td>
+    <td width="25%" align="center"><img src="assets/themes/pattern-hooks.jpg" alt="Hooks"><br><sub>Hooks</sub></td>
+    <td width="25%" align="center"><img src="assets/themes/pattern-branches.jpg" alt="Branches"><br><sub>Branches</sub></td>
+  </tr>
+  <tr>
+    <td width="25%" align="center"><img src="assets/themes/pattern-hexagons.jpg" alt="Hexagons"><br><sub>Hexagons</sub></td>
+    <td width="25%" align="center"><img src="assets/themes/pattern-crosses.jpg" alt="Crosses"><br><sub>Crosses</sub></td>
+    <td width="25%" align="center"><img src="assets/themes/pattern-dancers.jpg" alt="Dancers"><br><sub>Dancers</sub></td>
+    <td width="25%" align="center"><img src="assets/themes/pattern-stars.jpg" alt="Stars"><br><sub>Stars</sub></td>
   </tr>
 </table>
 
@@ -42,6 +82,14 @@ Click to place a glider, drag to paint cells.
 </p>
 
 This needs the desktop layout **Desktop**. In **Folder View**, Plasma's default, the desktop icons take the mouse clicks. You can switch at the top of the wallpaper settings.
+
+## Read the time
+
+An optional clock is drawn from cells. Life flows around it and never covers it.
+
+<p align="center">
+  <img src="assets/flow_clock.jpg" alt="The clock in the middle of a Flow desktop" width="800">
+</p>
 
 ## Settings
 
