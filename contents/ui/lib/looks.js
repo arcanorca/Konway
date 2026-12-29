@@ -4,9 +4,9 @@ var styles = ["Classic", "Flow", "Kilim"];
 
 // Five yarns per dye set; a cell's family decides which one it gets.
 var kilimDyes = ({
-    "Madder": { "ground": "#3A1F1C", "yarns": ["#BFB095", "#A98248", "#54687F", "#75795A", "#A86A55"] },
-    "Indigo": { "ground": "#1B2430", "yarns": ["#C2B79F", "#9A5145", "#B08A4E", "#6F7C63", "#6D8CA0"] },
-    "Wool": { "ground": "#C9C1B1", "yarns": ["#5B483C", "#94503F", "#48596E", "#6C7257", "#A97C3F"] }
+    "Madder": { "ground": "#5A1F1B", "yarns": ["#E8D9B5", "#E0A23C", "#4A7DB0", "#7BA36A", "#EA8A62"] },
+    "Indigo": { "ground": "#17304F", "yarns": ["#EDE2C8", "#D9553F", "#E6AC42", "#74AD80", "#74B6DC"] },
+    "Wool": { "ground": "#E8DEC8", "yarns": ["#5C3B2B", "#BC4230", "#2F5F94", "#5F8F50", "#D4912C"] }
 })
 
 function normalizeStyle(style) {

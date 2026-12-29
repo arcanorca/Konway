@@ -23,7 +23,8 @@ layout(binding = 1) uniform sampler2D stateTexture;
 float cellSize(vec4 cell, float ease)
 {
     if (cell.r > 0.5) {
-        return cell.g < 0.002 ? ease : 1.0;
+        // 0..3 of 255: born in this generation.
+        return cell.g < 0.014 ? ease : 1.0;
     }
     return cell.g > 0.998 ? 1.0 - ease : 0.0;
 }

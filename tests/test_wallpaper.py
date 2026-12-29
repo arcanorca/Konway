@@ -193,8 +193,74 @@ def test_families_keep_different_colours():
     world.hold()
     image = world.image()
     colours = [image.pixelColor(x * CELL + 5, y * CELL + 5) for x in range(COLS) for y in range(ROWS)]
-    hues = {c.hue() // 40 for c in colours if max(c.red(), c.green(), c.blue()) > 110}
+    hues = {c.hue() // 40 for c in colours if max(c.red(), c.green(), c.blue()) > 130}
     assert len(hues) >= 3, f"all cells share a yarn: {hues}"
+
+
+def test_kilim_blinkers_stay_on_the_cloth():
+    from PySide6.QtCore import Qt
+
+    def shown():
+        # Averaged over each cell, because single wool fibres can be much lighter.
+        image = world.image().scaled(COLS, ROWS, mode=Qt.TransformationMode.SmoothTransformation)
+        out = {}
+        for x in range(COLS):
+            for y in range(ROWS):
+                c = image.pixelColor(x, y)
+                out[x, y] = max(c.red(), c.green(), c.blue())
+        return out
+
+    # Worlds start at random, and some have no room for a blinker of our own.
+    for _ in range(12):
+        world = Wallpaper(visualStyle="Kilim", initialDensity=0.05, cursorBrushSize=1)
+        world.wait("simulationInitialized && stampApplied && worldSettled")
+        world.hold()
+        # A cell born in the last generation only shows once its transition is over.
+        world.wait("livingSurface.phase === 1")
+        seen = shown()
+        quiet = [(x, y) for x in range(9, COLS - 9) for y in range(9, ROWS - 9)
+                 if all(seen[x + dx, y + dy] < 130 for dx in range(-8, 9) for dy in range(-8, 9))]
+        if quiet:
+            break
+        world.view.close()
+    assert quiet, "no quiet place for a blinker"
+    x, y = quiet[0]
+    world.js(f"paintStroke({(x - 1) * CELL + 5}, {y * CELL + 5}, {(x + 1) * CELL + 5}, {y * CELL + 5})")
+    world.wait("stampPainted")
+    for _ in range(3):
+        world.step()
+        world.wait("livingSurface.phase === 1")
+    cross = [(x, y), (x - 1, y), (x + 1, y), (x, y - 1), (x, y + 1)]
+    for _ in range(6):
+        world.step()
+        for _ in range(4):
+            now = shown()
+            assert min(now[c] for c in cross) > 130, [now[c] for c in cross]
+            world.spin(0.05)
+
+
+def test_kilim_is_woven_from_the_wool_photograph():
+    world = Wallpaper(visualStyle="Kilim", kilimDye="Madder", initialDensity=0.05)
+    world.wait("simulationInitialized && stampApplied && worldSettled")
+    world.hold()
+
+    def ground():
+        image = world.image()
+        reds = [image.pixelColor(x, y).red() for x in range(0, COLS * CELL, 3) for y in range(0, ROWS * CELL, 3)
+                if max(image.pixelColor(x, y).green(), image.pixelColor(x, y).blue()) < 50]
+        mean = sum(reds) / len(reds)
+        return mean, (sum((r - mean) ** 2 for r in reds) / len(reds)) ** 0.5
+
+    for again in range(2):
+        mean, spread = ground()
+        # Without the photograph the ground is flat, or nearly black.
+        assert 78 < mean < 102, (again, mean)
+        assert spread > 5, (again, spread)
+        world.set(visualStyle="Classic")
+        world.spin(0.3)
+        world.set(visualStyle="Kilim")
+        world.wait("livingSurface.phase === 1")
+        world.spin(0.5)
 
 
 def test_startup_draws_a_world_at_every_intensity():
