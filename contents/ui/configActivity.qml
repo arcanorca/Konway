@@ -14,27 +14,27 @@ PageScroll {
     readonly property bool classicRule: cfg.ruleMasks.normalized === Rules.LIFE
     readonly property var categoryIds: ["gliders", "spaceships", "methuselahs", "oscillators", "guns", "still_lifes"]
     readonly property var categoryNames: ({
-        "gliders": i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Gliders"),
-        "spaceships": i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Spaceships"),
-        "methuselahs": i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Growth seeds"),
-        "oscillators": i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Blinkers"),
-        "guns": i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Glider guns"),
-        "still_lifes": i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Still shapes")
+        "gliders": L10n.tr("Gliders"),
+        "spaceships": L10n.tr("Spaceships"),
+        "methuselahs": L10n.tr("Growth seeds"),
+        "oscillators": L10n.tr("Blinkers"),
+        "guns": L10n.tr("Glider guns"),
+        "still_lifes": L10n.tr("Still shapes")
     })
 
     // What the current style really uses. Adaptive treats all travelers as one kind,
     // plants a gun only when a world starts, and never adds blinkers or still shapes.
     readonly property var patternKinds: adaptive ? [
-        { ids: ["gliders", "spaceships"], sample: "glider", columns: 30, title: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Travelers"), description: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Small shapes that cross the screen.") },
-        { ids: ["methuselahs"], sample: "rpentomino", columns: 40, title: categoryNames.methuselahs, description: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "A few cells that grow into a crowd.") },
-        { ids: ["guns"], sample: "gosperglidergun", columns: 44, title: categoryNames.guns, description: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "One may appear when a world starts, firing gliders.") }
+        { ids: ["gliders", "spaceships"], sample: "glider", columns: 30, title: L10n.tr("Travelers"), description: L10n.tr("Small shapes that cross the screen.") },
+        { ids: ["methuselahs"], sample: "rpentomino", columns: 40, title: categoryNames.methuselahs, description: L10n.tr("A few cells that grow into a crowd.") },
+        { ids: ["guns"], sample: "gosperglidergun", columns: 44, title: categoryNames.guns, description: L10n.tr("One may appear when a world starts, firing gliders.") }
     ] : [
-        { ids: ["gliders"], sample: "glider", columns: 30, title: categoryNames.gliders, description: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Small shapes that cross the screen.") },
-        { ids: ["spaceships"], sample: "lwss", columns: 34, title: categoryNames.spaceships, description: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Larger travelers.") },
-        { ids: ["methuselahs"], sample: "rpentomino", columns: 40, title: categoryNames.methuselahs, description: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "A few cells that grow into a crowd.") },
-        { ids: ["oscillators"], sample: "pulsar", columns: 52, title: categoryNames.oscillators, description: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Stay in place and pulse.") },
-        { ids: ["guns"], sample: "gosperglidergun", columns: 44, title: categoryNames.guns, description: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Fire gliders without end.") },
-        { ids: ["still_lifes"], sample: "beehive", columns: 24, title: categoryNames.still_lifes, description: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Quiet shapes that never change.") }
+        { ids: ["gliders"], sample: "glider", columns: 30, title: categoryNames.gliders, description: L10n.tr("Small shapes that cross the screen.") },
+        { ids: ["spaceships"], sample: "lwss", columns: 34, title: categoryNames.spaceships, description: L10n.tr("Larger travelers.") },
+        { ids: ["methuselahs"], sample: "rpentomino", columns: 40, title: categoryNames.methuselahs, description: L10n.tr("A few cells that grow into a crowd.") },
+        { ids: ["oscillators"], sample: "pulsar", columns: 52, title: categoryNames.oscillators, description: L10n.tr("Stay in place and pulse.") },
+        { ids: ["guns"], sample: "gosperglidergun", columns: 44, title: categoryNames.guns, description: L10n.tr("Fire gliders without end.") },
+        { ids: ["still_lifes"], sample: "beehive", columns: 24, title: categoryNames.still_lifes, description: L10n.tr("Quiet shapes that never change.") }
     ]
 
     property string searchText: ""
@@ -65,67 +65,67 @@ PageScroll {
 
     function livelinessName(v) {
         if (v < 0.15) {
-            return i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Very quiet");
+            return L10n.tr("Very quiet");
         }
         if (v < 0.40) {
-            return i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Calm");
+            return L10n.tr("Calm");
         }
         if (v < 0.65) {
-            return i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Moderate");
+            return L10n.tr("Moderate");
         }
-        return v < 0.85 ? i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Busy") : i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Very busy");
+        return v < 0.85 ? L10n.tr("Busy") : L10n.tr("Very busy");
     }
 
     SettingGroup {
-        title: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Pace")
+        title: L10n.tr("Pace")
 
         SliderRow {
-            title: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Speed")
-            description: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "How often the world takes a step. 1 to 3 is relaxing, above 6 is lively.")
+            title: L10n.tr("Speed")
+            description: L10n.tr("How often the world takes a step. 1 to 3 is relaxing, above 6 is lively.")
             from: 1
             to: 20
             stepSize: 1
             value: page.cfg.cfg_tps
-            formatter: v => i18ndc("plasma_wallpaper_com.github.arcanorca.konway", "simulation steps per second", "%1 per second", Math.round(v))
-            fromLabel: i18ndc("plasma_wallpaper_com.github.arcanorca.konway", "speed", "Slow")
-            toLabel: i18ndc("plasma_wallpaper_com.github.arcanorca.konway", "speed", "Fast")
+            formatter: v => L10n.trc("simulation steps per second", "%1 per second", Math.round(v))
+            fromLabel: L10n.trc("speed", "Slow")
+            toLabel: L10n.trc("speed", "Fast")
             onValueEdited: v => page.cfg.cfg_tps = Math.round(v)
         }
     }
 
     SettingGroup {
-        title: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Keeping the world alive")
+        title: L10n.tr("Keeping the world alive")
 
         SwitchRow {
-            title: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Add new life")
-            description: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Left alone, every world calms down in the end. Konway can add new cells to keep it going.")
+            title: L10n.tr("Add new life")
+            description: L10n.tr("Left alone, every world calms down in the end. Konway can add new cells to keep it going.")
             checked: page.cfg.cfg_autoInject
             onToggled: on => page.cfg.cfg_autoInject = on
         }
 
         SliderRow {
             visible: page.cfg.cfg_autoInject && page.adaptive
-            title: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "How much")
-            description: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Higher values refill quiet areas sooner.")
+            title: L10n.tr("How much")
+            description: L10n.tr("Higher values refill quiet areas sooner.")
             stepSize: 0.05
             value: page.cfg.cfg_liveliness
             formatter: v => page.livelinessName(v)
-            fromLabel: i18ndc("plasma_wallpaper_com.github.arcanorca.konway", "amount of new life", "Quiet")
-            toLabel: i18ndc("plasma_wallpaper_com.github.arcanorca.konway", "amount of new life", "Busy")
+            fromLabel: L10n.trc("amount of new life", "Quiet")
+            toLabel: L10n.trc("amount of new life", "Busy")
             onValueEdited: v => page.cfg.cfg_liveliness = v
         }
 
         SettingRow {
             visible: page.cfg.cfg_autoInject
-            title: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Where")
+            title: L10n.tr("Where")
             description: page.adaptive
-                ? i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Konway looks for areas that have gone quiet and adds life there.")
-                : i18nd("plasma_wallpaper_com.github.arcanorca.konway", "New cells arrive at random places on a timer, as in older versions of Konway.")
+                ? L10n.tr("Konway looks for areas that have gone quiet and adds life there.")
+                : L10n.tr("New cells arrive at random places on a timer, as in older versions of Konway.")
 
             Segmented {
                 options: [
-                    { id: "Adaptive", label: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Quiet Areas") },
-                    { id: "Classic", label: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Anywhere") }
+                    { id: "Adaptive", label: L10n.tr("Quiet Areas") },
+                    { id: "Classic", label: L10n.tr("Anywhere") }
                 ]
                 current: page.adaptive ? "Adaptive" : "Classic"
                 onPicked: id => page.cfg.cfg_injectionStyle = id
@@ -134,19 +134,19 @@ PageScroll {
 
         SliderRow {
             visible: page.cfg.cfg_autoInject && !page.adaptive
-            title: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Check every")
+            title: L10n.tr("Check every")
             from: 500
             to: 12000
             stepSize: 500
             value: page.cfg.cfg_injectIntervalMs
-            formatter: v => i18ndc("plasma_wallpaper_com.github.arcanorca.konway", "seconds", "%1 s", (v / 1000).toLocaleString(Qt.locale(), "f", 1))
+            formatter: v => L10n.trc("seconds", "%1 s", (v / 1000).toLocaleString(Qt.locale(), "f", 1))
             onValueEdited: v => page.cfg.cfg_injectIntervalMs = Math.round(v)
         }
 
         SliderRow {
             visible: page.cfg.cfg_autoInject && !page.adaptive
-            title: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Refill below")
-            description: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "New life arrives when fewer parts of the screen than this have living cells.")
+            title: L10n.tr("Refill below")
+            description: L10n.tr("New life arrives when fewer parts of the screen than this have living cells.")
             from: 0.05
             to: 0.70
             value: page.cfg.cfg_minAliveRatio
@@ -155,8 +155,8 @@ PageScroll {
 
         SliderRow {
             visible: page.cfg.cfg_autoInject && !page.adaptive
-            title: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Surprise chance")
-            description: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Chance that a check adds something even when the screen is full enough.")
+            title: L10n.tr("Surprise chance")
+            description: L10n.tr("Chance that a check adds something even when the screen is full enough.")
             from: 0
             to: 0.30
             stepSize: 0.02
@@ -168,7 +168,7 @@ PageScroll {
             visible: page.classicRule
             enabled: page.cfg.cfg_autoInject
             stacked: true
-            title: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "What may appear")
+            title: L10n.tr("What may appear")
 
             GridLayout {
                 Layout.fillWidth: true
@@ -202,25 +202,25 @@ PageScroll {
 
         SettingRow {
             visible: !page.classicRule
-            title: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "What may appear")
-            description: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Small random groups. Gliders and other ready-made patterns need the Classic Life rule, which you can choose on the Rules tab.")
+            title: L10n.tr("What may appear")
+            description: L10n.tr("Small random groups. Gliders and other ready-made patterns need the Classic Life rule, which you can choose on the Rules tab.")
         }
 
         SettingRow {
             visible: page.cfg.showAdvanced && page.cfg.cfg_autoInject && !page.adaptive
-            title: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Pattern choice")
+            title: L10n.tr("Pattern choice")
 
             QQC2.ComboBox {
                 wheelEnabled: false
                 textRole: "label"
                 valueRole: "id"
-                Accessible.name: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Pattern choice")
+                Accessible.name: L10n.tr("Pattern choice")
                 model: [
-                    { id: "Mixed", label: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Mixed") },
-                    { id: "Curated", label: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Famous patterns") },
-                    { id: "Random Small", label: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Small patterns") },
-                    { id: "Methuselah", label: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Growth seeds") },
-                    { id: "Ships", label: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Travelers") }
+                    { id: "Mixed", label: L10n.tr("Mixed") },
+                    { id: "Curated", label: L10n.tr("Famous patterns") },
+                    { id: "Random Small", label: L10n.tr("Small patterns") },
+                    { id: "Methuselah", label: L10n.tr("Growth seeds") },
+                    { id: "Ships", label: L10n.tr("Travelers") }
                 ]
                 currentIndex: Math.max(0, model.findIndex(m => m.id === page.cfg.cfg_injectorMode))
                 onActivated: index => {
@@ -232,8 +232,8 @@ PageScroll {
 
         SliderRow {
             visible: page.cfg.showAdvanced && page.cfg.cfg_autoInject && !page.adaptive
-            title: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Extra growth seeds")
-            description: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Chance that a growth seed is chosen instead of another pattern.")
+            title: L10n.tr("Extra growth seeds")
+            description: L10n.tr("Chance that a growth seed is chosen instead of another pattern.")
             from: 0
             to: 0.5
             value: page.cfg.cfg_rarePatternChance
@@ -242,8 +242,8 @@ PageScroll {
 
         SettingRow {
             visible: page.cfg.showAdvanced
-            title: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Largest pattern")
-            description: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Patterns wider or taller than this are left out.")
+            title: L10n.tr("Largest pattern")
+            description: L10n.tr("Patterns wider or taller than this are left out.")
 
             QQC2.SpinBox {
                 wheelEnabled: false
@@ -252,38 +252,38 @@ PageScroll {
                 to: 1024
                 editable: true
                 value: page.cfg.cfg_maxPatternSize
-                Accessible.name: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Largest pattern")
+                Accessible.name: L10n.tr("Largest pattern")
                 onValueModified: {
                     page.cfg.cfg_maxPatternSize = value;
                     value = Qt.binding(() => page.cfg.cfg_maxPatternSize);
                 }
             }
             QQC2.Label {
-                text: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "cells")
+                text: L10n.tr("cells")
             }
         }
 
         SwitchRow {
             visible: page.cfg.showAdvanced
-            title: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "No size limit")
+            title: L10n.tr("No size limit")
             checked: page.cfg.cfg_allowLargePatterns
             onToggled: on => page.cfg.cfg_allowLargePatterns = on
         }
     }
 
     SettingGroup {
-        title: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Mouse")
+        title: L10n.tr("Mouse")
 
         SwitchRow {
-            title: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Draw on the desktop")
-            description: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Click to release a glider, or hold and drag to paint living cells.")
+            title: L10n.tr("Draw on the desktop")
+            description: L10n.tr("Click to release a glider, or hold and drag to paint living cells.")
             checked: page.cfg.cfg_cursorDrawEnabled
             onToggled: on => page.cfg.cfg_cursorDrawEnabled = on
         }
 
         SliderRow {
             visible: page.cfg.cfg_cursorDrawEnabled
-            title: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Brush size")
+            title: L10n.tr("Brush size")
             from: 1
             to: 12
             stepSize: 1
@@ -294,37 +294,37 @@ PageScroll {
     }
 
     SettingGroup {
-        title: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "World")
+        title: L10n.tr("World")
 
         SwitchRow {
-            title: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Endless edges")
+            title: L10n.tr("Endless edges")
             description: page.cfg.cfg_wrapEdges
-                ? i18nd("plasma_wallpaper_com.github.arcanorca.konway", "What leaves the screen on one side comes back on the other.")
-                : i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Shapes break up when they reach the edge of the screen.")
+                ? L10n.tr("What leaves the screen on one side comes back on the other.")
+                : L10n.tr("Shapes break up when they reach the edge of the screen.")
             checked: page.cfg.cfg_wrapEdges
             onToggled: on => page.cfg.cfg_wrapEdges = on
         }
 
         SliderRow {
             readonly property real coverage: Startup.coverageFromIntensity(page.cfg.cfg_initialDensity)
-            title: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Cells at the start")
+            title: L10n.tr("Cells at the start")
             description: coverage >= 0.35
-                ? i18nd("plasma_wallpaper_com.github.arcanorca.konway", "This is very crowded. Most cells will die in the first few steps.")
-                : i18nd("plasma_wallpaper_com.github.arcanorca.konway", "How much of the screen is filled when a new world begins.")
+                ? L10n.tr("This is very crowded. Most cells will die in the first few steps.")
+                : L10n.tr("How much of the screen is filled when a new world begins.")
             warning: coverage >= 0.35
             from: 0.05
             to: 1
             stepSize: 0.05
             value: page.cfg.cfg_initialDensity
-            formatter: v => i18ndc("plasma_wallpaper_com.github.arcanorca.konway", "percentage", "%1%", (100 * Startup.coverageFromIntensity(v)).toLocaleString(Qt.locale(), "f", v < 0.5 ? 1 : 0))
+            formatter: v => L10n.trc("percentage", "%1%", (100 * Startup.coverageFromIntensity(v)).toLocaleString(Qt.locale(), "f", v < 0.5 ? 1 : 0))
             onValueEdited: v => page.cfg.cfg_initialDensity = v
         }
     }
 
     SettingGroup {
         visible: page.cfg.showAdvanced
-        title: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Pattern library")
-        description: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "%1 patterns collected by Game of Life fans. Release one on the desktop to see it at work.", page.allPatterns.length)
+        title: L10n.tr("Pattern library")
+        description: L10n.tr("%1 patterns collected by Game of Life fans. Release one on the desktop to see it at work.", page.allPatterns.length)
 
         RowLayout {
             Layout.fillWidth: true
@@ -336,8 +336,8 @@ PageScroll {
 
             QQC2.ComboBox {
                 wheelEnabled: false
-                Accessible.name: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Kind of pattern")
-                model: [i18nd("plasma_wallpaper_com.github.arcanorca.konway", "All kinds")].concat(page.categoryIds.map(id => page.categoryNames[id]))
+                Accessible.name: L10n.tr("Kind of pattern")
+                model: [L10n.tr("All kinds")].concat(page.categoryIds.map(id => page.categoryNames[id]))
                 onActivated: index => page.categoryFilter = index === 0 ? "" : page.categoryIds[index - 1]
             }
         }
@@ -382,7 +382,7 @@ PageScroll {
                     }
                     QQC2.Label {
                         Layout.fillWidth: true
-                        text: i18ndc("plasma_wallpaper_com.github.arcanorca.konway", "pattern kind, width and height", "%1, %2 × %3 cells",
+                        text: L10n.trc("pattern kind, width and height", "%1, %2 × %3 cells",
                                     page.categoryNames[entry.modelData.category] || entry.modelData.category,
                                     entry.modelData.bboxW, entry.modelData.bboxH)
                         font: Kirigami.Theme.smallFont
@@ -392,7 +392,7 @@ PageScroll {
                 }
 
                 QQC2.Button {
-                    text: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Release")
+                    text: L10n.tr("Release")
                     icon.name: "media-playback-start"
                     Accessible.description: entry.modelData.name
                     onClicked: page.cfg.plantPattern(entry.modelData.id)
@@ -402,7 +402,7 @@ PageScroll {
             QQC2.Label {
                 anchors.centerIn: parent
                 visible: library.count === 0
-                text: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "No patterns match")
+                text: L10n.tr("No patterns match")
                 opacity: 0.75
             }
         }

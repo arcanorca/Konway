@@ -6,6 +6,10 @@
   <kcfgfile name=""/>
 
   <group name="General">
+    <entry name="language" type="String">
+      <label>Language of the texts, as a KDE language code. Empty follows the system</label>
+      <default></default>
+    </entry>
     <entry name="preset" type="String">
       <label>Quality preset name</label>
       <default>Balanced</default>

@@ -21,14 +21,14 @@ PageScroll {
 
     readonly property string look: Looks.normalizeStyle(cfg.cfg_visualStyle)
     readonly property var lookText: ({
-        "Classic": { title: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Classic"), description: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Crisp cells in the colors you choose.") },
-        "Flow": { title: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Flow"), description: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Soft shapes with colors that drift slowly across the screen.") },
-        "Kilim": { title: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Kilim"), description: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Every cell is a woven knot, colored by its family.") }
+        "Classic": { title: L10n.tr("Classic"), description: L10n.tr("Crisp cells in the colors you choose.") },
+        "Flow": { title: L10n.tr("Flow"), description: L10n.tr("Soft shapes with colors that drift slowly across the screen.") },
+        "Kilim": { title: L10n.tr("Kilim"), description: L10n.tr("Every cell is a woven knot, colored by its family.") }
     })
     readonly property var dyeNames: ({
-        "Madder": i18ndc("plasma_wallpaper_com.github.arcanorca.konway", "dark red natural dye", "Madder"),
-        "Indigo": i18ndc("plasma_wallpaper_com.github.arcanorca.konway", "dark blue natural dye", "Indigo"),
-        "Wool": i18ndc("plasma_wallpaper_com.github.arcanorca.konway", "undyed light wool", "Wool")
+        "Madder": L10n.trc("dark red natural dye", "Madder"),
+        "Indigo": L10n.trc("dark blue natural dye", "Indigo"),
+        "Wool": L10n.trc("undyed light wool", "Wool")
     })
 
     function sameColor(a, b) {
@@ -70,7 +70,7 @@ PageScroll {
     }
 
     SettingGroup {
-        title: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Look")
+        title: L10n.tr("Look")
 
         GridLayout {
             Layout.fillWidth: true
@@ -104,15 +104,15 @@ PageScroll {
 
         SettingRow {
             visible: page.look === "Flow"
-            title: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Color comes from")
+            title: L10n.tr("Color comes from")
             description: page.cfg.cfg_flowColorSource === "Family"
-                ? i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Each cell inherits the color of the cells it was born from, so groups stay recognizable.")
-                : i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Colors lie across the screen like light, and cells take the color of the place they are in.")
+                ? L10n.tr("Each cell inherits the color of the cells it was born from, so groups stay recognizable.")
+                : L10n.tr("Colors lie across the screen like light, and cells take the color of the place they are in.")
 
             Segmented {
                 options: [
-                    { id: "Place", label: i18ndc("plasma_wallpaper_com.github.arcanorca.konway", "color comes from", "Place") },
-                    { id: "Family", label: i18ndc("plasma_wallpaper_com.github.arcanorca.konway", "color comes from", "Family") }
+                    { id: "Place", label: L10n.trc("color comes from", "Place") },
+                    { id: "Family", label: L10n.trc("color comes from", "Family") }
                 ]
                 current: page.cfg.cfg_flowColorSource === "Family" ? "Family" : "Place"
                 onPicked: id => page.cfg.cfg_flowColorSource = id
@@ -121,8 +121,8 @@ PageScroll {
 
         SettingRow {
             visible: page.look === "Kilim"
-            title: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Dye")
-            description: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "The natural dye that sets the ground and yarn colors.")
+            title: L10n.tr("Dye")
+            description: L10n.tr("The natural dye that sets the ground and yarn colors.")
 
             Segmented {
                 options: Object.keys(Looks.kilimDyes).map(id => ({ id: id, label: page.dyeNames[id] || id }))
@@ -133,8 +133,8 @@ PageScroll {
 
         SwitchRow {
             visible: page.look !== "Classic"
-            title: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Smooth changes")
-            description: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Cells grow and fade instead of switching at once. Turn it off to save power.")
+            title: L10n.tr("Smooth changes")
+            description: L10n.tr("Cells grow and fade instead of switching at once. Turn it off to save power.")
             checked: page.cfg.cfg_smoothMotion
             onToggled: on => page.cfg.cfg_smoothMotion = on
         }
@@ -142,7 +142,7 @@ PageScroll {
 
     SettingGroup {
         visible: page.look === "Classic"
-        title: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Colors")
+        title: L10n.tr("Colors")
 
         GridLayout {
             id: paletteGrid
@@ -168,22 +168,22 @@ PageScroll {
         QQC2.Button {
             Layout.alignment: Qt.AlignHCenter
             flat: true
-            text: page.showAllPalettes ? i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Show Fewer") : i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Show All %1 Palettes", page.paletteOrder.length)
+            text: page.showAllPalettes ? L10n.tr("Show Fewer") : L10n.tr("Show All %1 Palettes", page.paletteOrder.length)
             icon.name: page.showAllPalettes ? "arrow-up" : "arrow-down"
             onClicked: page.showAllPalettes = !page.showAllPalettes
         }
 
         SettingRow {
-            title: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Your own colors")
+            title: L10n.tr("Your own colors")
             description: page.activePalette.length > 0
-                ? i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Change any of the three to make your own palette.")
-                : i18nd("plasma_wallpaper_com.github.arcanorca.konway", "You are using your own palette.")
+                ? L10n.tr("Change any of the three to make your own palette.")
+                : L10n.tr("You are using your own palette.")
 
             Repeater {
                 model: [
-                    { key: "cfg_aliveColor", label: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Living"), dialogTitle: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Color of living cells") },
-                    { key: "cfg_deadColor", label: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Empty"), dialogTitle: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Color of empty cells") },
-                    { key: "cfg_backgroundColor", label: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Ground"), dialogTitle: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Color behind the cells") }
+                    { key: "cfg_aliveColor", label: L10n.tr("Living"), dialogTitle: L10n.tr("Color of living cells") },
+                    { key: "cfg_deadColor", label: L10n.tr("Empty"), dialogTitle: L10n.tr("Color of empty cells") },
+                    { key: "cfg_backgroundColor", label: L10n.tr("Ground"), dialogTitle: L10n.tr("Color behind the cells") }
                 ]
                 delegate: ColumnLayout {
                     id: colorChoice
@@ -214,30 +214,30 @@ PageScroll {
     }
 
     SettingGroup {
-        title: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Cells")
+        title: L10n.tr("Cells")
 
         SliderRow {
-            title: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Cell size")
-            description: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Large cells look bold and calm. Small ones leave room for bigger patterns but need more power.")
+            title: L10n.tr("Cell size")
+            description: L10n.tr("Large cells look bold and calm. Small ones leave room for bigger patterns but need more power.")
             from: 2
             to: 32
             stepSize: 1
             value: page.cfg.cfg_cellSize
-            formatter: v => i18ndc("plasma_wallpaper_com.github.arcanorca.konway", "size in pixels", "%1 px", Math.round(v))
-            fromLabel: i18ndc("plasma_wallpaper_com.github.arcanorca.konway", "cell size", "Tiny")
-            toLabel: i18ndc("plasma_wallpaper_com.github.arcanorca.konway", "cell size", "Large")
+            formatter: v => L10n.trc("size in pixels", "%1 px", Math.round(v))
+            fromLabel: L10n.trc("cell size", "Tiny")
+            toLabel: L10n.trc("cell size", "Large")
             onValueEdited: v => page.cfg.cfg_cellSize = Math.round(v)
         }
 
         SettingRow {
             visible: page.look === "Classic"
-            title: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Shape")
+            title: L10n.tr("Shape")
 
             Segmented {
                 options: [
-                    { id: "Square", label: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Squares") },
-                    { id: "Circle", label: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Dots") },
-                    { id: "Go Board", label: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Dots on a Grid") }
+                    { id: "Square", label: L10n.tr("Squares") },
+                    { id: "Circle", label: L10n.tr("Dots") },
+                    { id: "Go Board", label: L10n.tr("Dots on a Grid") }
                 ]
                 current: page.cfg.cfg_cellShape
                 onPicked: id => page.cfg.cfg_cellShape = id
@@ -246,20 +246,20 @@ PageScroll {
 
         SwitchRow {
             visible: page.look === "Classic"
-            title: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Leave a trail")
-            description: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Cells fade away when they die instead of vanishing.")
+            title: L10n.tr("Leave a trail")
+            description: L10n.tr("Cells fade away when they die instead of vanishing.")
             checked: page.cfg.cfg_dyingFadeEnabled
             onToggled: on => page.cfg.cfg_dyingFadeEnabled = on
         }
 
         SliderRow {
             visible: page.look === "Classic" && page.cfg.cfg_dyingFadeEnabled
-            title: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Trail length")
+            title: L10n.tr("Trail length")
             from: 1
             to: 8
             stepSize: 1
             value: page.cfg.cfg_dyingFadeTicks
-            formatter: v => i18ndp("plasma_wallpaper_com.github.arcanorca.konway", "%1 step", "%1 steps", Math.round(v))
+            formatter: v => L10n.trp("%1 step", "%1 steps", Math.round(v))
             onValueEdited: v => page.cfg.cfg_dyingFadeTicks = Math.round(v)
         }
     }

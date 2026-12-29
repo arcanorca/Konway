@@ -30,6 +30,7 @@ const activity = load("contents/ui/lib/activityMap.js", ["createState", "ingest"
 const miniLife = load("contents/ui/lib/miniLife.js", ["createWorld", "sprinkle", "stamp", "step", "judgeRule"]);
 const ruleBook = load("contents/ui/lib/ruleBook.js", ["presets", "presetFor"]);
 const presets = load("contents/ui/lib/presets.js", ["defaults", "practicalPresets", "practicalPresetOrder"]);
+const languages = load("contents/ui/lib/languages.js", ["list", "rightToLeft", "codeFor", "systemLanguage"]);
 const patterns = load("contents/patterns/patternData.js", ["patternIndex", "patternCellsById"]);
 
 test("rules: common forms mean the same", () => {
@@ -110,22 +111,68 @@ test("settings window knows every setting", () => {
     assert.deepStrictEqual(saved.filter((key) => !reset.includes(key)).sort(), ["preset", "previewSeedRequest", ...unused].sort());
 });
 
-test("Turkish covers every text in the settings", () => {
-    const quoted = '"((?:[^"\\\\]|\\\\.)*)"';
-    const translated = new Set(Array.from(read("po/tr.po").matchAll(new RegExp("^msgid " + quoted + "\n(?:msgid_plural .*\n)?msgstr(?:\\[0\\])? \"(?!\")", "gm")), (m) => m[1]));
-    const folders = ["contents/ui", "contents/ui/components"];
-    let texts = 0;
-    for (const folder of folders) {
+// The catalogs are QML; their texts are plain JSON between the parentheses.
+function readCatalog(code) {
+    const source = read("contents/ui/l10n/" + code.replace("@", "_") + ".qml");
+    return {
+        texts: JSON.parse(source.slice(source.indexOf("texts: (") + 8, source.lastIndexOf(")"))),
+        plural: new Function("n", source.match(/function plural\(n\) \{(.*)\}/)[1])
+    };
+}
+
+test("every language covers every text, with its numbers", () => {
+    const quoted = '("(?:[^"\\\\]|\\\\.)*")';
+    const used = new Map();
+    for (const folder of ["contents/ui", "contents/ui/components"]) {
         for (const file of fs.readdirSync(path.join(root, folder)).filter((name) => name.endsWith(".qml"))) {
             const source = read(path.join(folder, file));
-            const call = new RegExp("i18nd(c?)p?\\(\"plasma_wallpaper_com\\.github\\.arcanorca\\.konway\", " + quoted + "(?:, " + quoted + ")?", "g");
-            for (const [, context, first, second] of source.matchAll(call)) {
-                texts += 1;
-                assert.ok(translated.has(context ? second : first), file + ": " + (context ? second : first));
+            assert.ok(!/\bi18n[dcp]*\([^)]/.test(source), file + " uses KDE's i18n()");
+            for (const [, kind, first, second] of source.matchAll(new RegExp("L10n\\.tr(c?|p|In)\\((?:root\\.cfgString\\([^)]*\\), )?" + quoted + "(?:, " + quoted + ")?", "g"))) {
+                const text = JSON.parse(first);
+                used.set(kind === "c" ? text + "\u0004" + JSON.parse(second) : text, kind === "p");
             }
         }
     }
-    assert.ok(texts > 200);
+    assert.ok(used.size > 240, String(used.size));
+
+    const numbers = (text) => (text.split("\u0004").pop().match(/%[1-9]/g) || []).sort().join();
+    const codes = languages.list.map((entry) => entry.code).filter((code) => code !== "en");
+    assert.deepStrictEqual(fs.readdirSync(path.join(root, "contents/ui/l10n")).sort(), codes.map((code) => code.replace("@", "_") + ".qml").sort());
+    for (const code of codes) {
+        const catalog = readCatalog(code);
+        assert.strictEqual(Object.keys(catalog.texts).length, used.size, code);
+        for (const [key, counted] of used) {
+            const text = catalog.texts[key];
+            assert.ok(text && text.length > 0, code + ": " + key);
+            for (const form of counted ? text : [text]) {
+                assert.strictEqual(numbers(form), numbers(key), code + ": " + key);
+            }
+            for (let n = 0; counted && n < 130; ++n) {
+                assert.ok(text[catalog.plural(n)], code + ": form for " + n);
+            }
+        }
+    }
+});
+
+test("Konway follows the system language", () => {
+    const cases = [
+        ["tr-TR", "tr"], ["de-AT", "de"], ["pt-Latn-BR", "pt_BR"], ["pt-PT", "pt"], ["pt-AO", "pt"], ["en-GB", "en_GB"], ["en-US", "en"],
+        ["zh-Hant-TW", "zh_TW"], ["zh-HK", "zh_TW"], ["zh-CN", "zh_CN"], ["zh", "zh_CN"], ["ca-valencia", "ca@valencia"], ["ca-ES", "ca"],
+        ["sr-latin", "sr@latin"], ["sr-Latn-RS", "sr@latin"], ["sr-Cyrl-RS", "sr"], ["sr-ijekavian", "sr@ijekavian"],
+        ["sr-ijekavianlatin", "sr@ijekavianlatin"], ["tok-Latn-001", "tok"], ["ar-Arab-EG", "ar"], ["no", "nb"], ["C", ""], ["xx-YY", ""]
+    ];
+    for (const [tag, code] of cases) {
+        assert.strictEqual(languages.codeFor(tag), code, tag);
+    }
+    assert.strictEqual(languages.systemLanguage(["cy-GB", "fr-FR", "en-US"]), "fr");
+    assert.strictEqual(languages.systemLanguage(["C"]), "en");
+    assert.strictEqual(new Set(languages.list.map((entry) => entry.code)).size, languages.list.length);
+});
+
+test("the description for translators is the one in metadata.json", () => {
+    const plugin = JSON.parse(read("metadata.json")).KPlugin;
+    assert.ok(read("po/metadata.js").includes(JSON.stringify(plugin.Description)));
+    assert.ok(plugin["Description[tr]"]);
 });
 
 test("window coverage matches a pixel count", () => {

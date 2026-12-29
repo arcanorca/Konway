@@ -1,0 +1,816 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Konway\n"
+"Report-Msgid-Bugs-To: \n"
+"Language: fa\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+msgid "Konway needs hardware-accelerated graphics (OpenGL or Vulkan), but Plasma is using software rendering on this system."
+msgstr "Konway به گرافیک با شتاب سخت‌افزاری (OpenGL یا Vulkan) نیاز دارد، اما پلاسما در این سامانه از پرداخت نرم‌افزاری استفاده می‌کند."
+
+msgctxt "percentage"
+msgid "%1%"
+msgstr "%1٪"
+
+msgctxt "@title:tab"
+msgid "Start"
+msgstr "شروع"
+
+msgctxt "@title:tab"
+msgid "Look"
+msgstr "ظاهر"
+
+msgctxt "@title:tab"
+msgid "Life"
+msgstr "زندگی"
+
+msgctxt "@title:tab"
+msgid "Rules"
+msgstr "قاعده‌ها"
+
+msgctxt "@title:tab"
+msgid "Comfort"
+msgstr "آسایش"
+
+msgctxt "@title:tab"
+msgid "Power"
+msgstr "انرژی"
+
+msgid "Live preview at real size"
+msgstr "پیش‌نمایش زنده در اندازهٔ واقعی"
+
+msgid "Show advanced settings"
+msgstr "نمایش تنظیمات پیشرفته"
+
+msgid "Reset This Tab"
+msgstr "بازنشانی این زبانه"
+
+msgid "Reset All…"
+msgstr "بازنشانی همه…"
+
+msgid "Reset all settings?"
+msgstr "همهٔ تنظیمات بازنشانی شود؟"
+
+msgid "Every Konway setting returns to its original value. Nothing changes on the desktop until you press Apply."
+msgstr "همهٔ تنظیمات Konway به مقدار اولیه برمی‌گردد. تا وقتی «اعمال» را نزنید چیزی روی میزکار تغییر نمی‌کند."
+
+msgid "Gliders"
+msgstr "گلایدرها"
+
+msgid "Spaceships"
+msgstr "سفینه‌ها"
+
+msgid "Growth seeds"
+msgstr "بذرهای رشد"
+
+msgid "Blinkers"
+msgstr "چشمک‌زن‌ها"
+
+msgid "Glider guns"
+msgstr "توپ‌های گلایدر"
+
+msgid "Still shapes"
+msgstr "شکل‌های ساکن"
+
+msgid "Small shapes that cross the screen."
+msgstr "شکل‌های کوچکی که از صفحه عبور می‌کنند."
+
+msgid "Travelers"
+msgstr "مسافران"
+
+msgid "A few cells that grow into a crowd."
+msgstr "چند یاخته که به یک جمعیت تبدیل می‌شوند."
+
+msgid "One may appear when a world starts, firing gliders."
+msgstr "هنگام شروع یک جهان ممکن است یکی پدیدار شود و گلایدر شلیک کند."
+
+msgid "Larger travelers."
+msgstr "مسافران بزرگ‌تر."
+
+msgid "Stay in place and pulse."
+msgstr "سر جای خود می‌مانند و می‌تپند."
+
+msgid "Fire gliders without end."
+msgstr "بی‌پایان گلایدر شلیک می‌کنند."
+
+msgid "Quiet shapes that never change."
+msgstr "شکل‌های آرامی که هرگز تغییر نمی‌کنند."
+
+msgid "Very quiet"
+msgstr "خیلی آرام"
+
+msgid "Calm"
+msgstr "آرام"
+
+msgid "Moderate"
+msgstr "متوسط"
+
+msgid "Busy"
+msgstr "پرتحرک"
+
+msgid "Very busy"
+msgstr "خیلی پرتحرک"
+
+msgid "Pace"
+msgstr "ضرباهنگ"
+
+msgid "Speed"
+msgstr "سرعت"
+
+msgid "How often the world takes a step. 1 to 3 is relaxing, above 6 is lively."
+msgstr "جهان هر چند وقت یک گام برمی‌دارد. ۱ تا ۳ آرامش‌بخش و بالای ۶ پرجنب‌وجوش است."
+
+msgctxt "simulation steps per second"
+msgid "%1 per second"
+msgstr "%1 در ثانیه"
+
+msgctxt "speed"
+msgid "Slow"
+msgstr "آهسته"
+
+msgctxt "speed"
+msgid "Fast"
+msgstr "تند"
+
+msgid "Keeping the world alive"
+msgstr "زنده نگه داشتن جهان"
+
+msgid "Add new life"
+msgstr "افزودن زندگی تازه"
+
+msgid "Left alone, every world calms down in the end. Konway can add new cells to keep it going."
+msgstr "هر جهانی اگر به حال خود رها شود سرانجام آرام می‌گیرد. Konway می‌تواند یاخته‌های تازه بیفزاید تا ادامه پیدا کند."
+
+msgid "How much"
+msgstr "چه‌قدر"
+
+msgid "Higher values refill quiet areas sooner."
+msgstr "مقدارهای بالاتر ناحیه‌های آرام را زودتر پر می‌کند."
+
+msgctxt "amount of new life"
+msgid "Quiet"
+msgstr "آرام"
+
+msgctxt "amount of new life"
+msgid "Busy"
+msgstr "پرتحرک"
+
+msgid "Where"
+msgstr "کجا"
+
+msgid "Konway looks for areas that have gone quiet and adds life there."
+msgstr "Konway دنبال ناحیه‌هایی می‌گردد که آرام شده‌اند و زندگی را آن‌جا می‌افزاید."
+
+msgid "New cells arrive at random places on a timer, as in older versions of Konway."
+msgstr "یاخته‌های تازه هر چند وقت یک‌بار در جاهای تصادفی می‌رسند، مثل نسخه‌های قدیمی Konway."
+
+msgid "Quiet Areas"
+msgstr "ناحیه‌های آرام"
+
+msgid "Anywhere"
+msgstr "هر جا"
+
+msgid "Check every"
+msgstr "بررسی هر"
+
+msgctxt "seconds"
+msgid "%1 s"
+msgstr "%1 ثانیه"
+
+msgid "Refill below"
+msgstr "پر کردن در کمتر از"
+
+msgid "New life arrives when fewer parts of the screen than this have living cells."
+msgstr "وقتی بخش دارای یاختهٔ زندهٔ صفحه کمتر از این باشد، زندگی تازه می‌رسد."
+
+msgid "Surprise chance"
+msgstr "احتمال غافلگیری"
+
+msgid "Chance that a check adds something even when the screen is full enough."
+msgstr "احتمال این‌که یک بررسی، حتی وقتی صفحه به‌اندازهٔ کافی پر است، چیزی بیفزاید."
+
+msgid "What may appear"
+msgstr "چه چیزی پدیدار شود"
+
+msgid "Small random groups. Gliders and other ready-made patterns need the Classic Life rule, which you can choose on the Rules tab."
+msgstr "گروه‌های کوچک تصادفی. گلایدرها و دیگر الگوهای آماده به قاعدهٔ «زندگی کلاسیک» نیاز دارند که می‌توانید در زبانهٔ «قاعده‌ها» انتخاب کنید."
+
+msgid "Pattern choice"
+msgstr "انتخاب الگو"
+
+msgid "Mixed"
+msgstr "آمیخته"
+
+msgid "Famous patterns"
+msgstr "الگوهای مشهور"
+
+msgid "Small patterns"
+msgstr "الگوهای کوچک"
+
+msgid "Extra growth seeds"
+msgstr "بذر رشد بیشتر"
+
+msgid "Chance that a growth seed is chosen instead of another pattern."
+msgstr "احتمال این‌که به‌جای الگوی دیگر، بذر رشد انتخاب شود."
+
+msgid "Largest pattern"
+msgstr "بزرگ‌ترین الگو"
+
+msgid "Patterns wider or taller than this are left out."
+msgstr "الگوهای پهن‌تر یا بلندتر از این کنار گذاشته می‌شوند."
+
+msgid "cells"
+msgstr "یاخته"
+
+msgid "No size limit"
+msgstr "بدون محدودیت اندازه"
+
+msgid "Mouse"
+msgstr "موشی"
+
+msgid "Draw on the desktop"
+msgstr "نقاشی روی میزکار"
+
+msgid "Click to release a glider, or hold and drag to paint living cells."
+msgstr "برای رها کردن یک گلایدر کلیک کنید، یا نگه دارید و بکشید تا یاختهٔ زنده بکشید."
+
+msgid "Brush size"
+msgstr "اندازهٔ قلم‌مو"
+
+msgid "World"
+msgstr "جهان"
+
+msgid "Endless edges"
+msgstr "لبه‌های بی‌پایان"
+
+msgid "What leaves the screen on one side comes back on the other."
+msgstr "آنچه از یک سوی صفحه بیرون می‌رود از سوی دیگر برمی‌گردد."
+
+msgid "Shapes break up when they reach the edge of the screen."
+msgstr "شکل‌ها با رسیدن به لبهٔ صفحه از هم می‌پاشند."
+
+msgid "Cells at the start"
+msgstr "یاخته‌ها در شروع"
+
+msgid "This is very crowded. Most cells will die in the first few steps."
+msgstr "این خیلی شلوغ است. بیشتر یاخته‌ها در چند گام نخست می‌میرند."
+
+msgid "How much of the screen is filled when a new world begins."
+msgstr "هنگام شروع جهان تازه چه‌قدر از صفحه پر باشد."
+
+msgid "Pattern library"
+msgstr "کتابخانهٔ الگو"
+
+msgid "%1 patterns collected by Game of Life fans. Release one on the desktop to see it at work."
+msgstr "%1 الگو که دوستداران بازی زندگی گرد آورده‌اند. یکی را روی میزکار رها کنید تا کارش را ببینید."
+
+msgid "Kind of pattern"
+msgstr "نوع الگو"
+
+msgid "All kinds"
+msgstr "همهٔ نوع‌ها"
+
+msgctxt "pattern kind, width and height"
+msgid "%1, %2 × %3 cells"
+msgstr "%1، %2 × %3 یاخته"
+
+msgid "Release"
+msgstr "رها کردن"
+
+msgid "No patterns match"
+msgstr "الگویی پیدا نشد"
+
+msgid "Classic"
+msgstr "کلاسیک"
+
+msgid "Crisp cells in the colors you choose."
+msgstr "یاخته‌های واضح با رنگ‌هایی که انتخاب می‌کنید."
+
+msgid "Flow"
+msgstr "جریان"
+
+msgid "Soft shapes with colors that drift slowly across the screen."
+msgstr "شکل‌های نرم با رنگ‌هایی که آهسته روی صفحه روان‌اند."
+
+msgid "Every cell is a woven knot, colored by its family."
+msgstr "هر یاخته یک گره بافته به رنگ خانوادهٔ خود است."
+
+msgid "Kilim"
+msgstr "گلیم"
+
+msgctxt "dark red natural dye"
+msgid "Madder"
+msgstr "روناس"
+
+msgctxt "dark blue natural dye"
+msgid "Indigo"
+msgstr "نیل"
+
+msgctxt "undyed light wool"
+msgid "Wool"
+msgstr "پشم"
+
+msgid "Look"
+msgstr "ظاهر"
+
+msgid "Color comes from"
+msgstr "رنگ از کجا می‌آید"
+
+msgid "Each cell inherits the color of the cells it was born from, so groups stay recognizable."
+msgstr "هر یاخته رنگ یاخته‌هایی را که از آن‌ها زاده شده به ارث می‌برد، پس گروه‌ها قابل تشخیص می‌مانند."
+
+msgid "Colors lie across the screen like light, and cells take the color of the place they are in."
+msgstr "رنگ‌ها مثل نور روی صفحه پهن می‌شوند و یاخته‌ها رنگ جایی را که هستند می‌گیرند."
+
+msgctxt "color comes from"
+msgid "Place"
+msgstr "مکان"
+
+msgctxt "color comes from"
+msgid "Family"
+msgstr "خانواده"
+
+msgid "Dye"
+msgstr "رنگینه"
+
+msgid "The natural dye that sets the ground and yarn colors."
+msgstr "رنگینهٔ طبیعی که رنگ زمینه و نخ‌ها را تعیین می‌کند."
+
+msgid "Smooth changes"
+msgstr "تغییرات نرم"
+
+msgid "Cells grow and fade instead of switching at once. Turn it off to save power."
+msgstr "یاخته‌ها به‌جای تغییر ناگهانی، رشد می‌کنند و محو می‌شوند. برای صرفه‌جویی در انرژی خاموشش کنید."
+
+msgid "Colors"
+msgstr "رنگ‌ها"
+
+msgid "Show All %1 Palettes"
+msgstr "نمایش هر %1 تخته‌رنگ"
+
+msgid "Show Fewer"
+msgstr "نمایش کمتر"
+
+msgid "Your own colors"
+msgstr "رنگ‌های خودتان"
+
+msgid "Change any of the three to make your own palette."
+msgstr "یکی از این سه را تغییر دهید تا تخته‌رنگ خودتان را بسازید."
+
+msgid "You are using your own palette."
+msgstr "دارید از تخته‌رنگ خودتان استفاده می‌کنید."
+
+msgid "Color of living cells"
+msgstr "رنگ یاخته‌های زنده"
+
+msgid "Living"
+msgstr "زنده"
+
+msgid "Color of empty cells"
+msgstr "رنگ یاخته‌های خالی"
+
+msgid "Empty"
+msgstr "خالی"
+
+msgid "Color behind the cells"
+msgstr "رنگ پشت یاخته‌ها"
+
+msgid "Ground"
+msgstr "زمینه"
+
+msgid "Cells"
+msgstr "یاخته‌ها"
+
+msgid "Cell size"
+msgstr "اندازهٔ یاخته"
+
+msgid "Large cells look bold and calm. Small ones leave room for bigger patterns but need more power."
+msgstr "یاخته‌های بزرگ پررنگ و آرام به نظر می‌رسند. کوچک‌ها برای الگوهای بزرگ‌تر جا باز می‌کنند اما انرژی بیشتری می‌خواهند."
+
+msgctxt "size in pixels"
+msgid "%1 px"
+msgstr "%1 پیکسل"
+
+msgctxt "cell size"
+msgid "Tiny"
+msgstr "ریز"
+
+msgctxt "cell size"
+msgid "Large"
+msgstr "بزرگ"
+
+msgid "Shape"
+msgstr "شکل"
+
+msgid "Squares"
+msgstr "مربع"
+
+msgid "Dots"
+msgstr "نقطه"
+
+msgid "Dots on a Grid"
+msgstr "نقطه روی شبکه"
+
+msgid "Leave a trail"
+msgstr "رد به جا بگذار"
+
+msgid "Cells fade away when they die instead of vanishing."
+msgstr "یاخته‌ها هنگام مرگ به‌جای ناپدید شدن، کم‌کم محو می‌شوند."
+
+msgid "Trail length"
+msgstr "درازای رد"
+
+msgid "%1 step"
+msgid_plural "%1 steps"
+msgstr[0] "%1 گام"
+msgstr[1] "%1 گام"
+
+msgid "Off"
+msgstr "خاموش"
+
+msgid "Slight"
+msgstr "اندک"
+
+msgid "Deep"
+msgstr "عمیق"
+
+msgid "Gentle"
+msgstr "ملایم"
+
+msgid "Zen mode"
+msgstr "حالت ذن"
+
+msgid "Make the world calmer"
+msgstr "جهان را آرام‌تر کن"
+
+msgid "Softer movement, longer trails and gentler new life. The Zen profile turns this on too."
+msgstr "حرکت نرم‌تر، ردهای درازتر و زندگی تازهٔ ملایم‌تر. نمایهٔ «ذن» هم این را روشن می‌کند."
+
+msgid "Breathing"
+msgstr "تنفس"
+
+msgid "The speed rises and falls slowly, like breath."
+msgstr "سرعت مثل نفس آهسته بالا و پایین می‌رود."
+
+msgid "Long, soft trails"
+msgstr "ردهای دراز و نرم"
+
+msgid "Gentle new life"
+msgstr "زندگی تازهٔ ملایم"
+
+msgid "Mostly drifting gliders instead of sudden crowds."
+msgstr "بیشتر گلایدرهای شناور به‌جای جمعیت‌های ناگهانی."
+
+msgid "Dim in the evening"
+msgstr "تاریک کردن در شب"
+
+msgid "Darkens the wallpaper during the hours you choose."
+msgstr "در ساعت‌هایی که انتخاب می‌کنید کاغذدیواری را تیره می‌کند."
+
+msgid "How dark"
+msgstr "چه‌قدر تاریک"
+
+msgid "The preview above shows it now, whatever the time."
+msgstr "پیش‌نمایش بالا آن را همین حالا نشان می‌دهد، هر ساعتی که باشد."
+
+msgid "Hours"
+msgstr "ساعت‌ها"
+
+msgid "Both times are the same, so the wallpaper never dims."
+msgstr "هر دو زمان یکی است، پس کاغذدیواری هرگز تیره نمی‌شود."
+
+msgid "Dimming starts at"
+msgstr "شروع تیره شدن"
+
+msgid "Dimming ends at"
+msgstr "پایان تیره شدن"
+
+msgid "Easy on the eyes"
+msgstr "راحت برای چشم"
+
+msgid "Reduce contrast and flicker"
+msgstr "کاهش تضاد و سوسو"
+
+msgid "Softens the colors, keeps the speed at 12 steps per second or less, and adds new life more slowly. This lowers the strain of flashing cells but is not a medical safeguard."
+msgstr "رنگ‌ها را نرم می‌کند، سرعت را حداکثر ۱۲ گام در ثانیه نگه می‌دارد و زندگی تازه را آهسته‌تر می‌افزاید. این خستگی ناشی از یاخته‌های چشمک‌زن را کم می‌کند اما محافظت پزشکی نیست."
+
+msgid "Contrast"
+msgstr "تضاد"
+
+msgid "Color strength"
+msgstr "شدت رنگ"
+
+msgid "Slow it down further"
+msgstr "باز هم آهسته‌تر"
+
+msgid "Share of normal speed"
+msgstr "سهمی از سرعت عادی"
+
+msgid "Slow and soft, with large cells. For a calm background."
+msgstr "آهسته و نرم، با یاخته‌های بزرگ. برای پس‌زمینه‌ای آرام."
+
+msgid "Zen"
+msgstr "ذن"
+
+msgid "Always something going on, never in the way. A good start."
+msgstr "همیشه چیزی در جریان است اما هرگز مزاحم نیست. شروع خوبی است."
+
+msgid "Balanced"
+msgstr "متعادل"
+
+msgid "Lively"
+msgstr "سرزنده"
+
+msgid "Small, quick cells and a busy screen."
+msgstr "یاخته‌های کوچک و تند و صفحه‌ای پرتحرک."
+
+msgid "Choose a profile"
+msgstr "یک نمایه انتخاب کنید"
+
+msgid "A profile sets speed, cell size and activity in one go. You can fine-tune everything on the other tabs."
+msgstr "نمایه سرعت، اندازهٔ یاخته و میزان تحرک را یک‌جا تنظیم می‌کند. می‌توانید همه‌چیز را در زبانه‌های دیگر دقیق تنظیم کنید."
+
+msgid "%1 step per second"
+msgid_plural "%1 steps per second"
+msgstr[0] "%1 گام در ثانیه"
+msgstr[1] "%1 گام در ثانیه"
+
+msgid "You are using your own mix. Choosing a profile replaces its speed, cell size and activity."
+msgstr "دارید از ترکیب خودتان استفاده می‌کنید. انتخاب نمایه، سرعت، اندازهٔ یاخته و میزان تحرک را جایگزین می‌کند."
+
+msgid "Start a new world"
+msgstr "شروع جهانی تازه"
+
+msgid "Clears the desktop and scatters new cells, right away."
+msgstr "میزکار را پاک می‌کند و فوراً یاخته‌های تازه می‌پاشد."
+
+msgid "New World"
+msgstr "جهان تازه"
+
+msgid "Clock"
+msgstr "ساعت"
+
+msgid "Show a clock in the middle of the world"
+msgstr "نمایش ساعت در میان جهان"
+
+msgid "Drawn from cells. Life flows around it and never covers it."
+msgstr "با یاخته‌ها کشیده می‌شود. زندگی دور آن جریان دارد و هرگز رویش را نمی‌پوشاند."
+
+msgid "Size"
+msgstr "اندازه"
+
+msgctxt "clock size, e.g. 4 of 7"
+msgid "%1 of %2"
+msgstr "%1 از %2"
+
+msgid "Hour format"
+msgstr "قالب ساعت"
+
+msgid "24-hour"
+msgstr "۲۴ساعته"
+
+msgid "12-hour"
+msgstr "۱۲ساعته"
+
+msgid "Show AM or PM"
+msgstr "نمایش AM یا PM"
+
+msgid "Two digits for the hour, as in 09:05"
+msgstr "دو رقم برای ساعت، مثل 09:05"
+
+msgid "Keep time while Konway is paused"
+msgstr "ساعت هنگام مکث Konway هم کار کند"
+
+msgid "Language"
+msgstr "زبان"
+
+msgid "Language of Konway"
+msgstr "زبان Konway"
+
+msgid "Changes only Konway's texts. The rest of your system stays as it is."
+msgstr "فقط متن‌های Konway را تغییر می‌دهد. بقیهٔ سامانه همان‌طور که هست می‌ماند."
+
+msgid "System language (%1)"
+msgstr "زبان سامانه (%1)"
+
+msgid "Pause to save power"
+msgstr "مکث برای صرفه‌جویی در انرژی"
+
+msgid "Pause when windows cover the desktop"
+msgstr "وقتی پنجره‌ها میزکار را پوشاندند مکث کن"
+
+msgid "There is no point in drawing what you cannot see. Konway stops and keeps its last picture until the desktop is visible again."
+msgstr "کشیدن چیزی که نمی‌بینید فایده‌ای ندارد. Konway می‌ایستد و آخرین تصویرش را نگه می‌دارد تا میزکار دوباره دیده شود."
+
+msgid "Pause once this much is covered"
+msgstr "وقتی این‌قدر پوشیده شد مکث کن"
+
+msgid "Konway pauses only when windows cover the whole screen."
+msgstr "Konway فقط وقتی مکث می‌کند که پنجره‌ها همهٔ صفحه را بپوشانند."
+
+msgid "Konway keeps running until windows cover %1% of the screen, like the one in the picture. Smaller windows never stop it."
+msgstr "Konway کار می‌کند تا وقتی پنجره‌ها %1٪ صفحه را بپوشانند، مثل پنجرهٔ درون تصویر. پنجره‌های کوچک‌تر هرگز متوقفش نمی‌کنند."
+
+msgid "All windows open on the same screen count together, and a maximized window counts as the whole screen. Minimized windows and panels do not count. While you are on the desktop or a panel, Konway keeps running."
+msgstr "همهٔ پنجره‌های باز روی یک صفحه با هم حساب می‌شوند و پنجرهٔ بیشینه‌شده کل صفحه به شمار می‌آید. پنجره‌های کمینه‌شده و تابلوها حساب نمی‌شوند. تا وقتی روی میزکار یا یک تابلو هستید، Konway کار می‌کند."
+
+msgid "Also pause whenever you use another app"
+msgstr "هنگام استفاده از برنامهٔ دیگر هم مکث کن"
+
+msgid "Stops as soon as any window has the focus, however small it is. Konway then runs only while you are on the desktop or a panel."
+msgstr "همین که پنجره‌ای تمرکز بگیرد، هرچه‌قدر هم کوچک، می‌ایستد. آن‌وقت Konway فقط وقتی کار می‌کند که روی میزکار یا یک تابلو باشید."
+
+msgid "Fine-tuning"
+msgstr "تنظیم دقیق"
+
+msgid "Coarser world"
+msgstr "جهان درشت‌تر"
+
+msgid "Makes every cell this many times larger, so there is less to compute. The Cell size setting stays as it is."
+msgstr "هر یاخته را این تعداد برابر بزرگ‌تر می‌کند تا محاسبه کمتر شود. تنظیم «اندازهٔ یاخته» همان می‌ماند."
+
+msgctxt "multiplier"
+msgid "%1×"
+msgstr "%1×"
+
+msgid "Wake up only as often as needed"
+msgstr "فقط هر وقت لازم است بیدار شو"
+
+msgid "Matches Konway's internal timer to the speed you chose. Best left on."
+msgstr "زمان‌سنج درونی Konway را با سرعت انتخابی شما هماهنگ می‌کند. بهتر است روشن بماند."
+
+msgid "Timer rate"
+msgstr "نرخ زمان‌سنج"
+
+msgid "How many times per second Konway checks whether a step is due."
+msgstr "Konway در هر ثانیه چند بار بررسی می‌کند که وقت گام بعدی رسیده یا نه."
+
+msgid "Show technical details on the desktop"
+msgstr "نمایش جزئیات فنی روی میزکار"
+
+msgid "Adds an overlay and writes to the system log. Useful when you report a problem."
+msgstr "اطلاعاتی روی صفحه می‌گذارد و در گزارش سامانه می‌نویسد. هنگام گزارش مشکل به کار می‌آید."
+
+msgid "Classic Life"
+msgstr "زندگی کلاسیک"
+
+msgid "Conway's original. Gliders travel, small groups blink, crowds rise and calm down again."
+msgstr "قاعدهٔ اصلی کانوی. گلایدرها سفر می‌کنند، گروه‌های کوچک چشمک می‌زنند، جمعیت‌ها رشد می‌کنند و دوباره آرام می‌گیرند."
+
+msgid "Konway is made for this one"
+msgstr "Konway برای همین یکی ساخته شده"
+
+msgid "High Life"
+msgstr "های‌لایف"
+
+msgid "Like Classic Life, but a little more fertile. Some shapes copy themselves."
+msgstr "مثل زندگی کلاسیک اما کمی بارورتر. بعضی شکل‌ها خودشان را کپی می‌کنند."
+
+msgid "Day & Night"
+msgstr "روز و شب"
+
+msgid "Cells gather into large islands with restless shores."
+msgstr "یاخته‌ها در جزیره‌های بزرگی با ساحل‌های بی‌قرار جمع می‌شوند."
+
+msgid "Maze"
+msgstr "هزارتو"
+
+msgid "Corridors grow until they fill the screen, then almost everything stands still."
+msgstr "راهروها رشد می‌کنند تا صفحه را پر کنند، بعد تقریباً همه‌چیز از حرکت می‌ایستد."
+
+msgid "Lace"
+msgstr "تور"
+
+msgid "Cells never die. A lace pattern spreads until there is no room left."
+msgstr "یاخته‌ها هرگز نمی‌میرند. نقش توری آن‌قدر پخش می‌شود تا جایی نماند."
+
+msgid "Sparks"
+msgstr "جرقه‌ها"
+
+msgid "Every cell lives for a single step, so the screen keeps bursting."
+msgstr "هر یاخته فقط یک گام زنده است، پس صفحه پیوسته جرقه می‌زند."
+
+msgid "Flickers strongly"
+msgstr "به‌شدت سوسو می‌زند"
+
+msgid "Everything dies out. Only the new cells Konway adds will show up briefly."
+msgstr "همه‌چیز از بین می‌رود. فقط یاخته‌های تازه‌ای که Konway می‌افزاید کوتاه دیده می‌شوند."
+
+msgid "The screen flickers strongly. This is tiring to look at and can be risky for people sensitive to flashing light."
+msgstr "صفحه به‌شدت سوسو می‌زند. نگاه کردن به آن خسته‌کننده است و شاید برای افراد حساس به نور چشمک‌زن خطر داشته باشد."
+
+msgid "Cells fill almost the whole screen and stay."
+msgstr "یاخته‌ها تقریباً همهٔ صفحه را پر می‌کنند و می‌مانند."
+
+msgid "After a while almost everything stands still."
+msgstr "پس از مدتی تقریباً همه‌چیز از حرکت می‌ایستد."
+
+msgid "Life settles down, with a little movement here and there."
+msgstr "زندگی آرام می‌گیرد، با کمی حرکت این‌جا و آن‌جا."
+
+msgid "The world stays in motion."
+msgstr "جهان در حرکت می‌ماند."
+
+msgctxt "list of numbers, %1 is '2, 3' and %2 is the last one"
+msgid "%1 or %2"
+msgstr "%1 یا %2"
+
+msgid "An empty spot always stays empty."
+msgstr "جای خالی همیشه خالی می‌ماند."
+
+msgid "A new cell is born on an empty spot when exactly %1 of the 8 neighbors are alive."
+msgstr "وقتی درست %1 تا از ۸ همسایه زنده باشند، در جای خالی یاختهٔ تازه‌ای زاده می‌شود."
+
+msgid "Every living cell dies in the next step."
+msgstr "هر یاختهٔ زنده در گام بعد می‌میرد."
+
+msgid "A living cell never dies."
+msgstr "یاختهٔ زنده هرگز نمی‌میرد."
+
+msgid "A living cell stays alive with %1 living neighbors. Otherwise it dies."
+msgstr "یاختهٔ زنده با %1 همسایهٔ زنده، زنده می‌ماند. وگرنه می‌میرد."
+
+msgid "How the world works"
+msgstr "جهان چگونه کار می‌کند"
+
+msgid "Birth"
+msgstr "تولد"
+
+msgid "The right number of neighbors brings an empty spot to life."
+msgstr "تعداد درست همسایه‌ها به جای خالی جان می‌دهد."
+
+msgid "Staying alive"
+msgstr "زنده ماندن"
+
+msgid "With enough company, a cell lives on."
+msgstr "با همراه کافی، یاخته به زندگی ادامه می‌دهد."
+
+msgid "Dying"
+msgstr "مرگ"
+
+msgid "Too lonely or too crowded, and it dies."
+msgstr "خیلی تنها یا خیلی شلوغ که باشد، می‌میرد."
+
+msgid "In every step, each cell counts how many of the 8 cells around it are alive. A rule is simply a list of which numbers mean birth and which mean staying alive. The pictures show Classic Life."
+msgstr "در هر گام، هر یاخته می‌شمارد چند تا از ۸ یاختهٔ دورش زنده‌اند. قاعده فقط فهرستی است از این‌که کدام عددها یعنی تولد و کدام یعنی زنده ماندن. تصویرها زندگی کلاسیک را نشان می‌دهند."
+
+msgid "Choose a rule"
+msgstr "یک قاعده انتخاب کنید"
+
+msgctxt "%1 is the name of a rule"
+msgid "%1 in words"
+msgstr "%1 به زبان ساده"
+
+msgid "Your own rule in words"
+msgstr "قاعدهٔ خودتان به زبان ساده"
+
+msgctxt "%1 is a sentence about how a rule behaves"
+msgid "What to expect: %1"
+msgstr "چه انتظاری داشته باشید: %1"
+
+msgid "Make your own rule"
+msgstr "قاعدهٔ خودتان را بسازید"
+
+msgid "Switch the numbers on and off and watch the preview above. In each picture the middle square is the cell itself, and the filled dots are its living neighbors."
+msgstr "عددها را روشن و خاموش کنید و پیش‌نمایش بالا را ببینید. در هر تصویر، مربع وسط خود یاخته است و نقطه‌های پر همسایه‌های زندهٔ آن."
+
+msgid "A new cell is born when it has this many living neighbors:"
+msgstr "یاختهٔ تازه وقتی زاده می‌شود که این تعداد همسایهٔ زنده داشته باشد:"
+
+msgid "Born with %1 living neighbor"
+msgid_plural "Born with %1 living neighbors"
+msgstr[0] "تولد با %1 همسایهٔ زنده"
+msgstr[1] "تولد با %1 همسایهٔ زنده"
+
+msgid "A living cell stays alive when it has this many living neighbors:"
+msgstr "یاختهٔ زنده وقتی زنده می‌ماند که این تعداد همسایهٔ زنده داشته باشد:"
+
+msgid "Stays alive with %1 living neighbor"
+msgid_plural "Stays alive with %1 living neighbors"
+msgstr[0] "بقا با %1 همسایهٔ زنده"
+msgstr[1] "بقا با %1 همسایهٔ زنده"
+
+msgid "Good to know"
+msgstr "خوب است بدانید"
+
+msgid "Gliders, guns and the other ready-made patterns are built for Classic Life. With another rule, Konway adds small random groups instead."
+msgstr "گلایدرها، توپ‌ها و دیگر الگوهای آماده برای زندگی کلاسیک ساخته شده‌اند. با قاعده‌ای دیگر، Konway به‌جای آن‌ها گروه‌های کوچک تصادفی می‌افزاید."
+
+msgid "Back to Classic Life"
+msgstr "بازگشت به زندگی کلاسیک"
+
+msgid "Rule code"
+msgstr "کد قاعده"
+
+msgid "The usual short form, for rules you find online: birth numbers after B, staying-alive numbers after S."
+msgstr "شکل کوتاه رایج، برای قاعده‌هایی که در اینترنت پیدا می‌کنید: عددهای تولد پس از B و عددهای بقا پس از S."
+
+msgid "Not a valid code, so the rule stays as it is. It should look like B3/S23."
+msgstr "کد معتبر نیست، پس قاعده همان‌طور که هست می‌ماند. باید شبیه B3/S23 باشد."
+
+msgctxt "description of the wallpaper"
+msgid "Conway's Game of Life as a live wallpaper, simulated on the GPU."
+msgstr "بازی زندگی کانوی به شکل کاغذدیواری زنده، شبیه‌سازی‌شده روی کارت گرافیک."

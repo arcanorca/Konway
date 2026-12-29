@@ -1,0 +1,816 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Konway\n"
+"Report-Msgid-Bugs-To: \n"
+"Language: sq\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Konway needs hardware-accelerated graphics (OpenGL or Vulkan), but Plasma is using software rendering on this system."
+msgstr "Konway-t i duhet grafikë e përshpejtuar nga hardueri (OpenGL ose Vulkan), por Plasma në këtë sistem po përdor vizatim me softuer."
+
+msgctxt "percentage"
+msgid "%1%"
+msgstr "%1%"
+
+msgctxt "@title:tab"
+msgid "Start"
+msgstr "Fillimi"
+
+msgctxt "@title:tab"
+msgid "Look"
+msgstr "Pamja"
+
+msgctxt "@title:tab"
+msgid "Life"
+msgstr "Jeta"
+
+msgctxt "@title:tab"
+msgid "Rules"
+msgstr "Rregullat"
+
+msgctxt "@title:tab"
+msgid "Comfort"
+msgstr "Rehatia"
+
+msgctxt "@title:tab"
+msgid "Power"
+msgstr "Energjia"
+
+msgid "Live preview at real size"
+msgstr "Paraparje e drejtpërdrejtë në madhësi të vërtetë"
+
+msgid "Show advanced settings"
+msgstr "Shfaq rregullime të mëtejshme"
+
+msgid "Reset This Tab"
+msgstr "Rikthe këtë skedë"
+
+msgid "Reset All…"
+msgstr "Rikthe gjithçka…"
+
+msgid "Reset all settings?"
+msgstr "Të rikthehen krejt rregullimet?"
+
+msgid "Every Konway setting returns to its original value. Nothing changes on the desktop until you press Apply."
+msgstr "Çdo rregullim i Konway-t kthehet te vlera e vet fillestare. Në desktop s'ndryshon gjë, derisa të shtypni “Zbatoje”."
+
+msgid "Gliders"
+msgstr "Avionë pa motor"
+
+msgid "Spaceships"
+msgstr "Anije kozmike"
+
+msgid "Growth seeds"
+msgstr "Fara rritjeje"
+
+msgid "Blinkers"
+msgstr "Vezulluese"
+
+msgid "Glider guns"
+msgstr "Topa avionësh"
+
+msgid "Still shapes"
+msgstr "Forma të palëvizshme"
+
+msgid "Small shapes that cross the screen."
+msgstr "Forma të vogla që përshkojnë ekranin."
+
+msgid "Travelers"
+msgstr "Udhëtarë"
+
+msgid "A few cells that grow into a crowd."
+msgstr "Pak qeliza që rriten e bëhen turmë."
+
+msgid "One may appear when a world starts, firing gliders."
+msgstr "Një mund të shfaqet në fillim të një bote dhe të lëshojë avionë."
+
+msgid "Larger travelers."
+msgstr "Udhëtarë më të mëdhenj."
+
+msgid "Stay in place and pulse."
+msgstr "Rrinë në vend dhe pulsojnë."
+
+msgid "Fire gliders without end."
+msgstr "Lëshojnë avionë pa fund."
+
+msgid "Quiet shapes that never change."
+msgstr "Forma të qeta që s'ndryshojnë kurrë."
+
+msgid "Very quiet"
+msgstr "Shumë e qetë"
+
+msgid "Calm"
+msgstr "E qetë"
+
+msgid "Moderate"
+msgstr "E mesme"
+
+msgid "Busy"
+msgstr "E gjallë"
+
+msgid "Very busy"
+msgstr "Shumë e gjallë"
+
+msgid "Pace"
+msgstr "Ritmi"
+
+msgid "Speed"
+msgstr "Shpejtësia"
+
+msgid "How often the world takes a step. 1 to 3 is relaxing, above 6 is lively."
+msgstr "Sa shpesh bën një hap bota. Nga 1 deri në 3 është çlodhëse, mbi 6 është e gjallë."
+
+msgctxt "simulation steps per second"
+msgid "%1 per second"
+msgstr "%1 në sekondë"
+
+msgctxt "speed"
+msgid "Slow"
+msgstr "Ngadalë"
+
+msgctxt "speed"
+msgid "Fast"
+msgstr "Shpejt"
+
+msgid "Keeping the world alive"
+msgstr "Mbajtja gjallë e botës"
+
+msgid "Add new life"
+msgstr "Shto jetë të re"
+
+msgid "Left alone, every world calms down in the end. Konway can add new cells to keep it going."
+msgstr "E lënë vetëm, çdo botë në fund qetësohet. Konway mund të shtojë qeliza të reja që ajo të vazhdojë."
+
+msgid "How much"
+msgstr "Sa"
+
+msgid "Higher values refill quiet areas sooner."
+msgstr "Vlerat më të larta i mbushin më herët zonat e qeta."
+
+msgctxt "amount of new life"
+msgid "Quiet"
+msgstr "E qetë"
+
+msgctxt "amount of new life"
+msgid "Busy"
+msgstr "E gjallë"
+
+msgid "Where"
+msgstr "Ku"
+
+msgid "Konway looks for areas that have gone quiet and adds life there."
+msgstr "Konway kërkon zona që janë qetësuar dhe shton jetë atje."
+
+msgid "New cells arrive at random places on a timer, as in older versions of Konway."
+msgstr "Qelizat e reja mbërrijnë herë pas here në vende të rastësishme, si në versionet e vjetra të Konway-t."
+
+msgid "Quiet Areas"
+msgstr "Zona të qeta"
+
+msgid "Anywhere"
+msgstr "Kudo"
+
+msgid "Check every"
+msgstr "Kontrollo çdo"
+
+msgctxt "seconds"
+msgid "%1 s"
+msgstr "%1 s"
+
+msgid "Refill below"
+msgstr "Mbush nën"
+
+msgid "New life arrives when fewer parts of the screen than this have living cells."
+msgstr "Jeta e re vjen kur pjesa e ekranit me qeliza të gjalla është më e vogël se kjo."
+
+msgid "Surprise chance"
+msgstr "Mundësi për surprizë"
+
+msgid "Chance that a check adds something even when the screen is full enough."
+msgstr "Mundësia që një kontroll të shtojë diçka edhe kur ekrani është mjaft plot."
+
+msgid "What may appear"
+msgstr "Ç'mund të shfaqet"
+
+msgid "Small random groups. Gliders and other ready-made patterns need the Classic Life rule, which you can choose on the Rules tab."
+msgstr "Grupe të vogla të rastësishme. Avionët dhe motive të tjera të gatshme duan rregullin “Jeta klasike”, që mund ta zgjidhni te skeda “Rregullat”."
+
+msgid "Pattern choice"
+msgstr "Zgjedhja e motiveve"
+
+msgid "Mixed"
+msgstr "Të përziera"
+
+msgid "Famous patterns"
+msgstr "Motive të famshme"
+
+msgid "Small patterns"
+msgstr "Motive të vogla"
+
+msgid "Extra growth seeds"
+msgstr "Më shumë fara rritjeje"
+
+msgid "Chance that a growth seed is chosen instead of another pattern."
+msgstr "Mundësia që të zgjidhet një farë rritjeje në vend të një motivi tjetër."
+
+msgid "Largest pattern"
+msgstr "Motivi më i madh"
+
+msgid "Patterns wider or taller than this are left out."
+msgstr "Motivet më të gjera ose më të larta se kjo lihen jashtë."
+
+msgid "cells"
+msgstr "qeliza"
+
+msgid "No size limit"
+msgstr "Pa kufi madhësie"
+
+msgid "Mouse"
+msgstr "Miu"
+
+msgid "Draw on the desktop"
+msgstr "Vizato në desktop"
+
+msgid "Click to release a glider, or hold and drag to paint living cells."
+msgstr "Klikoni për të lëshuar një avion, ose mbajeni shtypur dhe tërhiqeni për të vizatuar qeliza të gjalla."
+
+msgid "Brush size"
+msgstr "Madhësia e penelit"
+
+msgid "World"
+msgstr "Bota"
+
+msgid "Endless edges"
+msgstr "Skaje pa fund"
+
+msgid "What leaves the screen on one side comes back on the other."
+msgstr "Ç'del nga ekrani në njërën anë, kthehet nga ana tjetër."
+
+msgid "Shapes break up when they reach the edge of the screen."
+msgstr "Format shpërbëhen kur arrijnë skajin e ekranit."
+
+msgid "Cells at the start"
+msgstr "Qeliza në fillim"
+
+msgid "This is very crowded. Most cells will die in the first few steps."
+msgstr "Këtu ka shumë dendësi. Shumica e qelizave do të vdesin në hapat e parë."
+
+msgid "How much of the screen is filled when a new world begins."
+msgstr "Sa pjesë e ekranit është e mbushur kur nis një botë e re."
+
+msgid "Pattern library"
+msgstr "Biblioteka e motiveve"
+
+msgid "%1 patterns collected by Game of Life fans. Release one on the desktop to see it at work."
+msgstr "%1 motive të mbledhura nga adhuruesit e Lojës së Jetës. Lëshoni një në desktop për ta parë në punë."
+
+msgid "Kind of pattern"
+msgstr "Lloji i motivit"
+
+msgid "All kinds"
+msgstr "Të gjitha llojet"
+
+msgctxt "pattern kind, width and height"
+msgid "%1, %2 × %3 cells"
+msgstr "%1, %2 × %3 qeliza"
+
+msgid "Release"
+msgstr "Lësho"
+
+msgid "No patterns match"
+msgstr "S'ka motive me përputhje"
+
+msgid "Classic"
+msgstr "Klasike"
+
+msgid "Crisp cells in the colors you choose."
+msgstr "Qeliza të qarta me ngjyrat që zgjidhni ju."
+
+msgid "Flow"
+msgstr "Rrjedhë"
+
+msgid "Soft shapes with colors that drift slowly across the screen."
+msgstr "Forma të buta me ngjyra që rrëshqasin ngadalë nëpër ekran."
+
+msgid "Every cell is a woven knot, colored by its family."
+msgstr "Çdo qelizë është një nyjë e endur, me ngjyrën e familjes së vet."
+
+msgid "Kilim"
+msgstr "Qilim"
+
+msgctxt "dark red natural dye"
+msgid "Madder"
+msgstr "Bojëkuqe"
+
+msgctxt "dark blue natural dye"
+msgid "Indigo"
+msgstr "Indigo"
+
+msgctxt "undyed light wool"
+msgid "Wool"
+msgstr "Lesh"
+
+msgid "Look"
+msgstr "Pamja"
+
+msgid "Color comes from"
+msgstr "Ngjyra vjen nga"
+
+msgid "Each cell inherits the color of the cells it was born from, so groups stay recognizable."
+msgstr "Çdo qelizë trashëgon ngjyrën e qelizave nga të cilat lindi, ndaj grupet mbeten të njohshme."
+
+msgid "Colors lie across the screen like light, and cells take the color of the place they are in."
+msgstr "Ngjyrat shtrihen mbi ekran si dritë, dhe qelizat marrin ngjyrën e vendit ku janë."
+
+msgctxt "color comes from"
+msgid "Place"
+msgstr "Vendi"
+
+msgctxt "color comes from"
+msgid "Family"
+msgstr "Familja"
+
+msgid "Dye"
+msgstr "Boja"
+
+msgid "The natural dye that sets the ground and yarn colors."
+msgstr "Boja natyrale që cakton ngjyrat e sfondit dhe të fijeve."
+
+msgid "Smooth changes"
+msgstr "Ndryshime të buta"
+
+msgid "Cells grow and fade instead of switching at once. Turn it off to save power."
+msgstr "Qelizat rriten dhe zbehen, në vend që të ndërrohen menjëherë. Çaktivizojeni për të kursyer energji."
+
+msgid "Colors"
+msgstr "Ngjyrat"
+
+msgid "Show All %1 Palettes"
+msgstr "Shfaqi të %1 paletat"
+
+msgid "Show Fewer"
+msgstr "Shfaq më pak"
+
+msgid "Your own colors"
+msgstr "Ngjyrat tuaja"
+
+msgid "Change any of the three to make your own palette."
+msgstr "Ndryshoni cilëndo nga të trija për të krijuar paletën tuaj."
+
+msgid "You are using your own palette."
+msgstr "Po përdorni paletën tuaj."
+
+msgid "Color of living cells"
+msgstr "Ngjyra e qelizave të gjalla"
+
+msgid "Living"
+msgstr "Të gjalla"
+
+msgid "Color of empty cells"
+msgstr "Ngjyra e qelizave bosh"
+
+msgid "Empty"
+msgstr "Bosh"
+
+msgid "Color behind the cells"
+msgstr "Ngjyra prapa qelizave"
+
+msgid "Ground"
+msgstr "Sfondi"
+
+msgid "Cells"
+msgstr "Qelizat"
+
+msgid "Cell size"
+msgstr "Madhësia e qelizave"
+
+msgid "Large cells look bold and calm. Small ones leave room for bigger patterns but need more power."
+msgstr "Qelizat e mëdha duken të forta dhe të qeta. Të voglat u lënë vend motiveve më të mëdha, por duan më shumë energji."
+
+msgctxt "size in pixels"
+msgid "%1 px"
+msgstr "%1 px"
+
+msgctxt "cell size"
+msgid "Tiny"
+msgstr "Të vockla"
+
+msgctxt "cell size"
+msgid "Large"
+msgstr "Të mëdha"
+
+msgid "Shape"
+msgstr "Forma"
+
+msgid "Squares"
+msgstr "Katrorë"
+
+msgid "Dots"
+msgstr "Pika"
+
+msgid "Dots on a Grid"
+msgstr "Pika mbi rrjetë"
+
+msgid "Leave a trail"
+msgstr "Lër gjurmë"
+
+msgid "Cells fade away when they die instead of vanishing."
+msgstr "Qelizat zbehen kur vdesin, në vend që të zhduken."
+
+msgid "Trail length"
+msgstr "Gjatësia e gjurmës"
+
+msgid "%1 step"
+msgid_plural "%1 steps"
+msgstr[0] "%1 hap"
+msgstr[1] "%1 hapa"
+
+msgid "Off"
+msgstr "Joaktive"
+
+msgid "Slight"
+msgstr "E lehtë"
+
+msgid "Deep"
+msgstr "E thellë"
+
+msgid "Gentle"
+msgstr "E butë"
+
+msgid "Zen mode"
+msgstr "Mënyra zen"
+
+msgid "Make the world calmer"
+msgstr "Bëje botën më të qetë"
+
+msgid "Softer movement, longer trails and gentler new life. The Zen profile turns this on too."
+msgstr "Lëvizje më e butë, gjurmë më të gjata dhe jetë e re më e butë. Këtë e aktivizon edhe profili “Zen”."
+
+msgid "Breathing"
+msgstr "Frymëmarrja"
+
+msgid "The speed rises and falls slowly, like breath."
+msgstr "Shpejtësia ngjitet dhe zbret ngadalë, si frymëmarrja."
+
+msgid "Long, soft trails"
+msgstr "Gjurmë të gjata e të buta"
+
+msgid "Gentle new life"
+msgstr "Jetë e re e butë"
+
+msgid "Mostly drifting gliders instead of sudden crowds."
+msgstr "Kryesisht avionë që rrëshqasin, në vend të turmave të papritura."
+
+msgid "Dim in the evening"
+msgstr "Errëso në mbrëmje"
+
+msgid "Darkens the wallpaper during the hours you choose."
+msgstr "E errëson sfondin gjatë orëve që zgjidhni."
+
+msgid "How dark"
+msgstr "Sa errët"
+
+msgid "The preview above shows it now, whatever the time."
+msgstr "Paraparja më sipër e tregon tani, sado të jetë ora."
+
+msgid "Hours"
+msgstr "Orët"
+
+msgid "Both times are the same, so the wallpaper never dims."
+msgstr "Të dyja kohët janë njësoj, ndaj sfondi s'errësohet kurrë."
+
+msgid "Dimming starts at"
+msgstr "Errësimi fillon më"
+
+msgid "Dimming ends at"
+msgstr "Errësimi mbaron më"
+
+msgid "Easy on the eyes"
+msgstr "E lehtë për sytë"
+
+msgid "Reduce contrast and flicker"
+msgstr "Pakëso kontrastin dhe dridhjen"
+
+msgid "Softens the colors, keeps the speed at 12 steps per second or less, and adds new life more slowly. This lowers the strain of flashing cells but is not a medical safeguard."
+msgstr "I zbut ngjyrat, e mban shpejtësinë deri në 12 hapa në sekondë dhe shton jetë të re më ngadalë. Kjo e pakëson lodhjen nga qelizat që vezullojnë, por s'është mbrojtje mjekësore."
+
+msgid "Contrast"
+msgstr "Kontrasti"
+
+msgid "Color strength"
+msgstr "Fortësia e ngjyrave"
+
+msgid "Slow it down further"
+msgstr "Ngadalësoje edhe më"
+
+msgid "Share of normal speed"
+msgstr "Pjesë e shpejtësisë normale"
+
+msgid "Slow and soft, with large cells. For a calm background."
+msgstr "E ngadaltë dhe e butë, me qeliza të mëdha. Për një sfond të qetë."
+
+msgid "Zen"
+msgstr "Zen"
+
+msgid "Always something going on, never in the way. A good start."
+msgstr "Gjithmonë ndodh diçka, por s'bezdis kurrë. Një fillim i mirë."
+
+msgid "Balanced"
+msgstr "I baraspeshuar"
+
+msgid "Lively"
+msgstr "I gjallë"
+
+msgid "Small, quick cells and a busy screen."
+msgstr "Qeliza të vogla e të shpejta dhe një ekran i gjallë."
+
+msgid "Choose a profile"
+msgstr "Zgjidhni një profil"
+
+msgid "A profile sets speed, cell size and activity in one go. You can fine-tune everything on the other tabs."
+msgstr "Një profil cakton njëherësh shpejtësinë, madhësinë e qelizave dhe gjallërinë. Gjithçka mund ta përimtoni te skedat e tjera."
+
+msgid "%1 step per second"
+msgid_plural "%1 steps per second"
+msgstr[0] "%1 hap në sekondë"
+msgstr[1] "%1 hapa në sekondë"
+
+msgid "You are using your own mix. Choosing a profile replaces its speed, cell size and activity."
+msgstr "Po përdorni përzierjen tuaj. Zgjedhja e një profili zëvendëson shpejtësinë, madhësinë e qelizave dhe gjallërinë."
+
+msgid "Start a new world"
+msgstr "Nis një botë të re"
+
+msgid "Clears the desktop and scatters new cells, right away."
+msgstr "E zbraz desktopin dhe shpërndan menjëherë qeliza të reja."
+
+msgid "New World"
+msgstr "Botë e re"
+
+msgid "Clock"
+msgstr "Ora"
+
+msgid "Show a clock in the middle of the world"
+msgstr "Shfaq një orë në mes të botës"
+
+msgid "Drawn from cells. Life flows around it and never covers it."
+msgstr "E vizatuar me qeliza. Jeta rrjedh rreth saj dhe s'e mbulon kurrë."
+
+msgid "Size"
+msgstr "Madhësia"
+
+msgctxt "clock size, e.g. 4 of 7"
+msgid "%1 of %2"
+msgstr "%1 nga %2"
+
+msgid "Hour format"
+msgstr "Formati i orës"
+
+msgid "24-hour"
+msgstr "24-orësh"
+
+msgid "12-hour"
+msgstr "12-orësh"
+
+msgid "Show AM or PM"
+msgstr "Shfaq AM ose PM"
+
+msgid "Two digits for the hour, as in 09:05"
+msgstr "Dy shifra për orën, si në 09:05"
+
+msgid "Keep time while Konway is paused"
+msgstr "Mbaje orën edhe kur Konway është në pushim"
+
+msgid "Language"
+msgstr "Gjuha"
+
+msgid "Language of Konway"
+msgstr "Gjuha e Konway-t"
+
+msgid "Changes only Konway's texts. The rest of your system stays as it is."
+msgstr "Ndryshon vetëm tekstet e Konway-t. Pjesa tjetër e sistemit mbetet siç është."
+
+msgid "System language (%1)"
+msgstr "Gjuha e sistemit (%1)"
+
+msgid "Pause to save power"
+msgstr "Pushim për të kursyer energji"
+
+msgid "Pause when windows cover the desktop"
+msgstr "Pusho kur dritaret mbulojnë desktopin"
+
+msgid "There is no point in drawing what you cannot see. Konway stops and keeps its last picture until the desktop is visible again."
+msgstr "S'ka kuptim të vizatohet ajo që nuk shihni. Konway ndalet dhe mban figurën e fundit derisa desktopi të duket sërish."
+
+msgid "Pause once this much is covered"
+msgstr "Pusho kur mbulohet kaq"
+
+msgid "Konway pauses only when windows cover the whole screen."
+msgstr "Konway pushon vetëm kur dritaret mbulojnë krejt ekranin."
+
+msgid "Konway keeps running until windows cover %1% of the screen, like the one in the picture. Smaller windows never stop it."
+msgstr "Konway vazhdon derisa dritaret të mbulojnë %1% të ekranit, si ajo në figurë. Dritaret më të vogla s'e ndalin kurrë."
+
+msgid "All windows open on the same screen count together, and a maximized window counts as the whole screen. Minimized windows and panels do not count. While you are on the desktop or a panel, Konway keeps running."
+msgstr "Krejt dritaret e hapura në të njëjtin ekran llogariten së bashku, dhe një dritare e maksimizuar llogaritet si krejt ekrani. Dritaret e minimizuara dhe panelet nuk llogariten. Sa kohë që jeni në desktop ose në një panel, Konway vazhdon."
+
+msgid "Also pause whenever you use another app"
+msgstr "Pusho edhe kur përdorni aplikacion tjetër"
+
+msgid "Stops as soon as any window has the focus, however small it is. Konway then runs only while you are on the desktop or a panel."
+msgstr "Ndalet sapo ndonjë dritare të ketë fokusin, sado e vogël qoftë. Atëherë Konway punon vetëm kur jeni në desktop ose në një panel."
+
+msgid "Fine-tuning"
+msgstr "Përimtim"
+
+msgid "Coarser world"
+msgstr "Botë më e trashë"
+
+msgid "Makes every cell this many times larger, so there is less to compute. The Cell size setting stays as it is."
+msgstr "E bën çdo qelizë kaq herë më të madhe, ndaj ka më pak për të llogaritur. Rregullimi “Madhësia e qelizave” mbetet siç është."
+
+msgctxt "multiplier"
+msgid "%1×"
+msgstr "%1×"
+
+msgid "Wake up only as often as needed"
+msgstr "Zgjohu vetëm sa herë duhet"
+
+msgid "Matches Konway's internal timer to the speed you chose. Best left on."
+msgstr "E përshtat kohëmatësin e brendshëm të Konway-t me shpejtësinë e zgjedhur. Më mirë lëreni aktiv."
+
+msgid "Timer rate"
+msgstr "Shpeshtësia e kohëmatësit"
+
+msgid "How many times per second Konway checks whether a step is due."
+msgstr "Sa herë në sekondë kontrollon Konway nëse ka ardhur koha për një hap."
+
+msgid "Show technical details on the desktop"
+msgstr "Shfaq hollësi teknike në desktop"
+
+msgid "Adds an overlay and writes to the system log. Useful when you report a problem."
+msgstr "Shton të dhëna mbi ekran dhe shkruan te regjistri i sistemit. I dobishëm kur njoftoni një problem."
+
+msgid "Classic Life"
+msgstr "Jeta klasike"
+
+msgid "Conway's original. Gliders travel, small groups blink, crowds rise and calm down again."
+msgstr "Origjinali i Conway-t. Avionët udhëtojnë, grupet e vogla vezullojnë, turmat rriten dhe qetësohen sërish."
+
+msgid "Konway is made for this one"
+msgstr "Konway është bërë për këtë"
+
+msgid "High Life"
+msgstr "High Life"
+
+msgid "Like Classic Life, but a little more fertile. Some shapes copy themselves."
+msgstr "Si jeta klasike, por pak më pjellore. Disa forma kopjojnë vetveten."
+
+msgid "Day & Night"
+msgstr "Ditë e natë"
+
+msgid "Cells gather into large islands with restless shores."
+msgstr "Qelizat mblidhen në ishuj të mëdhenj me brigje të paqeta."
+
+msgid "Maze"
+msgstr "Labirint"
+
+msgid "Corridors grow until they fill the screen, then almost everything stands still."
+msgstr "Korridoret rriten derisa mbushin ekranin, pastaj pothuaj gjithçka ndalet."
+
+msgid "Lace"
+msgstr "Dantellë"
+
+msgid "Cells never die. A lace pattern spreads until there is no room left."
+msgstr "Qelizat s'vdesin kurrë. Një dantellë përhapet derisa s'mbetet më vend."
+
+msgid "Sparks"
+msgstr "Shkëndija"
+
+msgid "Every cell lives for a single step, so the screen keeps bursting."
+msgstr "Çdo qelizë jeton vetëm një hap, ndaj ekrani shkëndijon pa pushim."
+
+msgid "Flickers strongly"
+msgstr "Dridhet fort"
+
+msgid "Everything dies out. Only the new cells Konway adds will show up briefly."
+msgstr "Gjithçka shuhet. Për pak do të duken vetëm qelizat e reja që shton Konway."
+
+msgid "The screen flickers strongly. This is tiring to look at and can be risky for people sensitive to flashing light."
+msgstr "Ekrani dridhet fort. Është e lodhshme për t'u parë dhe mund të jetë e rrezikshme për njerëz të ndjeshëm ndaj dritës vezulluese."
+
+msgid "Cells fill almost the whole screen and stay."
+msgstr "Qelizat mbushin pothuaj krejt ekranin dhe mbeten."
+
+msgid "After a while almost everything stands still."
+msgstr "Pas pak pothuaj gjithçka ndalet."
+
+msgid "Life settles down, with a little movement here and there."
+msgstr "Jeta qetësohet, me pak lëvizje aty-këtu."
+
+msgid "The world stays in motion."
+msgstr "Bota mbetet në lëvizje."
+
+msgctxt "list of numbers, %1 is '2, 3' and %2 is the last one"
+msgid "%1 or %2"
+msgstr "%1 ose %2"
+
+msgid "An empty spot always stays empty."
+msgstr "Një vend bosh mbetet gjithmonë bosh."
+
+msgid "A new cell is born on an empty spot when exactly %1 of the 8 neighbors are alive."
+msgstr "Një qelizë e re lind në një vend bosh kur saktësisht %1 nga 8 fqinjët janë gjallë."
+
+msgid "Every living cell dies in the next step."
+msgstr "Çdo qelizë e gjallë vdes në hapin tjetër."
+
+msgid "A living cell never dies."
+msgstr "Një qelizë e gjallë s'vdes kurrë."
+
+msgid "A living cell stays alive with %1 living neighbors. Otherwise it dies."
+msgstr "Një qelizë e gjallë mbetet gjallë me %1 fqinjë të gjallë. Ndryshe vdes."
+
+msgid "How the world works"
+msgstr "Si funksionon bota"
+
+msgid "Birth"
+msgstr "Lindja"
+
+msgid "The right number of neighbors brings an empty spot to life."
+msgstr "Numri i duhur i fqinjëve i jep jetë një vendi bosh."
+
+msgid "Staying alive"
+msgstr "Mbijetesa"
+
+msgid "With enough company, a cell lives on."
+msgstr "Me shoqëri të mjaftueshme, një qelizë vazhdon të jetojë."
+
+msgid "Dying"
+msgstr "Vdekja"
+
+msgid "Too lonely or too crowded, and it dies."
+msgstr "Shumë e vetmuar ose shumë e ngjeshur, dhe vdes."
+
+msgid "In every step, each cell counts how many of the 8 cells around it are alive. A rule is simply a list of which numbers mean birth and which mean staying alive. The pictures show Classic Life."
+msgstr "Në çdo hap, çdo qelizë numëron sa nga 8 qelizat përreth janë gjallë. Një rregull është thjesht një listë e numrave që do të thonë lindje dhe atyre që do të thonë mbijetesë. Figurat tregojnë jetën klasike."
+
+msgid "Choose a rule"
+msgstr "Zgjidhni një rregull"
+
+msgctxt "%1 is the name of a rule"
+msgid "%1 in words"
+msgstr "%1 me fjalë"
+
+msgid "Your own rule in words"
+msgstr "Rregulli juaj me fjalë"
+
+msgctxt "%1 is a sentence about how a rule behaves"
+msgid "What to expect: %1"
+msgstr "Çfarë të prisni: %1"
+
+msgid "Make your own rule"
+msgstr "Bëni rregullin tuaj"
+
+msgid "Switch the numbers on and off and watch the preview above. In each picture the middle square is the cell itself, and the filled dots are its living neighbors."
+msgstr "Ndizni e fikni numrat dhe shihni paraparjen më sipër. Në çdo figurë, katrori në mes është vetë qeliza, dhe pikat e mbushura janë fqinjët e saj të gjallë."
+
+msgid "A new cell is born when it has this many living neighbors:"
+msgstr "Një qelizë e re lind kur ka kaq fqinjë të gjallë:"
+
+msgid "Born with %1 living neighbor"
+msgid_plural "Born with %1 living neighbors"
+msgstr[0] "Lind me %1 fqinj të gjallë"
+msgstr[1] "Lind me %1 fqinjë të gjallë"
+
+msgid "A living cell stays alive when it has this many living neighbors:"
+msgstr "Një qelizë e gjallë mbetet gjallë kur ka kaq fqinjë të gjallë:"
+
+msgid "Stays alive with %1 living neighbor"
+msgid_plural "Stays alive with %1 living neighbors"
+msgstr[0] "Mbijeton me %1 fqinj të gjallë"
+msgstr[1] "Mbijeton me %1 fqinjë të gjallë"
+
+msgid "Good to know"
+msgstr "Është mirë ta dini"
+
+msgid "Gliders, guns and the other ready-made patterns are built for Classic Life. With another rule, Konway adds small random groups instead."
+msgstr "Avionët, topat dhe motivet e tjera të gatshme janë bërë për jetën klasike. Me rregull tjetër, Konway shton në vend të tyre grupe të vogla të rastësishme."
+
+msgid "Back to Classic Life"
+msgstr "Kthehu te jeta klasike"
+
+msgid "Rule code"
+msgstr "Kodi i rregullit"
+
+msgid "The usual short form, for rules you find online: birth numbers after B, staying-alive numbers after S."
+msgstr "Forma e zakonshme e shkurtër, për rregulla që gjeni në internet: numrat e lindjes pas B, numrat e mbijetesës pas S."
+
+msgid "Not a valid code, so the rule stays as it is. It should look like B3/S23."
+msgstr "Kod i pavlefshëm, ndaj rregulli mbetet siç është. Duhet të duket si B3/S23."
+
+msgctxt "description of the wallpaper"
+msgid "Conway's Game of Life as a live wallpaper, simulated on the GPU."
+msgstr "Loja e Jetës e Conway-t si sfond i gjallë, e simuluar në kartën grafike."

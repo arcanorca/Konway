@@ -1,0 +1,816 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Konway\n"
+"Report-Msgid-Bugs-To: \n"
+"Language: is\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n%10 != 1 || n%100 == 11);\n"
+
+msgid "Konway needs hardware-accelerated graphics (OpenGL or Vulkan), but Plasma is using software rendering on this system."
+msgstr "Konway þarf vélbúnaðarhraðaða grafík (OpenGL eða Vulkan), en Plasma notar hugbúnaðarmyndgerð á þessu kerfi."
+
+msgctxt "percentage"
+msgid "%1%"
+msgstr "%1%"
+
+msgctxt "@title:tab"
+msgid "Start"
+msgstr "Byrjun"
+
+msgctxt "@title:tab"
+msgid "Look"
+msgstr "Útlit"
+
+msgctxt "@title:tab"
+msgid "Life"
+msgstr "Líf"
+
+msgctxt "@title:tab"
+msgid "Rules"
+msgstr "Reglur"
+
+msgctxt "@title:tab"
+msgid "Comfort"
+msgstr "Þægindi"
+
+msgctxt "@title:tab"
+msgid "Power"
+msgstr "Orka"
+
+msgid "Live preview at real size"
+msgstr "Lifandi forskoðun í raunstærð"
+
+msgid "Show advanced settings"
+msgstr "Sýna ítarlegar stillingar"
+
+msgid "Reset This Tab"
+msgstr "Endurstilla þennan flipa"
+
+msgid "Reset All…"
+msgstr "Endurstilla allt…"
+
+msgid "Reset all settings?"
+msgstr "Endurstilla allar stillingar?"
+
+msgid "Every Konway setting returns to its original value. Nothing changes on the desktop until you press Apply."
+msgstr "Allar stillingar Konway fara aftur í upphafleg gildi. Ekkert breytist á skjáborðinu fyrr en þú ýtir á „Virkja“."
+
+msgid "Gliders"
+msgstr "Svifflugur"
+
+msgid "Spaceships"
+msgstr "Geimskip"
+
+msgid "Growth seeds"
+msgstr "Vaxtarfræ"
+
+msgid "Blinkers"
+msgstr "Blikkarar"
+
+msgid "Glider guns"
+msgstr "Sviffluguvélar"
+
+msgid "Still shapes"
+msgstr "Kyrr form"
+
+msgid "Small shapes that cross the screen."
+msgstr "Lítil form sem fara yfir skjáinn."
+
+msgid "Travelers"
+msgstr "Ferðalangar"
+
+msgid "A few cells that grow into a crowd."
+msgstr "Nokkrar frumur sem vaxa í heilan hóp."
+
+msgid "One may appear when a world starts, firing gliders."
+msgstr "Ein getur birst þegar heimur hefst og skotið svifflugum."
+
+msgid "Larger travelers."
+msgstr "Stærri ferðalangar."
+
+msgid "Stay in place and pulse."
+msgstr "Halda kyrru fyrir og slá í takt."
+
+msgid "Fire gliders without end."
+msgstr "Skjóta svifflugum endalaust."
+
+msgid "Quiet shapes that never change."
+msgstr "Róleg form sem breytast aldrei."
+
+msgid "Very quiet"
+msgstr "Mjög rólegt"
+
+msgid "Calm"
+msgstr "Rólegt"
+
+msgid "Moderate"
+msgstr "Miðlungs"
+
+msgid "Busy"
+msgstr "Líflegt"
+
+msgid "Very busy"
+msgstr "Mjög líflegt"
+
+msgid "Pace"
+msgstr "Taktur"
+
+msgid "Speed"
+msgstr "Hraði"
+
+msgid "How often the world takes a step. 1 to 3 is relaxing, above 6 is lively."
+msgstr "Hversu oft heimurinn tekur skref. 1 til 3 er afslappandi, yfir 6 er fjörugt."
+
+msgctxt "simulation steps per second"
+msgid "%1 per second"
+msgstr "%1 á sekúndu"
+
+msgctxt "speed"
+msgid "Slow"
+msgstr "Hægt"
+
+msgctxt "speed"
+msgid "Fast"
+msgstr "Hratt"
+
+msgid "Keeping the world alive"
+msgstr "Halda heiminum á lífi"
+
+msgid "Add new life"
+msgstr "Bæta við nýju lífi"
+
+msgid "Left alone, every world calms down in the end. Konway can add new cells to keep it going."
+msgstr "Sé heimur látinn eiga sig róast hann alltaf að lokum. Konway getur bætt við nýjum frumum svo hann haldi áfram."
+
+msgid "How much"
+msgstr "Hversu mikið"
+
+msgid "Higher values refill quiet areas sooner."
+msgstr "Hærri gildi fylla fyrr upp í róleg svæði."
+
+msgctxt "amount of new life"
+msgid "Quiet"
+msgstr "Rólegt"
+
+msgctxt "amount of new life"
+msgid "Busy"
+msgstr "Líflegt"
+
+msgid "Where"
+msgstr "Hvar"
+
+msgid "Konway looks for areas that have gone quiet and adds life there."
+msgstr "Konway leitar að svæðum sem hafa róast og bætir lífi við þar."
+
+msgid "New cells arrive at random places on a timer, as in older versions of Konway."
+msgstr "Nýjar frumur birtast á handahófskenndum stöðum með jöfnu millibili, eins og í eldri útgáfum Konway."
+
+msgid "Quiet Areas"
+msgstr "Róleg svæði"
+
+msgid "Anywhere"
+msgstr "Hvar sem er"
+
+msgid "Check every"
+msgstr "Athuga á"
+
+msgctxt "seconds"
+msgid "%1 s"
+msgstr "%1 s"
+
+msgid "Refill below"
+msgstr "Fylla á undir"
+
+msgid "New life arrives when fewer parts of the screen than this have living cells."
+msgstr "Nýtt líf kemur þegar minni hluti skjásins en þetta er með lifandi frumur."
+
+msgid "Surprise chance"
+msgstr "Líkur á óvæntu"
+
+msgid "Chance that a check adds something even when the screen is full enough."
+msgstr "Líkur á að athugun bæti einhverju við þótt skjárinn sé nógu fullur."
+
+msgid "What may appear"
+msgstr "Hvað getur birst"
+
+msgid "Small random groups. Gliders and other ready-made patterns need the Classic Life rule, which you can choose on the Rules tab."
+msgstr "Litlir handahófskenndir hópar. Svifflugur og önnur tilbúin mynstur þurfa regluna „Klassískt líf“, sem þú getur valið á flipanum „Reglur“."
+
+msgid "Pattern choice"
+msgstr "Val á mynstrum"
+
+msgid "Mixed"
+msgstr "Blandað"
+
+msgid "Famous patterns"
+msgstr "Fræg mynstur"
+
+msgid "Small patterns"
+msgstr "Lítil mynstur"
+
+msgid "Extra growth seeds"
+msgstr "Fleiri vaxtarfræ"
+
+msgid "Chance that a growth seed is chosen instead of another pattern."
+msgstr "Líkur á að vaxtarfræ sé valið í stað annars mynsturs."
+
+msgid "Largest pattern"
+msgstr "Stærsta mynstur"
+
+msgid "Patterns wider or taller than this are left out."
+msgstr "Mynstrum sem eru breiðari eða hærri en þetta er sleppt."
+
+msgid "cells"
+msgstr "frumur"
+
+msgid "No size limit"
+msgstr "Engin stærðarmörk"
+
+msgid "Mouse"
+msgstr "Mús"
+
+msgid "Draw on the desktop"
+msgstr "Teikna á skjáborðið"
+
+msgid "Click to release a glider, or hold and drag to paint living cells."
+msgstr "Smelltu til að sleppa svifflugu, eða haltu niðri og dragðu til að mála lifandi frumur."
+
+msgid "Brush size"
+msgstr "Stærð pensils"
+
+msgid "World"
+msgstr "Heimur"
+
+msgid "Endless edges"
+msgstr "Endalausar brúnir"
+
+msgid "What leaves the screen on one side comes back on the other."
+msgstr "Það sem fer af skjánum öðrum megin kemur aftur hinum megin."
+
+msgid "Shapes break up when they reach the edge of the screen."
+msgstr "Form brotna upp þegar þau ná að brún skjásins."
+
+msgid "Cells at the start"
+msgstr "Frumur í upphafi"
+
+msgid "This is very crowded. Most cells will die in the first few steps."
+msgstr "Þetta er mjög þröngt. Flestar frumur deyja í fyrstu skrefunum."
+
+msgid "How much of the screen is filled when a new world begins."
+msgstr "Hversu stór hluti skjásins er fullur þegar nýr heimur hefst."
+
+msgid "Pattern library"
+msgstr "Mynstursafn"
+
+msgid "%1 patterns collected by Game of Life fans. Release one on the desktop to see it at work."
+msgstr "%1 mynstur sem áhugafólk um Game of Life hefur safnað. Slepptu einu á skjáborðið til að sjá það að verki."
+
+msgid "Kind of pattern"
+msgstr "Gerð mynsturs"
+
+msgid "All kinds"
+msgstr "Allar gerðir"
+
+msgctxt "pattern kind, width and height"
+msgid "%1, %2 × %3 cells"
+msgstr "%1, %2 × %3 frumur"
+
+msgid "Release"
+msgstr "Sleppa"
+
+msgid "No patterns match"
+msgstr "Engin mynstur passa"
+
+msgid "Classic"
+msgstr "Klassískt"
+
+msgid "Crisp cells in the colors you choose."
+msgstr "Skarpar frumur í litunum sem þú velur."
+
+msgid "Flow"
+msgstr "Straumur"
+
+msgid "Soft shapes with colors that drift slowly across the screen."
+msgstr "Mjúk form með litum sem líða hægt yfir skjáinn."
+
+msgid "Every cell is a woven knot, colored by its family."
+msgstr "Hver fruma er ofinn hnútur í lit fjölskyldu sinnar."
+
+msgid "Kilim"
+msgstr "Kilim"
+
+msgctxt "dark red natural dye"
+msgid "Madder"
+msgstr "Krapprauður"
+
+msgctxt "dark blue natural dye"
+msgid "Indigo"
+msgstr "Indígó"
+
+msgctxt "undyed light wool"
+msgid "Wool"
+msgstr "Ull"
+
+msgid "Look"
+msgstr "Útlit"
+
+msgid "Color comes from"
+msgstr "Litur kemur frá"
+
+msgid "Each cell inherits the color of the cells it was born from, so groups stay recognizable."
+msgstr "Hver fruma erfir lit frumnanna sem hún fæddist af, svo hópar þekkjast áfram."
+
+msgid "Colors lie across the screen like light, and cells take the color of the place they are in."
+msgstr "Litir liggja yfir skjánum eins og ljós og frumur taka lit staðarins þar sem þær eru."
+
+msgctxt "color comes from"
+msgid "Place"
+msgstr "Stað"
+
+msgctxt "color comes from"
+msgid "Family"
+msgstr "Fjölskyldu"
+
+msgid "Dye"
+msgstr "Litarefni"
+
+msgid "The natural dye that sets the ground and yarn colors."
+msgstr "Náttúrulega litarefnið sem ræður litum grunns og garns."
+
+msgid "Smooth changes"
+msgstr "Mjúkar breytingar"
+
+msgid "Cells grow and fade instead of switching at once. Turn it off to save power."
+msgstr "Frumur vaxa og dofna í stað þess að skipta snögglega. Slökktu á þessu til að spara orku."
+
+msgid "Colors"
+msgstr "Litir"
+
+msgid "Show All %1 Palettes"
+msgstr "Sýna öll %1 litaspjöldin"
+
+msgid "Show Fewer"
+msgstr "Sýna færri"
+
+msgid "Your own colors"
+msgstr "Þínir eigin litir"
+
+msgid "Change any of the three to make your own palette."
+msgstr "Breyttu einhverjum af þessum þremur til að búa til þitt eigið litaspjald."
+
+msgid "You are using your own palette."
+msgstr "Þú notar þitt eigið litaspjald."
+
+msgid "Color of living cells"
+msgstr "Litur lifandi frumna"
+
+msgid "Living"
+msgstr "Lifandi"
+
+msgid "Color of empty cells"
+msgstr "Litur tómra frumna"
+
+msgid "Empty"
+msgstr "Tómar"
+
+msgid "Color behind the cells"
+msgstr "Litur á bak við frumurnar"
+
+msgid "Ground"
+msgstr "Grunnur"
+
+msgid "Cells"
+msgstr "Frumur"
+
+msgid "Cell size"
+msgstr "Stærð frumna"
+
+msgid "Large cells look bold and calm. Small ones leave room for bigger patterns but need more power."
+msgstr "Stórar frumur virka sterkar og rólegar. Litlar gefa rými fyrir stærri mynstur en þurfa meiri orku."
+
+msgctxt "size in pixels"
+msgid "%1 px"
+msgstr "%1 px"
+
+msgctxt "cell size"
+msgid "Tiny"
+msgstr "Örsmáar"
+
+msgctxt "cell size"
+msgid "Large"
+msgstr "Stórar"
+
+msgid "Shape"
+msgstr "Lögun"
+
+msgid "Squares"
+msgstr "Ferningar"
+
+msgid "Dots"
+msgstr "Punktar"
+
+msgid "Dots on a Grid"
+msgstr "Punktar á neti"
+
+msgid "Leave a trail"
+msgstr "Skilja eftir slóð"
+
+msgid "Cells fade away when they die instead of vanishing."
+msgstr "Frumur dofna þegar þær deyja í stað þess að hverfa."
+
+msgid "Trail length"
+msgstr "Lengd slóðar"
+
+msgid "%1 step"
+msgid_plural "%1 steps"
+msgstr[0] "%1 skref"
+msgstr[1] "%1 skref"
+
+msgid "Off"
+msgstr "Slökkt"
+
+msgid "Slight"
+msgstr "Væg"
+
+msgid "Deep"
+msgstr "Djúp"
+
+msgid "Gentle"
+msgstr "Mild"
+
+msgid "Zen mode"
+msgstr "Zen-hamur"
+
+msgid "Make the world calmer"
+msgstr "Gera heiminn rólegri"
+
+msgid "Softer movement, longer trails and gentler new life. The Zen profile turns this on too."
+msgstr "Mýkri hreyfing, lengri slóðir og mildara nýtt líf. Sniðið „Zen“ kveikir líka á þessu."
+
+msgid "Breathing"
+msgstr "Öndun"
+
+msgid "The speed rises and falls slowly, like breath."
+msgstr "Hraðinn eykst og minnkar hægt, eins og andardráttur."
+
+msgid "Long, soft trails"
+msgstr "Langar, mjúkar slóðir"
+
+msgid "Gentle new life"
+msgstr "Milt nýtt líf"
+
+msgid "Mostly drifting gliders instead of sudden crowds."
+msgstr "Aðallega svífandi svifflugur í stað skyndilegra hópa."
+
+msgid "Dim in the evening"
+msgstr "Dimma á kvöldin"
+
+msgid "Darkens the wallpaper during the hours you choose."
+msgstr "Dekkir veggfóðrið á þeim tímum sem þú velur."
+
+msgid "How dark"
+msgstr "Hversu dimmt"
+
+msgid "The preview above shows it now, whatever the time."
+msgstr "Forskoðunin fyrir ofan sýnir þetta núna, hvað sem klukkan er."
+
+msgid "Hours"
+msgstr "Klukkustundir"
+
+msgid "Both times are the same, so the wallpaper never dims."
+msgstr "Báðir tímarnir eru eins, svo veggfóðrið dimmist aldrei."
+
+msgid "Dimming starts at"
+msgstr "Dimming hefst kl."
+
+msgid "Dimming ends at"
+msgstr "Dimming endar kl."
+
+msgid "Easy on the eyes"
+msgstr "Gott fyrir augun"
+
+msgid "Reduce contrast and flicker"
+msgstr "Minnka birtuskil og flökt"
+
+msgid "Softens the colors, keeps the speed at 12 steps per second or less, and adds new life more slowly. This lowers the strain of flashing cells but is not a medical safeguard."
+msgstr "Mýkir litina, heldur hraðanum í mesta lagi í 12 skrefum á sekúndu og bætir hægar við nýju lífi. Þetta dregur úr álagi af blikkandi frumum en er ekki læknisfræðileg vörn."
+
+msgid "Contrast"
+msgstr "Birtuskil"
+
+msgid "Color strength"
+msgstr "Litstyrkur"
+
+msgid "Slow it down further"
+msgstr "Hægja enn meira á"
+
+msgid "Share of normal speed"
+msgstr "Hluti af venjulegum hraða"
+
+msgid "Slow and soft, with large cells. For a calm background."
+msgstr "Hægt og mjúkt, með stórum frumum. Fyrir rólegan bakgrunn."
+
+msgid "Zen"
+msgstr "Zen"
+
+msgid "Always something going on, never in the way. A good start."
+msgstr "Alltaf eitthvað að gerast, en aldrei fyrir. Góð byrjun."
+
+msgid "Balanced"
+msgstr "Jafnvægi"
+
+msgid "Lively"
+msgstr "Fjörugt"
+
+msgid "Small, quick cells and a busy screen."
+msgstr "Litlar, hraðar frumur og líflegur skjár."
+
+msgid "Choose a profile"
+msgstr "Veldu snið"
+
+msgid "A profile sets speed, cell size and activity in one go. You can fine-tune everything on the other tabs."
+msgstr "Snið stillir hraða, stærð frumna og virkni í einu lagi. Þú getur fínstillt allt á hinum flipunum."
+
+msgid "%1 step per second"
+msgid_plural "%1 steps per second"
+msgstr[0] "%1 skref á sekúndu"
+msgstr[1] "%1 skref á sekúndu"
+
+msgid "You are using your own mix. Choosing a profile replaces its speed, cell size and activity."
+msgstr "Þú notar þína eigin blöndu. Ef þú velur snið koma hraði, stærð frumna og virkni þess í staðinn."
+
+msgid "Start a new world"
+msgstr "Hefja nýjan heim"
+
+msgid "Clears the desktop and scatters new cells, right away."
+msgstr "Tæmir skjáborðið og dreifir nýjum frumum strax."
+
+msgid "New World"
+msgstr "Nýr heimur"
+
+msgid "Clock"
+msgstr "Klukka"
+
+msgid "Show a clock in the middle of the world"
+msgstr "Sýna klukku í miðjum heiminum"
+
+msgid "Drawn from cells. Life flows around it and never covers it."
+msgstr "Teiknuð úr frumum. Lífið flæðir umhverfis hana og hylur hana aldrei."
+
+msgid "Size"
+msgstr "Stærð"
+
+msgctxt "clock size, e.g. 4 of 7"
+msgid "%1 of %2"
+msgstr "%1 af %2"
+
+msgid "Hour format"
+msgstr "Klukkustundasnið"
+
+msgid "24-hour"
+msgstr "24 stunda"
+
+msgid "12-hour"
+msgstr "12 stunda"
+
+msgid "Show AM or PM"
+msgstr "Sýna AM eða PM"
+
+msgid "Two digits for the hour, as in 09:05"
+msgstr "Tveir tölustafir fyrir klukkustund, eins og 09:05"
+
+msgid "Keep time while Konway is paused"
+msgstr "Halda klukkunni réttri meðan Konway er í bið"
+
+msgid "Language"
+msgstr "Tungumál"
+
+msgid "Language of Konway"
+msgstr "Tungumál Konway"
+
+msgid "Changes only Konway's texts. The rest of your system stays as it is."
+msgstr "Breytir aðeins textum Konway. Restin af kerfinu helst óbreytt."
+
+msgid "System language (%1)"
+msgstr "Tungumál kerfisins (%1)"
+
+msgid "Pause to save power"
+msgstr "Bíða til að spara orku"
+
+msgid "Pause when windows cover the desktop"
+msgstr "Bíða þegar gluggar hylja skjáborðið"
+
+msgid "There is no point in drawing what you cannot see. Konway stops and keeps its last picture until the desktop is visible again."
+msgstr "Það er tilgangslaust að teikna það sem þú sérð ekki. Konway stoppar og geymir síðustu myndina þar til skjáborðið sést aftur."
+
+msgid "Pause once this much is covered"
+msgstr "Bíða þegar þetta mikið er hulið"
+
+msgid "Konway pauses only when windows cover the whole screen."
+msgstr "Konway bíður aðeins þegar gluggar hylja allan skjáinn."
+
+msgid "Konway keeps running until windows cover %1% of the screen, like the one in the picture. Smaller windows never stop it."
+msgstr "Konway heldur áfram þar til gluggar hylja %1% af skjánum, eins og sá á myndinni. Minni gluggar stöðva það aldrei."
+
+msgid "All windows open on the same screen count together, and a maximized window counts as the whole screen. Minimized windows and panels do not count. While you are on the desktop or a panel, Konway keeps running."
+msgstr "Allir opnir gluggar á sama skjá teljast saman og hámarkaður gluggi telst sem allur skjárinn. Lágmarkaðir gluggar og spjöld teljast ekki með. Meðan þú ert á skjáborðinu eða spjaldi heldur Konway áfram."
+
+msgid "Also pause whenever you use another app"
+msgstr "Bíða líka þegar þú notar annað forrit"
+
+msgid "Stops as soon as any window has the focus, however small it is. Konway then runs only while you are on the desktop or a panel."
+msgstr "Stoppar um leið og einhver gluggi er virkur, sama hversu lítill hann er. Konway keyrir þá aðeins meðan þú ert á skjáborðinu eða spjaldi."
+
+msgid "Fine-tuning"
+msgstr "Fínstilling"
+
+msgid "Coarser world"
+msgstr "Grófari heimur"
+
+msgid "Makes every cell this many times larger, so there is less to compute. The Cell size setting stays as it is."
+msgstr "Gerir hverja frumu þetta mörgum sinnum stærri, svo minna þarf að reikna. Stillingin „Stærð frumna“ helst óbreytt."
+
+msgctxt "multiplier"
+msgid "%1×"
+msgstr "%1×"
+
+msgid "Wake up only as often as needed"
+msgstr "Vakna aðeins eins oft og þarf"
+
+msgid "Matches Konway's internal timer to the speed you chose. Best left on."
+msgstr "Lagar innri tímamæli Konway að hraðanum sem þú valdir. Best að hafa kveikt á þessu."
+
+msgid "Timer rate"
+msgstr "Tíðni tímamælis"
+
+msgid "How many times per second Konway checks whether a step is due."
+msgstr "Hversu oft á sekúndu Konway athugar hvort komið sé að skrefi."
+
+msgid "Show technical details on the desktop"
+msgstr "Sýna tæknilegar upplýsingar á skjáborðinu"
+
+msgid "Adds an overlay and writes to the system log. Useful when you report a problem."
+msgstr "Bætir við upplýsingareit og skrifar í kerfisannálinn. Gagnlegt þegar þú tilkynnir vandamál."
+
+msgid "Classic Life"
+msgstr "Klassískt líf"
+
+msgid "Conway's original. Gliders travel, small groups blink, crowds rise and calm down again."
+msgstr "Upphaflega regla Conways. Svifflugur ferðast, litlir hópar blikka, stórir hópar vaxa og róast aftur."
+
+msgid "Konway is made for this one"
+msgstr "Konway er gert fyrir þessa"
+
+msgid "High Life"
+msgstr "High Life"
+
+msgid "Like Classic Life, but a little more fertile. Some shapes copy themselves."
+msgstr "Eins og klassískt líf, en aðeins frjósamara. Sum form afrita sjálf sig."
+
+msgid "Day & Night"
+msgstr "Dagur og nótt"
+
+msgid "Cells gather into large islands with restless shores."
+msgstr "Frumur safnast í stórar eyjar með órólegum ströndum."
+
+msgid "Maze"
+msgstr "Völundarhús"
+
+msgid "Corridors grow until they fill the screen, then almost everything stands still."
+msgstr "Gangar vaxa þar til þeir fylla skjáinn, þá stendur næstum allt kyrrt."
+
+msgid "Lace"
+msgstr "Blúnda"
+
+msgid "Cells never die. A lace pattern spreads until there is no room left."
+msgstr "Frumur deyja aldrei. Blúndumynstur breiðist út þar til ekkert pláss er eftir."
+
+msgid "Sparks"
+msgstr "Neistar"
+
+msgid "Every cell lives for a single step, so the screen keeps bursting."
+msgstr "Hver fruma lifir aðeins eitt skref, svo skjárinn neistar stöðugt."
+
+msgid "Flickers strongly"
+msgstr "Flöktir mikið"
+
+msgid "Everything dies out. Only the new cells Konway adds will show up briefly."
+msgstr "Allt deyr út. Aðeins nýju frumurnar sem Konway bætir við sjást stutta stund."
+
+msgid "The screen flickers strongly. This is tiring to look at and can be risky for people sensitive to flashing light."
+msgstr "Skjárinn flöktir mikið. Það er þreytandi að horfa á og getur verið varasamt fyrir fólk sem er viðkvæmt fyrir blikkandi ljósi."
+
+msgid "Cells fill almost the whole screen and stay."
+msgstr "Frumur fylla næstum allan skjáinn og haldast þar."
+
+msgid "After a while almost everything stands still."
+msgstr "Eftir smástund stendur næstum allt kyrrt."
+
+msgid "Life settles down, with a little movement here and there."
+msgstr "Lífið róast, með smá hreyfingu hér og þar."
+
+msgid "The world stays in motion."
+msgstr "Heimurinn helst á hreyfingu."
+
+msgctxt "list of numbers, %1 is '2, 3' and %2 is the last one"
+msgid "%1 or %2"
+msgstr "%1 eða %2"
+
+msgid "An empty spot always stays empty."
+msgstr "Tómur reitur er alltaf tómur áfram."
+
+msgid "A new cell is born on an empty spot when exactly %1 of the 8 neighbors are alive."
+msgstr "Ný fruma fæðist á tómum reit þegar nákvæmlega %1 af 8 nágrönnum eru á lífi."
+
+msgid "Every living cell dies in the next step."
+msgstr "Allar lifandi frumur deyja í næsta skrefi."
+
+msgid "A living cell never dies."
+msgstr "Lifandi fruma deyr aldrei."
+
+msgid "A living cell stays alive with %1 living neighbors. Otherwise it dies."
+msgstr "Lifandi fruma helst á lífi með %1 lifandi nágranna. Annars deyr hún."
+
+msgid "How the world works"
+msgstr "Hvernig heimurinn virkar"
+
+msgid "Birth"
+msgstr "Fæðing"
+
+msgid "The right number of neighbors brings an empty spot to life."
+msgstr "Réttur fjöldi nágranna vekur tóman reit til lífs."
+
+msgid "Staying alive"
+msgstr "Að halda lífi"
+
+msgid "With enough company, a cell lives on."
+msgstr "Með nægum félagsskap lifir fruma áfram."
+
+msgid "Dying"
+msgstr "Dauði"
+
+msgid "Too lonely or too crowded, and it dies."
+msgstr "Of einmana eða of þröngt, og hún deyr."
+
+msgid "In every step, each cell counts how many of the 8 cells around it are alive. A rule is simply a list of which numbers mean birth and which mean staying alive. The pictures show Classic Life."
+msgstr "Í hverju skrefi telur hver fruma hversu margar af 8 frumunum í kring eru á lífi. Regla er einfaldlega listi yfir hvaða tölur þýða fæðingu og hverjar þýða að halda lífi. Myndirnar sýna klassískt líf."
+
+msgid "Choose a rule"
+msgstr "Veldu reglu"
+
+msgctxt "%1 is the name of a rule"
+msgid "%1 in words"
+msgstr "%1 í orðum"
+
+msgid "Your own rule in words"
+msgstr "Þín eigin regla í orðum"
+
+msgctxt "%1 is a sentence about how a rule behaves"
+msgid "What to expect: %1"
+msgstr "Við hverju má búast: %1"
+
+msgid "Make your own rule"
+msgstr "Búðu til þína eigin reglu"
+
+msgid "Switch the numbers on and off and watch the preview above. In each picture the middle square is the cell itself, and the filled dots are its living neighbors."
+msgstr "Kveiktu og slökktu á tölunum og fylgstu með forskoðuninni fyrir ofan. Á hverri mynd er ferningurinn í miðjunni fruman sjálf og fylltu punktarnir eru lifandi nágrannar hennar."
+
+msgid "A new cell is born when it has this many living neighbors:"
+msgstr "Ný fruma fæðist þegar hún á þetta marga lifandi nágranna:"
+
+msgid "Born with %1 living neighbor"
+msgid_plural "Born with %1 living neighbors"
+msgstr[0] "Fæðist með %1 lifandi nágranna"
+msgstr[1] "Fæðist með %1 lifandi nágranna"
+
+msgid "A living cell stays alive when it has this many living neighbors:"
+msgstr "Lifandi fruma helst á lífi þegar hún á þetta marga lifandi nágranna:"
+
+msgid "Stays alive with %1 living neighbor"
+msgid_plural "Stays alive with %1 living neighbors"
+msgstr[0] "Lifir með %1 lifandi nágranna"
+msgstr[1] "Lifir með %1 lifandi nágranna"
+
+msgid "Good to know"
+msgstr "Gott að vita"
+
+msgid "Gliders, guns and the other ready-made patterns are built for Classic Life. With another rule, Konway adds small random groups instead."
+msgstr "Svifflugur, sviffluguvélar og önnur tilbúin mynstur eru gerð fyrir klassískt líf. Með annarri reglu bætir Konway við litlum handahófskenndum hópum í staðinn."
+
+msgid "Back to Classic Life"
+msgstr "Aftur í klassískt líf"
+
+msgid "Rule code"
+msgstr "Reglukóði"
+
+msgid "The usual short form, for rules you find online: birth numbers after B, staying-alive numbers after S."
+msgstr "Venjulega stutta formið, fyrir reglur sem þú finnur á netinu: fæðingartölur á eftir B, lífstölur á eftir S."
+
+msgid "Not a valid code, so the rule stays as it is. It should look like B3/S23."
+msgstr "Ekki gildur kóði, svo reglan helst óbreytt. Hann ætti að líta út eins og B3/S23."
+
+msgctxt "description of the wallpaper"
+msgid "Conway's Game of Life as a live wallpaper, simulated on the GPU."
+msgstr "Game of Life eftir Conway sem lifandi veggfóður, hermt á skjákortinu."

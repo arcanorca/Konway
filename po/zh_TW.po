@@ -1,0 +1,812 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Konway\n"
+"Report-Msgid-Bugs-To: \n"
+"Language: zh_TW\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Konway needs hardware-accelerated graphics (OpenGL or Vulkan), but Plasma is using software rendering on this system."
+msgstr "Konway 需要硬體加速圖形（OpenGL 或 Vulkan），但此系統上的 Plasma 正在使用軟體算繪。"
+
+msgctxt "percentage"
+msgid "%1%"
+msgstr "%1%"
+
+msgctxt "@title:tab"
+msgid "Start"
+msgstr "開始"
+
+msgctxt "@title:tab"
+msgid "Look"
+msgstr "外觀"
+
+msgctxt "@title:tab"
+msgid "Life"
+msgstr "生命"
+
+msgctxt "@title:tab"
+msgid "Rules"
+msgstr "規則"
+
+msgctxt "@title:tab"
+msgid "Comfort"
+msgstr "舒適"
+
+msgctxt "@title:tab"
+msgid "Power"
+msgstr "電源"
+
+msgid "Live preview at real size"
+msgstr "實際大小的即時預覽"
+
+msgid "Show advanced settings"
+msgstr "顯示進階設定"
+
+msgid "Reset This Tab"
+msgstr "重設此分頁"
+
+msgid "Reset All…"
+msgstr "全部重設…"
+
+msgid "Reset all settings?"
+msgstr "要重設所有設定嗎？"
+
+msgid "Every Konway setting returns to its original value. Nothing changes on the desktop until you press Apply."
+msgstr "Konway 的所有設定都會回復為原始值。在您按下「套用」之前，桌面不會有任何變化。"
+
+msgid "Gliders"
+msgstr "滑翔機"
+
+msgid "Spaceships"
+msgstr "太空船"
+
+msgid "Growth seeds"
+msgstr "生長種子"
+
+msgid "Blinkers"
+msgstr "閃爍器"
+
+msgid "Glider guns"
+msgstr "滑翔機槍"
+
+msgid "Still shapes"
+msgstr "靜物"
+
+msgid "Small shapes that cross the screen."
+msgstr "穿越螢幕的小圖形。"
+
+msgid "Travelers"
+msgstr "旅行者"
+
+msgid "A few cells that grow into a crowd."
+msgstr "幾個細胞，會長成一大群。"
+
+msgid "One may appear when a world starts, firing gliders."
+msgstr "新世界開始時可能會出現一個，不斷發射滑翔機。"
+
+msgid "Larger travelers."
+msgstr "更大的旅行者。"
+
+msgid "Stay in place and pulse."
+msgstr "停在原地並有節奏地跳動。"
+
+msgid "Fire gliders without end."
+msgstr "無止盡地發射滑翔機。"
+
+msgid "Quiet shapes that never change."
+msgstr "永不改變的安靜圖形。"
+
+msgid "Very quiet"
+msgstr "非常平靜"
+
+msgid "Calm"
+msgstr "平靜"
+
+msgid "Moderate"
+msgstr "適中"
+
+msgid "Busy"
+msgstr "熱鬧"
+
+msgid "Very busy"
+msgstr "非常熱鬧"
+
+msgid "Pace"
+msgstr "節奏"
+
+msgid "Speed"
+msgstr "速度"
+
+msgid "How often the world takes a step. 1 to 3 is relaxing, above 6 is lively."
+msgstr "世界每隔多久走一步。1 到 3 令人放鬆，6 以上較為活躍。"
+
+msgctxt "simulation steps per second"
+msgid "%1 per second"
+msgstr "每秒 %1 步"
+
+msgctxt "speed"
+msgid "Slow"
+msgstr "慢"
+
+msgctxt "speed"
+msgid "Fast"
+msgstr "快"
+
+msgid "Keeping the world alive"
+msgstr "讓世界保持活力"
+
+msgid "Add new life"
+msgstr "加入新生命"
+
+msgid "Left alone, every world calms down in the end. Konway can add new cells to keep it going."
+msgstr "若放著不管，每個世界最後都會平靜下來。Konway 可以加入新細胞，讓它繼續下去。"
+
+msgid "How much"
+msgstr "多少"
+
+msgid "Higher values refill quiet areas sooner."
+msgstr "數值越高，安靜的區域就越快得到補充。"
+
+msgctxt "amount of new life"
+msgid "Quiet"
+msgstr "安靜"
+
+msgctxt "amount of new life"
+msgid "Busy"
+msgstr "熱鬧"
+
+msgid "Where"
+msgstr "位置"
+
+msgid "Konway looks for areas that have gone quiet and adds life there."
+msgstr "Konway 會尋找已經安靜下來的區域，並在那裡加入生命。"
+
+msgid "New cells arrive at random places on a timer, as in older versions of Konway."
+msgstr "新細胞會定時出現在隨機位置，與舊版 Konway 相同。"
+
+msgid "Quiet Areas"
+msgstr "安靜區域"
+
+msgid "Anywhere"
+msgstr "任何位置"
+
+msgid "Check every"
+msgstr "檢查間隔"
+
+msgctxt "seconds"
+msgid "%1 s"
+msgstr "%1 秒"
+
+msgid "Refill below"
+msgstr "低於此值時補充"
+
+msgid "New life arrives when fewer parts of the screen than this have living cells."
+msgstr "當螢幕上有活細胞的部分少於此比例時，新生命就會到來。"
+
+msgid "Surprise chance"
+msgstr "驚喜機率"
+
+msgid "Chance that a check adds something even when the screen is full enough."
+msgstr "即使螢幕已經夠滿，檢查時仍會加入內容的機率。"
+
+msgid "What may appear"
+msgstr "可能出現的內容"
+
+msgid "Small random groups. Gliders and other ready-made patterns need the Classic Life rule, which you can choose on the Rules tab."
+msgstr "隨機的小群體。滑翔機和其他現成圖樣需要「經典生命」規則，您可以在「規則」分頁中選擇。"
+
+msgid "Pattern choice"
+msgstr "圖樣選擇"
+
+msgid "Mixed"
+msgstr "混合"
+
+msgid "Famous patterns"
+msgstr "著名圖樣"
+
+msgid "Small patterns"
+msgstr "小圖樣"
+
+msgid "Extra growth seeds"
+msgstr "額外的生長種子"
+
+msgid "Chance that a growth seed is chosen instead of another pattern."
+msgstr "選擇生長種子而非其他圖樣的機率。"
+
+msgid "Largest pattern"
+msgstr "最大圖樣"
+
+msgid "Patterns wider or taller than this are left out."
+msgstr "比這更寬或更高的圖樣不會使用。"
+
+msgid "cells"
+msgstr "個細胞"
+
+msgid "No size limit"
+msgstr "不限大小"
+
+msgid "Mouse"
+msgstr "滑鼠"
+
+msgid "Draw on the desktop"
+msgstr "在桌面上繪製"
+
+msgid "Click to release a glider, or hold and drag to paint living cells."
+msgstr "點擊可釋放一架滑翔機，按住並拖曳可繪製活細胞。"
+
+msgid "Brush size"
+msgstr "筆刷大小"
+
+msgid "World"
+msgstr "世界"
+
+msgid "Endless edges"
+msgstr "無邊界"
+
+msgid "What leaves the screen on one side comes back on the other."
+msgstr "從螢幕一側離開的東西會從另一側回來。"
+
+msgid "Shapes break up when they reach the edge of the screen."
+msgstr "圖形到達螢幕邊緣時會散開。"
+
+msgid "Cells at the start"
+msgstr "初始細胞"
+
+msgid "This is very crowded. Most cells will die in the first few steps."
+msgstr "這樣非常擁擠。大多數細胞會在最初幾步內死亡。"
+
+msgid "How much of the screen is filled when a new world begins."
+msgstr "新世界開始時螢幕被填滿的程度。"
+
+msgid "Pattern library"
+msgstr "圖樣庫"
+
+msgid "%1 patterns collected by Game of Life fans. Release one on the desktop to see it at work."
+msgstr "%1 個由生命遊戲愛好者收集的圖樣。在桌面上釋放一個，看看它如何運作。"
+
+msgid "Kind of pattern"
+msgstr "圖樣類型"
+
+msgid "All kinds"
+msgstr "所有類型"
+
+msgctxt "pattern kind, width and height"
+msgid "%1, %2 × %3 cells"
+msgstr "%1，%2 × %3 個細胞"
+
+msgid "Release"
+msgstr "釋放"
+
+msgid "No patterns match"
+msgstr "沒有符合的圖樣"
+
+msgid "Classic"
+msgstr "經典"
+
+msgid "Crisp cells in the colors you choose."
+msgstr "清晰的細胞，顏色由您選擇。"
+
+msgid "Flow"
+msgstr "流光"
+
+msgid "Soft shapes with colors that drift slowly across the screen."
+msgstr "柔和的圖形，色彩在螢幕上緩緩流動。"
+
+msgid "Every cell is a woven knot, colored by its family."
+msgstr "每個細胞都是一個織結，顏色來自它的家族。"
+
+msgid "Kilim"
+msgstr "基里姆"
+
+msgctxt "dark red natural dye"
+msgid "Madder"
+msgstr "茜草紅"
+
+msgctxt "dark blue natural dye"
+msgid "Indigo"
+msgstr "靛藍"
+
+msgctxt "undyed light wool"
+msgid "Wool"
+msgstr "羊毛白"
+
+msgid "Look"
+msgstr "外觀"
+
+msgid "Color comes from"
+msgstr "顏色來自"
+
+msgid "Each cell inherits the color of the cells it was born from, so groups stay recognizable."
+msgstr "每個細胞都會繼承誕生它的細胞的顏色，因此各個群體始終可以辨認。"
+
+msgid "Colors lie across the screen like light, and cells take the color of the place they are in."
+msgstr "色彩像光一樣鋪在螢幕上，細胞會染上所在位置的顏色。"
+
+msgctxt "color comes from"
+msgid "Place"
+msgstr "位置"
+
+msgctxt "color comes from"
+msgid "Family"
+msgstr "家族"
+
+msgid "Dye"
+msgstr "染料"
+
+msgid "The natural dye that sets the ground and yarn colors."
+msgstr "決定底色和紗線顏色的天然染料。"
+
+msgid "Smooth changes"
+msgstr "平滑變化"
+
+msgid "Cells grow and fade instead of switching at once. Turn it off to save power."
+msgstr "細胞會逐漸生長和淡出，而不是瞬間切換。關閉可節省電力。"
+
+msgid "Colors"
+msgstr "顏色"
+
+msgid "Show All %1 Palettes"
+msgstr "顯示全部 %1 個調色盤"
+
+msgid "Show Fewer"
+msgstr "顯示較少"
+
+msgid "Your own colors"
+msgstr "自訂顏色"
+
+msgid "Change any of the three to make your own palette."
+msgstr "變更三種顏色中的任何一種，即可建立自己的調色盤。"
+
+msgid "You are using your own palette."
+msgstr "您正在使用自己的調色盤。"
+
+msgid "Color of living cells"
+msgstr "活細胞的顏色"
+
+msgid "Living"
+msgstr "活細胞"
+
+msgid "Color of empty cells"
+msgstr "空細胞的顏色"
+
+msgid "Empty"
+msgstr "空細胞"
+
+msgid "Color behind the cells"
+msgstr "細胞後面的顏色"
+
+msgid "Ground"
+msgstr "底色"
+
+msgid "Cells"
+msgstr "細胞"
+
+msgid "Cell size"
+msgstr "細胞大小"
+
+msgid "Large cells look bold and calm. Small ones leave room for bigger patterns but need more power."
+msgstr "大細胞醒目而平靜。小細胞能容納更大的圖樣，但耗電較多。"
+
+msgctxt "size in pixels"
+msgid "%1 px"
+msgstr "%1 像素"
+
+msgctxt "cell size"
+msgid "Tiny"
+msgstr "極小"
+
+msgctxt "cell size"
+msgid "Large"
+msgstr "大"
+
+msgid "Shape"
+msgstr "形狀"
+
+msgid "Squares"
+msgstr "方塊"
+
+msgid "Dots"
+msgstr "圓點"
+
+msgid "Dots on a Grid"
+msgstr "網格圓點"
+
+msgid "Leave a trail"
+msgstr "留下痕跡"
+
+msgid "Cells fade away when they die instead of vanishing."
+msgstr "細胞死亡時會逐漸淡出，而不是突然消失。"
+
+msgid "Trail length"
+msgstr "痕跡長度"
+
+msgid "%1 step"
+msgid_plural "%1 steps"
+msgstr[0] "%1 步"
+
+msgid "Off"
+msgstr "關閉"
+
+msgid "Slight"
+msgstr "輕微"
+
+msgid "Deep"
+msgstr "深"
+
+msgid "Gentle"
+msgstr "柔和"
+
+msgid "Zen mode"
+msgstr "禪模式"
+
+msgid "Make the world calmer"
+msgstr "讓世界更平靜"
+
+msgid "Softer movement, longer trails and gentler new life. The Zen profile turns this on too."
+msgstr "動作更柔和，痕跡更長，新生命更溫和。「禪」設定檔也會開啟此功能。"
+
+msgid "Breathing"
+msgstr "呼吸"
+
+msgid "The speed rises and falls slowly, like breath."
+msgstr "速度像呼吸一樣緩慢起伏。"
+
+msgid "Long, soft trails"
+msgstr "長而柔和的痕跡"
+
+msgid "Gentle new life"
+msgstr "溫和的新生命"
+
+msgid "Mostly drifting gliders instead of sudden crowds."
+msgstr "主要是飄過的滑翔機，而不是突然出現的群體。"
+
+msgid "Dim in the evening"
+msgstr "夜間變暗"
+
+msgid "Darkens the wallpaper during the hours you choose."
+msgstr "在您選擇的時段內調暗桌布。"
+
+msgid "How dark"
+msgstr "變暗程度"
+
+msgid "The preview above shows it now, whatever the time."
+msgstr "無論現在幾點，上方的預覽都會顯示效果。"
+
+msgid "Hours"
+msgstr "時段"
+
+msgid "Both times are the same, so the wallpaper never dims."
+msgstr "兩個時間相同，因此桌布永遠不會變暗。"
+
+msgid "Dimming starts at"
+msgstr "開始變暗的時間"
+
+msgid "Dimming ends at"
+msgstr "結束變暗的時間"
+
+msgid "Easy on the eyes"
+msgstr "護眼"
+
+msgid "Reduce contrast and flicker"
+msgstr "降低對比並減少閃爍"
+
+msgid "Softens the colors, keeps the speed at 12 steps per second or less, and adds new life more slowly. This lowers the strain of flashing cells but is not a medical safeguard."
+msgstr "柔化顏色，將速度限制在每秒 12 步以內，並更慢地加入新生命。這可以減輕細胞閃爍帶來的疲勞，但不能作為醫療防護措施。"
+
+msgid "Contrast"
+msgstr "對比"
+
+msgid "Color strength"
+msgstr "色彩濃度"
+
+msgid "Slow it down further"
+msgstr "進一步減速"
+
+msgid "Share of normal speed"
+msgstr "正常速度的比例"
+
+msgid "Slow and soft, with large cells. For a calm background."
+msgstr "緩慢柔和，細胞較大。適合作為平靜的背景。"
+
+msgid "Zen"
+msgstr "禪"
+
+msgid "Always something going on, never in the way. A good start."
+msgstr "總有動靜，卻從不打擾。適合作為起點。"
+
+msgid "Balanced"
+msgstr "均衡"
+
+msgid "Lively"
+msgstr "活潑"
+
+msgid "Small, quick cells and a busy screen."
+msgstr "細胞小而快，螢幕十分熱鬧。"
+
+msgid "Choose a profile"
+msgstr "選擇設定檔"
+
+msgid "A profile sets speed, cell size and activity in one go. You can fine-tune everything on the other tabs."
+msgstr "設定檔會一次設定速度、細胞大小和活躍程度。您可以在其他分頁中進行微調。"
+
+msgid "%1 step per second"
+msgid_plural "%1 steps per second"
+msgstr[0] "每秒 %1 步"
+
+msgid "You are using your own mix. Choosing a profile replaces its speed, cell size and activity."
+msgstr "您正在使用自己的組合。選擇設定檔會取代其中的速度、細胞大小和活躍程度。"
+
+msgid "Start a new world"
+msgstr "開始新世界"
+
+msgid "Clears the desktop and scatters new cells, right away."
+msgstr "立即清空桌面並撒下新細胞。"
+
+msgid "New World"
+msgstr "新世界"
+
+msgid "Clock"
+msgstr "時鐘"
+
+msgid "Show a clock in the middle of the world"
+msgstr "在世界中央顯示時鐘"
+
+msgid "Drawn from cells. Life flows around it and never covers it."
+msgstr "由細胞繪製。生命在它周圍流動，絕不會遮住它。"
+
+msgid "Size"
+msgstr "大小"
+
+msgctxt "clock size, e.g. 4 of 7"
+msgid "%1 of %2"
+msgstr "%1/%2"
+
+msgid "Hour format"
+msgstr "小時格式"
+
+msgid "24-hour"
+msgstr "24 小時制"
+
+msgid "12-hour"
+msgstr "12 小時制"
+
+msgid "Show AM or PM"
+msgstr "顯示 AM 或 PM"
+
+msgid "Two digits for the hour, as in 09:05"
+msgstr "小時顯示為兩位數，例如 09:05"
+
+msgid "Keep time while Konway is paused"
+msgstr "Konway 暫停時時鐘繼續走動"
+
+msgid "Language"
+msgstr "語言"
+
+msgid "Language of Konway"
+msgstr "Konway 的語言"
+
+msgid "Changes only Konway's texts. The rest of your system stays as it is."
+msgstr "只變更 Konway 的文字，系統的其他部分維持不變。"
+
+msgid "System language (%1)"
+msgstr "系統語言（%1）"
+
+msgid "Pause to save power"
+msgstr "暫停以節省電力"
+
+msgid "Pause when windows cover the desktop"
+msgstr "視窗遮住桌面時暫停"
+
+msgid "There is no point in drawing what you cannot see. Konway stops and keeps its last picture until the desktop is visible again."
+msgstr "繪製看不到的內容沒有意義。Konway 會停下並保留最後的畫面，直到桌面再次可見。"
+
+msgid "Pause once this much is covered"
+msgstr "遮住這麼多時暫停"
+
+msgid "Konway pauses only when windows cover the whole screen."
+msgstr "只有當視窗遮住整個螢幕時，Konway 才會暫停。"
+
+msgid "Konway keeps running until windows cover %1% of the screen, like the one in the picture. Smaller windows never stop it."
+msgstr "在視窗遮住螢幕的 %1% 之前，Konway 會繼續執行，如圖中的視窗所示。更小的視窗永遠不會讓它停下。"
+
+msgid "All windows open on the same screen count together, and a maximized window counts as the whole screen. Minimized windows and panels do not count. While you are on the desktop or a panel, Konway keeps running."
+msgstr "同一螢幕上開啟的所有視窗會合併計算，最大化的視窗算作整個螢幕。最小化的視窗和面板不計算在內。當您在桌面或面板上操作時，Konway 會繼續執行。"
+
+msgid "Also pause whenever you use another app"
+msgstr "使用其他應用程式時也暫停"
+
+msgid "Stops as soon as any window has the focus, however small it is. Konway then runs only while you are on the desktop or a panel."
+msgstr "只要有任何視窗取得焦點，無論多小，都會停下。此時 Konway 只在您操作桌面或面板時執行。"
+
+msgid "Fine-tuning"
+msgstr "微調"
+
+msgid "Coarser world"
+msgstr "更粗略的世界"
+
+msgid "Makes every cell this many times larger, so there is less to compute. The Cell size setting stays as it is."
+msgstr "將每個細胞放大為這個倍數，藉此減少計算量。「細胞大小」設定維持不變。"
+
+msgctxt "multiplier"
+msgid "%1×"
+msgstr "%1×"
+
+msgid "Wake up only as often as needed"
+msgstr "僅在需要時喚醒"
+
+msgid "Matches Konway's internal timer to the speed you chose. Best left on."
+msgstr "使 Konway 的內部計時器與您選擇的速度一致。建議保持開啟。"
+
+msgid "Timer rate"
+msgstr "計時器頻率"
+
+msgid "How many times per second Konway checks whether a step is due."
+msgstr "Konway 每秒檢查多少次是否該走下一步。"
+
+msgid "Show technical details on the desktop"
+msgstr "在桌面上顯示技術細節"
+
+msgid "Adds an overlay and writes to the system log. Useful when you report a problem."
+msgstr "加入資訊浮層並寫入系統紀錄。回報問題時很有用。"
+
+msgid "Classic Life"
+msgstr "經典生命"
+
+msgid "Conway's original. Gliders travel, small groups blink, crowds rise and calm down again."
+msgstr "康威的原始規則。滑翔機四處遊走，小群體不斷閃爍，大群體興起後又歸於平靜。"
+
+msgid "Konway is made for this one"
+msgstr "Konway 就是為此而設計的"
+
+msgid "High Life"
+msgstr "高級生命"
+
+msgid "Like Classic Life, but a little more fertile. Some shapes copy themselves."
+msgstr "類似經典生命，但更容易繁殖。有些圖形會自我複製。"
+
+msgid "Day & Night"
+msgstr "晝與夜"
+
+msgid "Cells gather into large islands with restless shores."
+msgstr "細胞聚集成大片島嶼，海岸線躁動不安。"
+
+msgid "Maze"
+msgstr "迷宮"
+
+msgid "Corridors grow until they fill the screen, then almost everything stands still."
+msgstr "走廊不斷生長，直到布滿螢幕，然後幾乎一切都靜止下來。"
+
+msgid "Lace"
+msgstr "蕾絲"
+
+msgid "Cells never die. A lace pattern spreads until there is no room left."
+msgstr "細胞永不死亡。蕾絲花紋不斷蔓延，直到沒有空位。"
+
+msgid "Sparks"
+msgstr "火花"
+
+msgid "Every cell lives for a single step, so the screen keeps bursting."
+msgstr "每個細胞只活一步，因此螢幕不斷迸發火花。"
+
+msgid "Flickers strongly"
+msgstr "閃爍強烈"
+
+msgid "Everything dies out. Only the new cells Konway adds will show up briefly."
+msgstr "一切都會消亡。只有 Konway 加入的新細胞會短暫出現。"
+
+msgid "The screen flickers strongly. This is tiring to look at and can be risky for people sensitive to flashing light."
+msgstr "螢幕會強烈閃爍。看久了容易疲勞，對閃光敏感的人可能有風險。"
+
+msgid "Cells fill almost the whole screen and stay."
+msgstr "細胞幾乎填滿整個螢幕並保持不變。"
+
+msgid "After a while almost everything stands still."
+msgstr "過一段時間，幾乎一切都會靜止。"
+
+msgid "Life settles down, with a little movement here and there."
+msgstr "生命會平靜下來，只剩零星的動靜。"
+
+msgid "The world stays in motion."
+msgstr "世界會一直處於變化之中。"
+
+msgctxt "list of numbers, %1 is '2, 3' and %2 is the last one"
+msgid "%1 or %2"
+msgstr "%1 或 %2"
+
+msgid "An empty spot always stays empty."
+msgstr "空位永遠保持空著。"
+
+msgid "A new cell is born on an empty spot when exactly %1 of the 8 neighbors are alive."
+msgstr "當 8 個鄰居中恰好有 %1 個存活時，空位上會誕生新細胞。"
+
+msgid "Every living cell dies in the next step."
+msgstr "每個活細胞都會在下一步死亡。"
+
+msgid "A living cell never dies."
+msgstr "活細胞永不死亡。"
+
+msgid "A living cell stays alive with %1 living neighbors. Otherwise it dies."
+msgstr "活細胞在有 %1 個活鄰居時繼續存活，否則死亡。"
+
+msgid "How the world works"
+msgstr "世界如何運轉"
+
+msgid "Birth"
+msgstr "誕生"
+
+msgid "The right number of neighbors brings an empty spot to life."
+msgstr "鄰居數量合適時，空位就會煥發生機。"
+
+msgid "Staying alive"
+msgstr "存活"
+
+msgid "With enough company, a cell lives on."
+msgstr "有足夠的夥伴，細胞就會繼續活下去。"
+
+msgid "Dying"
+msgstr "死亡"
+
+msgid "Too lonely or too crowded, and it dies."
+msgstr "太孤單或太擁擠，細胞就會死亡。"
+
+msgid "In every step, each cell counts how many of the 8 cells around it are alive. A rule is simply a list of which numbers mean birth and which mean staying alive. The pictures show Classic Life."
+msgstr "在每一步中，每個細胞都會數一數周圍 8 個細胞中有多少個活著。規則只是一份清單，列出哪些數字代表誕生，哪些數字代表存活。圖片展示的是經典生命。"
+
+msgid "Choose a rule"
+msgstr "選擇規則"
+
+msgctxt "%1 is the name of a rule"
+msgid "%1 in words"
+msgstr "%1：文字說明"
+
+msgid "Your own rule in words"
+msgstr "您的規則：文字說明"
+
+msgctxt "%1 is a sentence about how a rule behaves"
+msgid "What to expect: %1"
+msgstr "預期效果：%1"
+
+msgid "Make your own rule"
+msgstr "建立自己的規則"
+
+msgid "Switch the numbers on and off and watch the preview above. In each picture the middle square is the cell itself, and the filled dots are its living neighbors."
+msgstr "開啟或關閉各個數字，並觀察上方的預覽。在每張圖中，中間的方塊是細胞本身，實心圓點是它的活鄰居。"
+
+msgid "A new cell is born when it has this many living neighbors:"
+msgstr "活鄰居達到這些數量時，新細胞誕生："
+
+msgid "Born with %1 living neighbor"
+msgid_plural "Born with %1 living neighbors"
+msgstr[0] "有 %1 個活鄰居時誕生"
+
+msgid "A living cell stays alive when it has this many living neighbors:"
+msgstr "活鄰居達到這些數量時，活細胞繼續存活："
+
+msgid "Stays alive with %1 living neighbor"
+msgid_plural "Stays alive with %1 living neighbors"
+msgstr[0] "有 %1 個活鄰居時存活"
+
+msgid "Good to know"
+msgstr "小提示"
+
+msgid "Gliders, guns and the other ready-made patterns are built for Classic Life. With another rule, Konway adds small random groups instead."
+msgstr "滑翔機、滑翔機槍和其他現成圖樣都是為經典生命設計的。使用其他規則時，Konway 會改為加入隨機的小群體。"
+
+msgid "Back to Classic Life"
+msgstr "返回經典生命"
+
+msgid "Rule code"
+msgstr "規則代碼"
+
+msgid "The usual short form, for rules you find online: birth numbers after B, staying-alive numbers after S."
+msgstr "網路上規則常用的簡寫形式：B 後面是誕生數字，S 後面是存活數字。"
+
+msgid "Not a valid code, so the rule stays as it is. It should look like B3/S23."
+msgstr "代碼無效，因此規則維持不變。它應該類似於 B3/S23。"
+
+msgctxt "description of the wallpaper"
+msgid "Conway's Game of Life as a live wallpaper, simulated on the GPU."
+msgstr "將康威生命遊戲作為動態桌布，由顯示卡即時模擬。"

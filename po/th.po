@@ -1,0 +1,812 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Konway\n"
+"Report-Msgid-Bugs-To: \n"
+"Language: th\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Konway needs hardware-accelerated graphics (OpenGL or Vulkan), but Plasma is using software rendering on this system."
+msgstr "Konway ต้องใช้กราฟิกที่เร่งด้วยฮาร์ดแวร์ (OpenGL หรือ Vulkan) แต่ Plasma บนระบบนี้กำลังใช้การแสดงผลด้วยซอฟต์แวร์"
+
+msgctxt "percentage"
+msgid "%1%"
+msgstr "%1%"
+
+msgctxt "@title:tab"
+msgid "Start"
+msgstr "เริ่มต้น"
+
+msgctxt "@title:tab"
+msgid "Look"
+msgstr "รูปลักษณ์"
+
+msgctxt "@title:tab"
+msgid "Life"
+msgstr "ชีวิต"
+
+msgctxt "@title:tab"
+msgid "Rules"
+msgstr "กฎ"
+
+msgctxt "@title:tab"
+msgid "Comfort"
+msgstr "ความสบาย"
+
+msgctxt "@title:tab"
+msgid "Power"
+msgstr "พลังงาน"
+
+msgid "Live preview at real size"
+msgstr "ตัวอย่างสดในขนาดจริง"
+
+msgid "Show advanced settings"
+msgstr "แสดงการตั้งค่าขั้นสูง"
+
+msgid "Reset This Tab"
+msgstr "คืนค่าแท็บนี้"
+
+msgid "Reset All…"
+msgstr "คืนค่าทั้งหมด…"
+
+msgid "Reset all settings?"
+msgstr "คืนค่าการตั้งค่าทั้งหมดหรือไม่?"
+
+msgid "Every Konway setting returns to its original value. Nothing changes on the desktop until you press Apply."
+msgstr "การตั้งค่าทั้งหมดของ Konway จะกลับเป็นค่าเดิม บนพื้นที่ทำงานจะยังไม่เปลี่ยนจนกว่าคุณจะกด “ใช้งาน”"
+
+msgid "Gliders"
+msgstr "เครื่องร่อน"
+
+msgid "Spaceships"
+msgstr "ยานอวกาศ"
+
+msgid "Growth seeds"
+msgstr "เมล็ดแห่งการเติบโต"
+
+msgid "Blinkers"
+msgstr "ตัวกะพริบ"
+
+msgid "Glider guns"
+msgstr "ปืนยิงเครื่องร่อน"
+
+msgid "Still shapes"
+msgstr "รูปทรงนิ่ง"
+
+msgid "Small shapes that cross the screen."
+msgstr "รูปทรงเล็ก ๆ ที่เคลื่อนข้ามจอภาพ"
+
+msgid "Travelers"
+msgstr "นักเดินทาง"
+
+msgid "A few cells that grow into a crowd."
+msgstr "เซลล์ไม่กี่เซลล์ที่เติบโตเป็นฝูงใหญ่"
+
+msgid "One may appear when a world starts, firing gliders."
+msgstr "อาจปรากฏขึ้นเมื่อโลกเริ่มต้น และยิงเครื่องร่อนออกมา"
+
+msgid "Larger travelers."
+msgstr "นักเดินทางที่ใหญ่กว่า"
+
+msgid "Stay in place and pulse."
+msgstr "อยู่กับที่และเต้นเป็นจังหวะ"
+
+msgid "Fire gliders without end."
+msgstr "ยิงเครื่องร่อนไม่มีที่สิ้นสุด"
+
+msgid "Quiet shapes that never change."
+msgstr "รูปทรงเงียบสงบที่ไม่เคยเปลี่ยน"
+
+msgid "Very quiet"
+msgstr "สงบมาก"
+
+msgid "Calm"
+msgstr "สงบ"
+
+msgid "Moderate"
+msgstr "ปานกลาง"
+
+msgid "Busy"
+msgstr "คึกคัก"
+
+msgid "Very busy"
+msgstr "คึกคักมาก"
+
+msgid "Pace"
+msgstr "จังหวะ"
+
+msgid "Speed"
+msgstr "ความเร็ว"
+
+msgid "How often the world takes a step. 1 to 3 is relaxing, above 6 is lively."
+msgstr "โลกก้าวไปบ่อยแค่ไหน 1 ถึง 3 ให้ความผ่อนคลาย มากกว่า 6 ดูมีชีวิตชีวา"
+
+msgctxt "simulation steps per second"
+msgid "%1 per second"
+msgstr "%1 ต่อวินาที"
+
+msgctxt "speed"
+msgid "Slow"
+msgstr "ช้า"
+
+msgctxt "speed"
+msgid "Fast"
+msgstr "เร็ว"
+
+msgid "Keeping the world alive"
+msgstr "ทำให้โลกมีชีวิตต่อไป"
+
+msgid "Add new life"
+msgstr "เพิ่มชีวิตใหม่"
+
+msgid "Left alone, every world calms down in the end. Konway can add new cells to keep it going."
+msgstr "หากปล่อยไว้ ทุกโลกจะสงบลงในที่สุด Konway สามารถเพิ่มเซลล์ใหม่เพื่อให้โลกดำเนินต่อไป"
+
+msgid "How much"
+msgstr "มากแค่ไหน"
+
+msgid "Higher values refill quiet areas sooner."
+msgstr "ค่ายิ่งสูง บริเวณที่เงียบจะยิ่งถูกเติมเร็วขึ้น"
+
+msgctxt "amount of new life"
+msgid "Quiet"
+msgstr "สงบ"
+
+msgctxt "amount of new life"
+msgid "Busy"
+msgstr "คึกคัก"
+
+msgid "Where"
+msgstr "ที่ไหน"
+
+msgid "Konway looks for areas that have gone quiet and adds life there."
+msgstr "Konway มองหาบริเวณที่เงียบลงแล้วและเพิ่มชีวิตที่นั่น"
+
+msgid "New cells arrive at random places on a timer, as in older versions of Konway."
+msgstr "เซลล์ใหม่จะมาถึงตามตำแหน่งสุ่มเป็นระยะ เหมือนใน Konway รุ่นเก่า"
+
+msgid "Quiet Areas"
+msgstr "บริเวณที่เงียบ"
+
+msgid "Anywhere"
+msgstr "ที่ใดก็ได้"
+
+msgid "Check every"
+msgstr "ตรวจทุก"
+
+msgctxt "seconds"
+msgid "%1 s"
+msgstr "%1 วิ"
+
+msgid "Refill below"
+msgstr "เติมเมื่อต่ำกว่า"
+
+msgid "New life arrives when fewer parts of the screen than this have living cells."
+msgstr "ชีวิตใหม่จะมาถึงเมื่อส่วนของจอภาพที่มีเซลล์มีชีวิตน้อยกว่าค่านี้"
+
+msgid "Surprise chance"
+msgstr "โอกาสเซอร์ไพรส์"
+
+msgid "Chance that a check adds something even when the screen is full enough."
+msgstr "โอกาสที่การตรวจจะเพิ่มบางอย่าง แม้จอภาพจะเต็มพอแล้ว"
+
+msgid "What may appear"
+msgstr "สิ่งที่อาจปรากฏ"
+
+msgid "Small random groups. Gliders and other ready-made patterns need the Classic Life rule, which you can choose on the Rules tab."
+msgstr "กลุ่มเล็ก ๆ แบบสุ่ม เครื่องร่อนและรูปแบบสำเร็จรูปอื่น ๆ ต้องใช้กฎ “ชีวิตคลาสสิก” ซึ่งเลือกได้ในแท็บ “กฎ”"
+
+msgid "Pattern choice"
+msgstr "การเลือกรูปแบบ"
+
+msgid "Mixed"
+msgstr "ผสมกัน"
+
+msgid "Famous patterns"
+msgstr "รูปแบบที่มีชื่อเสียง"
+
+msgid "Small patterns"
+msgstr "รูปแบบขนาดเล็ก"
+
+msgid "Extra growth seeds"
+msgstr "เมล็ดแห่งการเติบโตเพิ่มเติม"
+
+msgid "Chance that a growth seed is chosen instead of another pattern."
+msgstr "โอกาสที่จะเลือกเมล็ดแห่งการเติบโตแทนรูปแบบอื่น"
+
+msgid "Largest pattern"
+msgstr "รูปแบบใหญ่สุด"
+
+msgid "Patterns wider or taller than this are left out."
+msgstr "รูปแบบที่กว้างหรือสูงกว่านี้จะถูกข้าม"
+
+msgid "cells"
+msgstr "เซลล์"
+
+msgid "No size limit"
+msgstr "ไม่จำกัดขนาด"
+
+msgid "Mouse"
+msgstr "เมาส์"
+
+msgid "Draw on the desktop"
+msgstr "วาดบนพื้นที่ทำงาน"
+
+msgid "Click to release a glider, or hold and drag to paint living cells."
+msgstr "คลิกเพื่อปล่อยเครื่องร่อน หรือกดค้างแล้วลากเพื่อวาดเซลล์มีชีวิต"
+
+msgid "Brush size"
+msgstr "ขนาดพู่กัน"
+
+msgid "World"
+msgstr "โลก"
+
+msgid "Endless edges"
+msgstr "ขอบไร้สิ้นสุด"
+
+msgid "What leaves the screen on one side comes back on the other."
+msgstr "สิ่งที่ออกจากจอภาพด้านหนึ่งจะกลับเข้ามาอีกด้านหนึ่ง"
+
+msgid "Shapes break up when they reach the edge of the screen."
+msgstr "รูปทรงจะแตกสลายเมื่อไปถึงขอบจอภาพ"
+
+msgid "Cells at the start"
+msgstr "เซลล์ตอนเริ่มต้น"
+
+msgid "This is very crowded. Most cells will die in the first few steps."
+msgstr "แน่นมากเกินไป เซลล์ส่วนใหญ่จะตายในไม่กี่ก้าวแรก"
+
+msgid "How much of the screen is filled when a new world begins."
+msgstr "จอภาพถูกเติมมากแค่ไหนเมื่อโลกใหม่เริ่มต้น"
+
+msgid "Pattern library"
+msgstr "คลังรูปแบบ"
+
+msgid "%1 patterns collected by Game of Life fans. Release one on the desktop to see it at work."
+msgstr "%1 รูปแบบที่รวบรวมโดยผู้ชื่นชอบเกมแห่งชีวิต ลองปล่อยสักรูปแบบบนพื้นที่ทำงานเพื่อดูการทำงาน"
+
+msgid "Kind of pattern"
+msgstr "ชนิดของรูปแบบ"
+
+msgid "All kinds"
+msgstr "ทุกชนิด"
+
+msgctxt "pattern kind, width and height"
+msgid "%1, %2 × %3 cells"
+msgstr "%1, %2 × %3 เซลล์"
+
+msgid "Release"
+msgstr "ปล่อย"
+
+msgid "No patterns match"
+msgstr "ไม่มีรูปแบบที่ตรงกัน"
+
+msgid "Classic"
+msgstr "คลาสสิก"
+
+msgid "Crisp cells in the colors you choose."
+msgstr "เซลล์คมชัดในสีที่คุณเลือก"
+
+msgid "Flow"
+msgstr "กระแสน้ำ"
+
+msgid "Soft shapes with colors that drift slowly across the screen."
+msgstr "รูปทรงนุ่มนวลกับสีสันที่ค่อย ๆ ลอยข้ามจอภาพ"
+
+msgid "Every cell is a woven knot, colored by its family."
+msgstr "ทุกเซลล์คือปมทอหนึ่งปม มีสีตามครอบครัวของมัน"
+
+msgid "Kilim"
+msgstr "คิลิม"
+
+msgctxt "dark red natural dye"
+msgid "Madder"
+msgstr "แดงแมดเดอร์"
+
+msgctxt "dark blue natural dye"
+msgid "Indigo"
+msgstr "คราม"
+
+msgctxt "undyed light wool"
+msgid "Wool"
+msgstr "ขนแกะ"
+
+msgid "Look"
+msgstr "รูปลักษณ์"
+
+msgid "Color comes from"
+msgstr "สีมาจาก"
+
+msgid "Each cell inherits the color of the cells it was born from, so groups stay recognizable."
+msgstr "แต่ละเซลล์รับสีมาจากเซลล์ที่ให้กำเนิด จึงยังจำแนกแต่ละกลุ่มได้"
+
+msgid "Colors lie across the screen like light, and cells take the color of the place they are in."
+msgstr "สีแผ่บนจอภาพเหมือนแสง และเซลล์จะรับสีของตำแหน่งที่มันอยู่"
+
+msgctxt "color comes from"
+msgid "Place"
+msgstr "ตำแหน่ง"
+
+msgctxt "color comes from"
+msgid "Family"
+msgstr "ครอบครัว"
+
+msgid "Dye"
+msgstr "สีย้อม"
+
+msgid "The natural dye that sets the ground and yarn colors."
+msgstr "สีย้อมธรรมชาติที่กำหนดสีพื้นและสีเส้นด้าย"
+
+msgid "Smooth changes"
+msgstr "เปลี่ยนแปลงอย่างนุ่มนวล"
+
+msgid "Cells grow and fade instead of switching at once. Turn it off to save power."
+msgstr "เซลล์ค่อย ๆ โตและจางลงแทนการสลับทันที ปิดเพื่อประหยัดพลังงาน"
+
+msgid "Colors"
+msgstr "สี"
+
+msgid "Show All %1 Palettes"
+msgstr "แสดงชุดสีทั้ง %1 ชุด"
+
+msgid "Show Fewer"
+msgstr "แสดงน้อยลง"
+
+msgid "Your own colors"
+msgstr "สีของคุณเอง"
+
+msgid "Change any of the three to make your own palette."
+msgstr "เปลี่ยนสีใดก็ได้ในสามสีเพื่อสร้างชุดสีของคุณเอง"
+
+msgid "You are using your own palette."
+msgstr "คุณกำลังใช้ชุดสีของคุณเอง"
+
+msgid "Color of living cells"
+msgstr "สีของเซลล์มีชีวิต"
+
+msgid "Living"
+msgstr "มีชีวิต"
+
+msgid "Color of empty cells"
+msgstr "สีของเซลล์ว่าง"
+
+msgid "Empty"
+msgstr "ว่าง"
+
+msgid "Color behind the cells"
+msgstr "สีด้านหลังเซลล์"
+
+msgid "Ground"
+msgstr "พื้น"
+
+msgid "Cells"
+msgstr "เซลล์"
+
+msgid "Cell size"
+msgstr "ขนาดเซลล์"
+
+msgid "Large cells look bold and calm. Small ones leave room for bigger patterns but need more power."
+msgstr "เซลล์ใหญ่ดูชัดเจนและสงบ เซลล์เล็กเหลือที่ให้รูปแบบใหญ่ขึ้นแต่ใช้พลังงานมากกว่า"
+
+msgctxt "size in pixels"
+msgid "%1 px"
+msgstr "%1 px"
+
+msgctxt "cell size"
+msgid "Tiny"
+msgstr "จิ๋ว"
+
+msgctxt "cell size"
+msgid "Large"
+msgstr "ใหญ่"
+
+msgid "Shape"
+msgstr "รูปทรง"
+
+msgid "Squares"
+msgstr "สี่เหลี่ยม"
+
+msgid "Dots"
+msgstr "จุด"
+
+msgid "Dots on a Grid"
+msgstr "จุดบนตาราง"
+
+msgid "Leave a trail"
+msgstr "ทิ้งร่องรอย"
+
+msgid "Cells fade away when they die instead of vanishing."
+msgstr "เซลล์จะค่อย ๆ จางลงเมื่อตายแทนการหายไปทันที"
+
+msgid "Trail length"
+msgstr "ความยาวร่องรอย"
+
+msgid "%1 step"
+msgid_plural "%1 steps"
+msgstr[0] "%1 ก้าว"
+
+msgid "Off"
+msgstr "ปิด"
+
+msgid "Slight"
+msgstr "เล็กน้อย"
+
+msgid "Deep"
+msgstr "ลึก"
+
+msgid "Gentle"
+msgstr "นุ่มนวล"
+
+msgid "Zen mode"
+msgstr "โหมดเซน"
+
+msgid "Make the world calmer"
+msgstr "ทำให้โลกสงบขึ้น"
+
+msgid "Softer movement, longer trails and gentler new life. The Zen profile turns this on too."
+msgstr "การเคลื่อนไหวนุ่มนวลขึ้น ร่องรอยยาวขึ้น และชีวิตใหม่ที่อ่อนโยนขึ้น โพรไฟล์ “เซน” ก็เปิดตัวเลือกนี้ด้วย"
+
+msgid "Breathing"
+msgstr "การหายใจ"
+
+msgid "The speed rises and falls slowly, like breath."
+msgstr "ความเร็วค่อย ๆ ขึ้นและลงเหมือนลมหายใจ"
+
+msgid "Long, soft trails"
+msgstr "ร่องรอยยาวและนุ่มนวล"
+
+msgid "Gentle new life"
+msgstr "ชีวิตใหม่ที่อ่อนโยน"
+
+msgid "Mostly drifting gliders instead of sudden crowds."
+msgstr "ส่วนใหญ่เป็นเครื่องร่อนที่ลอยผ่าน แทนฝูงที่โผล่มากะทันหัน"
+
+msgid "Dim in the evening"
+msgstr "หรี่แสงตอนเย็น"
+
+msgid "Darkens the wallpaper during the hours you choose."
+msgstr "ทำให้ภาพพื้นหลังมืดลงในช่วงเวลาที่คุณเลือก"
+
+msgid "How dark"
+msgstr "มืดแค่ไหน"
+
+msgid "The preview above shows it now, whatever the time."
+msgstr "ตัวอย่างด้านบนแสดงผลให้เห็นตอนนี้ ไม่ว่าจะเป็นเวลาใด"
+
+msgid "Hours"
+msgstr "ช่วงเวลา"
+
+msgid "Both times are the same, so the wallpaper never dims."
+msgstr "เวลาทั้งสองเหมือนกัน ภาพพื้นหลังจึงไม่มืดลงเลย"
+
+msgid "Dimming starts at"
+msgstr "เริ่มหรี่แสงเวลา"
+
+msgid "Dimming ends at"
+msgstr "เลิกหรี่แสงเวลา"
+
+msgid "Easy on the eyes"
+msgstr "ถนอมสายตา"
+
+msgid "Reduce contrast and flicker"
+msgstr "ลดความต่างของสีและการกะพริบ"
+
+msgid "Softens the colors, keeps the speed at 12 steps per second or less, and adds new life more slowly. This lowers the strain of flashing cells but is not a medical safeguard."
+msgstr "ทำให้สีนุ่มนวลลง คุมความเร็วไม่เกิน 12 ก้าวต่อวินาที และเพิ่มชีวิตใหม่ช้าลง ช่วยลดความล้าจากเซลล์กะพริบ แต่ไม่ใช่การป้องกันทางการแพทย์"
+
+msgid "Contrast"
+msgstr "ความต่างของสี"
+
+msgid "Color strength"
+msgstr "ความเข้มของสี"
+
+msgid "Slow it down further"
+msgstr "ทำให้ช้าลงอีก"
+
+msgid "Share of normal speed"
+msgstr "สัดส่วนของความเร็วปกติ"
+
+msgid "Slow and soft, with large cells. For a calm background."
+msgstr "ช้าและนุ่มนวล มีเซลล์ขนาดใหญ่ เหมาะเป็นพื้นหลังที่สงบ"
+
+msgid "Zen"
+msgstr "เซน"
+
+msgid "Always something going on, never in the way. A good start."
+msgstr "มีบางอย่างเกิดขึ้นเสมอแต่ไม่เคยรบกวน เหมาะสำหรับเริ่มต้น"
+
+msgid "Balanced"
+msgstr "สมดุล"
+
+msgid "Lively"
+msgstr "มีชีวิตชีวา"
+
+msgid "Small, quick cells and a busy screen."
+msgstr "เซลล์เล็กและเร็ว กับจอภาพที่คึกคัก"
+
+msgid "Choose a profile"
+msgstr "เลือกโพรไฟล์"
+
+msgid "A profile sets speed, cell size and activity in one go. You can fine-tune everything on the other tabs."
+msgstr "โพรไฟล์กำหนดความเร็ว ขนาดเซลล์ และความคึกคักในครั้งเดียว คุณปรับละเอียดทุกอย่างได้ในแท็บอื่น"
+
+msgid "%1 step per second"
+msgid_plural "%1 steps per second"
+msgstr[0] "%1 ก้าวต่อวินาที"
+
+msgid "You are using your own mix. Choosing a profile replaces its speed, cell size and activity."
+msgstr "คุณกำลังใช้ค่าที่ผสมเอง การเลือกโพรไฟล์จะแทนที่ความเร็ว ขนาดเซลล์ และความคึกคัก"
+
+msgid "Start a new world"
+msgstr "เริ่มโลกใหม่"
+
+msgid "Clears the desktop and scatters new cells, right away."
+msgstr "ล้างพื้นที่ทำงานและโปรยเซลล์ใหม่ทันที"
+
+msgid "New World"
+msgstr "โลกใหม่"
+
+msgid "Clock"
+msgstr "นาฬิกา"
+
+msgid "Show a clock in the middle of the world"
+msgstr "แสดงนาฬิกากลางโลก"
+
+msgid "Drawn from cells. Life flows around it and never covers it."
+msgstr "วาดด้วยเซลล์ ชีวิตไหลอยู่รอบ ๆ และไม่เคยบดบัง"
+
+msgid "Size"
+msgstr "ขนาด"
+
+msgctxt "clock size, e.g. 4 of 7"
+msgid "%1 of %2"
+msgstr "%1 จาก %2"
+
+msgid "Hour format"
+msgstr "รูปแบบชั่วโมง"
+
+msgid "24-hour"
+msgstr "24 ชั่วโมง"
+
+msgid "12-hour"
+msgstr "12 ชั่วโมง"
+
+msgid "Show AM or PM"
+msgstr "แสดง AM หรือ PM"
+
+msgid "Two digits for the hour, as in 09:05"
+msgstr "ชั่วโมงสองหลัก เช่น 09:05"
+
+msgid "Keep time while Konway is paused"
+msgstr "ให้นาฬิกาเดินต่อเมื่อ Konway หยุดชั่วคราว"
+
+msgid "Language"
+msgstr "ภาษา"
+
+msgid "Language of Konway"
+msgstr "ภาษาของ Konway"
+
+msgid "Changes only Konway's texts. The rest of your system stays as it is."
+msgstr "เปลี่ยนเฉพาะข้อความของ Konway ส่วนอื่นของระบบคงเดิม"
+
+msgid "System language (%1)"
+msgstr "ภาษาของระบบ (%1)"
+
+msgid "Pause to save power"
+msgstr "หยุดชั่วคราวเพื่อประหยัดพลังงาน"
+
+msgid "Pause when windows cover the desktop"
+msgstr "หยุดชั่วคราวเมื่อหน้าต่างบังพื้นที่ทำงาน"
+
+msgid "There is no point in drawing what you cannot see. Konway stops and keeps its last picture until the desktop is visible again."
+msgstr "ไม่มีประโยชน์ที่จะวาดสิ่งที่คุณมองไม่เห็น Konway จะหยุดและคงภาพสุดท้ายไว้จนกว่าจะเห็นพื้นที่ทำงานอีกครั้ง"
+
+msgid "Pause once this much is covered"
+msgstr "หยุดชั่วคราวเมื่อถูกบังเท่านี้"
+
+msgid "Konway pauses only when windows cover the whole screen."
+msgstr "Konway จะหยุดชั่วคราวเฉพาะเมื่อหน้าต่างบังทั้งจอภาพ"
+
+msgid "Konway keeps running until windows cover %1% of the screen, like the one in the picture. Smaller windows never stop it."
+msgstr "Konway ทำงานต่อไปจนกว่าหน้าต่างจะบัง %1% ของจอภาพ เหมือนหน้าต่างในภาพ หน้าต่างที่เล็กกว่าจะไม่ทำให้หยุด"
+
+msgid "All windows open on the same screen count together, and a maximized window counts as the whole screen. Minimized windows and panels do not count. While you are on the desktop or a panel, Konway keeps running."
+msgstr "หน้าต่างทั้งหมดที่เปิดบนจอภาพเดียวกันจะนับรวมกัน และหน้าต่างที่ขยายเต็มจะนับเป็นทั้งจอภาพ หน้าต่างที่ย่อเก็บและพาเนลไม่นับ ตราบใดที่คุณอยู่บนพื้นที่ทำงานหรือพาเนล Konway จะทำงานต่อไป"
+
+msgid "Also pause whenever you use another app"
+msgstr "หยุดชั่วคราวเมื่อใช้โปรแกรมอื่นด้วย"
+
+msgid "Stops as soon as any window has the focus, however small it is. Konway then runs only while you are on the desktop or a panel."
+msgstr "หยุดทันทีที่มีหน้าต่างใดได้รับโฟกัส ไม่ว่าจะเล็กแค่ไหน จากนั้น Konway จะทำงานเฉพาะเมื่อคุณอยู่บนพื้นที่ทำงานหรือพาเนล"
+
+msgid "Fine-tuning"
+msgstr "ปรับละเอียด"
+
+msgid "Coarser world"
+msgstr "โลกที่หยาบขึ้น"
+
+msgid "Makes every cell this many times larger, so there is less to compute. The Cell size setting stays as it is."
+msgstr "ขยายทุกเซลล์เป็นจำนวนเท่านี้ จึงมีสิ่งที่ต้องคำนวณน้อยลง การตั้งค่า “ขนาดเซลล์” คงเดิม"
+
+msgctxt "multiplier"
+msgid "%1×"
+msgstr "%1×"
+
+msgid "Wake up only as often as needed"
+msgstr "ตื่นเฉพาะเมื่อจำเป็น"
+
+msgid "Matches Konway's internal timer to the speed you chose. Best left on."
+msgstr "ปรับตัวจับเวลาภายในของ Konway ให้ตรงกับความเร็วที่คุณเลือก ควรเปิดไว้"
+
+msgid "Timer rate"
+msgstr "ความถี่ของตัวจับเวลา"
+
+msgid "How many times per second Konway checks whether a step is due."
+msgstr "จำนวนครั้งต่อวินาทีที่ Konway ตรวจว่าถึงเวลาก้าวหรือยัง"
+
+msgid "Show technical details on the desktop"
+msgstr "แสดงรายละเอียดทางเทคนิคบนพื้นที่ทำงาน"
+
+msgid "Adds an overlay and writes to the system log. Useful when you report a problem."
+msgstr "เพิ่มชั้นข้อมูลและเขียนลงบันทึกของระบบ มีประโยชน์เมื่อรายงานปัญหา"
+
+msgid "Classic Life"
+msgstr "ชีวิตคลาสสิก"
+
+msgid "Conway's original. Gliders travel, small groups blink, crowds rise and calm down again."
+msgstr "ต้นฉบับของคอนเวย์ เครื่องร่อนเดินทาง กลุ่มเล็กกะพริบ ฝูงใหญ่เติบโตแล้วสงบลงอีกครั้ง"
+
+msgid "Konway is made for this one"
+msgstr "Konway สร้างมาเพื่อกฎนี้"
+
+msgid "High Life"
+msgstr "ไฮไลฟ์"
+
+msgid "Like Classic Life, but a little more fertile. Some shapes copy themselves."
+msgstr "คล้ายชีวิตคลาสสิกแต่ขยายพันธุ์ได้ดีกว่าเล็กน้อย บางรูปทรงคัดลอกตัวเองได้"
+
+msgid "Day & Night"
+msgstr "กลางวันและกลางคืน"
+
+msgid "Cells gather into large islands with restless shores."
+msgstr "เซลล์รวมตัวเป็นเกาะใหญ่ที่มีชายฝั่งไม่หยุดนิ่ง"
+
+msgid "Maze"
+msgstr "เขาวงกต"
+
+msgid "Corridors grow until they fill the screen, then almost everything stands still."
+msgstr "ทางเดินเติบโตจนเต็มจอภาพ จากนั้นเกือบทุกอย่างจะหยุดนิ่ง"
+
+msgid "Lace"
+msgstr "ลูกไม้"
+
+msgid "Cells never die. A lace pattern spreads until there is no room left."
+msgstr "เซลล์ไม่มีวันตาย ลายลูกไม้แผ่ออกไปจนไม่มีที่เหลือ"
+
+msgid "Sparks"
+msgstr "ประกายไฟ"
+
+msgid "Every cell lives for a single step, so the screen keeps bursting."
+msgstr "ทุกเซลล์มีชีวิตเพียงก้าวเดียว จอภาพจึงแตกประกายไม่หยุด"
+
+msgid "Flickers strongly"
+msgstr "กะพริบรุนแรง"
+
+msgid "Everything dies out. Only the new cells Konway adds will show up briefly."
+msgstr "ทุกอย่างตายหมด จะเห็นเพียงเซลล์ใหม่ที่ Konway เพิ่มเป็นช่วงสั้น ๆ"
+
+msgid "The screen flickers strongly. This is tiring to look at and can be risky for people sensitive to flashing light."
+msgstr "จอภาพกะพริบรุนแรง ดูแล้วล้าสายตาและอาจเป็นอันตรายต่อผู้ที่ไวต่อแสงกะพริบ"
+
+msgid "Cells fill almost the whole screen and stay."
+msgstr "เซลล์เติมเกือบเต็มจอภาพและคงอยู่อย่างนั้น"
+
+msgid "After a while almost everything stands still."
+msgstr "สักพักหนึ่งเกือบทุกอย่างจะหยุดนิ่ง"
+
+msgid "Life settles down, with a little movement here and there."
+msgstr "ชีวิตสงบลง มีการเคลื่อนไหวเล็กน้อยตรงนั้นตรงนี้"
+
+msgid "The world stays in motion."
+msgstr "โลกยังคงเคลื่อนไหวต่อไป"
+
+msgctxt "list of numbers, %1 is '2, 3' and %2 is the last one"
+msgid "%1 or %2"
+msgstr "%1 หรือ %2"
+
+msgid "An empty spot always stays empty."
+msgstr "ที่ว่างจะว่างอยู่เสมอ"
+
+msgid "A new cell is born on an empty spot when exactly %1 of the 8 neighbors are alive."
+msgstr "เซลล์ใหม่จะเกิดบนที่ว่างเมื่อเพื่อนบ้าน 8 เซลล์มีชีวิตอยู่ %1 เซลล์พอดี"
+
+msgid "Every living cell dies in the next step."
+msgstr "เซลล์มีชีวิตทุกเซลล์จะตายในก้าวถัดไป"
+
+msgid "A living cell never dies."
+msgstr "เซลล์มีชีวิตไม่มีวันตาย"
+
+msgid "A living cell stays alive with %1 living neighbors. Otherwise it dies."
+msgstr "เซลล์มีชีวิตจะอยู่ต่อเมื่อมีเพื่อนบ้านที่มีชีวิต %1 เซลล์ มิฉะนั้นจะตาย"
+
+msgid "How the world works"
+msgstr "โลกทำงานอย่างไร"
+
+msgid "Birth"
+msgstr "การเกิด"
+
+msgid "The right number of neighbors brings an empty spot to life."
+msgstr "จำนวนเพื่อนบ้านที่พอเหมาะทำให้ที่ว่างมีชีวิต"
+
+msgid "Staying alive"
+msgstr "การอยู่รอด"
+
+msgid "With enough company, a cell lives on."
+msgstr "เมื่อมีเพื่อนมากพอ เซลล์จะมีชีวิตต่อไป"
+
+msgid "Dying"
+msgstr "การตาย"
+
+msgid "Too lonely or too crowded, and it dies."
+msgstr "เหงาเกินไปหรือแออัดเกินไป มันก็จะตาย"
+
+msgid "In every step, each cell counts how many of the 8 cells around it are alive. A rule is simply a list of which numbers mean birth and which mean staying alive. The pictures show Classic Life."
+msgstr "ในแต่ละก้าว ทุกเซลล์จะนับว่า 8 เซลล์รอบตัวมีชีวิตอยู่กี่เซลล์ กฎก็คือรายการที่บอกว่าจำนวนใดหมายถึงการเกิด และจำนวนใดหมายถึงการอยู่รอด ภาพเหล่านี้แสดงชีวิตคลาสสิก"
+
+msgid "Choose a rule"
+msgstr "เลือกกฎ"
+
+msgctxt "%1 is the name of a rule"
+msgid "%1 in words"
+msgstr "%1 เป็นคำพูด"
+
+msgid "Your own rule in words"
+msgstr "กฎของคุณเป็นคำพูด"
+
+msgctxt "%1 is a sentence about how a rule behaves"
+msgid "What to expect: %1"
+msgstr "สิ่งที่คาดได้: %1"
+
+msgid "Make your own rule"
+msgstr "สร้างกฎของคุณเอง"
+
+msgid "Switch the numbers on and off and watch the preview above. In each picture the middle square is the cell itself, and the filled dots are its living neighbors."
+msgstr "เปิดและปิดตัวเลขแล้วดูตัวอย่างด้านบน ในแต่ละภาพ สี่เหลี่ยมตรงกลางคือตัวเซลล์เอง และจุดทึบคือเพื่อนบ้านที่มีชีวิต"
+
+msgid "A new cell is born when it has this many living neighbors:"
+msgstr "เซลล์ใหม่จะเกิดเมื่อมีเพื่อนบ้านที่มีชีวิตเท่านี้:"
+
+msgid "Born with %1 living neighbor"
+msgid_plural "Born with %1 living neighbors"
+msgstr[0] "เกิดเมื่อมีเพื่อนบ้านที่มีชีวิต %1 เซลล์"
+
+msgid "A living cell stays alive when it has this many living neighbors:"
+msgstr "เซลล์มีชีวิตจะอยู่ต่อเมื่อมีเพื่อนบ้านที่มีชีวิตเท่านี้:"
+
+msgid "Stays alive with %1 living neighbor"
+msgid_plural "Stays alive with %1 living neighbors"
+msgstr[0] "อยู่รอดเมื่อมีเพื่อนบ้านที่มีชีวิต %1 เซลล์"
+
+msgid "Good to know"
+msgstr "ควรรู้"
+
+msgid "Gliders, guns and the other ready-made patterns are built for Classic Life. With another rule, Konway adds small random groups instead."
+msgstr "เครื่องร่อน ปืน และรูปแบบสำเร็จรูปอื่น ๆ สร้างมาเพื่อชีวิตคลาสสิก หากใช้กฎอื่น Konway จะเพิ่มกลุ่มเล็ก ๆ แบบสุ่มแทน"
+
+msgid "Back to Classic Life"
+msgstr "กลับไปที่ชีวิตคลาสสิก"
+
+msgid "Rule code"
+msgstr "รหัสกฎ"
+
+msgid "The usual short form, for rules you find online: birth numbers after B, staying-alive numbers after S."
+msgstr "รูปย่อที่ใช้กันทั่วไปสำหรับกฎที่พบทางอินเทอร์เน็ต: ตัวเลขการเกิดอยู่หลัง B ตัวเลขการอยู่รอดอยู่หลัง S"
+
+msgid "Not a valid code, so the rule stays as it is. It should look like B3/S23."
+msgstr "รหัสไม่ถูกต้อง กฎจึงคงเดิม ควรมีลักษณะเช่น B3/S23"
+
+msgctxt "description of the wallpaper"
+msgid "Conway's Game of Life as a live wallpaper, simulated on the GPU."
+msgstr "เกมแห่งชีวิตของคอนเวย์เป็นภาพพื้นหลังเคลื่อนไหว จำลองบนการ์ดจอ"

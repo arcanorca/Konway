@@ -1,0 +1,816 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Konway\n"
+"Report-Msgid-Bugs-To: \n"
+"Language: et\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Konway needs hardware-accelerated graphics (OpenGL or Vulkan), but Plasma is using software rendering on this system."
+msgstr "Konway vajab riistvaraliselt kiirendatud graafikat (OpenGL või Vulkan), aga Plasma kasutab selles süsteemis tarkvaralist renderdamist."
+
+msgctxt "percentage"
+msgid "%1%"
+msgstr "%1%"
+
+msgctxt "@title:tab"
+msgid "Start"
+msgstr "Algus"
+
+msgctxt "@title:tab"
+msgid "Look"
+msgstr "Välimus"
+
+msgctxt "@title:tab"
+msgid "Life"
+msgstr "Elu"
+
+msgctxt "@title:tab"
+msgid "Rules"
+msgstr "Reeglid"
+
+msgctxt "@title:tab"
+msgid "Comfort"
+msgstr "Mugavus"
+
+msgctxt "@title:tab"
+msgid "Power"
+msgstr "Energia"
+
+msgid "Live preview at real size"
+msgstr "Elav eelvaatlus tegelikus suuruses"
+
+msgid "Show advanced settings"
+msgstr "Näita täpsemaid seadistusi"
+
+msgid "Reset This Tab"
+msgstr "Lähtesta see kaart"
+
+msgid "Reset All…"
+msgstr "Lähtesta kõik…"
+
+msgid "Reset all settings?"
+msgstr "Kas lähtestada kõik seadistused?"
+
+msgid "Every Konway setting returns to its original value. Nothing changes on the desktop until you press Apply."
+msgstr "Kõik Konway seadistused saavad tagasi algse väärtuse. Töölaual ei muutu midagi enne, kui vajutad „Rakenda“."
+
+msgid "Gliders"
+msgstr "Liuglejad"
+
+msgid "Spaceships"
+msgstr "Kosmoselaevad"
+
+msgid "Growth seeds"
+msgstr "Kasvuseemned"
+
+msgid "Blinkers"
+msgstr "Vilkurid"
+
+msgid "Glider guns"
+msgstr "Liuglejakahurid"
+
+msgid "Still shapes"
+msgstr "Paigalseisvad kujundid"
+
+msgid "Small shapes that cross the screen."
+msgstr "Väikesed kujundid, mis liiguvad üle ekraani."
+
+msgid "Travelers"
+msgstr "Rändurid"
+
+msgid "A few cells that grow into a crowd."
+msgstr "Mõned rakud, millest kasvab rahvahulk."
+
+msgid "One may appear when a world starts, firing gliders."
+msgstr "Maailma alguses võib ilmuda üks, mis tulistab liuglejaid."
+
+msgid "Larger travelers."
+msgstr "Suuremad rändurid."
+
+msgid "Stay in place and pulse."
+msgstr "Püsivad paigal ja tuksuvad."
+
+msgid "Fire gliders without end."
+msgstr "Tulistavad lõputult liuglejaid."
+
+msgid "Quiet shapes that never change."
+msgstr "Vaiksed kujundid, mis kunagi ei muutu."
+
+msgid "Very quiet"
+msgstr "Väga rahulik"
+
+msgid "Calm"
+msgstr "Rahulik"
+
+msgid "Moderate"
+msgstr "Mõõdukas"
+
+msgid "Busy"
+msgstr "Vilgas"
+
+msgid "Very busy"
+msgstr "Väga vilgas"
+
+msgid "Pace"
+msgstr "Tempo"
+
+msgid "Speed"
+msgstr "Kiirus"
+
+msgid "How often the world takes a step. 1 to 3 is relaxing, above 6 is lively."
+msgstr "Kui sageli maailm sammu astub. 1 kuni 3 on lõõgastav, üle 6 elav."
+
+msgctxt "simulation steps per second"
+msgid "%1 per second"
+msgstr "%1 sekundis"
+
+msgctxt "speed"
+msgid "Slow"
+msgstr "Aeglane"
+
+msgctxt "speed"
+msgid "Fast"
+msgstr "Kiire"
+
+msgid "Keeping the world alive"
+msgstr "Maailma elus hoidmine"
+
+msgid "Add new life"
+msgstr "Uue elu lisamine"
+
+msgid "Left alone, every world calms down in the end. Konway can add new cells to keep it going."
+msgstr "Omapäi jäetuna rahuneb iga maailm lõpuks. Konway võib lisada uusi rakke, et see jätkuks."
+
+msgid "How much"
+msgstr "Kui palju"
+
+msgid "Higher values refill quiet areas sooner."
+msgstr "Suuremad väärtused täidavad vaiksed alad varem."
+
+msgctxt "amount of new life"
+msgid "Quiet"
+msgstr "Rahulik"
+
+msgctxt "amount of new life"
+msgid "Busy"
+msgstr "Vilgas"
+
+msgid "Where"
+msgstr "Kuhu"
+
+msgid "Konway looks for areas that have gone quiet and adds life there."
+msgstr "Konway otsib vaikseks jäänud alasid ja lisab sinna elu."
+
+msgid "New cells arrive at random places on a timer, as in older versions of Konway."
+msgstr "Uued rakud ilmuvad kindla aja tagant juhuslikesse kohtadesse nagu Konway vanemates versioonides."
+
+msgid "Quiet Areas"
+msgstr "Vaiksed alad"
+
+msgid "Anywhere"
+msgstr "Kõikjale"
+
+msgid "Check every"
+msgstr "Kontrolli iga"
+
+msgctxt "seconds"
+msgid "%1 s"
+msgstr "%1 s"
+
+msgid "Refill below"
+msgstr "Täida, kui alla"
+
+msgid "New life arrives when fewer parts of the screen than this have living cells."
+msgstr "Uus elu saabub, kui elusate rakkudega osa ekraanist on väiksem kui see."
+
+msgid "Surprise chance"
+msgstr "Üllatuse tõenäosus"
+
+msgid "Chance that a check adds something even when the screen is full enough."
+msgstr "Tõenäosus, et kontroll lisab midagi ka siis, kui ekraan on piisavalt täis."
+
+msgid "What may appear"
+msgstr "Mis võib ilmuda"
+
+msgid "Small random groups. Gliders and other ready-made patterns need the Classic Life rule, which you can choose on the Rules tab."
+msgstr "Väikesed juhuslikud rühmad. Liuglejad ja teised valmismustrid vajavad reeglit „Klassikaline elu“, mille saab valida kaardil „Reeglid“."
+
+msgid "Pattern choice"
+msgstr "Mustrite valik"
+
+msgid "Mixed"
+msgstr "Segamini"
+
+msgid "Famous patterns"
+msgstr "Kuulsad mustrid"
+
+msgid "Small patterns"
+msgstr "Väikesed mustrid"
+
+msgid "Extra growth seeds"
+msgstr "Rohkem kasvuseemneid"
+
+msgid "Chance that a growth seed is chosen instead of another pattern."
+msgstr "Tõenäosus, et mõne teise mustri asemel valitakse kasvuseeme."
+
+msgid "Largest pattern"
+msgstr "Suurim muster"
+
+msgid "Patterns wider or taller than this are left out."
+msgstr "Sellest laiemad või kõrgemad mustrid jäetakse välja."
+
+msgid "cells"
+msgstr "rakku"
+
+msgid "No size limit"
+msgstr "Suurus piiramata"
+
+msgid "Mouse"
+msgstr "Hiir"
+
+msgid "Draw on the desktop"
+msgstr "Töölauale joonistamine"
+
+msgid "Click to release a glider, or hold and drag to paint living cells."
+msgstr "Klõpsa liugleja vabastamiseks või hoia all ja lohista elusate rakkude maalimiseks."
+
+msgid "Brush size"
+msgstr "Pintsli suurus"
+
+msgid "World"
+msgstr "Maailm"
+
+msgid "Endless edges"
+msgstr "Lõputud servad"
+
+msgid "What leaves the screen on one side comes back on the other."
+msgstr "Mis ühelt poolt ekraanilt lahkub, tuleb teiselt poolt tagasi."
+
+msgid "Shapes break up when they reach the edge of the screen."
+msgstr "Kujundid lagunevad ekraani servas."
+
+msgid "Cells at the start"
+msgstr "Rakud alguses"
+
+msgid "This is very crowded. Most cells will die in the first few steps."
+msgstr "See on väga tihe. Enamik rakke sureb esimeste sammudega."
+
+msgid "How much of the screen is filled when a new world begins."
+msgstr "Kui suur osa ekraanist on uue maailma alguses täidetud."
+
+msgid "Pattern library"
+msgstr "Mustrikogu"
+
+msgid "%1 patterns collected by Game of Life fans. Release one on the desktop to see it at work."
+msgstr "%1 mustrit, mille on kogunud Game of Life'i huvilised. Vabasta mõni töölauale ja vaata, kuidas see toimib."
+
+msgid "Kind of pattern"
+msgstr "Mustri liik"
+
+msgid "All kinds"
+msgstr "Kõik liigid"
+
+msgctxt "pattern kind, width and height"
+msgid "%1, %2 × %3 cells"
+msgstr "%1, %2 × %3 rakku"
+
+msgid "Release"
+msgstr "Vabasta"
+
+msgid "No patterns match"
+msgstr "Sobivaid mustreid pole"
+
+msgid "Classic"
+msgstr "Klassikaline"
+
+msgid "Crisp cells in the colors you choose."
+msgstr "Selged rakud sinu valitud värvides."
+
+msgid "Flow"
+msgstr "Voog"
+
+msgid "Soft shapes with colors that drift slowly across the screen."
+msgstr "Pehmed kujundid värvidega, mis triivivad aeglaselt üle ekraani."
+
+msgid "Every cell is a woven knot, colored by its family."
+msgstr "Iga rakk on kootud sõlm oma pere värvides."
+
+msgid "Kilim"
+msgstr "Kilim"
+
+msgctxt "dark red natural dye"
+msgid "Madder"
+msgstr "Krapp"
+
+msgctxt "dark blue natural dye"
+msgid "Indigo"
+msgstr "Indigo"
+
+msgctxt "undyed light wool"
+msgid "Wool"
+msgstr "Vill"
+
+msgid "Look"
+msgstr "Välimus"
+
+msgid "Color comes from"
+msgstr "Värvi allikas"
+
+msgid "Each cell inherits the color of the cells it was born from, so groups stay recognizable."
+msgstr "Iga rakk pärib värvi rakkudelt, millest ta sündis, nii et rühmad jäävad äratuntavaks."
+
+msgid "Colors lie across the screen like light, and cells take the color of the place they are in."
+msgstr "Värvid laotuvad üle ekraani nagu valgus ja rakud võtavad oma asukoha värvi."
+
+msgctxt "color comes from"
+msgid "Place"
+msgstr "Koht"
+
+msgctxt "color comes from"
+msgid "Family"
+msgstr "Pere"
+
+msgid "Dye"
+msgstr "Värvaine"
+
+msgid "The natural dye that sets the ground and yarn colors."
+msgstr "Looduslik värvaine, mis määrab põhja ja lõngade värvid."
+
+msgid "Smooth changes"
+msgstr "Sujuvad muutused"
+
+msgid "Cells grow and fade instead of switching at once. Turn it off to save power."
+msgstr "Rakud kasvavad ja hajuvad, selle asemel et korraga vahetuda. Energia säästmiseks lülita välja."
+
+msgid "Colors"
+msgstr "Värvid"
+
+msgid "Show All %1 Palettes"
+msgstr "Näita kõiki %1 paletti"
+
+msgid "Show Fewer"
+msgstr "Näita vähem"
+
+msgid "Your own colors"
+msgstr "Sinu enda värvid"
+
+msgid "Change any of the three to make your own palette."
+msgstr "Muuda mõnda kolmest ja loo oma palett."
+
+msgid "You are using your own palette."
+msgstr "Sa kasutad oma paletti."
+
+msgid "Color of living cells"
+msgstr "Elusate rakkude värv"
+
+msgid "Living"
+msgstr "Elus"
+
+msgid "Color of empty cells"
+msgstr "Tühjade rakkude värv"
+
+msgid "Empty"
+msgstr "Tühi"
+
+msgid "Color behind the cells"
+msgstr "Rakkude taga olev värv"
+
+msgid "Ground"
+msgstr "Põhi"
+
+msgid "Cells"
+msgstr "Rakud"
+
+msgid "Cell size"
+msgstr "Raku suurus"
+
+msgid "Large cells look bold and calm. Small ones leave room for bigger patterns but need more power."
+msgstr "Suured rakud mõjuvad jõuliselt ja rahulikult. Väikesed jätavad ruumi suurematele mustritele, aga vajavad rohkem energiat."
+
+msgctxt "size in pixels"
+msgid "%1 px"
+msgstr "%1 px"
+
+msgctxt "cell size"
+msgid "Tiny"
+msgstr "Pisike"
+
+msgctxt "cell size"
+msgid "Large"
+msgstr "Suur"
+
+msgid "Shape"
+msgstr "Kuju"
+
+msgid "Squares"
+msgstr "Ruudud"
+
+msgid "Dots"
+msgstr "Täpid"
+
+msgid "Dots on a Grid"
+msgstr "Täpid ruudustikul"
+
+msgid "Leave a trail"
+msgstr "Jälje jätmine"
+
+msgid "Cells fade away when they die instead of vanishing."
+msgstr "Surevad rakud hajuvad, selle asemel et kaduda."
+
+msgid "Trail length"
+msgstr "Jälje pikkus"
+
+msgid "%1 step"
+msgid_plural "%1 steps"
+msgstr[0] "%1 samm"
+msgstr[1] "%1 sammu"
+
+msgid "Off"
+msgstr "Väljas"
+
+msgid "Slight"
+msgstr "Kerge"
+
+msgid "Deep"
+msgstr "Sügav"
+
+msgid "Gentle"
+msgstr "Õrn"
+
+msgid "Zen mode"
+msgstr "Zen-režiim"
+
+msgid "Make the world calmer"
+msgstr "Tee maailm rahulikumaks"
+
+msgid "Softer movement, longer trails and gentler new life. The Zen profile turns this on too."
+msgstr "Pehmem liikumine, pikemad jäljed ja õrnem uus elu. Ka profiil „Zen“ lülitab selle sisse."
+
+msgid "Breathing"
+msgstr "Hingamine"
+
+msgid "The speed rises and falls slowly, like breath."
+msgstr "Kiirus tõuseb ja langeb aeglaselt nagu hingamine."
+
+msgid "Long, soft trails"
+msgstr "Pikad pehmed jäljed"
+
+msgid "Gentle new life"
+msgstr "Õrn uus elu"
+
+msgid "Mostly drifting gliders instead of sudden crowds."
+msgstr "Enamasti triivivad liuglejad äkiliste rahvahulkade asemel."
+
+msgid "Dim in the evening"
+msgstr "Õhtul tuhmimaks"
+
+msgid "Darkens the wallpaper during the hours you choose."
+msgstr "Muudab taustapildi valitud tundidel tumedamaks."
+
+msgid "How dark"
+msgstr "Kui tume"
+
+msgid "The preview above shows it now, whatever the time."
+msgstr "Ülal olev eelvaatlus näitab seda kohe, olenemata kellaajast."
+
+msgid "Hours"
+msgstr "Tunnid"
+
+msgid "Both times are the same, so the wallpaper never dims."
+msgstr "Mõlemad ajad on samad, seega ei muutu taustapilt kunagi tuhmimaks."
+
+msgid "Dimming starts at"
+msgstr "Tuhmimise algus"
+
+msgid "Dimming ends at"
+msgstr "Tuhmimise lõpp"
+
+msgid "Easy on the eyes"
+msgstr "Silmadele säästlik"
+
+msgid "Reduce contrast and flicker"
+msgstr "Vähenda kontrasti ja värelust"
+
+msgid "Softens the colors, keeps the speed at 12 steps per second or less, and adds new life more slowly. This lowers the strain of flashing cells but is not a medical safeguard."
+msgstr "Muudab värvid pehmemaks, hoiab kiiruse kuni 12 sammu juures sekundis ja lisab uut elu aeglasemalt. See vähendab vilkuvate rakkude põhjustatud väsimust, aga ei ole meditsiiniline kaitse."
+
+msgid "Contrast"
+msgstr "Kontrast"
+
+msgid "Color strength"
+msgstr "Värvide tugevus"
+
+msgid "Slow it down further"
+msgstr "Aeglusta veelgi"
+
+msgid "Share of normal speed"
+msgstr "Osa tavalisest kiirusest"
+
+msgid "Slow and soft, with large cells. For a calm background."
+msgstr "Aeglane ja pehme, suurte rakkudega. Rahulikuks taustaks."
+
+msgid "Zen"
+msgstr "Zen"
+
+msgid "Always something going on, never in the way. A good start."
+msgstr "Alati toimub midagi, aga kunagi ei sega. Hea algus."
+
+msgid "Balanced"
+msgstr "Tasakaalus"
+
+msgid "Lively"
+msgstr "Elav"
+
+msgid "Small, quick cells and a busy screen."
+msgstr "Väikesed kiired rakud ja vilgas ekraan."
+
+msgid "Choose a profile"
+msgstr "Vali profiil"
+
+msgid "A profile sets speed, cell size and activity in one go. You can fine-tune everything on the other tabs."
+msgstr "Profiil määrab korraga kiiruse, raku suuruse ja aktiivsuse. Teistel kaartidel saad kõike täpsemalt häälestada."
+
+msgid "%1 step per second"
+msgid_plural "%1 steps per second"
+msgstr[0] "%1 samm sekundis"
+msgstr[1] "%1 sammu sekundis"
+
+msgid "You are using your own mix. Choosing a profile replaces its speed, cell size and activity."
+msgstr "Sa kasutad enda koostatud segu. Profiili valimine asendab kiiruse, raku suuruse ja aktiivsuse."
+
+msgid "Start a new world"
+msgstr "Alusta uut maailma"
+
+msgid "Clears the desktop and scatters new cells, right away."
+msgstr "Tühjendab töölaua ja puistab kohe uusi rakke."
+
+msgid "New World"
+msgstr "Uus maailm"
+
+msgid "Clock"
+msgstr "Kell"
+
+msgid "Show a clock in the middle of the world"
+msgstr "Näita maailma keskel kella"
+
+msgid "Drawn from cells. Life flows around it and never covers it."
+msgstr "Joonistatud rakkudest. Elu voolab selle ümber ega kata seda kunagi."
+
+msgid "Size"
+msgstr "Suurus"
+
+msgctxt "clock size, e.g. 4 of 7"
+msgid "%1 of %2"
+msgstr "%1 / %2"
+
+msgid "Hour format"
+msgstr "Tunnivorming"
+
+msgid "24-hour"
+msgstr "24 tundi"
+
+msgid "12-hour"
+msgstr "12 tundi"
+
+msgid "Show AM or PM"
+msgstr "Näita AM või PM"
+
+msgid "Two digits for the hour, as in 09:05"
+msgstr "Tund kahe numbriga, näiteks 09:05"
+
+msgid "Keep time while Konway is paused"
+msgstr "Hoia kell õigena, kui Konway on pausil"
+
+msgid "Language"
+msgstr "Keel"
+
+msgid "Language of Konway"
+msgstr "Konway keel"
+
+msgid "Changes only Konway's texts. The rest of your system stays as it is."
+msgstr "Muudab ainult Konway tekste. Ülejäänud süsteem jääb nii, nagu on."
+
+msgid "System language (%1)"
+msgstr "Süsteemi keel (%1)"
+
+msgid "Pause to save power"
+msgstr "Paus energia säästmiseks"
+
+msgid "Pause when windows cover the desktop"
+msgstr "Paus, kui aknad katavad töölaua"
+
+msgid "There is no point in drawing what you cannot see. Konway stops and keeps its last picture until the desktop is visible again."
+msgstr "Pole mõtet joonistada seda, mida sa ei näe. Konway peatub ja hoiab oma viimast pilti, kuni töölaud on jälle nähtav."
+
+msgid "Pause once this much is covered"
+msgstr "Paus, kui kaetud on nii palju"
+
+msgid "Konway pauses only when windows cover the whole screen."
+msgstr "Konway teeb pausi ainult siis, kui aknad katavad kogu ekraani."
+
+msgid "Konway keeps running until windows cover %1% of the screen, like the one in the picture. Smaller windows never stop it."
+msgstr "Konway töötab edasi, kuni aknad katavad %1% ekraanist, nagu pildil olev aken. Väiksemad aknad ei peata seda kunagi."
+
+msgid "All windows open on the same screen count together, and a maximized window counts as the whole screen. Minimized windows and panels do not count. While you are on the desktop or a panel, Konway keeps running."
+msgstr "Kõik samal ekraanil avatud aknad loetakse kokku ja maksimeeritud aken loetakse kogu ekraaniks. Minimeeritud aknaid ja paneele ei arvestata. Kuni oled töölaual või paneelil, töötab Konway edasi."
+
+msgid "Also pause whenever you use another app"
+msgstr "Paus ka siis, kui kasutad muud rakendust"
+
+msgid "Stops as soon as any window has the focus, however small it is. Konway then runs only while you are on the desktop or a panel."
+msgstr "Peatub kohe, kui mõni aken on aktiivne, ükskõik kui väike see on. Siis töötab Konway ainult seni, kuni oled töölaual või paneelil."
+
+msgid "Fine-tuning"
+msgstr "Peenhäälestus"
+
+msgid "Coarser world"
+msgstr "Jämedam maailm"
+
+msgid "Makes every cell this many times larger, so there is less to compute. The Cell size setting stays as it is."
+msgstr "Teeb iga raku nii mitu korda suuremaks, et arvutada oleks vähem. Seadistus „Raku suurus“ ei muutu."
+
+msgctxt "multiplier"
+msgid "%1×"
+msgstr "%1×"
+
+msgid "Wake up only as often as needed"
+msgstr "Ärka ainult nii sageli kui vaja"
+
+msgid "Matches Konway's internal timer to the speed you chose. Best left on."
+msgstr "Sobitab Konway sisemise taimeri valitud kiirusega. Parem jätta sisse lülitatuks."
+
+msgid "Timer rate"
+msgstr "Taimeri sagedus"
+
+msgid "How many times per second Konway checks whether a step is due."
+msgstr "Mitu korda sekundis Konway kontrollib, kas on aeg sammu astuda."
+
+msgid "Show technical details on the desktop"
+msgstr "Näita töölaual tehnilisi üksikasju"
+
+msgid "Adds an overlay and writes to the system log. Useful when you report a problem."
+msgstr "Lisab teabekasti ja kirjutab süsteemilogisse. Kasulik veast teatamisel."
+
+msgid "Classic Life"
+msgstr "Klassikaline elu"
+
+msgid "Conway's original. Gliders travel, small groups blink, crowds rise and calm down again."
+msgstr "Conway algne reegel. Liuglejad rändavad, väikesed rühmad vilguvad, rahvahulgad kasvavad ja rahunevad jälle."
+
+msgid "Konway is made for this one"
+msgstr "Konway on tehtud selle jaoks"
+
+msgid "High Life"
+msgstr "High Life"
+
+msgid "Like Classic Life, but a little more fertile. Some shapes copy themselves."
+msgstr "Nagu klassikaline elu, aga veidi viljakam. Mõned kujundid kopeerivad iseennast."
+
+msgid "Day & Night"
+msgstr "Päev ja öö"
+
+msgid "Cells gather into large islands with restless shores."
+msgstr "Rakud kogunevad suurteks rahutute kallastega saarteks."
+
+msgid "Maze"
+msgstr "Labürint"
+
+msgid "Corridors grow until they fill the screen, then almost everything stands still."
+msgstr "Koridorid kasvavad, kuni täidavad ekraani, siis jääb peaaegu kõik seisma."
+
+msgid "Lace"
+msgstr "Pits"
+
+msgid "Cells never die. A lace pattern spreads until there is no room left."
+msgstr "Rakud ei sure kunagi. Pitsimuster levib, kuni ruumi enam pole."
+
+msgid "Sparks"
+msgstr "Sädemed"
+
+msgid "Every cell lives for a single step, so the screen keeps bursting."
+msgstr "Iga rakk elab ainult ühe sammu, nii et ekraan muudkui särtsub."
+
+msgid "Flickers strongly"
+msgstr "Väreleb tugevasti"
+
+msgid "Everything dies out. Only the new cells Konway adds will show up briefly."
+msgstr "Kõik sureb välja. Ainult Konway lisatud uued rakud on hetkeks näha."
+
+msgid "The screen flickers strongly. This is tiring to look at and can be risky for people sensitive to flashing light."
+msgstr "Ekraan väreleb tugevasti. Seda on väsitav vaadata ja see võib olla ohtlik vilkuva valguse suhtes tundlikele inimestele."
+
+msgid "Cells fill almost the whole screen and stay."
+msgstr "Rakud täidavad peaaegu kogu ekraani ja jäävad sinna."
+
+msgid "After a while almost everything stands still."
+msgstr "Mõne aja pärast jääb peaaegu kõik seisma."
+
+msgid "Life settles down, with a little movement here and there."
+msgstr "Elu rahuneb, siin-seal on veidi liikumist."
+
+msgid "The world stays in motion."
+msgstr "Maailm püsib liikumises."
+
+msgctxt "list of numbers, %1 is '2, 3' and %2 is the last one"
+msgid "%1 or %2"
+msgstr "%1 või %2"
+
+msgid "An empty spot always stays empty."
+msgstr "Tühi koht jääb alati tühjaks."
+
+msgid "A new cell is born on an empty spot when exactly %1 of the 8 neighbors are alive."
+msgstr "Tühja kohta sünnib uus rakk, kui 8 naabrist on elus täpselt %1."
+
+msgid "Every living cell dies in the next step."
+msgstr "Iga elus rakk sureb järgmisel sammul."
+
+msgid "A living cell never dies."
+msgstr "Elus rakk ei sure kunagi."
+
+msgid "A living cell stays alive with %1 living neighbors. Otherwise it dies."
+msgstr "Elus rakk jääb ellu, kui elusaid naabreid on %1. Muidu ta sureb."
+
+msgid "How the world works"
+msgstr "Kuidas maailm toimib"
+
+msgid "Birth"
+msgstr "Sünd"
+
+msgid "The right number of neighbors brings an empty spot to life."
+msgstr "Õige arv naabreid äratab tühja koha ellu."
+
+msgid "Staying alive"
+msgstr "Ellujäämine"
+
+msgid "With enough company, a cell lives on."
+msgstr "Kui seltskonda on piisavalt, elab rakk edasi."
+
+msgid "Dying"
+msgstr "Surm"
+
+msgid "Too lonely or too crowded, and it dies."
+msgstr "Liiga üksi või liiga kitsas, ja rakk sureb."
+
+msgid "In every step, each cell counts how many of the 8 cells around it are alive. A rule is simply a list of which numbers mean birth and which mean staying alive. The pictures show Classic Life."
+msgstr "Igal sammul loeb iga rakk, mitu teda ümbritsevast 8 rakust on elus. Reegel on lihtsalt loend sellest, millised arvud tähendavad sündi ja millised ellujäämist. Pildid näitavad klassikalist elu."
+
+msgid "Choose a rule"
+msgstr "Vali reegel"
+
+msgctxt "%1 is the name of a rule"
+msgid "%1 in words"
+msgstr "%1 sõnadega"
+
+msgid "Your own rule in words"
+msgstr "Sinu enda reegel sõnadega"
+
+msgctxt "%1 is a sentence about how a rule behaves"
+msgid "What to expect: %1"
+msgstr "Mida oodata: %1"
+
+msgid "Make your own rule"
+msgstr "Tee oma reegel"
+
+msgid "Switch the numbers on and off and watch the preview above. In each picture the middle square is the cell itself, and the filled dots are its living neighbors."
+msgstr "Lülita arve sisse ja välja ning jälgi ülal olevat eelvaatlust. Igal pildil on keskmine ruut rakk ise ja täidetud täpid on tema elusad naabrid."
+
+msgid "A new cell is born when it has this many living neighbors:"
+msgstr "Uus rakk sünnib, kui tal on nii palju elusaid naabreid:"
+
+msgid "Born with %1 living neighbor"
+msgid_plural "Born with %1 living neighbors"
+msgstr[0] "Sünnib %1 elusa naabriga"
+msgstr[1] "Sünnib %1 elusa naabriga"
+
+msgid "A living cell stays alive when it has this many living neighbors:"
+msgstr "Elus rakk jääb ellu, kui tal on nii palju elusaid naabreid:"
+
+msgid "Stays alive with %1 living neighbor"
+msgid_plural "Stays alive with %1 living neighbors"
+msgstr[0] "Jääb ellu %1 elusa naabriga"
+msgstr[1] "Jääb ellu %1 elusa naabriga"
+
+msgid "Good to know"
+msgstr "Hea teada"
+
+msgid "Gliders, guns and the other ready-made patterns are built for Classic Life. With another rule, Konway adds small random groups instead."
+msgstr "Liuglejad, kahurid ja teised valmismustrid on tehtud klassikalise elu jaoks. Muu reegli korral lisab Konway nende asemel väikesi juhuslikke rühmi."
+
+msgid "Back to Classic Life"
+msgstr "Tagasi klassikalise elu juurde"
+
+msgid "Rule code"
+msgstr "Reegli kood"
+
+msgid "The usual short form, for rules you find online: birth numbers after B, staying-alive numbers after S."
+msgstr "Tavaline lühikuju veebist leitud reeglite jaoks: sünniarvud B järel, ellujäämisarvud S järel."
+
+msgid "Not a valid code, so the rule stays as it is. It should look like B3/S23."
+msgstr "See ei ole sobiv kood, seega jääb reegel nii, nagu on. See peaks välja nägema nagu B3/S23."
+
+msgctxt "description of the wallpaper"
+msgid "Conway's Game of Life as a live wallpaper, simulated on the GPU."
+msgstr "Conway Game of Life elava taustapildina, simuleeritud graafikakaardil."

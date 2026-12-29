@@ -32,6 +32,7 @@ Rectangle {
 
     readonly property bool living: look !== "Classic"
     readonly property var lookColors: Looks.overlayColors(look, dye)
+    readonly property bool windowOpen: Window.visibility !== Window.Hidden
     readonly property bool canDraw: GraphicsInfo.api !== GraphicsInfo.Software
     // Tall cells would leave only a few rows, too few for anything to live in, so the
     // world may be larger than the visible part.
@@ -98,7 +99,7 @@ Rectangle {
     Timer {
         interval: 1000 / Math.max(0.2, preview.stepsPerSecond)
         repeat: true
-        running: preview.canDraw && preview.visible && preview.width > 8 && preview.height > 8
+        running: preview.canDraw && preview.windowOpen && preview.visible && preview.width > 8 && preview.height > 8
         onTriggered: preview.step()
     }
 
@@ -108,7 +109,9 @@ Rectangle {
         width: preview.gridW
         height: preview.gridH
 
-        property var prevState: world
+        // The world feeds itself, and that loop would keep these items attached to a window
+        // that is being destroyed, which crashes Plasma. So it is cut when the window closes.
+        property var prevState: preview.windowOpen ? world : null
         property var stampTexture: stampSource
         property vector2d texSize: Qt.vector2d(preview.gridW, preview.gridH)
         property real density: 0.12
@@ -227,6 +230,6 @@ Rectangle {
         color: "white"
         style: Text.Outline
         styleColor: "black"
-        text: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "The preview needs graphics acceleration, and so does Konway.")
+        text: L10n.tr("Konway needs hardware-accelerated graphics (OpenGL or Vulkan), but Plasma is using software rendering on this system.")
     }
 }

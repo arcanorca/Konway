@@ -1,0 +1,816 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Konway\n"
+"Report-Msgid-Bugs-To: \n"
+"Language: el\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Konway needs hardware-accelerated graphics (OpenGL or Vulkan), but Plasma is using software rendering on this system."
+msgstr "Το Konway χρειάζεται γραφικά με επιτάχυνση υλικού (OpenGL ή Vulkan), αλλά το Plasma χρησιμοποιεί αποτύπωση μέσω λογισμικού σε αυτό το σύστημα."
+
+msgctxt "percentage"
+msgid "%1%"
+msgstr "%1%"
+
+msgctxt "@title:tab"
+msgid "Start"
+msgstr "Αρχή"
+
+msgctxt "@title:tab"
+msgid "Look"
+msgstr "Εμφάνιση"
+
+msgctxt "@title:tab"
+msgid "Life"
+msgstr "Ζωή"
+
+msgctxt "@title:tab"
+msgid "Rules"
+msgstr "Κανόνες"
+
+msgctxt "@title:tab"
+msgid "Comfort"
+msgstr "Άνεση"
+
+msgctxt "@title:tab"
+msgid "Power"
+msgstr "Ενέργεια"
+
+msgid "Live preview at real size"
+msgstr "Ζωντανή προεπισκόπηση σε πραγματικό μέγεθος"
+
+msgid "Show advanced settings"
+msgstr "Εμφάνιση προχωρημένων ρυθμίσεων"
+
+msgid "Reset This Tab"
+msgstr "Επαναφορά καρτέλας"
+
+msgid "Reset All…"
+msgstr "Επαναφορά όλων…"
+
+msgid "Reset all settings?"
+msgstr "Επαναφορά όλων των ρυθμίσεων;"
+
+msgid "Every Konway setting returns to its original value. Nothing changes on the desktop until you press Apply."
+msgstr "Όλες οι ρυθμίσεις του Konway επιστρέφουν στις αρχικές τους τιμές. Τίποτα δεν αλλάζει στην επιφάνεια εργασίας μέχρι να πατήσετε «Εφαρμογή»."
+
+msgid "Gliders"
+msgstr "Ανεμόπτερα"
+
+msgid "Spaceships"
+msgstr "Διαστημόπλοια"
+
+msgid "Growth seeds"
+msgstr "Σπόροι ανάπτυξης"
+
+msgid "Blinkers"
+msgstr "Αναβοσβηστές"
+
+msgid "Glider guns"
+msgstr "Κανόνια ανεμοπτέρων"
+
+msgid "Still shapes"
+msgstr "Ακίνητα σχήματα"
+
+msgid "Small shapes that cross the screen."
+msgstr "Μικρά σχήματα που διασχίζουν την οθόνη."
+
+msgid "Travelers"
+msgstr "Ταξιδιώτες"
+
+msgid "A few cells that grow into a crowd."
+msgstr "Λίγα κύτταρα που γίνονται πλήθος."
+
+msgid "One may appear when a world starts, firing gliders."
+msgstr "Ένα μπορεί να εμφανιστεί στην αρχή ενός κόσμου και να εκτοξεύει ανεμόπτερα."
+
+msgid "Larger travelers."
+msgstr "Μεγαλύτεροι ταξιδιώτες."
+
+msgid "Stay in place and pulse."
+msgstr "Μένουν στη θέση τους και πάλλονται."
+
+msgid "Fire gliders without end."
+msgstr "Εκτοξεύουν ανεμόπτερα χωρίς τέλος."
+
+msgid "Quiet shapes that never change."
+msgstr "Ήσυχα σχήματα που δεν αλλάζουν ποτέ."
+
+msgid "Very quiet"
+msgstr "Πολύ ήρεμα"
+
+msgid "Calm"
+msgstr "Ήρεμα"
+
+msgid "Moderate"
+msgstr "Μέτρια"
+
+msgid "Busy"
+msgstr "Ζωηρά"
+
+msgid "Very busy"
+msgstr "Πολύ ζωηρά"
+
+msgid "Pace"
+msgstr "Ρυθμός"
+
+msgid "Speed"
+msgstr "Ταχύτητα"
+
+msgid "How often the world takes a step. 1 to 3 is relaxing, above 6 is lively."
+msgstr "Πόσο συχνά κάνει ένα βήμα ο κόσμος. Από 1 έως 3 χαλαρώνει, πάνω από 6 είναι ζωηρό."
+
+msgctxt "simulation steps per second"
+msgid "%1 per second"
+msgstr "%1 το δευτερόλεπτο"
+
+msgctxt "speed"
+msgid "Slow"
+msgstr "Αργά"
+
+msgctxt "speed"
+msgid "Fast"
+msgstr "Γρήγορα"
+
+msgid "Keeping the world alive"
+msgstr "Να μένει ζωντανός ο κόσμος"
+
+msgid "Add new life"
+msgstr "Προσθήκη νέας ζωής"
+
+msgid "Left alone, every world calms down in the end. Konway can add new cells to keep it going."
+msgstr "Κάθε κόσμος που αφήνεται μόνος του τελικά ηρεμεί. Το Konway μπορεί να προσθέτει νέα κύτταρα για να συνεχίζει."
+
+msgid "How much"
+msgstr "Πόσο"
+
+msgid "Higher values refill quiet areas sooner."
+msgstr "Οι μεγαλύτερες τιμές γεμίζουν νωρίτερα τις ήσυχες περιοχές."
+
+msgctxt "amount of new life"
+msgid "Quiet"
+msgstr "Ήρεμα"
+
+msgctxt "amount of new life"
+msgid "Busy"
+msgstr "Ζωηρά"
+
+msgid "Where"
+msgstr "Πού"
+
+msgid "Konway looks for areas that have gone quiet and adds life there."
+msgstr "Το Konway ψάχνει περιοχές που έχουν ησυχάσει και προσθέτει εκεί ζωή."
+
+msgid "New cells arrive at random places on a timer, as in older versions of Konway."
+msgstr "Νέα κύτταρα φτάνουν κάθε τόσο σε τυχαία σημεία, όπως στις παλαιότερες εκδόσεις του Konway."
+
+msgid "Quiet Areas"
+msgstr "Ήσυχες περιοχές"
+
+msgid "Anywhere"
+msgstr "Οπουδήποτε"
+
+msgid "Check every"
+msgstr "Έλεγχος κάθε"
+
+msgctxt "seconds"
+msgid "%1 s"
+msgstr "%1 δ"
+
+msgid "Refill below"
+msgstr "Συμπλήρωση κάτω από"
+
+msgid "New life arrives when fewer parts of the screen than this have living cells."
+msgstr "Έρχεται νέα ζωή όταν το τμήμα της οθόνης με ζωντανά κύτταρα είναι μικρότερο από αυτό."
+
+msgid "Surprise chance"
+msgstr "Πιθανότητα έκπληξης"
+
+msgid "Chance that a check adds something even when the screen is full enough."
+msgstr "Πιθανότητα ένας έλεγχος να προσθέσει κάτι ακόμη κι όταν η οθόνη είναι αρκετά γεμάτη."
+
+msgid "What may appear"
+msgstr "Τι μπορεί να εμφανιστεί"
+
+msgid "Small random groups. Gliders and other ready-made patterns need the Classic Life rule, which you can choose on the Rules tab."
+msgstr "Μικρές τυχαίες ομάδες. Τα ανεμόπτερα και τα άλλα έτοιμα μοτίβα χρειάζονται τον κανόνα «Κλασική ζωή», που μπορείτε να επιλέξετε στην καρτέλα «Κανόνες»."
+
+msgid "Pattern choice"
+msgstr "Επιλογή μοτίβων"
+
+msgid "Mixed"
+msgstr "Ανάμεικτα"
+
+msgid "Famous patterns"
+msgstr "Διάσημα μοτίβα"
+
+msgid "Small patterns"
+msgstr "Μικρά μοτίβα"
+
+msgid "Extra growth seeds"
+msgstr "Περισσότεροι σπόροι ανάπτυξης"
+
+msgid "Chance that a growth seed is chosen instead of another pattern."
+msgstr "Πιθανότητα να επιλεγεί σπόρος ανάπτυξης αντί για άλλο μοτίβο."
+
+msgid "Largest pattern"
+msgstr "Μεγαλύτερο μοτίβο"
+
+msgid "Patterns wider or taller than this are left out."
+msgstr "Τα πλατύτερα ή ψηλότερα μοτίβα παραλείπονται."
+
+msgid "cells"
+msgstr "κύτταρα"
+
+msgid "No size limit"
+msgstr "Χωρίς όριο μεγέθους"
+
+msgid "Mouse"
+msgstr "Ποντίκι"
+
+msgid "Draw on the desktop"
+msgstr "Σχεδίαση στην επιφάνεια εργασίας"
+
+msgid "Click to release a glider, or hold and drag to paint living cells."
+msgstr "Κάντε κλικ για να αφήσετε ένα ανεμόπτερο ή κρατήστε πατημένο και σύρετε για να ζωγραφίσετε ζωντανά κύτταρα."
+
+msgid "Brush size"
+msgstr "Μέγεθος πινέλου"
+
+msgid "World"
+msgstr "Κόσμος"
+
+msgid "Endless edges"
+msgstr "Ατελείωτες άκρες"
+
+msgid "What leaves the screen on one side comes back on the other."
+msgstr "Ό,τι βγαίνει από τη μία πλευρά της οθόνης επιστρέφει από την άλλη."
+
+msgid "Shapes break up when they reach the edge of the screen."
+msgstr "Τα σχήματα διαλύονται όταν φτάνουν στην άκρη της οθόνης."
+
+msgid "Cells at the start"
+msgstr "Κύτταρα στην αρχή"
+
+msgid "This is very crowded. Most cells will die in the first few steps."
+msgstr "Έχει πολύ συνωστισμό. Τα περισσότερα κύτταρα θα πεθάνουν στα πρώτα βήματα."
+
+msgid "How much of the screen is filled when a new world begins."
+msgstr "Πόσο μέρος της οθόνης είναι γεμάτο όταν αρχίζει ένας νέος κόσμος."
+
+msgid "Pattern library"
+msgstr "Βιβλιοθήκη μοτίβων"
+
+msgid "%1 patterns collected by Game of Life fans. Release one on the desktop to see it at work."
+msgstr "%1 μοτίβα που συγκέντρωσαν φίλοι του Παιχνιδιού της ζωής. Αφήστε ένα στην επιφάνεια εργασίας για να το δείτε εν δράσει."
+
+msgid "Kind of pattern"
+msgstr "Είδος μοτίβου"
+
+msgid "All kinds"
+msgstr "Όλα τα είδη"
+
+msgctxt "pattern kind, width and height"
+msgid "%1, %2 × %3 cells"
+msgstr "%1, %2 × %3 κύτταρα"
+
+msgid "Release"
+msgstr "Απελευθέρωση"
+
+msgid "No patterns match"
+msgstr "Δεν ταιριάζει κανένα μοτίβο"
+
+msgid "Classic"
+msgstr "Κλασική"
+
+msgid "Crisp cells in the colors you choose."
+msgstr "Καθαρά κύτταρα στα χρώματα που επιλέγετε."
+
+msgid "Flow"
+msgstr "Ρεύμα"
+
+msgid "Soft shapes with colors that drift slowly across the screen."
+msgstr "Απαλά σχήματα με χρώματα που κυλούν αργά στην οθόνη."
+
+msgid "Every cell is a woven knot, colored by its family."
+msgstr "Κάθε κύτταρο είναι ένας υφαντός κόμπος στο χρώμα της οικογένειάς του."
+
+msgid "Kilim"
+msgstr "Κιλίμι"
+
+msgctxt "dark red natural dye"
+msgid "Madder"
+msgstr "Ριζάρι"
+
+msgctxt "dark blue natural dye"
+msgid "Indigo"
+msgstr "Λουλάκι"
+
+msgctxt "undyed light wool"
+msgid "Wool"
+msgstr "Μαλλί"
+
+msgid "Look"
+msgstr "Εμφάνιση"
+
+msgid "Color comes from"
+msgstr "Το χρώμα προέρχεται από"
+
+msgid "Each cell inherits the color of the cells it was born from, so groups stay recognizable."
+msgstr "Κάθε κύτταρο κληρονομεί το χρώμα των κυττάρων από τα οποία γεννήθηκε, ώστε οι ομάδες να ξεχωρίζουν."
+
+msgid "Colors lie across the screen like light, and cells take the color of the place they are in."
+msgstr "Τα χρώματα απλώνονται στην οθόνη σαν φως, και τα κύτταρα παίρνουν το χρώμα του τόπου όπου βρίσκονται."
+
+msgctxt "color comes from"
+msgid "Place"
+msgstr "Τόπος"
+
+msgctxt "color comes from"
+msgid "Family"
+msgstr "Οικογένεια"
+
+msgid "Dye"
+msgstr "Βαφή"
+
+msgid "The natural dye that sets the ground and yarn colors."
+msgstr "Η φυσική βαφή που ορίζει τα χρώματα του φόντου και των νημάτων."
+
+msgid "Smooth changes"
+msgstr "Ομαλές αλλαγές"
+
+msgid "Cells grow and fade instead of switching at once. Turn it off to save power."
+msgstr "Τα κύτταρα μεγαλώνουν και ξεθωριάζουν αντί να αλλάζουν απότομα. Απενεργοποιήστε το για εξοικονόμηση ενέργειας."
+
+msgid "Colors"
+msgstr "Χρώματα"
+
+msgid "Show All %1 Palettes"
+msgstr "Εμφάνιση και των %1 παλετών"
+
+msgid "Show Fewer"
+msgstr "Εμφάνιση λιγότερων"
+
+msgid "Your own colors"
+msgstr "Τα δικά σας χρώματα"
+
+msgid "Change any of the three to make your own palette."
+msgstr "Αλλάξτε οποιοδήποτε από τα τρία για να φτιάξετε τη δική σας παλέτα."
+
+msgid "You are using your own palette."
+msgstr "Χρησιμοποιείτε τη δική σας παλέτα."
+
+msgid "Color of living cells"
+msgstr "Χρώμα ζωντανών κυττάρων"
+
+msgid "Living"
+msgstr "Ζωντανά"
+
+msgid "Color of empty cells"
+msgstr "Χρώμα άδειων κυττάρων"
+
+msgid "Empty"
+msgstr "Άδεια"
+
+msgid "Color behind the cells"
+msgstr "Χρώμα πίσω από τα κύτταρα"
+
+msgid "Ground"
+msgstr "Φόντο"
+
+msgid "Cells"
+msgstr "Κύτταρα"
+
+msgid "Cell size"
+msgstr "Μέγεθος κυττάρων"
+
+msgid "Large cells look bold and calm. Small ones leave room for bigger patterns but need more power."
+msgstr "Τα μεγάλα κύτταρα δείχνουν έντονα και ήρεμα. Τα μικρά αφήνουν χώρο για μεγαλύτερα μοτίβα, αλλά θέλουν περισσότερη ενέργεια."
+
+msgctxt "size in pixels"
+msgid "%1 px"
+msgstr "%1 px"
+
+msgctxt "cell size"
+msgid "Tiny"
+msgstr "Μικροσκοπικά"
+
+msgctxt "cell size"
+msgid "Large"
+msgstr "Μεγάλα"
+
+msgid "Shape"
+msgstr "Σχήμα"
+
+msgid "Squares"
+msgstr "Τετράγωνα"
+
+msgid "Dots"
+msgstr "Κουκκίδες"
+
+msgid "Dots on a Grid"
+msgstr "Κουκκίδες σε πλέγμα"
+
+msgid "Leave a trail"
+msgstr "Να μένει ίχνος"
+
+msgid "Cells fade away when they die instead of vanishing."
+msgstr "Τα κύτταρα σβήνουν σιγά σιγά όταν πεθαίνουν αντί να εξαφανίζονται."
+
+msgid "Trail length"
+msgstr "Μήκος ίχνους"
+
+msgid "%1 step"
+msgid_plural "%1 steps"
+msgstr[0] "%1 βήμα"
+msgstr[1] "%1 βήματα"
+
+msgid "Off"
+msgstr "Ανενεργό"
+
+msgid "Slight"
+msgstr "Ελαφρά"
+
+msgid "Deep"
+msgstr "Βαθιά"
+
+msgid "Gentle"
+msgstr "Απαλά"
+
+msgid "Zen mode"
+msgstr "Λειτουργία ζεν"
+
+msgid "Make the world calmer"
+msgstr "Πιο ήρεμος κόσμος"
+
+msgid "Softer movement, longer trails and gentler new life. The Zen profile turns this on too."
+msgstr "Πιο απαλή κίνηση, μακρύτερα ίχνη και πιο ήπια νέα ζωή. Το ενεργοποιεί και το προφίλ «Ζεν»."
+
+msgid "Breathing"
+msgstr "Αναπνοή"
+
+msgid "The speed rises and falls slowly, like breath."
+msgstr "Η ταχύτητα ανεβαίνει και πέφτει αργά, σαν ανάσα."
+
+msgid "Long, soft trails"
+msgstr "Μακριά, απαλά ίχνη"
+
+msgid "Gentle new life"
+msgstr "Ήπια νέα ζωή"
+
+msgid "Mostly drifting gliders instead of sudden crowds."
+msgstr "Κυρίως ανεμόπτερα που πλέουν αντί για ξαφνικά πλήθη."
+
+msgid "Dim in the evening"
+msgstr "Σκοτείνιασμα το βράδυ"
+
+msgid "Darkens the wallpaper during the hours you choose."
+msgstr "Σκοτεινιάζει την ταπετσαρία τις ώρες που επιλέγετε."
+
+msgid "How dark"
+msgstr "Πόσο σκοτεινά"
+
+msgid "The preview above shows it now, whatever the time."
+msgstr "Η παραπάνω προεπισκόπηση το δείχνει τώρα, ό,τι ώρα κι αν είναι."
+
+msgid "Hours"
+msgstr "Ώρες"
+
+msgid "Both times are the same, so the wallpaper never dims."
+msgstr "Οι δύο ώρες είναι ίδιες, οπότε η ταπετσαρία δεν σκοτεινιάζει ποτέ."
+
+msgid "Dimming starts at"
+msgstr "Έναρξη σκοτεινιάσματος"
+
+msgid "Dimming ends at"
+msgstr "Λήξη σκοτεινιάσματος"
+
+msgid "Easy on the eyes"
+msgstr "Ξεκούραστο για τα μάτια"
+
+msgid "Reduce contrast and flicker"
+msgstr "Μείωση αντίθεσης και τρεμοπαίγματος"
+
+msgid "Softens the colors, keeps the speed at 12 steps per second or less, and adds new life more slowly. This lowers the strain of flashing cells but is not a medical safeguard."
+msgstr "Απαλύνει τα χρώματα, κρατά την ταχύτητα έως 12 βήματα το δευτερόλεπτο και προσθέτει πιο αργά νέα ζωή. Έτσι κουράζουν λιγότερο τα κύτταρα που αναβοσβήνουν, αλλά δεν αποτελεί ιατρική προστασία."
+
+msgid "Contrast"
+msgstr "Αντίθεση"
+
+msgid "Color strength"
+msgstr "Ένταση χρωμάτων"
+
+msgid "Slow it down further"
+msgstr "Ακόμη πιο αργά"
+
+msgid "Share of normal speed"
+msgstr "Μέρος της κανονικής ταχύτητας"
+
+msgid "Slow and soft, with large cells. For a calm background."
+msgstr "Αργά και απαλά, με μεγάλα κύτταρα. Για ήρεμο φόντο."
+
+msgid "Zen"
+msgstr "Ζεν"
+
+msgid "Always something going on, never in the way. A good start."
+msgstr "Πάντα κάτι συμβαίνει, χωρίς ποτέ να ενοχλεί. Μια καλή αρχή."
+
+msgid "Balanced"
+msgstr "Ισορροπημένο"
+
+msgid "Lively"
+msgstr "Ζωηρό"
+
+msgid "Small, quick cells and a busy screen."
+msgstr "Μικρά, γρήγορα κύτταρα και ζωηρή οθόνη."
+
+msgid "Choose a profile"
+msgstr "Επιλέξτε προφίλ"
+
+msgid "A profile sets speed, cell size and activity in one go. You can fine-tune everything on the other tabs."
+msgstr "Ένα προφίλ ορίζει με μιας την ταχύτητα, το μέγεθος των κυττάρων και τη ζωηρότητα. Μπορείτε να ρυθμίσετε τα πάντα στις άλλες καρτέλες."
+
+msgid "%1 step per second"
+msgid_plural "%1 steps per second"
+msgstr[0] "%1 βήμα το δευτερόλεπτο"
+msgstr[1] "%1 βήματα το δευτερόλεπτο"
+
+msgid "You are using your own mix. Choosing a profile replaces its speed, cell size and activity."
+msgstr "Χρησιμοποιείτε τον δικό σας συνδυασμό. Αν επιλέξετε προφίλ, αντικαθίστανται η ταχύτητα, το μέγεθος των κυττάρων και η ζωηρότητα."
+
+msgid "Start a new world"
+msgstr "Έναρξη νέου κόσμου"
+
+msgid "Clears the desktop and scatters new cells, right away."
+msgstr "Αδειάζει την επιφάνεια εργασίας και σκορπίζει αμέσως νέα κύτταρα."
+
+msgid "New World"
+msgstr "Νέος κόσμος"
+
+msgid "Clock"
+msgstr "Ρολόι"
+
+msgid "Show a clock in the middle of the world"
+msgstr "Εμφάνιση ρολογιού στη μέση του κόσμου"
+
+msgid "Drawn from cells. Life flows around it and never covers it."
+msgstr "Σχεδιασμένο με κύτταρα. Η ζωή κυλά γύρω του και δεν το καλύπτει ποτέ."
+
+msgid "Size"
+msgstr "Μέγεθος"
+
+msgctxt "clock size, e.g. 4 of 7"
+msgid "%1 of %2"
+msgstr "%1 από %2"
+
+msgid "Hour format"
+msgstr "Μορφή ώρας"
+
+msgid "24-hour"
+msgstr "24ωρη"
+
+msgid "12-hour"
+msgstr "12ωρη"
+
+msgid "Show AM or PM"
+msgstr "Εμφάνιση AM ή PM"
+
+msgid "Two digits for the hour, as in 09:05"
+msgstr "Δύο ψηφία για την ώρα, όπως 09:05"
+
+msgid "Keep time while Konway is paused"
+msgstr "Να δείχνει την ώρα όσο το Konway είναι σε παύση"
+
+msgid "Language"
+msgstr "Γλώσσα"
+
+msgid "Language of Konway"
+msgstr "Γλώσσα του Konway"
+
+msgid "Changes only Konway's texts. The rest of your system stays as it is."
+msgstr "Αλλάζει μόνο τα κείμενα του Konway. Το υπόλοιπο σύστημα μένει όπως είναι."
+
+msgid "System language (%1)"
+msgstr "Γλώσσα συστήματος (%1)"
+
+msgid "Pause to save power"
+msgstr "Παύση για εξοικονόμηση ενέργειας"
+
+msgid "Pause when windows cover the desktop"
+msgstr "Παύση όταν παράθυρα καλύπτουν την επιφάνεια εργασίας"
+
+msgid "There is no point in drawing what you cannot see. Konway stops and keeps its last picture until the desktop is visible again."
+msgstr "Δεν έχει νόημα να σχεδιάζεται ό,τι δεν βλέπετε. Το Konway σταματά και κρατά την τελευταία του εικόνα μέχρι να ξαναφανεί η επιφάνεια εργασίας."
+
+msgid "Pause once this much is covered"
+msgstr "Παύση όταν καλυφθεί τόσο"
+
+msgid "Konway pauses only when windows cover the whole screen."
+msgstr "Το Konway κάνει παύση μόνο όταν παράθυρα καλύπτουν όλη την οθόνη."
+
+msgid "Konway keeps running until windows cover %1% of the screen, like the one in the picture. Smaller windows never stop it."
+msgstr "Το Konway συνεχίζει μέχρι τα παράθυρα να καλύψουν το %1% της οθόνης, όπως αυτό στην εικόνα. Μικρότερα παράθυρα δεν το σταματούν ποτέ."
+
+msgid "All windows open on the same screen count together, and a maximized window counts as the whole screen. Minimized windows and panels do not count. While you are on the desktop or a panel, Konway keeps running."
+msgstr "Όλα τα παράθυρα που είναι ανοιχτά στην ίδια οθόνη μετρούν μαζί, και ένα μεγιστοποιημένο παράθυρο μετρά ως ολόκληρη η οθόνη. Τα ελαχιστοποιημένα παράθυρα και οι πίνακες δεν μετρούν. Όσο βρίσκεστε στην επιφάνεια εργασίας ή σε πίνακα, το Konway συνεχίζει."
+
+msgid "Also pause whenever you use another app"
+msgstr "Παύση και όταν χρησιμοποιείτε άλλη εφαρμογή"
+
+msgid "Stops as soon as any window has the focus, however small it is. Konway then runs only while you are on the desktop or a panel."
+msgstr "Σταματά μόλις οποιοδήποτε παράθυρο αποκτήσει εστίαση, όσο μικρό κι αν είναι. Τότε το Konway λειτουργεί μόνο όσο βρίσκεστε στην επιφάνεια εργασίας ή σε πίνακα."
+
+msgid "Fine-tuning"
+msgstr "Μικρορύθμιση"
+
+msgid "Coarser world"
+msgstr "Πιο αδρός κόσμος"
+
+msgid "Makes every cell this many times larger, so there is less to compute. The Cell size setting stays as it is."
+msgstr "Κάνει κάθε κύτταρο τόσες φορές μεγαλύτερο, ώστε να υπάρχουν λιγότεροι υπολογισμοί. Η ρύθμιση «Μέγεθος κυττάρων» μένει ίδια."
+
+msgctxt "multiplier"
+msgid "%1×"
+msgstr "%1×"
+
+msgid "Wake up only as often as needed"
+msgstr "Αφύπνιση μόνο όσο χρειάζεται"
+
+msgid "Matches Konway's internal timer to the speed you chose. Best left on."
+msgstr "Συντονίζει τον εσωτερικό χρονομετρητή του Konway με την ταχύτητα που επιλέξατε. Καλύτερα να μένει ενεργό."
+
+msgid "Timer rate"
+msgstr "Συχνότητα χρονομετρητή"
+
+msgid "How many times per second Konway checks whether a step is due."
+msgstr "Πόσες φορές το δευτερόλεπτο ελέγχει το Konway αν ήρθε η ώρα για βήμα."
+
+msgid "Show technical details on the desktop"
+msgstr "Εμφάνιση τεχνικών λεπτομερειών στην επιφάνεια εργασίας"
+
+msgid "Adds an overlay and writes to the system log. Useful when you report a problem."
+msgstr "Προσθέτει πληροφορίες πάνω στην εικόνα και γράφει στο αρχείο καταγραφής του συστήματος. Χρήσιμο όταν αναφέρετε πρόβλημα."
+
+msgid "Classic Life"
+msgstr "Κλασική ζωή"
+
+msgid "Conway's original. Gliders travel, small groups blink, crowds rise and calm down again."
+msgstr "Ο αυθεντικός κανόνας του Conway. Τα ανεμόπτερα ταξιδεύουν, οι μικρές ομάδες αναβοσβήνουν, τα πλήθη μεγαλώνουν και ηρεμούν ξανά."
+
+msgid "Konway is made for this one"
+msgstr "Το Konway είναι φτιαγμένο για αυτόν"
+
+msgid "High Life"
+msgstr "High Life"
+
+msgid "Like Classic Life, but a little more fertile. Some shapes copy themselves."
+msgstr "Σαν την κλασική ζωή, αλλά λίγο πιο γόνιμη. Μερικά σχήματα αντιγράφουν τον εαυτό τους."
+
+msgid "Day & Night"
+msgstr "Μέρα και νύχτα"
+
+msgid "Cells gather into large islands with restless shores."
+msgstr "Τα κύτταρα μαζεύονται σε μεγάλα νησιά με ανήσυχες ακτές."
+
+msgid "Maze"
+msgstr "Λαβύρινθος"
+
+msgid "Corridors grow until they fill the screen, then almost everything stands still."
+msgstr "Οι διάδρομοι μεγαλώνουν μέχρι να γεμίσουν την οθόνη, και μετά σχεδόν όλα ακινητοποιούνται."
+
+msgid "Lace"
+msgstr "Δαντέλα"
+
+msgid "Cells never die. A lace pattern spreads until there is no room left."
+msgstr "Τα κύτταρα δεν πεθαίνουν ποτέ. Μια δαντέλα απλώνεται μέχρι να μη μείνει χώρος."
+
+msgid "Sparks"
+msgstr "Σπίθες"
+
+msgid "Every cell lives for a single step, so the screen keeps bursting."
+msgstr "Κάθε κύτταρο ζει ένα μόνο βήμα, οπότε η οθόνη σπιθίζει συνεχώς."
+
+msgid "Flickers strongly"
+msgstr "Τρεμοπαίζει έντονα"
+
+msgid "Everything dies out. Only the new cells Konway adds will show up briefly."
+msgstr "Όλα πεθαίνουν. Για λίγο θα φαίνονται μόνο τα νέα κύτταρα που προσθέτει το Konway."
+
+msgid "The screen flickers strongly. This is tiring to look at and can be risky for people sensitive to flashing light."
+msgstr "Η οθόνη τρεμοπαίζει έντονα. Είναι κουραστικό να το βλέπετε και μπορεί να είναι επικίνδυνο για άτομα με ευαισθησία στο φως που αναβοσβήνει."
+
+msgid "Cells fill almost the whole screen and stay."
+msgstr "Τα κύτταρα γεμίζουν σχεδόν όλη την οθόνη και μένουν."
+
+msgid "After a while almost everything stands still."
+msgstr "Μετά από λίγο σχεδόν όλα ακινητοποιούνται."
+
+msgid "Life settles down, with a little movement here and there."
+msgstr "Η ζωή ηρεμεί, με λίγη κίνηση εδώ κι εκεί."
+
+msgid "The world stays in motion."
+msgstr "Ο κόσμος μένει σε κίνηση."
+
+msgctxt "list of numbers, %1 is '2, 3' and %2 is the last one"
+msgid "%1 or %2"
+msgstr "%1 ή %2"
+
+msgid "An empty spot always stays empty."
+msgstr "Μια άδεια θέση μένει πάντα άδεια."
+
+msgid "A new cell is born on an empty spot when exactly %1 of the 8 neighbors are alive."
+msgstr "Ένα νέο κύτταρο γεννιέται σε άδεια θέση όταν ακριβώς %1 από τους 8 γείτονες είναι ζωντανοί."
+
+msgid "Every living cell dies in the next step."
+msgstr "Κάθε ζωντανό κύτταρο πεθαίνει στο επόμενο βήμα."
+
+msgid "A living cell never dies."
+msgstr "Ένα ζωντανό κύτταρο δεν πεθαίνει ποτέ."
+
+msgid "A living cell stays alive with %1 living neighbors. Otherwise it dies."
+msgstr "Ένα ζωντανό κύτταρο μένει ζωντανό με %1 ζωντανούς γείτονες. Αλλιώς πεθαίνει."
+
+msgid "How the world works"
+msgstr "Πώς λειτουργεί ο κόσμος"
+
+msgid "Birth"
+msgstr "Γέννηση"
+
+msgid "The right number of neighbors brings an empty spot to life."
+msgstr "Ο σωστός αριθμός γειτόνων δίνει ζωή σε μια άδεια θέση."
+
+msgid "Staying alive"
+msgstr "Επιβίωση"
+
+msgid "With enough company, a cell lives on."
+msgstr "Με αρκετή παρέα, ένα κύτταρο συνεχίζει να ζει."
+
+msgid "Dying"
+msgstr "Θάνατος"
+
+msgid "Too lonely or too crowded, and it dies."
+msgstr "Πολύ μόνο ή πολύ στριμωγμένο, και πεθαίνει."
+
+msgid "In every step, each cell counts how many of the 8 cells around it are alive. A rule is simply a list of which numbers mean birth and which mean staying alive. The pictures show Classic Life."
+msgstr "Σε κάθε βήμα, κάθε κύτταρο μετρά πόσα από τα 8 κύτταρα γύρω του είναι ζωντανά. Ένας κανόνας είναι απλώς μια λίστα με τους αριθμούς που σημαίνουν γέννηση και εκείνους που σημαίνουν επιβίωση. Οι εικόνες δείχνουν την κλασική ζωή."
+
+msgid "Choose a rule"
+msgstr "Επιλέξτε κανόνα"
+
+msgctxt "%1 is the name of a rule"
+msgid "%1 in words"
+msgstr "%1 με λόγια"
+
+msgid "Your own rule in words"
+msgstr "Ο δικός σας κανόνας με λόγια"
+
+msgctxt "%1 is a sentence about how a rule behaves"
+msgid "What to expect: %1"
+msgstr "Τι να περιμένετε: %1"
+
+msgid "Make your own rule"
+msgstr "Φτιάξτε τον δικό σας κανόνα"
+
+msgid "Switch the numbers on and off and watch the preview above. In each picture the middle square is the cell itself, and the filled dots are its living neighbors."
+msgstr "Ενεργοποιήστε και απενεργοποιήστε τους αριθμούς και δείτε την παραπάνω προεπισκόπηση. Σε κάθε εικόνα το μεσαίο τετράγωνο είναι το ίδιο το κύτταρο, και οι γεμάτες κουκκίδες είναι οι ζωντανοί γείτονές του."
+
+msgid "A new cell is born when it has this many living neighbors:"
+msgstr "Ένα νέο κύτταρο γεννιέται όταν έχει τόσους ζωντανούς γείτονες:"
+
+msgid "Born with %1 living neighbor"
+msgid_plural "Born with %1 living neighbors"
+msgstr[0] "Γεννιέται με %1 ζωντανό γείτονα"
+msgstr[1] "Γεννιέται με %1 ζωντανούς γείτονες"
+
+msgid "A living cell stays alive when it has this many living neighbors:"
+msgstr "Ένα ζωντανό κύτταρο μένει ζωντανό όταν έχει τόσους ζωντανούς γείτονες:"
+
+msgid "Stays alive with %1 living neighbor"
+msgid_plural "Stays alive with %1 living neighbors"
+msgstr[0] "Επιβιώνει με %1 ζωντανό γείτονα"
+msgstr[1] "Επιβιώνει με %1 ζωντανούς γείτονες"
+
+msgid "Good to know"
+msgstr "Καλό να το ξέρετε"
+
+msgid "Gliders, guns and the other ready-made patterns are built for Classic Life. With another rule, Konway adds small random groups instead."
+msgstr "Τα ανεμόπτερα, τα κανόνια και τα άλλα έτοιμα μοτίβα είναι φτιαγμένα για την κλασική ζωή. Με άλλον κανόνα, το Konway προσθέτει στη θέση τους μικρές τυχαίες ομάδες."
+
+msgid "Back to Classic Life"
+msgstr "Πίσω στην κλασική ζωή"
+
+msgid "Rule code"
+msgstr "Κωδικός κανόνα"
+
+msgid "The usual short form, for rules you find online: birth numbers after B, staying-alive numbers after S."
+msgstr "Η συνηθισμένη σύντομη μορφή, για κανόνες που βρίσκετε στο διαδίκτυο: αριθμοί γέννησης μετά το B, αριθμοί επιβίωσης μετά το S."
+
+msgid "Not a valid code, so the rule stays as it is. It should look like B3/S23."
+msgstr "Μη έγκυρος κωδικός, οπότε ο κανόνας μένει όπως είναι. Θα έπρεπε να μοιάζει με B3/S23."
+
+msgctxt "description of the wallpaper"
+msgid "Conway's Game of Life as a live wallpaper, simulated on the GPU."
+msgstr "Το Παιχνίδι της ζωής του Conway ως ζωντανή ταπετσαρία, με προσομοίωση στην κάρτα γραφικών."

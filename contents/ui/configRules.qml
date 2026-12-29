@@ -17,41 +17,41 @@ PageScroll {
 
     readonly property var presetText: ({
         "life": {
-            title: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Classic Life"),
-            description: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Conway's original. Gliders travel, small groups blink, crowds rise and calm down again."),
-            note: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Konway is made for this one")
+            title: L10n.tr("Classic Life"),
+            description: L10n.tr("Conway's original. Gliders travel, small groups blink, crowds rise and calm down again."),
+            note: L10n.tr("Konway is made for this one")
         },
         "highlife": {
-            title: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "High Life"),
-            description: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Like Classic Life, but a little more fertile. Some shapes copy themselves.")
+            title: L10n.tr("High Life"),
+            description: L10n.tr("Like Classic Life, but a little more fertile. Some shapes copy themselves.")
         },
         "daynight": {
-            title: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Day & Night"),
-            description: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Cells gather into large islands with restless shores.")
+            title: L10n.tr("Day & Night"),
+            description: L10n.tr("Cells gather into large islands with restless shores.")
         },
         "maze": {
-            title: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Maze"),
-            description: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Corridors grow until they fill the screen, then almost everything stands still.")
+            title: L10n.tr("Maze"),
+            description: L10n.tr("Corridors grow until they fill the screen, then almost everything stands still.")
         },
         "lace": {
-            title: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Lace"),
-            description: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Cells never die. A lace pattern spreads until there is no room left.")
+            title: L10n.tr("Lace"),
+            description: L10n.tr("Cells never die. A lace pattern spreads until there is no room left.")
         },
         "seeds": {
-            title: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Sparks"),
-            description: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Every cell lives for a single step, so the screen keeps bursting."),
-            note: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Flickers strongly"),
+            title: L10n.tr("Sparks"),
+            description: L10n.tr("Every cell lives for a single step, so the screen keeps bursting."),
+            note: L10n.tr("Flickers strongly"),
             warning: true
         }
     })
 
     readonly property var verdictText: ({
-        "empty": i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Everything dies out. Only the new cells Konway adds will show up briefly."),
-        "flicker": i18nd("plasma_wallpaper_com.github.arcanorca.konway", "The screen flickers strongly. This is tiring to look at and can be risky for people sensitive to flashing light."),
-        "full": i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Cells fill almost the whole screen and stay."),
-        "still": i18nd("plasma_wallpaper_com.github.arcanorca.konway", "After a while almost everything stands still."),
-        "calm": i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Life settles down, with a little movement here and there."),
-        "busy": i18nd("plasma_wallpaper_com.github.arcanorca.konway", "The world stays in motion.")
+        "empty": L10n.tr("Everything dies out. Only the new cells Konway adds will show up briefly."),
+        "flicker": L10n.tr("The screen flickers strongly. This is tiring to look at and can be risky for people sensitive to flashing light."),
+        "full": L10n.tr("Cells fill almost the whole screen and stay."),
+        "still": L10n.tr("After a while almost everything stands still."),
+        "calm": L10n.tr("Life settles down, with a little movement here and there."),
+        "busy": L10n.tr("The world stays in motion.")
     })
 
     function listCounts(mask) {
@@ -60,17 +60,17 @@ PageScroll {
             return counts.join("");
         }
         const last = counts.pop();
-        return i18ndc("plasma_wallpaper_com.github.arcanorca.konway", "list of numbers, %1 is '2, 3' and %2 is the last one", "%1 or %2", counts.join(", "), last);
+        return L10n.trc("list of numbers, %1 is '2, 3' and %2 is the last one", "%1 or %2", counts.join(", "), last);
     }
 
     readonly property string bornSentence: born === 0
-        ? i18nd("plasma_wallpaper_com.github.arcanorca.konway", "An empty spot always stays empty.")
-        : i18nd("plasma_wallpaper_com.github.arcanorca.konway", "A new cell is born on an empty spot when exactly %1 of the 8 neighbors are alive.", listCounts(born))
+        ? L10n.tr("An empty spot always stays empty.")
+        : L10n.tr("A new cell is born on an empty spot when exactly %1 of the 8 neighbors are alive.", listCounts(born))
     readonly property string surviveSentence: survive === 0
-        ? i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Every living cell dies in the next step.")
+        ? L10n.tr("Every living cell dies in the next step.")
         : (survive === 511
-            ? i18nd("plasma_wallpaper_com.github.arcanorca.konway", "A living cell never dies.")
-            : i18nd("plasma_wallpaper_com.github.arcanorca.konway", "A living cell stays alive with %1 living neighbors. Otherwise it dies.", listCounts(survive)))
+            ? L10n.tr("A living cell never dies.")
+            : L10n.tr("A living cell stays alive with %1 living neighbors. Otherwise it dies.", listCounts(survive)))
 
     function setRule(bornMask, surviveMask) {
         cfg.cfg_ruleString = "B" + Rules.maskToDigits(bornMask) + "/S" + Rules.maskToDigits(surviveMask);
@@ -88,7 +88,7 @@ PageScroll {
     }
 
     SettingGroup {
-        title: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "How the world works")
+        title: L10n.tr("How the world works")
 
         GridLayout {
             Layout.fillWidth: true
@@ -100,34 +100,34 @@ PageScroll {
                 Layout.alignment: Qt.AlignTop
                 before: [0, 1, 0, 0, 0, 1, 0, 1, 0]
                 after: 1
-                title: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Birth")
-                text: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "The right number of neighbors brings an empty spot to life.")
+                title: L10n.tr("Birth")
+                text: L10n.tr("The right number of neighbors brings an empty spot to life.")
             }
             RuleScene {
                 Layout.alignment: Qt.AlignTop
                 before: [0, 1, 0, 0, 1, 1, 0, 0, 0]
                 after: 1
-                title: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Staying alive")
-                text: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "With enough company, a cell lives on.")
+                title: L10n.tr("Staying alive")
+                text: L10n.tr("With enough company, a cell lives on.")
             }
             RuleScene {
                 Layout.alignment: Qt.AlignTop
                 before: [1, 1, 0, 1, 1, 1, 0, 1, 0]
                 after: 0
-                title: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Dying")
-                text: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Too lonely or too crowded, and it dies.")
+                title: L10n.tr("Dying")
+                text: L10n.tr("Too lonely or too crowded, and it dies.")
             }
         }
 
         QQC2.Label {
             Layout.fillWidth: true
-            text: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "In every step, each cell counts how many of the 8 cells around it are alive. A rule is simply a list of which numbers mean birth and which mean staying alive. The pictures show Classic Life.")
+            text: L10n.tr("In every step, each cell counts how many of the 8 cells around it are alive. A rule is simply a list of which numbers mean birth and which mean staying alive. The pictures show Classic Life.")
             wrapMode: Text.WordWrap
         }
     }
 
     SettingGroup {
-        title: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Choose a rule")
+        title: L10n.tr("Choose a rule")
 
         GridLayout {
             Layout.fillWidth: true
@@ -176,8 +176,8 @@ PageScroll {
             QQC2.Label {
                 Layout.fillWidth: true
                 text: page.activePreset.length > 0
-                    ? i18ndc("plasma_wallpaper_com.github.arcanorca.konway", "%1 is the name of a rule", "%1 in words", page.presetText[page.activePreset].title)
-                    : i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Your own rule in words")
+                    ? L10n.trc("%1 is the name of a rule", "%1 in words", page.presetText[page.activePreset].title)
+                    : L10n.tr("Your own rule in words")
                 font.bold: true
                 wrapMode: Text.WordWrap
             }
@@ -189,7 +189,7 @@ PageScroll {
             QQC2.Label {
                 Layout.fillWidth: true
                 visible: page.verdict.length > 0
-                text: i18ndc("plasma_wallpaper_com.github.arcanorca.konway", "%1 is a sentence about how a rule behaves", "What to expect: %1", page.verdictText[page.verdict] || "")
+                text: L10n.trc("%1 is a sentence about how a rule behaves", "What to expect: %1", page.verdictText[page.verdict] || "")
                 color: page.verdict === "flicker" ? Kirigami.Theme.negativeTextColor : Kirigami.Theme.textColor
                 wrapMode: Text.WordWrap
             }
@@ -197,12 +197,12 @@ PageScroll {
     }
 
     SettingGroup {
-        title: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Make your own rule")
-        description: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Switch the numbers on and off and watch the preview above. In each picture the middle square is the cell itself, and the filled dots are its living neighbors.")
+        title: L10n.tr("Make your own rule")
+        description: L10n.tr("Switch the numbers on and off and watch the preview above. In each picture the middle square is the cell itself, and the filled dots are its living neighbors.")
 
         SettingRow {
             stacked: true
-            title: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "A new cell is born when it has this many living neighbors:")
+            title: L10n.tr("A new cell is born when it has this many living neighbors:")
 
             Repeater {
                 model: 9
@@ -214,7 +214,7 @@ PageScroll {
                     enabled: index > 0 || (page.born & 1) === 1
                     opacity: enabled ? 1 : 0
                     on: ((page.born >> count) & 1) === 1
-                    spokenName: i18ndp("plasma_wallpaper_com.github.arcanorca.konway", "Born with %1 living neighbor", "Born with %1 living neighbors", count)
+                    spokenName: L10n.trp("Born with %1 living neighbor", "Born with %1 living neighbors", count)
                     onClicked: page.setRule(page.born ^ (1 << count), page.survive)
                 }
             }
@@ -222,7 +222,7 @@ PageScroll {
 
         SettingRow {
             stacked: true
-            title: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "A living cell stays alive when it has this many living neighbors:")
+            title: L10n.tr("A living cell stays alive when it has this many living neighbors:")
 
             Repeater {
                 model: 9
@@ -231,7 +231,7 @@ PageScroll {
                     count: index
                     centerAlive: true
                     on: ((page.survive >> count) & 1) === 1
-                    spokenName: i18ndp("plasma_wallpaper_com.github.arcanorca.konway", "Stays alive with %1 living neighbor", "Stays alive with %1 living neighbors", count)
+                    spokenName: L10n.trp("Stays alive with %1 living neighbor", "Stays alive with %1 living neighbors", count)
                     onClicked: page.setRule(page.born, page.survive ^ (1 << count))
                 }
             }
@@ -239,11 +239,11 @@ PageScroll {
 
         SettingRow {
             visible: page.activePreset !== "life"
-            title: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Good to know")
-            description: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Gliders, guns and the other ready-made patterns are built for Classic Life. With another rule, Konway adds small random groups instead.")
+            title: L10n.tr("Good to know")
+            description: L10n.tr("Gliders, guns and the other ready-made patterns are built for Classic Life. With another rule, Konway adds small random groups instead.")
 
             QQC2.Button {
-                text: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Back to Classic Life")
+                text: L10n.tr("Back to Classic Life")
                 icon.name: "edit-undo"
                 onClicked: page.cfg.cfg_ruleString = Rules.LIFE
             }
@@ -253,10 +253,10 @@ PageScroll {
             id: codeRow
             visible: page.cfg.showAdvanced
             readonly property bool valid: Rules.parseRule(codeField.text).valid
-            title: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Rule code")
+            title: L10n.tr("Rule code")
             description: valid
-                ? i18nd("plasma_wallpaper_com.github.arcanorca.konway", "The usual short form, for rules you find online: birth numbers after B, staying-alive numbers after S.")
-                : i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Not a valid code, so the rule stays as it is. It should look like B3/S23.")
+                ? L10n.tr("The usual short form, for rules you find online: birth numbers after B, staying-alive numbers after S.")
+                : L10n.tr("Not a valid code, so the rule stays as it is. It should look like B3/S23.")
             warning: !valid
 
             QQC2.TextField {

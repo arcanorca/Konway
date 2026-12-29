@@ -52,7 +52,9 @@ A small world at the top of the window shows every change at real size before yo
 | Comfort | Zen mode, evening dim, reduced contrast and flicker |
 | Power | Pausing, and fine-tuning under advanced settings |
 
-**Show advanced settings** reveals rarely needed options. The settings are available in English and Turkish. System Settings always shows them in English, because Plasma loads a wallpaper's translations only in the desktop's own dialog.
+**Show advanced settings** reveals rarely needed options.
+
+The settings speak all 65 languages Plasma 6.6 is available in, and follow the language of your system. **Start > Language** picks another one for Konway alone. Most translations have not been checked by a native speaker yet; corrections to the files in `po/` are welcome.
 
 ## Requirements
 
@@ -92,7 +94,7 @@ kquitapp6 plasmashell && kstart plasmashell
 - Rebuild the pattern index after editing `.rle` files: `./tools/build_patterns_index.py`
 - Build install packages into `dist/`: `./tools/build_kpackage.sh`
 - Check the adaptive injector without Plasma: `node tools/simulate_injection.js`
-- Update the translations (needs gettext): `./tools/build_translations.sh`
+- Update the translations (needs gettext and python3): `./tools/build_translations.sh`
 - Test the libraries and settings: `node tests/libraries.test.js`
 - Test what the wallpaper draws (needs `pip install PySide6`): `xvfb-run -s "-screen 0 1280x1024x24" python3 tests/test_wallpaper.py`
 
@@ -103,7 +105,7 @@ kquitapp6 plasmashell && kstart plasmashell
 - New settings window: a live preview, picture cards for profiles, looks and rules, and an explanation for every option. Saved settings carry over.
 - New: rules are explained in pictures and plain words, and you can build your own.
 - New looks: Flow and Kilim.
-- New: Turkish translation of the settings.
+- New: the settings in 65 languages, following the system or chosen by hand.
 - Fixed: scrolling through the settings changed sliders on the way.
 - Fixed: the wallpaper went blank as soon as any window had focus, however small. A paused world now keeps its last frame, and "Pause when inactive" is off by default.
 - New: pauses only once windows cover a chosen share of that screen (90% by default). Overlapping windows count once; a maximized window counts as the whole screen.

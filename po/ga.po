@@ -1,0 +1,828 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Konway\n"
+"Report-Msgid-Bugs-To: \n"
+"Language: ga\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=5; plural=(n==1 ? 0 : n==2 ? 1 : n<7 ? 2 : n<11 ? 3 : 4);\n"
+
+msgid "Konway needs hardware-accelerated graphics (OpenGL or Vulkan), but Plasma is using software rendering on this system."
+msgstr "Teastaíonn grafaic luasghéaraithe ag crua-earraí (OpenGL nó Vulkan) ó Konway, ach tá Plasma ag úsáid rindreáil bogearraí ar an gcóras seo."
+
+msgctxt "percentage"
+msgid "%1%"
+msgstr "%1%"
+
+msgctxt "@title:tab"
+msgid "Start"
+msgstr "Tosach"
+
+msgctxt "@title:tab"
+msgid "Look"
+msgstr "Cuma"
+
+msgctxt "@title:tab"
+msgid "Life"
+msgstr "Beatha"
+
+msgctxt "@title:tab"
+msgid "Rules"
+msgstr "Rialacha"
+
+msgctxt "@title:tab"
+msgid "Comfort"
+msgstr "Compord"
+
+msgctxt "@title:tab"
+msgid "Power"
+msgstr "Cumhacht"
+
+msgid "Live preview at real size"
+msgstr "Réamhamharc beo sa mhéid ceart"
+
+msgid "Show advanced settings"
+msgstr "Taispeáin ardsocruithe"
+
+msgid "Reset This Tab"
+msgstr "Athshocraigh an cluaisín seo"
+
+msgid "Reset All…"
+msgstr "Athshocraigh gach rud…"
+
+msgid "Reset all settings?"
+msgstr "Athshocraigh gach socrú?"
+
+msgid "Every Konway setting returns to its original value. Nothing changes on the desktop until you press Apply."
+msgstr "Filleann gach socrú de chuid Konway ar a luach bunaidh. Ní athraíonn aon rud ar an deasc go dtí go mbrúnn tú “Cuir i bhFeidhm”."
+
+msgid "Gliders"
+msgstr "Faoileoirí"
+
+msgid "Spaceships"
+msgstr "Spásárthaí"
+
+msgid "Growth seeds"
+msgstr "Síolta fáis"
+
+msgid "Blinkers"
+msgstr "Caochairí"
+
+msgid "Glider guns"
+msgstr "Gunnaí faoileoirí"
+
+msgid "Still shapes"
+msgstr "Cruthanna socra"
+
+msgid "Small shapes that cross the screen."
+msgstr "Cruthanna beaga a thrasnaíonn an scáileán."
+
+msgid "Travelers"
+msgstr "Taistealaithe"
+
+msgid "A few cells that grow into a crowd."
+msgstr "Cúpla cill a fhásann ina slua."
+
+msgid "One may appear when a world starts, firing gliders."
+msgstr "Nuair a thosaíonn domhan nua, seans go dtaispeánfar ceann agus go scaoilfidh sé faoileoirí."
+
+msgid "Larger travelers."
+msgstr "Taistealaithe níos mó."
+
+msgid "Stay in place and pulse."
+msgstr "Fanann siad san áit chéanna agus buaileann siad mar chuisle."
+
+msgid "Fire gliders without end."
+msgstr "Scaoileann siad faoileoirí gan stad."
+
+msgid "Quiet shapes that never change."
+msgstr "Cruthanna ciúine nach n-athraíonn riamh."
+
+msgid "Very quiet"
+msgstr "An-chiúin"
+
+msgid "Calm"
+msgstr "Ciúin"
+
+msgid "Moderate"
+msgstr "Measartha"
+
+msgid "Busy"
+msgstr "Bríomhar"
+
+msgid "Very busy"
+msgstr "An-bhríomhar"
+
+msgid "Pace"
+msgstr "Luas"
+
+msgid "Speed"
+msgstr "Luas"
+
+msgid "How often the world takes a step. 1 to 3 is relaxing, above 6 is lively."
+msgstr "Cé chomh minic a thógann an domhan céim. Tá 1 go 3 suaimhneach, tá os cionn 6 bríomhar."
+
+msgctxt "simulation steps per second"
+msgid "%1 per second"
+msgstr "%1 sa soicind"
+
+msgctxt "speed"
+msgid "Slow"
+msgstr "Mall"
+
+msgctxt "speed"
+msgid "Fast"
+msgstr "Tapa"
+
+msgid "Keeping the world alive"
+msgstr "An domhan a choinneáil beo"
+
+msgid "Add new life"
+msgstr "Cuir beatha nua leis"
+
+msgid "Left alone, every world calms down in the end. Konway can add new cells to keep it going."
+msgstr "Ciúnaíonn gach domhan ar deireadh má fhágtar leis féin é. Is féidir le Konway cealla nua a chur leis chun é a choinneáil ag imeacht."
+
+msgid "How much"
+msgstr "Cé mhéad"
+
+msgid "Higher values refill quiet areas sooner."
+msgstr "Líonann luachanna níos airde áiteanna ciúine níos luaithe."
+
+msgctxt "amount of new life"
+msgid "Quiet"
+msgstr "Ciúin"
+
+msgctxt "amount of new life"
+msgid "Busy"
+msgstr "Bríomhar"
+
+msgid "Where"
+msgstr "Cá háit"
+
+msgid "Konway looks for areas that have gone quiet and adds life there."
+msgstr "Aimsíonn Konway áiteanna atá ciúnaithe agus cuireann sé beatha leo."
+
+msgid "New cells arrive at random places on a timer, as in older versions of Konway."
+msgstr "Tagann cealla nua in áit randamach ó am go ham, mar a tharla i leaganacha níos sine de Konway."
+
+msgid "Quiet Areas"
+msgstr "Áiteanna ciúine"
+
+msgid "Anywhere"
+msgstr "Áit ar bith"
+
+msgid "Check every"
+msgstr "Seiceáil gach"
+
+msgctxt "seconds"
+msgid "%1 s"
+msgstr "%1 s"
+
+msgid "Refill below"
+msgstr "Líon nuair atá níos lú ná"
+
+msgid "New life arrives when fewer parts of the screen than this have living cells."
+msgstr "Tagann beatha nua nuair atá an sciar den scáileán a bhfuil cealla beo ann níos lú ná seo."
+
+msgid "Surprise chance"
+msgstr "Seans ar iontas"
+
+msgid "Chance that a check adds something even when the screen is full enough."
+msgstr "An seans go gcuirfidh seiceáil rud éigin leis fiú nuair atá an scáileán lán go leor."
+
+msgid "What may appear"
+msgstr "Cad a d’fhéadfadh teacht"
+
+msgid "Small random groups. Gliders and other ready-made patterns need the Classic Life rule, which you can choose on the Rules tab."
+msgstr "Grúpaí beaga randamacha. Teastaíonn an riail “Beatha chlasaiceach” ó fhaoileoirí agus ó phatrúin réidh eile; is féidir í a roghnú sa chluaisín “Rialacha”."
+
+msgid "Pattern choice"
+msgstr "Rogha patrún"
+
+msgid "Mixed"
+msgstr "Measctha"
+
+msgid "Famous patterns"
+msgstr "Patrúin cháiliúla"
+
+msgid "Small patterns"
+msgstr "Patrúin bheaga"
+
+msgid "Extra growth seeds"
+msgstr "Síolta fáis breise"
+
+msgid "Chance that a growth seed is chosen instead of another pattern."
+msgstr "An seans go roghnófar síol fáis in ionad patrúin eile."
+
+msgid "Largest pattern"
+msgstr "An patrún is mó"
+
+msgid "Patterns wider or taller than this are left out."
+msgstr "Fágtar ar lár patrúin atá níos leithne nó níos airde ná seo."
+
+msgid "cells"
+msgstr "cealla"
+
+msgid "No size limit"
+msgstr "Gan teorainn mhéide"
+
+msgid "Mouse"
+msgstr "Luch"
+
+msgid "Draw on the desktop"
+msgstr "Tarraing ar an deasc"
+
+msgid "Click to release a glider, or hold and drag to paint living cells."
+msgstr "Cliceáil chun faoileoir a scaoileadh, nó brúigh agus tarraing chun cealla beo a tharraingt."
+
+msgid "Brush size"
+msgstr "Méid na scuaibe"
+
+msgid "World"
+msgstr "An domhan"
+
+msgid "Endless edges"
+msgstr "Imill gan deireadh"
+
+msgid "What leaves the screen on one side comes back on the other."
+msgstr "An rud a imíonn thar thaobh amháin den scáileán, filleann sé ar an taobh eile."
+
+msgid "Shapes break up when they reach the edge of the screen."
+msgstr "Briseann cruthanna as a chéile nuair a shroicheann siad imeall an scáileáin."
+
+msgid "Cells at the start"
+msgstr "Cealla ag an tús"
+
+msgid "This is very crowded. Most cells will die in the first few steps."
+msgstr "Tá sé an-phlódaithe anseo. Gheobhaidh formhór na gcealla bás sna chéad chúpla céim."
+
+msgid "How much of the screen is filled when a new world begins."
+msgstr "Cé chomh lán is atá an scáileán nuair a thosaíonn domhan nua."
+
+msgid "Pattern library"
+msgstr "Leabharlann patrún"
+
+msgid "%1 patterns collected by Game of Life fans. Release one on the desktop to see it at work."
+msgstr "%1 patrún a bhailigh lucht leanúna Chluiche na Beatha. Scaoil ceann ar do dheasc agus féach air ag obair."
+
+msgid "Kind of pattern"
+msgstr "Cineál patrúin"
+
+msgid "All kinds"
+msgstr "Gach cineál"
+
+msgctxt "pattern kind, width and height"
+msgid "%1, %2 × %3 cells"
+msgstr "%1, %2 × %3 cill"
+
+msgid "Release"
+msgstr "Scaoil"
+
+msgid "No patterns match"
+msgstr "Níl aon phatrún ann a mheaitseálann"
+
+msgid "Classic"
+msgstr "Clasaiceach"
+
+msgid "Crisp cells in the colors you choose."
+msgstr "Cealla glana sna dathanna a roghnaíonn tú."
+
+msgid "Flow"
+msgstr "Sreabhadh"
+
+msgid "Soft shapes with colors that drift slowly across the screen."
+msgstr "Cruthanna boga le dathanna a shnámhann go mall trasna an scáileáin."
+
+msgid "Every cell is a woven knot, colored by its family."
+msgstr "Is snaidhm fhite gach cill, i ndath a teaghlaigh féin."
+
+msgid "Kilim"
+msgstr "Kilim"
+
+msgctxt "dark red natural dye"
+msgid "Madder"
+msgstr "Madar"
+
+msgctxt "dark blue natural dye"
+msgid "Indigo"
+msgstr "Plúirín"
+
+msgctxt "undyed light wool"
+msgid "Wool"
+msgstr "Olann"
+
+msgid "Look"
+msgstr "Stíl"
+
+msgid "Color comes from"
+msgstr "Foinse an datha"
+
+msgid "Each cell inherits the color of the cells it was born from, so groups stay recognizable."
+msgstr "Faigheann gach cill dath na gceall ónar rugadh í, agus mar sin is féidir na grúpaí a aithint."
+
+msgid "Colors lie across the screen like light, and cells take the color of the place they are in."
+msgstr "Luíonn na dathanna ar an scáileán mar sholas, agus glacann na cealla dath na háite ina bhfuil siad."
+
+msgctxt "color comes from"
+msgid "Place"
+msgstr "Áit"
+
+msgctxt "color comes from"
+msgid "Family"
+msgstr "Teaghlach"
+
+msgid "Dye"
+msgstr "Ruaim"
+
+msgid "The natural dye that sets the ground and yarn colors."
+msgstr "An ruaim nádúrtha a shocraíonn dathanna an chúlra agus na snáithí."
+
+msgid "Smooth changes"
+msgstr "Athruithe míne"
+
+msgid "Cells grow and fade instead of switching at once. Turn it off to save power."
+msgstr "Fásann agus céimníonn cealla seachas athrú de phreab. Múch é seo chun cumhacht a shábháil."
+
+msgid "Colors"
+msgstr "Dathanna"
+
+msgid "Show All %1 Palettes"
+msgstr "Taispeáin gach ceann den %1 pailéad"
+
+msgid "Show Fewer"
+msgstr "Taispeáin níos lú"
+
+msgid "Your own colors"
+msgstr "Do dhathanna féin"
+
+msgid "Change any of the three to make your own palette."
+msgstr "Athraigh aon cheann den trí cinn chun do phailéad féin a dhéanamh."
+
+msgid "You are using your own palette."
+msgstr "Tá do phailéad féin in úsáid agat."
+
+msgid "Color of living cells"
+msgstr "Dath na gceall beo"
+
+msgid "Living"
+msgstr "Beo"
+
+msgid "Color of empty cells"
+msgstr "Dath na gceall folamh"
+
+msgid "Empty"
+msgstr "Folamh"
+
+msgid "Color behind the cells"
+msgstr "Dath taobh thiar de na cealla"
+
+msgid "Ground"
+msgstr "Cúlra"
+
+msgid "Cells"
+msgstr "Cealla"
+
+msgid "Cell size"
+msgstr "Méid cille"
+
+msgid "Large cells look bold and calm. Small ones leave room for bigger patterns but need more power."
+msgstr "Tá cuma láidir chiúin ar chealla móra. Fágann cinn bheaga spás do phatrúin níos mó ach teastaíonn níos mó cumhachta uathu."
+
+msgctxt "size in pixels"
+msgid "%1 px"
+msgstr "%1 px"
+
+msgctxt "cell size"
+msgid "Tiny"
+msgstr "Bídeach"
+
+msgctxt "cell size"
+msgid "Large"
+msgstr "Mór"
+
+msgid "Shape"
+msgstr "Cruth"
+
+msgid "Squares"
+msgstr "Cearnóga"
+
+msgid "Dots"
+msgstr "Poncanna"
+
+msgid "Dots on a Grid"
+msgstr "Poncanna ar ghreille"
+
+msgid "Leave a trail"
+msgstr "Fág rian"
+
+msgid "Cells fade away when they die instead of vanishing."
+msgstr "Céimníonn cealla de réir a chéile nuair a fhaigheann siad bás, seachas imeacht de phreab."
+
+msgid "Trail length"
+msgstr "Fad an riain"
+
+msgid "%1 step"
+msgid_plural "%1 steps"
+msgstr[0] "%1 chéim"
+msgstr[1] "%1 chéim"
+msgstr[2] "%1 chéim"
+msgstr[3] "%1 gcéim"
+msgstr[4] "%1 céim"
+
+msgid "Off"
+msgstr "As"
+
+msgid "Slight"
+msgstr "Éadrom"
+
+msgid "Deep"
+msgstr "Domhain"
+
+msgid "Gentle"
+msgstr "Séimh"
+
+msgid "Zen mode"
+msgstr "Mód zen"
+
+msgid "Make the world calmer"
+msgstr "Ciúnaigh an domhan"
+
+msgid "Softer movement, longer trails and gentler new life. The Zen profile turns this on too."
+msgstr "Gluaiseacht níos boige, rianta níos faide agus beatha nua níos séimhe. Casann an phróifíl “Zen” é seo air freisin."
+
+msgid "Breathing"
+msgstr "Análú"
+
+msgid "The speed rises and falls slowly, like breath."
+msgstr "Méadaíonn agus laghdaíonn an luas go mall, mar anáil."
+
+msgid "Long, soft trails"
+msgstr "Rianta fada boga"
+
+msgid "Gentle new life"
+msgstr "Beatha nua shéimh"
+
+msgid "Mostly drifting gliders instead of sudden crowds."
+msgstr "Faoileoirí ar foluain den chuid is mó, seachas sluaite tobanna."
+
+msgid "Dim in the evening"
+msgstr "Maolaigh sa tráthnóna"
+
+msgid "Darkens the wallpaper during the hours you choose."
+msgstr "Dorchaíonn sé seo an cúlbhrat le linn na n-uaireanta a roghnaíonn tú."
+
+msgid "How dark"
+msgstr "Cé chomh dorcha"
+
+msgid "The preview above shows it now, whatever the time."
+msgstr "Taispeánann an réamhamharc thuas é seo anois, is cuma cén t-am é."
+
+msgid "Hours"
+msgstr "Uaireanta"
+
+msgid "Both times are the same, so the wallpaper never dims."
+msgstr "Is ionann an dá am, mar sin ní mhaolaítear an cúlbhrat riamh."
+
+msgid "Dimming starts at"
+msgstr "Tús an mhaolaithe"
+
+msgid "Dimming ends at"
+msgstr "Deireadh an mhaolaithe"
+
+msgid "Easy on the eyes"
+msgstr "Éasca ar na súile"
+
+msgid "Reduce contrast and flicker"
+msgstr "Laghdaigh codarsnacht agus preabarnach"
+
+msgid "Softens the colors, keeps the speed at 12 steps per second or less, and adds new life more slowly. This lowers the strain of flashing cells but is not a medical safeguard."
+msgstr "Bogann sé seo na dathanna, coinníonn sé an luas ag 12 chéim sa soicind nó níos lú agus cuireann sé beatha nua leis níos moille. Laghdaíonn sé an tuirse ó chealla preabarnacha, ach ní cosaint leighis é."
+
+msgid "Contrast"
+msgstr "Codarsnacht"
+
+msgid "Color strength"
+msgstr "Neart na ndathanna"
+
+msgid "Slow it down further"
+msgstr "Moilligh níos mó"
+
+msgid "Share of normal speed"
+msgstr "Sciar den ghnáthluas"
+
+msgid "Slow and soft, with large cells. For a calm background."
+msgstr "Mall agus bog, le cealla móra. Do chúlra ciúin."
+
+msgid "Zen"
+msgstr "Zen"
+
+msgid "Always something going on, never in the way. A good start."
+msgstr "Tarlaíonn rud éigin i gcónaí, ach ní chuireann sé isteach ort riamh. Áit mhaith le tosú."
+
+msgid "Balanced"
+msgstr "Cothrom"
+
+msgid "Lively"
+msgstr "Beoga"
+
+msgid "Small, quick cells and a busy screen."
+msgstr "Cealla beaga tapa agus scáileán bríomhar."
+
+msgid "Choose a profile"
+msgstr "Roghnaigh próifíl"
+
+msgid "A profile sets speed, cell size and activity in one go. You can fine-tune everything on the other tabs."
+msgstr "Socraíonn próifíl luas, méid cille agus gníomhaíocht in aon iarraidh amháin. Is féidir gach rud a mhionchoigeartú sna cluaisíní eile."
+
+msgid "%1 step per second"
+msgid_plural "%1 steps per second"
+msgstr[0] "%1 chéim sa soicind"
+msgstr[1] "%1 chéim sa soicind"
+msgstr[2] "%1 chéim sa soicind"
+msgstr[3] "%1 gcéim sa soicind"
+msgstr[4] "%1 céim sa soicind"
+
+msgid "You are using your own mix. Choosing a profile replaces its speed, cell size and activity."
+msgstr "Tá do mheascán féin in úsáid agat. Má roghnaíonn tú próifíl, athrófar luas, méid cille agus gníomhaíocht."
+
+msgid "Start a new world"
+msgstr "Tosaigh domhan nua"
+
+msgid "Clears the desktop and scatters new cells, right away."
+msgstr "Glanann sé seo an deasc agus scaipeann sé cealla úra láithreach."
+
+msgid "New World"
+msgstr "Domhan nua"
+
+msgid "Clock"
+msgstr "Clog"
+
+msgid "Show a clock in the middle of the world"
+msgstr "Taispeáin clog i lár an domhain"
+
+msgid "Drawn from cells. Life flows around it and never covers it."
+msgstr "Tarraingthe as cealla. Sreabhann an bheatha timpeall air agus ní chlúdaíonn sí riamh é."
+
+msgid "Size"
+msgstr "Méid"
+
+msgctxt "clock size, e.g. 4 of 7"
+msgid "%1 of %2"
+msgstr "%1 as %2"
+
+msgid "Hour format"
+msgstr "Formáid uaireanta"
+
+msgid "24-hour"
+msgstr "24 uair"
+
+msgid "12-hour"
+msgstr "12 uair"
+
+msgid "Show AM or PM"
+msgstr "Taispeáin AM nó PM"
+
+msgid "Two digits for the hour, as in 09:05"
+msgstr "Dhá dhigit don uair, mar shampla 09:05"
+
+msgid "Keep time while Konway is paused"
+msgstr "Lean ag taispeáint an ama nuair atá Konway ar sos"
+
+msgid "Language"
+msgstr "Teanga"
+
+msgid "Language of Konway"
+msgstr "Teanga Konway"
+
+msgid "Changes only Konway's texts. The rest of your system stays as it is."
+msgstr "Ní athraíonn sé seo ach téacsanna Konway. Fanann an chuid eile den chóras mar atá."
+
+msgid "System language (%1)"
+msgstr "Teanga an chórais (%1)"
+
+msgid "Pause to save power"
+msgstr "Sos chun cumhacht a shábháil"
+
+msgid "Pause when windows cover the desktop"
+msgstr "Sos nuair a chlúdaíonn fuinneoga an deasc"
+
+msgid "There is no point in drawing what you cannot see. Konway stops and keeps its last picture until the desktop is visible again."
+msgstr "Níl aon chiall le rud nach bhfeiceann tú a tharraingt. Stopann Konway agus coinníonn sé an pictiúr deireanach go dtí go bhfuil an deasc le feiceáil arís."
+
+msgid "Pause once this much is covered"
+msgstr "Sos nuair atá an oiread seo clúdaithe"
+
+msgid "Konway pauses only when windows cover the whole screen."
+msgstr "Ní stopann Konway ach nuair a chlúdaíonn fuinneoga an scáileán ar fad."
+
+msgid "Konway keeps running until windows cover %1% of the screen, like the one in the picture. Smaller windows never stop it."
+msgstr "Leanann Konway ar aghaidh go dtí go gclúdaíonn fuinneoga %1% den scáileán, mar atá sa phictiúr. Ní stopann fuinneoga níos lú é riamh."
+
+msgid "All windows open on the same screen count together, and a maximized window counts as the whole screen. Minimized windows and panels do not count. While you are on the desktop or a panel, Konway keeps running."
+msgstr "Comhairtear gach fuinneog oscailte ar an scáileán céanna le chéile, agus comhairtear fuinneog uasmhéadaithe mar an scáileán ar fad. Ní chomhairtear fuinneoga íoslaghdaithe ná painéil. Fad is atá tú ar an deasc nó ar phainéal, leanann Konway ar aghaidh."
+
+msgid "Also pause whenever you use another app"
+msgstr "Sos freisin nuair a úsáideann tú feidhmchlár eile"
+
+msgid "Stops as soon as any window has the focus, however small it is. Konway then runs only while you are on the desktop or a panel."
+msgstr "Stopann sé chomh luath agus a fhaigheann aon fhuinneog fócas, is cuma cé chomh beag. Ansin ní ritheann Konway ach nuair atá tú ar an deasc nó ar phainéal."
+
+msgid "Fine-tuning"
+msgstr "Mionchoigeartú"
+
+msgid "Coarser world"
+msgstr "Domhan níos gairbhe"
+
+msgid "Makes every cell this many times larger, so there is less to compute. The Cell size setting stays as it is."
+msgstr "Déanann sé seo gach cill an oiread seo uaireanta níos mó, sa chaoi go mbíonn níos lú le ríomh. Fanann an socrú “Méid cille” mar a chéile."
+
+msgctxt "multiplier"
+msgid "%1×"
+msgstr "%1×"
+
+msgid "Wake up only as often as needed"
+msgstr "Ná dúisigh ach nuair is gá"
+
+msgid "Matches Konway's internal timer to the speed you chose. Best left on."
+msgstr "Meaitseálann sé seo amadóir inmheánach Konway leis an luas a roghnaigh tú. Is fearr é a fhágáil air."
+
+msgid "Timer rate"
+msgstr "Ráta an amadóra"
+
+msgid "How many times per second Konway checks whether a step is due."
+msgstr "Cé mhéad uair sa soicind a sheiceálann Konway an bhfuil céim le tógáil."
+
+msgid "Show technical details on the desktop"
+msgstr "Taispeáin sonraí teicniúla ar an deasc"
+
+msgid "Adds an overlay and writes to the system log. Useful when you report a problem."
+msgstr "Cuireann sé seo forleagan ar an scáileán agus scríobhann sé i logchomhad an chórais. Úsáideach nuair a thuairiscíonn tú fadhb."
+
+msgid "Classic Life"
+msgstr "Beatha chlasaiceach"
+
+msgid "Conway's original. Gliders travel, small groups blink, crowds rise and calm down again."
+msgstr "Bunriail Conway. Taistealaíonn faoileoirí, caochann grúpaí beaga, fásann sluaite agus ciúnaíonn siad arís."
+
+msgid "Konway is made for this one"
+msgstr "Is dó seo a rinneadh Konway"
+
+msgid "High Life"
+msgstr "High Life"
+
+msgid "Like Classic Life, but a little more fertile. Some shapes copy themselves."
+msgstr "Cosúil le Beatha chlasaiceach, ach beagán níos torthúla. Déanann roinnt cruthanna cóip díobh féin."
+
+msgid "Day & Night"
+msgstr "Lá agus oíche"
+
+msgid "Cells gather into large islands with restless shores."
+msgstr "Bailíonn cealla le chéile ina n-oileáin mhóra a bhfuil cóstaí corracha acu."
+
+msgid "Maze"
+msgstr "Lúbra"
+
+msgid "Corridors grow until they fill the screen, then almost everything stands still."
+msgstr "Fásann pasáistí go dtí go líonann siad an scáileán, ansin stopann beagnach gach rud."
+
+msgid "Lace"
+msgstr "Lása"
+
+msgid "Cells never die. A lace pattern spreads until there is no room left."
+msgstr "Ní fhaigheann cealla bás riamh. Leathann patrún lása go dtí nach bhfuil spás fágtha."
+
+msgid "Sparks"
+msgstr "Splancacha"
+
+msgid "Every cell lives for a single step, so the screen keeps bursting."
+msgstr "Ní mhaireann gach cill ach céim amháin, mar sin bíonn an scáileán ag spréacharnach gan stad."
+
+msgid "Flickers strongly"
+msgstr "Preabann go láidir"
+
+msgid "Everything dies out. Only the new cells Konway adds will show up briefly."
+msgstr "Faigheann gach rud bás. Ní fheicfear ach na cealla nua a chuireann Konway leis, ar feadh tamaill bhig."
+
+msgid "The screen flickers strongly. This is tiring to look at and can be risky for people sensitive to flashing light."
+msgstr "Preabann an scáileán go láidir. Tá sé tuirsiúil le féachaint air, agus d’fhéadfadh sé a bheith contúirteach do dhaoine atá íogair do shoilse preabacha."
+
+msgid "Cells fill almost the whole screen and stay."
+msgstr "Líonann cealla beagnach an scáileán ar fad agus fanann siad."
+
+msgid "After a while almost everything stands still."
+msgstr "Tar éis tamaill stopann beagnach gach rud."
+
+msgid "Life settles down, with a little movement here and there."
+msgstr "Ciúnaíonn an bheatha, le beagán gluaiseachta anseo is ansiúd."
+
+msgid "The world stays in motion."
+msgstr "Fanann an domhan ag gluaiseacht."
+
+msgctxt "list of numbers, %1 is '2, 3' and %2 is the last one"
+msgid "%1 or %2"
+msgstr "%1 nó %2"
+
+msgid "An empty spot always stays empty."
+msgstr "Fanann áit fholamh folamh i gcónaí."
+
+msgid "A new cell is born on an empty spot when exactly %1 of the 8 neighbors are alive."
+msgstr "Beirtear cill nua ar áit fholamh nuair atá go díreach %1 den 8 gcomharsa beo."
+
+msgid "Every living cell dies in the next step."
+msgstr "Faigheann gach cill bheo bás sa chéad chéim eile."
+
+msgid "A living cell never dies."
+msgstr "Ní fhaigheann cill bheo bás riamh."
+
+msgid "A living cell stays alive with %1 living neighbors. Otherwise it dies."
+msgstr "Maireann cill bheo má tá %1 comharsa bheo aici. Mura bhfuil, faigheann sí bás."
+
+msgid "How the world works"
+msgstr "Conas a oibríonn an domhan"
+
+msgid "Birth"
+msgstr "Breith"
+
+msgid "The right number of neighbors brings an empty spot to life."
+msgstr "Tugann an líon ceart comharsan beocht d’áit fholamh."
+
+msgid "Staying alive"
+msgstr "Marthanas"
+
+msgid "With enough company, a cell lives on."
+msgstr "Le dóthain comhluadair, leanann cill uirthi ag maireachtáil."
+
+msgid "Dying"
+msgstr "Bás"
+
+msgid "Too lonely or too crowded, and it dies."
+msgstr "Má tá sí ró-uaigneach nó róphlódaithe, faigheann sí bás."
+
+msgid "In every step, each cell counts how many of the 8 cells around it are alive. A rule is simply a list of which numbers mean birth and which mean staying alive. The pictures show Classic Life."
+msgstr "Ag gach céim, comhaireann gach cill cé mhéad de na 8 gcill timpeall uirthi atá beo. Níl i riail ach an liosta de na líonta a chiallaíonn breith agus na líonta a chiallaíonn marthanas. Taispeánann na pictiúir Beatha chlasaiceach."
+
+msgid "Choose a rule"
+msgstr "Roghnaigh riail"
+
+msgctxt "%1 is the name of a rule"
+msgid "%1 in words"
+msgstr "%1, i bhfocail"
+
+msgid "Your own rule in words"
+msgstr "Do riail féin, i bhfocail"
+
+msgctxt "%1 is a sentence about how a rule behaves"
+msgid "What to expect: %1"
+msgstr "Lena bhfuil súil: %1"
+
+msgid "Make your own rule"
+msgstr "Cum do riail féin"
+
+msgid "Switch the numbers on and off and watch the preview above. In each picture the middle square is the cell itself, and the filled dots are its living neighbors."
+msgstr "Cas uimhreacha air agus as agus féach ar an réamhamharc thuas. I ngach pictiúr is í an chearnóg láir an chill féin, agus is iad na poncanna líonta a comharsana beo."
+
+msgid "A new cell is born when it has this many living neighbors:"
+msgstr "Beirtear cill nua nuair atá an oiread seo comharsan beo aici:"
+
+msgid "Born with %1 living neighbor"
+msgid_plural "Born with %1 living neighbors"
+msgstr[0] "Beirtear í le %1 chomharsa bheo"
+msgstr[1] "Beirtear í le %1 chomharsa bheo"
+msgstr[2] "Beirtear í le %1 chomharsa bheo"
+msgstr[3] "Beirtear í le %1 gcomharsa bheo"
+msgstr[4] "Beirtear í le %1 comharsa bheo"
+
+msgid "A living cell stays alive when it has this many living neighbors:"
+msgstr "Maireann cill bheo nuair atá an oiread seo comharsan beo aici:"
+
+msgid "Stays alive with %1 living neighbor"
+msgid_plural "Stays alive with %1 living neighbors"
+msgstr[0] "Maireann sí le %1 chomharsa bheo"
+msgstr[1] "Maireann sí le %1 chomharsa bheo"
+msgstr[2] "Maireann sí le %1 chomharsa bheo"
+msgstr[3] "Maireann sí le %1 gcomharsa bheo"
+msgstr[4] "Maireann sí le %1 comharsa bheo"
+
+msgid "Good to know"
+msgstr "Eolas úsáideach"
+
+msgid "Gliders, guns and the other ready-made patterns are built for Classic Life. With another rule, Konway adds small random groups instead."
+msgstr "Do Bheatha chlasaiceach a rinneadh faoileoirí, gunnaí agus patrúin réidh eile. Le riail eile, cuireann Konway grúpaí beaga randamacha leis ina n-ionad."
+
+msgid "Back to Classic Life"
+msgstr "Ar ais go Beatha chlasaiceach"
+
+msgid "Rule code"
+msgstr "Cód na rialach"
+
+msgid "The usual short form, for rules you find online: birth numbers after B, staying-alive numbers after S."
+msgstr "An gnáthghiorrúchán do rialacha a aimsíonn tú ar líne: uimhreacha breithe i ndiaidh B, uimhreacha marthanais i ndiaidh S."
+
+msgid "Not a valid code, so the rule stays as it is. It should look like B3/S23."
+msgstr "Ní cód bailí é seo, mar sin fanann an riail mar atá. Ba chóir go mbeadh cuma B3/S23 air."
+
+msgctxt "description of the wallpaper"
+msgid "Conway's Game of Life as a live wallpaper, simulated on the GPU."
+msgstr "Cluiche na Beatha le Conway mar chúlbhrat beo, ag rith ar an gcárta grafaice."

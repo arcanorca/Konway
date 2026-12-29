@@ -22,6 +22,7 @@ Item {
     // Lets tests and tooling jump to a tab.
     property alias currentTabIndex: tabBar.currentIndex
 
+    property string cfg_language
     property string cfg_preset
     property bool cfg_debugLogging
     property string cfg_reseedRequest
@@ -90,6 +91,14 @@ Item {
     property bool cfg_pauseWhenCovered
     property int cfg_pauseCoverPercent
 
+    LayoutMirroring.enabled: L10n.rightToLeft
+    LayoutMirroring.childrenInherit: true
+    Binding {
+        target: L10n
+        property: "language"
+        value: root.cfg_language
+    }
+
     // Shared by every tab: reveals the rarely needed controls.
     property bool showAdvanced: false
 
@@ -109,12 +118,21 @@ Item {
     readonly property color groundColor: classicLook ? cfg_backgroundColor : lookColors.ground
 
     readonly property var tabs: [
-        { source: "configGeneral.qml", label: i18ndc("plasma_wallpaper_com.github.arcanorca.konway", "@title:tab", "Start"), icon: "go-home", keys: ["reseedRequest", "clockMode", "clockHourFormat", "clockShowAmPm", "clockLeadingZero", "clockWhilePaused", "clockScale"] },
-        { source: "configAppearance.qml", label: i18ndc("plasma_wallpaper_com.github.arcanorca.konway", "@title:tab", "Look"), icon: "preferences-desktop-color", keys: ["visualStyle", "flowColorSource", "kilimDye", "smoothMotion", "palette", "aliveColor", "deadColor", "backgroundColor", "cellShape", "cellSize", "dyingFadeEnabled", "dyingFadeTicks"] },
-        { source: "configActivity.qml", label: i18ndc("plasma_wallpaper_com.github.arcanorca.konway", "@title:tab", "Life"), icon: "media-playback-start", keys: ["tps", "wrapEdges", "initialDensity", "autoInject", "injectionStyle", "liveliness", "injectIntervalMs", "minAliveRatio", "rarePatternChance", "forcedInjectChance", "injectorMode", "categoryWeights", "enabledCategories", "maxPatternSize", "allowLargePatterns", "previewPatternId", "cursorDrawEnabled", "cursorBrushSize"] },
-        { source: "configRules.qml", label: i18ndc("plasma_wallpaper_com.github.arcanorca.konway", "@title:tab", "Rules"), icon: "view-grid", keys: ["ruleString"] },
-        { source: "configComfort.qml", label: i18ndc("plasma_wallpaper_com.github.arcanorca.konway", "@title:tab", "Comfort"), icon: "weather-clear-night", keys: ["chillMode", "chillBreathing", "chillSoftFade", "chillGentleInjection", "chillDimEnabled", "chillDimLevel", "chillDimStart", "chillDimEnd", "photosensitiveSafe", "safeContrast", "safeSaturation", "safeUltraLowTpsEnabled", "safeUltraLowTps"] },
-        { source: "configPerformance.qml", label: i18ndc("plasma_wallpaper_com.github.arcanorca.konway", "@title:tab", "Power"), icon: "battery-profile-powersave", keys: ["pauseWhenCovered", "pauseCoverPercent", "pauseWhenHidden", "simDownscale", "syncFpsWithTps", "maxFps", "debugLogging"] }
+        { source: "configGeneral.qml", icon: "go-home", keys: ["reseedRequest", "clockMode", "clockHourFormat", "clockShowAmPm", "clockLeadingZero", "clockWhilePaused", "clockScale", "language"] },
+        { source: "configAppearance.qml", icon: "preferences-desktop-color", keys: ["visualStyle", "flowColorSource", "kilimDye", "smoothMotion", "palette", "aliveColor", "deadColor", "backgroundColor", "cellShape", "cellSize", "dyingFadeEnabled", "dyingFadeTicks"] },
+        { source: "configActivity.qml", icon: "media-playback-start", keys: ["tps", "wrapEdges", "initialDensity", "autoInject", "injectionStyle", "liveliness", "injectIntervalMs", "minAliveRatio", "rarePatternChance", "forcedInjectChance", "injectorMode", "categoryWeights", "enabledCategories", "maxPatternSize", "allowLargePatterns", "previewPatternId", "cursorDrawEnabled", "cursorBrushSize"] },
+        { source: "configRules.qml", icon: "view-grid", keys: ["ruleString"] },
+        { source: "configComfort.qml", icon: "weather-clear-night", keys: ["chillMode", "chillBreathing", "chillSoftFade", "chillGentleInjection", "chillDimEnabled", "chillDimLevel", "chillDimStart", "chillDimEnd", "photosensitiveSafe", "safeContrast", "safeSaturation", "safeUltraLowTpsEnabled", "safeUltraLowTps"] },
+        { source: "configPerformance.qml", icon: "battery-profile-powersave", keys: ["pauseWhenCovered", "pauseCoverPercent", "pauseWhenHidden", "simDownscale", "syncFpsWithTps", "maxFps", "debugLogging"] }
+    ]
+    // Apart from `tabs`, so that another language does not rebuild the tab bar.
+    readonly property var tabLabels: [
+        L10n.trc("@title:tab", "Start"),
+        L10n.trc("@title:tab", "Look"),
+        L10n.trc("@title:tab", "Life"),
+        L10n.trc("@title:tab", "Rules"),
+        L10n.trc("@title:tab", "Comfort"),
+        L10n.trc("@title:tab", "Power")
     ]
     readonly property var currentTab: tabs[tabBar.currentIndex]
 
@@ -213,15 +231,24 @@ Item {
         QQC2.TabBar {
             id: tabBar
             Layout.fillWidth: true
-            readonly property bool roomForText: width > Kirigami.Units.gridUnit * 31
+            // Icons go first when the longest name would not fit beside one.
+            readonly property real longestName: Math.max(...root.tabLabels.map(label => tabFont.advanceWidth(label)))
+            readonly property bool roomForIcons: width / root.tabs.length
+                > longestName + Kirigami.Units.iconSizes.smallMedium + Kirigami.Units.gridUnit * 1.5
+
+            FontMetrics {
+                id: tabFont
+                font: tabBar.font
+            }
 
             Repeater {
                 model: root.tabs
                 delegate: QQC2.TabButton {
                     required property var modelData
-                    text: modelData.label
+                    required property int index
+                    text: root.tabLabels[index]
                     icon.name: modelData.icon
-                    display: tabBar.roomForText ? QQC2.AbstractButton.TextBesideIcon : QQC2.AbstractButton.TextOnly
+                    display: tabBar.roomForIcons ? QQC2.AbstractButton.TextBesideIcon : QQC2.AbstractButton.TextOnly
                 }
             }
         }
@@ -259,7 +286,7 @@ Item {
             QQC2.Label {
                 anchors { left: parent.left; bottom: parent.bottom; margins: Kirigami.Units.smallSpacing }
                 padding: Kirigami.Units.smallSpacing
-                text: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Live preview at real size")
+                text: L10n.tr("Live preview at real size")
                 font: Kirigami.Theme.smallFont
                 color: "white"
                 background: Rectangle {
@@ -284,13 +311,18 @@ Item {
         }
 
         RowLayout {
+            id: footer
+            // Long languages keep the icons of the two buttons and show their names on hover.
+            readonly property bool roomForNames: root.width > advancedSwitch.implicitWidth + Kirigami.Units.gridUnit * 6
+                + tabFont.advanceWidth(resetTabButton.text) + tabFont.advanceWidth(resetAllButton.text)
             Layout.fillWidth: true
             Layout.margins: Kirigami.Units.smallSpacing
             Layout.leftMargin: Kirigami.Units.largeSpacing
             spacing: Kirigami.Units.smallSpacing
 
             QQC2.Switch {
-                text: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Show advanced settings")
+                id: advancedSwitch
+                text: L10n.tr("Show advanced settings")
                 checked: root.showAdvanced
                 onToggled: root.showAdvanced = checked
             }
@@ -300,14 +332,24 @@ Item {
             }
 
             QQC2.Button {
-                text: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Reset This Tab")
+                id: resetTabButton
+                display: footer.roomForNames ? QQC2.AbstractButton.TextBesideIcon : QQC2.AbstractButton.IconOnly
+                QQC2.ToolTip.text: text
+                QQC2.ToolTip.visible: !footer.roomForNames && hovered
+                QQC2.ToolTip.delay: Kirigami.Units.toolTipDelay
+                text: L10n.tr("Reset This Tab")
                 icon.name: "edit-undo"
                 flat: true
                 onClicked: root.resetCurrentTab()
             }
 
             QQC2.Button {
-                text: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Reset All…")
+                id: resetAllButton
+                display: footer.roomForNames ? QQC2.AbstractButton.TextBesideIcon : QQC2.AbstractButton.IconOnly
+                QQC2.ToolTip.text: text
+                QQC2.ToolTip.visible: !footer.roomForNames && hovered
+                QQC2.ToolTip.delay: Kirigami.Units.toolTipDelay
+                text: L10n.tr("Reset All…")
                 icon.name: "edit-reset"
                 flat: true
                 onClicked: resetAllDialog.open()
@@ -317,8 +359,8 @@ Item {
 
     Kirigami.PromptDialog {
         id: resetAllDialog
-        title: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Reset all settings?")
-        subtitle: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Every Konway setting returns to its original value. Nothing changes on the desktop until you press Apply.")
+        title: L10n.tr("Reset all settings?")
+        subtitle: L10n.tr("Every Konway setting returns to its original value. Nothing changes on the desktop until you press Apply.")
         standardButtons: Kirigami.Dialog.Ok | Kirigami.Dialog.Cancel
         onAccepted: root.resetAllDefaults()
     }

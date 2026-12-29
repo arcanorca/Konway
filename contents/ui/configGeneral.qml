@@ -5,6 +5,7 @@ import QtQuick.Window
 import org.kde.kirigami as Kirigami
 import "components"
 import "lib/clockFormat.js" as ClockFormat
+import "lib/languages.js" as Languages
 
 PageScroll {
     id: page
@@ -14,9 +15,9 @@ PageScroll {
     readonly property bool twelveHour: cfg.cfg_clockHourFormat === "12h"
 
     readonly property var profileText: ({
-        "Zen": { title: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Zen"), description: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Slow and soft, with large cells. For a calm background.") },
-        "Balanced": { title: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Balanced"), description: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Always something going on, never in the way. A good start.") },
-        "Lively": { title: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Lively"), description: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Small, quick cells and a busy screen.") }
+        "Zen": { title: L10n.tr("Zen"), description: L10n.tr("Slow and soft, with large cells. For a calm background.") },
+        "Balanced": { title: L10n.tr("Balanced"), description: L10n.tr("Always something going on, never in the way. A good start.") },
+        "Lively": { title: L10n.tr("Lively"), description: L10n.tr("Small, quick cells and a busy screen.") }
     })
 
     function clockSizeIndex(scale) {
@@ -30,8 +31,8 @@ PageScroll {
     }
 
     SettingGroup {
-        title: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Choose a profile")
-        description: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "A profile sets speed, cell size and activity in one go. You can fine-tune everything on the other tabs.")
+        title: L10n.tr("Choose a profile")
+        description: L10n.tr("A profile sets speed, cell size and activity in one go. You can fine-tune everything on the other tabs.")
 
         GridLayout {
             Layout.fillWidth: true
@@ -48,7 +49,7 @@ PageScroll {
 
                     title: page.profileText[modelData].title
                     description: page.profileText[modelData].description
-                    note: i18ndp("plasma_wallpaper_com.github.arcanorca.konway", "%1 step per second", "%1 steps per second", profile.tps)
+                    note: L10n.trp("%1 step per second", "%1 steps per second", profile.tps)
                     selected: page.cfg.cfg_preset === modelData
                     onClicked: page.cfg.applyPracticalPreset(modelData)
 
@@ -67,18 +68,18 @@ PageScroll {
         QQC2.Label {
             Layout.fillWidth: true
             visible: page.cfg.cfg_preset === "Custom"
-            text: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "You are using your own mix. Choosing a profile replaces its speed, cell size and activity.")
+            text: L10n.tr("You are using your own mix. Choosing a profile replaces its speed, cell size and activity.")
             wrapMode: Text.WordWrap
             font: Kirigami.Theme.smallFont
             opacity: 0.8
         }
 
         SettingRow {
-            title: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Start a new world")
-            description: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Clears the desktop and scatters new cells, right away.")
+            title: L10n.tr("Start a new world")
+            description: L10n.tr("Clears the desktop and scatters new cells, right away.")
 
             QQC2.Button {
-                text: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "New World")
+                text: L10n.tr("New World")
                 icon.name: "view-refresh"
                 onClicked: page.cfg.triggerReseed()
             }
@@ -86,11 +87,11 @@ PageScroll {
     }
 
     SettingGroup {
-        title: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Clock")
+        title: L10n.tr("Clock")
 
         SwitchRow {
-            title: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Show a clock in the middle of the world")
-            description: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Drawn from cells. Life flows around it and never covers it.")
+            title: L10n.tr("Show a clock in the middle of the world")
+            description: L10n.tr("Drawn from cells. Life flows around it and never covers it.")
             checked: page.clockOn
             onToggled: on => page.cfg.cfg_clockMode = on ? "Hybrid Local Time" : "Off"
         }
@@ -120,22 +121,22 @@ PageScroll {
                 spacing: Kirigami.Units.largeSpacing
 
                 SliderRow {
-                    title: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Size")
+                    title: L10n.tr("Size")
                     from: 0
                     to: page.clockSizes.length - 1
                     stepSize: 1
                     value: page.clockSizeIndex(page.cfg.cfg_clockScale)
-                    formatter: v => i18ndc("plasma_wallpaper_com.github.arcanorca.konway", "clock size, e.g. 4 of 7", "%1 of %2", Math.round(v) + 1, page.clockSizes.length)
+                    formatter: v => L10n.trc("clock size, e.g. 4 of 7", "%1 of %2", Math.round(v) + 1, page.clockSizes.length)
                     onValueEdited: v => page.cfg.cfg_clockScale = page.clockSizes[Math.round(v)]
                 }
 
                 SettingRow {
-                    title: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Hour format")
+                    title: L10n.tr("Hour format")
 
                     Segmented {
                         options: [
-                            { id: "24h", label: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "24-hour") },
-                            { id: "12h", label: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "12-hour") }
+                            { id: "24h", label: L10n.tr("24-hour") },
+                            { id: "12h", label: L10n.tr("12-hour") }
                         ]
                         current: page.twelveHour ? "12h" : "24h"
                         onPicked: id => page.cfg.cfg_clockHourFormat = id
@@ -144,22 +145,50 @@ PageScroll {
 
                 SwitchRow {
                     visible: page.twelveHour
-                    title: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Show AM or PM")
+                    title: L10n.tr("Show AM or PM")
                     checked: page.cfg.cfg_clockShowAmPm
                     onToggled: on => page.cfg.cfg_clockShowAmPm = on
                 }
 
                 SwitchRow {
                     visible: page.twelveHour
-                    title: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Two digits for the hour, as in 09:05")
+                    title: L10n.tr("Two digits for the hour, as in 09:05")
                     checked: page.cfg.cfg_clockLeadingZero
                     onToggled: on => page.cfg.cfg_clockLeadingZero = on
                 }
 
                 SwitchRow {
-                    title: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Keep time while Konway is paused")
+                    title: L10n.tr("Keep time while Konway is paused")
                     checked: page.cfg.cfg_clockWhilePaused
                     onToggled: on => page.cfg.cfg_clockWhilePaused = on
+                }
+            }
+        }
+    }
+
+    SettingGroup {
+        title: L10n.tr("Language")
+
+        SettingRow {
+            title: L10n.tr("Language of Konway")
+            description: L10n.tr("Changes only Konway's texts. The rest of your system stays as it is.")
+
+            Kirigami.Icon {
+                Layout.preferredWidth: Kirigami.Units.iconSizes.smallMedium
+                Layout.preferredHeight: Kirigami.Units.iconSizes.smallMedium
+                source: "preferences-desktop-locale"
+            }
+
+            QQC2.ComboBox {
+                Layout.preferredWidth: Kirigami.Units.gridUnit * 13
+                wheelEnabled: false
+                model: [{ code: "", name: L10n.tr("System language (%1)", Languages.nameOf(L10n.systemLanguage)) }].concat(Languages.list)
+                textRole: "name"
+                currentIndex: Math.max(0, model.findIndex(entry => entry.code === page.cfg.cfg_language))
+                Accessible.name: L10n.tr("Language of Konway")
+                onActivated: index => {
+                    page.cfg.cfg_language = model[index].code;
+                    currentIndex = Qt.binding(() => Math.max(0, model.findIndex(entry => entry.code === page.cfg.cfg_language)));
                 }
             }
         }

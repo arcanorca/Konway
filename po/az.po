@@ -1,0 +1,816 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Konway\n"
+"Report-Msgid-Bugs-To: \n"
+"Language: az\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Konway needs hardware-accelerated graphics (OpenGL or Vulkan), but Plasma is using software rendering on this system."
+msgstr "Konway aparat sürətləndirməli qrafika (OpenGL və ya Vulkan) tələb edir, lakin Plasma bu sistemdə proqram təsvirindən istifadə edir."
+
+msgctxt "percentage"
+msgid "%1%"
+msgstr "%1%"
+
+msgctxt "@title:tab"
+msgid "Start"
+msgstr "Başlanğıc"
+
+msgctxt "@title:tab"
+msgid "Look"
+msgstr "Görünüş"
+
+msgctxt "@title:tab"
+msgid "Life"
+msgstr "Həyat"
+
+msgctxt "@title:tab"
+msgid "Rules"
+msgstr "Qaydalar"
+
+msgctxt "@title:tab"
+msgid "Comfort"
+msgstr "Rahatlıq"
+
+msgctxt "@title:tab"
+msgid "Power"
+msgstr "Enerji"
+
+msgid "Live preview at real size"
+msgstr "Həqiqi ölçüdə canlı önbaxış"
+
+msgid "Show advanced settings"
+msgstr "Əlavə ayarları göstər"
+
+msgid "Reset This Tab"
+msgstr "Bu vərəqi sıfırla"
+
+msgid "Reset All…"
+msgstr "Hamısını sıfırla…"
+
+msgid "Reset all settings?"
+msgstr "Bütün ayarlar sıfırlansın?"
+
+msgid "Every Konway setting returns to its original value. Nothing changes on the desktop until you press Apply."
+msgstr "Konway-in bütün ayarları ilkin qiymətinə qayıdır. “Tətbiq et” düyməsini basana qədər iş masasında heç nə dəyişmir."
+
+msgid "Gliders"
+msgstr "Planerlər"
+
+msgid "Spaceships"
+msgstr "Kosmik gəmilər"
+
+msgid "Growth seeds"
+msgstr "Böyümə toxumları"
+
+msgid "Blinkers"
+msgstr "Yanıb-sönənlər"
+
+msgid "Glider guns"
+msgstr "Planer topları"
+
+msgid "Still shapes"
+msgstr "Hərəkətsiz fiqurlar"
+
+msgid "Small shapes that cross the screen."
+msgstr "Ekranı başdan-başa keçən kiçik fiqurlar."
+
+msgid "Travelers"
+msgstr "Səyyahlar"
+
+msgid "A few cells that grow into a crowd."
+msgstr "Bir neçə hüceyrədən böyük bir izdiham yaranır."
+
+msgid "One may appear when a world starts, firing gliders."
+msgstr "Yeni dünya başlayanda biri görünüb planer ata bilər."
+
+msgid "Larger travelers."
+msgstr "Daha böyük səyyahlar."
+
+msgid "Stay in place and pulse."
+msgstr "Yerində qalıb nəbz kimi döyünür."
+
+msgid "Fire gliders without end."
+msgstr "Dayanmadan planer atır."
+
+msgid "Quiet shapes that never change."
+msgstr "Heç vaxt dəyişməyən sakit fiqurlar."
+
+msgid "Very quiet"
+msgstr "Çox sakit"
+
+msgid "Calm"
+msgstr "Sakit"
+
+msgid "Moderate"
+msgstr "Orta"
+
+msgid "Busy"
+msgstr "Canlı"
+
+msgid "Very busy"
+msgstr "Çox canlı"
+
+msgid "Pace"
+msgstr "Temp"
+
+msgid "Speed"
+msgstr "Sürət"
+
+msgid "How often the world takes a step. 1 to 3 is relaxing, above 6 is lively."
+msgstr "Dünyanın nə qədər tez-tez addım atması. 1-dən 3-ə qədər sakitləşdirici, 6-dan yuxarı canlıdır."
+
+msgctxt "simulation steps per second"
+msgid "%1 per second"
+msgstr "Saniyədə %1"
+
+msgctxt "speed"
+msgid "Slow"
+msgstr "Yavaş"
+
+msgctxt "speed"
+msgid "Fast"
+msgstr "Sürətli"
+
+msgid "Keeping the world alive"
+msgstr "Dünyanı canlı saxlamaq"
+
+msgid "Add new life"
+msgstr "Yeni həyat əlavə et"
+
+msgid "Left alone, every world calms down in the end. Konway can add new cells to keep it going."
+msgstr "Öz başına buraxılan hər dünya sonda sakitləşir. Konway davam etməsi üçün yeni hüceyrələr əlavə edə bilər."
+
+msgid "How much"
+msgstr "Nə qədər"
+
+msgid "Higher values refill quiet areas sooner."
+msgstr "Yüksək qiymətlərdə sakit yerlər daha tez dolur."
+
+msgctxt "amount of new life"
+msgid "Quiet"
+msgstr "Sakit"
+
+msgctxt "amount of new life"
+msgid "Busy"
+msgstr "Canlı"
+
+msgid "Where"
+msgstr "Haraya"
+
+msgid "Konway looks for areas that have gone quiet and adds life there."
+msgstr "Konway sakitləşmiş yerləri tapır və həyatı oraya əlavə edir."
+
+msgid "New cells arrive at random places on a timer, as in older versions of Konway."
+msgstr "Yeni hüceyrələr Konway-in köhnə versiyalarında olduğu kimi vaxtaşırı təsadüfi yerlərə gəlir."
+
+msgid "Quiet Areas"
+msgstr "Sakit yerlər"
+
+msgid "Anywhere"
+msgstr "İstənilən yer"
+
+msgid "Check every"
+msgstr "Yoxlama aralığı"
+
+msgctxt "seconds"
+msgid "%1 s"
+msgstr "%1 san"
+
+msgid "Refill below"
+msgstr "Bundan az olanda doldur"
+
+msgid "New life arrives when fewer parts of the screen than this have living cells."
+msgstr "Ekranın canlı hüceyrə olan hissəsi bundan az olanda yeni həyat gəlir."
+
+msgid "Surprise chance"
+msgstr "Sürpriz ehtimalı"
+
+msgid "Chance that a check adds something even when the screen is full enough."
+msgstr "Ekran kifayət qədər dolu olsa belə, yoxlamanın nəsə əlavə etmə ehtimalı."
+
+msgid "What may appear"
+msgstr "Nələr görünə bilər"
+
+msgid "Small random groups. Gliders and other ready-made patterns need the Classic Life rule, which you can choose on the Rules tab."
+msgstr "Kiçik təsadüfi qruplar. Planerlər və digər hazır naxışlar “Klassik həyat” qaydasını tələb edir; onu “Qaydalar” vərəqindən seçə bilərsiniz."
+
+msgid "Pattern choice"
+msgstr "Naxış seçimi"
+
+msgid "Mixed"
+msgstr "Qarışıq"
+
+msgid "Famous patterns"
+msgstr "Məşhur naxışlar"
+
+msgid "Small patterns"
+msgstr "Kiçik naxışlar"
+
+msgid "Extra growth seeds"
+msgstr "Əlavə böyümə toxumları"
+
+msgid "Chance that a growth seed is chosen instead of another pattern."
+msgstr "Başqa naxış əvəzinə böyümə toxumunun seçilmə ehtimalı."
+
+msgid "Largest pattern"
+msgstr "Ən böyük naxış"
+
+msgid "Patterns wider or taller than this are left out."
+msgstr "Bundan enli və ya hündür naxışlar istifadə edilmir."
+
+msgid "cells"
+msgstr "hüceyrə"
+
+msgid "No size limit"
+msgstr "Ölçü məhdudiyyəti yoxdur"
+
+msgid "Mouse"
+msgstr "Siçan"
+
+msgid "Draw on the desktop"
+msgstr "İş masasında çək"
+
+msgid "Click to release a glider, or hold and drag to paint living cells."
+msgstr "Planer buraxmaq üçün klikləyin, canlı hüceyrə çəkmək üçün basıb sürüşdürün."
+
+msgid "Brush size"
+msgstr "Fırça ölçüsü"
+
+msgid "World"
+msgstr "Dünya"
+
+msgid "Endless edges"
+msgstr "Sonsuz kənarlar"
+
+msgid "What leaves the screen on one side comes back on the other."
+msgstr "Ekranın bir tərəfindən çıxan o biri tərəfdən qayıdır."
+
+msgid "Shapes break up when they reach the edge of the screen."
+msgstr "Fiqurlar ekranın kənarına çatanda dağılır."
+
+msgid "Cells at the start"
+msgstr "Başlanğıcda hüceyrələr"
+
+msgid "This is very crowded. Most cells will die in the first few steps."
+msgstr "Bura çox sıxdır. Hüceyrələrin çoxu ilk bir neçə addımda öləcək."
+
+msgid "How much of the screen is filled when a new world begins."
+msgstr "Yeni dünya başlayanda ekranın nə qədərinin dolu olması."
+
+msgid "Pattern library"
+msgstr "Naxış kitabxanası"
+
+msgid "%1 patterns collected by Game of Life fans. Release one on the desktop to see it at work."
+msgstr "Həyat oyunu həvəskarlarının topladığı %1 naxış. Birini iş masasına buraxıb necə işlədiyinə baxın."
+
+msgid "Kind of pattern"
+msgstr "Naxışın növü"
+
+msgid "All kinds"
+msgstr "Bütün növlər"
+
+msgctxt "pattern kind, width and height"
+msgid "%1, %2 × %3 cells"
+msgstr "%1, %2 × %3 hüceyrə"
+
+msgid "Release"
+msgstr "Burax"
+
+msgid "No patterns match"
+msgstr "Uyğun naxış yoxdur"
+
+msgid "Classic"
+msgstr "Klassik"
+
+msgid "Crisp cells in the colors you choose."
+msgstr "Seçdiyiniz rənglərdə aydın hüceyrələr."
+
+msgid "Flow"
+msgstr "Axın"
+
+msgid "Soft shapes with colors that drift slowly across the screen."
+msgstr "Ekranda yavaş-yavaş axan rənglərlə yumşaq formalar."
+
+msgid "Every cell is a woven knot, colored by its family."
+msgstr "Hər hüceyrə öz ailəsinin rəngində toxunmuş bir ilmədir."
+
+msgid "Kilim"
+msgstr "Kilim"
+
+msgctxt "dark red natural dye"
+msgid "Madder"
+msgstr "Boyaqotu"
+
+msgctxt "dark blue natural dye"
+msgid "Indigo"
+msgstr "İndiqo"
+
+msgctxt "undyed light wool"
+msgid "Wool"
+msgstr "Yun"
+
+msgid "Look"
+msgstr "Görünüş"
+
+msgid "Color comes from"
+msgstr "Rəngin mənbəyi"
+
+msgid "Each cell inherits the color of the cells it was born from, so groups stay recognizable."
+msgstr "Hər hüceyrə doğulduğu hüceyrələrin rəngini alır, ona görə qruplar tanınır."
+
+msgid "Colors lie across the screen like light, and cells take the color of the place they are in."
+msgstr "Rənglər ekrana işıq kimi yayılır və hüceyrələr olduqları yerin rəngini alır."
+
+msgctxt "color comes from"
+msgid "Place"
+msgstr "Yer"
+
+msgctxt "color comes from"
+msgid "Family"
+msgstr "Ailə"
+
+msgid "Dye"
+msgstr "Boya"
+
+msgid "The natural dye that sets the ground and yarn colors."
+msgstr "Zəminin və ipliklərin rəngini müəyyən edən təbii boya."
+
+msgid "Smooth changes"
+msgstr "Yumşaq keçidlər"
+
+msgid "Cells grow and fade instead of switching at once. Turn it off to save power."
+msgstr "Hüceyrələr birdən dəyişmək əvəzinə böyüyüb solur. Enerjiyə qənaət üçün söndürün."
+
+msgid "Colors"
+msgstr "Rənglər"
+
+msgid "Show All %1 Palettes"
+msgstr "%1 palitranın hamısını göstər"
+
+msgid "Show Fewer"
+msgstr "Daha az göstər"
+
+msgid "Your own colors"
+msgstr "Öz rəngləriniz"
+
+msgid "Change any of the three to make your own palette."
+msgstr "Öz palitranızı yaratmaq üçün üçündən birini dəyişin."
+
+msgid "You are using your own palette."
+msgstr "Öz palitranızdan istifadə edirsiniz."
+
+msgid "Color of living cells"
+msgstr "Canlı hüceyrələrin rəngi"
+
+msgid "Living"
+msgstr "Canlı"
+
+msgid "Color of empty cells"
+msgstr "Boş hüceyrələrin rəngi"
+
+msgid "Empty"
+msgstr "Boş"
+
+msgid "Color behind the cells"
+msgstr "Hüceyrələrin arxasındakı rəng"
+
+msgid "Ground"
+msgstr "Zəmin"
+
+msgid "Cells"
+msgstr "Hüceyrələr"
+
+msgid "Cell size"
+msgstr "Hüceyrə ölçüsü"
+
+msgid "Large cells look bold and calm. Small ones leave room for bigger patterns but need more power."
+msgstr "Böyük hüceyrələr aydın və sakit görünür. Kiçiklər böyük naxışlara yer açır, amma daha çox enerji istəyir."
+
+msgctxt "size in pixels"
+msgid "%1 px"
+msgstr "%1 px"
+
+msgctxt "cell size"
+msgid "Tiny"
+msgstr "Lap kiçik"
+
+msgctxt "cell size"
+msgid "Large"
+msgstr "Böyük"
+
+msgid "Shape"
+msgstr "Forma"
+
+msgid "Squares"
+msgstr "Kvadratlar"
+
+msgid "Dots"
+msgstr "Nöqtələr"
+
+msgid "Dots on a Grid"
+msgstr "Tor üzərində nöqtələr"
+
+msgid "Leave a trail"
+msgstr "İz burax"
+
+msgid "Cells fade away when they die instead of vanishing."
+msgstr "Ölən hüceyrələr birdən itmir, yavaş-yavaş solur."
+
+msgid "Trail length"
+msgstr "İzin uzunluğu"
+
+msgid "%1 step"
+msgid_plural "%1 steps"
+msgstr[0] "%1 addım"
+msgstr[1] "%1 addım"
+
+msgid "Off"
+msgstr "Sönülü"
+
+msgid "Slight"
+msgstr "Yüngül"
+
+msgid "Deep"
+msgstr "Dərin"
+
+msgid "Gentle"
+msgstr "Mülayim"
+
+msgid "Zen mode"
+msgstr "Zen rejimi"
+
+msgid "Make the world calmer"
+msgstr "Dünyanı sakitləşdir"
+
+msgid "Softer movement, longer trails and gentler new life. The Zen profile turns this on too."
+msgstr "Daha yumşaq hərəkət, daha uzun izlər və daha mülayim yeni həyat. “Zen” profili də bunu yandırır."
+
+msgid "Breathing"
+msgstr "Nəfəs"
+
+msgid "The speed rises and falls slowly, like breath."
+msgstr "Sürət nəfəs kimi yavaş-yavaş artıb azalır."
+
+msgid "Long, soft trails"
+msgstr "Uzun, yumşaq izlər"
+
+msgid "Gentle new life"
+msgstr "Mülayim yeni həyat"
+
+msgid "Mostly drifting gliders instead of sudden crowds."
+msgstr "Qəfil izdihamlar əvəzinə əsasən süzən planerlər."
+
+msgid "Dim in the evening"
+msgstr "Axşamlar qaralt"
+
+msgid "Darkens the wallpaper during the hours you choose."
+msgstr "Seçdiyiniz saatlarda divar kağızını qaraldır."
+
+msgid "How dark"
+msgstr "Nə qədər qaranlıq"
+
+msgid "The preview above shows it now, whatever the time."
+msgstr "Yuxarıdakı önbaxış saatdan asılı olmayaraq bunu indi göstərir."
+
+msgid "Hours"
+msgstr "Saatlar"
+
+msgid "Both times are the same, so the wallpaper never dims."
+msgstr "Hər iki vaxt eynidir, ona görə divar kağızı heç vaxt qaralmır."
+
+msgid "Dimming starts at"
+msgstr "Qaralmanın başlanğıcı"
+
+msgid "Dimming ends at"
+msgstr "Qaralmanın sonu"
+
+msgid "Easy on the eyes"
+msgstr "Gözə rahat"
+
+msgid "Reduce contrast and flicker"
+msgstr "Kontrastı və titrəməni azalt"
+
+msgid "Softens the colors, keeps the speed at 12 steps per second or less, and adds new life more slowly. This lowers the strain of flashing cells but is not a medical safeguard."
+msgstr "Rəngləri yumşaldır, sürəti saniyədə ən çox 12 addımda saxlayır və yeni həyatı daha yavaş əlavə edir. Bu, yanıb-sönən hüceyrələrin yorğunluğunu azaldır, amma tibbi qoruma deyil."
+
+msgid "Contrast"
+msgstr "Kontrast"
+
+msgid "Color strength"
+msgstr "Rəng gücü"
+
+msgid "Slow it down further"
+msgstr "Daha da yavaşlat"
+
+msgid "Share of normal speed"
+msgstr "Adi sürətin payı"
+
+msgid "Slow and soft, with large cells. For a calm background."
+msgstr "Böyük hüceyrələrlə yavaş və yumşaq. Sakit arxa fon üçün."
+
+msgid "Zen"
+msgstr "Zen"
+
+msgid "Always something going on, never in the way. A good start."
+msgstr "Həmişə nəsə baş verir, amma heç vaxt mane olmur. Yaxşı başlanğıcdır."
+
+msgid "Balanced"
+msgstr "Balanslı"
+
+msgid "Lively"
+msgstr "Canlı"
+
+msgid "Small, quick cells and a busy screen."
+msgstr "Kiçik, sürətli hüceyrələr və hərəkətli ekran."
+
+msgid "Choose a profile"
+msgstr "Profil seçin"
+
+msgid "A profile sets speed, cell size and activity in one go. You can fine-tune everything on the other tabs."
+msgstr "Profil sürəti, hüceyrə ölçüsünü və canlılığı bir dəfəyə təyin edir. Qalan vərəqlərdə hər şeyi dəqiq tənzimləyə bilərsiniz."
+
+msgid "%1 step per second"
+msgid_plural "%1 steps per second"
+msgstr[0] "Saniyədə %1 addım"
+msgstr[1] "Saniyədə %1 addım"
+
+msgid "You are using your own mix. Choosing a profile replaces its speed, cell size and activity."
+msgstr "Öz qarışığınızdan istifadə edirsiniz. Profil seçmək sürəti, hüceyrə ölçüsünü və canlılığı əvəz edir."
+
+msgid "Start a new world"
+msgstr "Yeni dünya başlat"
+
+msgid "Clears the desktop and scatters new cells, right away."
+msgstr "İş masasını təmizləyir və dərhal yeni hüceyrələr səpir."
+
+msgid "New World"
+msgstr "Yeni dünya"
+
+msgid "Clock"
+msgstr "Saat"
+
+msgid "Show a clock in the middle of the world"
+msgstr "Dünyanın ortasında saat göstər"
+
+msgid "Drawn from cells. Life flows around it and never covers it."
+msgstr "Hüceyrələrdən çəkilir. Həyat onun ətrafından axır və heç vaxt üstünü örtmür."
+
+msgid "Size"
+msgstr "Ölçü"
+
+msgctxt "clock size, e.g. 4 of 7"
+msgid "%1 of %2"
+msgstr "%1 / %2"
+
+msgid "Hour format"
+msgstr "Saat formatı"
+
+msgid "24-hour"
+msgstr "24 saat"
+
+msgid "12-hour"
+msgstr "12 saat"
+
+msgid "Show AM or PM"
+msgstr "AM və ya PM göstər"
+
+msgid "Two digits for the hour, as in 09:05"
+msgstr "Saat üçün iki rəqəm, 09:05 kimi"
+
+msgid "Keep time while Konway is paused"
+msgstr "Konway fasilədə olanda da saat işləsin"
+
+msgid "Language"
+msgstr "Dil"
+
+msgid "Language of Konway"
+msgstr "Konway-in dili"
+
+msgid "Changes only Konway's texts. The rest of your system stays as it is."
+msgstr "Yalnız Konway-in mətnlərini dəyişir. Sistemin qalanı olduğu kimi qalır."
+
+msgid "System language (%1)"
+msgstr "Sistem dili (%1)"
+
+msgid "Pause to save power"
+msgstr "Enerjiyə qənaət üçün fasilə"
+
+msgid "Pause when windows cover the desktop"
+msgstr "Pəncərələr iş masasını örtəndə fasilə ver"
+
+msgid "There is no point in drawing what you cannot see. Konway stops and keeps its last picture until the desktop is visible again."
+msgstr "Görmədiyiniz şeyi çəkməyin mənası yoxdur. Konway dayanır və iş masası yenidən görünənə qədər son görüntüsünü saxlayır."
+
+msgid "Pause once this much is covered"
+msgstr "Bu qədər örtüləndə fasilə ver"
+
+msgid "Konway pauses only when windows cover the whole screen."
+msgstr "Konway yalnız pəncərələr bütün ekranı örtəndə fasilə verir."
+
+msgid "Konway keeps running until windows cover %1% of the screen, like the one in the picture. Smaller windows never stop it."
+msgstr "Pəncərələr ekranın %1% hissəsini örtənə qədər Konway işləyir; şəkildəki pəncərə bu böyüklükdədir. Daha kiçik pəncərələr onu heç vaxt dayandırmır."
+
+msgid "All windows open on the same screen count together, and a maximized window counts as the whole screen. Minimized windows and panels do not count. While you are on the desktop or a panel, Konway keeps running."
+msgstr "Eyni ekranda açıq olan bütün pəncərələr birlikdə sayılır və tam açılmış pəncərə bütün ekran sayılır. Yığılmış pəncərələr və panellər sayılmır. İş masasında və ya paneldə olduğunuz müddətdə Konway işləyir."
+
+msgid "Also pause whenever you use another app"
+msgstr "Başqa tətbiqdən istifadə edəndə də fasilə ver"
+
+msgid "Stops as soon as any window has the focus, however small it is. Konway then runs only while you are on the desktop or a panel."
+msgstr "Nə qədər kiçik olsa da, hər hansı pəncərə aktiv olan kimi dayanır. Onda Konway yalnız iş masasında və ya paneldə olanda işləyir."
+
+msgid "Fine-tuning"
+msgstr "Dəqiq tənzimləmə"
+
+msgid "Coarser world"
+msgstr "Daha kobud dünya"
+
+msgid "Makes every cell this many times larger, so there is less to compute. The Cell size setting stays as it is."
+msgstr "Hər hüceyrəni bu qədər dəfə böyüdür, ona görə hesablama azalır. “Hüceyrə ölçüsü” ayarı dəyişmir."
+
+msgctxt "multiplier"
+msgid "%1×"
+msgstr "%1×"
+
+msgid "Wake up only as often as needed"
+msgstr "Yalnız lazım olanda oyan"
+
+msgid "Matches Konway's internal timer to the speed you chose. Best left on."
+msgstr "Konway-in daxili taymerini seçdiyiniz sürətə uyğunlaşdırır. Yanılı qalması yaxşıdır."
+
+msgid "Timer rate"
+msgstr "Taymerin tezliyi"
+
+msgid "How many times per second Konway checks whether a step is due."
+msgstr "Konway-in saniyədə neçə dəfə addım vaxtının çatdığını yoxlaması."
+
+msgid "Show technical details on the desktop"
+msgstr "İş masasında texniki təfərrüatları göstər"
+
+msgid "Adds an overlay and writes to the system log. Useful when you report a problem."
+msgstr "Ekrana məlumat qatı əlavə edir və sistem jurnalına yazır. Problem bildirəndə faydalıdır."
+
+msgid "Classic Life"
+msgstr "Klassik həyat"
+
+msgid "Conway's original. Gliders travel, small groups blink, crowds rise and calm down again."
+msgstr "Konveyin orijinalı. Planerlər gəzir, kiçik qruplar yanıb-sönür, izdihamlar böyüyüb yenə sakitləşir."
+
+msgid "Konway is made for this one"
+msgstr "Konway məhz bunun üçün yaradılıb"
+
+msgid "High Life"
+msgstr "High Life"
+
+msgid "Like Classic Life, but a little more fertile. Some shapes copy themselves."
+msgstr "Klassik həyat kimidir, amma bir az daha məhsuldardır. Bəzi fiqurlar özünü köçürür."
+
+msgid "Day & Night"
+msgstr "Gecə və gündüz"
+
+msgid "Cells gather into large islands with restless shores."
+msgstr "Hüceyrələr sahilləri narahat olan böyük adalara toplaşır."
+
+msgid "Maze"
+msgstr "Labirint"
+
+msgid "Corridors grow until they fill the screen, then almost everything stands still."
+msgstr "Dəhlizlər ekranı doldurana qədər böyüyür, sonra demək olar ki, hər şey dayanır."
+
+msgid "Lace"
+msgstr "Krujeva"
+
+msgid "Cells never die. A lace pattern spreads until there is no room left."
+msgstr "Hüceyrələr heç vaxt ölmür. Krujeva naxışı yer qalmayana qədər yayılır."
+
+msgid "Sparks"
+msgstr "Qığılcımlar"
+
+msgid "Every cell lives for a single step, so the screen keeps bursting."
+msgstr "Hər hüceyrə yalnız bir addım yaşayır, ona görə ekran dayanmadan qığılcımlanır."
+
+msgid "Flickers strongly"
+msgstr "Güclü titrəyir"
+
+msgid "Everything dies out. Only the new cells Konway adds will show up briefly."
+msgstr "Hər şey ölüb gedir. Yalnız Konway-in əlavə etdiyi yeni hüceyrələr qısa müddət görünür."
+
+msgid "The screen flickers strongly. This is tiring to look at and can be risky for people sensitive to flashing light."
+msgstr "Ekran güclü titrəyir. Baxmaq yorucudur və yanıb-sönən işığa həssas insanlar üçün təhlükəli ola bilər."
+
+msgid "Cells fill almost the whole screen and stay."
+msgstr "Hüceyrələr demək olar ki, bütün ekranı doldurur və qalır."
+
+msgid "After a while almost everything stands still."
+msgstr "Bir müddət sonra demək olar ki, hər şey dayanır."
+
+msgid "Life settles down, with a little movement here and there."
+msgstr "Həyat sakitləşir, orada-burada bir az hərəkət qalır."
+
+msgid "The world stays in motion."
+msgstr "Dünya hərəkətdə qalır."
+
+msgctxt "list of numbers, %1 is '2, 3' and %2 is the last one"
+msgid "%1 or %2"
+msgstr "%1 və ya %2"
+
+msgid "An empty spot always stays empty."
+msgstr "Boş yer həmişə boş qalır."
+
+msgid "A new cell is born on an empty spot when exactly %1 of the 8 neighbors are alive."
+msgstr "8 qonşudan düz %1 ədədi canlı olanda boş yerdə yeni hüceyrə doğulur."
+
+msgid "Every living cell dies in the next step."
+msgstr "Hər canlı hüceyrə növbəti addımda ölür."
+
+msgid "A living cell never dies."
+msgstr "Canlı hüceyrə heç vaxt ölmür."
+
+msgid "A living cell stays alive with %1 living neighbors. Otherwise it dies."
+msgstr "Canlı hüceyrə %1 canlı qonşu ilə sağ qalır. Yoxsa ölür."
+
+msgid "How the world works"
+msgstr "Dünya necə işləyir"
+
+msgid "Birth"
+msgstr "Doğum"
+
+msgid "The right number of neighbors brings an empty spot to life."
+msgstr "Qonşuların düzgün sayı boş yerə can verir."
+
+msgid "Staying alive"
+msgstr "Sağ qalma"
+
+msgid "With enough company, a cell lives on."
+msgstr "Kifayət qədər yoldaşı olan hüceyrə yaşamağa davam edir."
+
+msgid "Dying"
+msgstr "Ölüm"
+
+msgid "Too lonely or too crowded, and it dies."
+msgstr "Çox tənha və ya çox sıxlıqda olan hüceyrə ölür."
+
+msgid "In every step, each cell counts how many of the 8 cells around it are alive. A rule is simply a list of which numbers mean birth and which mean staying alive. The pictures show Classic Life."
+msgstr "Hər addımda hər hüceyrə ətrafındakı 8 hüceyrədən neçəsinin canlı olduğunu sayır. Qayda sadəcə hansı sayların doğum, hansıların sağ qalma demək olduğunu göstərən siyahıdır. Şəkillər Klassik həyatı göstərir."
+
+msgid "Choose a rule"
+msgstr "Qayda seçin"
+
+msgctxt "%1 is the name of a rule"
+msgid "%1 in words"
+msgstr "Sözlə: %1"
+
+msgid "Your own rule in words"
+msgstr "Öz qaydanız sözlə"
+
+msgctxt "%1 is a sentence about how a rule behaves"
+msgid "What to expect: %1"
+msgstr "Nə gözləməli: %1"
+
+msgid "Make your own rule"
+msgstr "Öz qaydanızı yaradın"
+
+msgid "Switch the numbers on and off and watch the preview above. In each picture the middle square is the cell itself, and the filled dots are its living neighbors."
+msgstr "Rəqəmləri yandırıb-söndürün və yuxarıdakı önbaxışa baxın. Hər şəkildə ortadakı kvadrat hüceyrənin özüdür, dolu nöqtələr isə onun canlı qonşularıdır."
+
+msgid "A new cell is born when it has this many living neighbors:"
+msgstr "Bu qədər canlı qonşusu olanda yeni hüceyrə doğulur:"
+
+msgid "Born with %1 living neighbor"
+msgid_plural "Born with %1 living neighbors"
+msgstr[0] "%1 canlı qonşu ilə doğulur"
+msgstr[1] "%1 canlı qonşu ilə doğulur"
+
+msgid "A living cell stays alive when it has this many living neighbors:"
+msgstr "Bu qədər canlı qonşusu olanda canlı hüceyrə sağ qalır:"
+
+msgid "Stays alive with %1 living neighbor"
+msgid_plural "Stays alive with %1 living neighbors"
+msgstr[0] "%1 canlı qonşu ilə sağ qalır"
+msgstr[1] "%1 canlı qonşu ilə sağ qalır"
+
+msgid "Good to know"
+msgstr "Bilmək yaxşıdır"
+
+msgid "Gliders, guns and the other ready-made patterns are built for Classic Life. With another rule, Konway adds small random groups instead."
+msgstr "Planerlər, toplar və digər hazır naxışlar Klassik həyat üçün yaradılıb. Başqa qayda ilə Konway bunların əvəzinə kiçik təsadüfi qruplar əlavə edir."
+
+msgid "Back to Classic Life"
+msgstr "Klassik həyata qayıt"
+
+msgid "Rule code"
+msgstr "Qayda kodu"
+
+msgid "The usual short form, for rules you find online: birth numbers after B, staying-alive numbers after S."
+msgstr "İnternetdə tapdığınız qaydalar üçün adi qısa yazılış: B-dən sonra doğum sayları, S-dən sonra sağ qalma sayları."
+
+msgid "Not a valid code, so the rule stays as it is. It should look like B3/S23."
+msgstr "Kod düzgün deyil, ona görə qayda olduğu kimi qalır. B3/S23 kimi görünməlidir."
+
+msgctxt "description of the wallpaper"
+msgid "Conway's Game of Life as a live wallpaper, simulated on the GPU."
+msgstr "Konveyin Həyat oyunu qrafik kartda hesablanan canlı divar kağızı kimi."

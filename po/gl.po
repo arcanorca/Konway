@@ -1,0 +1,816 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Konway\n"
+"Report-Msgid-Bugs-To: \n"
+"Language: gl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Konway needs hardware-accelerated graphics (OpenGL or Vulkan), but Plasma is using software rendering on this system."
+msgstr "Konway precisa gráficos con aceleración por hardware (OpenGL ou Vulkan), pero Plasma está a usar a renderización por software neste sistema."
+
+msgctxt "percentage"
+msgid "%1%"
+msgstr "%1 %"
+
+msgctxt "@title:tab"
+msgid "Start"
+msgstr "Inicio"
+
+msgctxt "@title:tab"
+msgid "Look"
+msgstr "Aparencia"
+
+msgctxt "@title:tab"
+msgid "Life"
+msgstr "Vida"
+
+msgctxt "@title:tab"
+msgid "Rules"
+msgstr "Regras"
+
+msgctxt "@title:tab"
+msgid "Comfort"
+msgstr "Comodidade"
+
+msgctxt "@title:tab"
+msgid "Power"
+msgstr "Enerxía"
+
+msgid "Live preview at real size"
+msgstr "Vista previa en directo a tamaño real"
+
+msgid "Show advanced settings"
+msgstr "Amosar a configuración avanzada"
+
+msgid "Reset This Tab"
+msgstr "Restabelecer este separador"
+
+msgid "Reset All…"
+msgstr "Restabelecer todo…"
+
+msgid "Reset all settings?"
+msgstr "Restabelecer toda a configuración?"
+
+msgid "Every Konway setting returns to its original value. Nothing changes on the desktop until you press Apply."
+msgstr "Toda a configuración de Konway volve ao valor orixinal. Nada cambia no escritorio ata que prema «Aplicar»."
+
+msgid "Gliders"
+msgstr "Planadores"
+
+msgid "Spaceships"
+msgstr "Naves espaciais"
+
+msgid "Growth seeds"
+msgstr "Sementes de crecemento"
+
+msgid "Blinkers"
+msgstr "Intermitentes"
+
+msgid "Glider guns"
+msgstr "Canóns de planadores"
+
+msgid "Still shapes"
+msgstr "Formas inmóbiles"
+
+msgid "Small shapes that cross the screen."
+msgstr "Formas pequenas que cruzan a pantalla."
+
+msgid "Travelers"
+msgstr "Viaxeiros"
+
+msgid "A few cells that grow into a crowd."
+msgstr "Unhas poucas células que se converten nunha multitude."
+
+msgid "One may appear when a world starts, firing gliders."
+msgstr "Pode aparecer un cando comeza un mundo, disparando planadores."
+
+msgid "Larger travelers."
+msgstr "Viaxeiros máis grandes."
+
+msgid "Stay in place and pulse."
+msgstr "Quedan no sitio e latexan."
+
+msgid "Fire gliders without end."
+msgstr "Disparan planadores sen fin."
+
+msgid "Quiet shapes that never change."
+msgstr "Formas tranquilas que nunca cambian."
+
+msgid "Very quiet"
+msgstr "Moi tranquilo"
+
+msgid "Calm"
+msgstr "Tranquilo"
+
+msgid "Moderate"
+msgstr "Moderado"
+
+msgid "Busy"
+msgstr "Animado"
+
+msgid "Very busy"
+msgstr "Moi animado"
+
+msgid "Pace"
+msgstr "Ritmo"
+
+msgid "Speed"
+msgstr "Velocidade"
+
+msgid "How often the world takes a step. 1 to 3 is relaxing, above 6 is lively."
+msgstr "Con que frecuencia dá un paso o mundo. De 1 a 3 é relaxante, por riba de 6 é animado."
+
+msgctxt "simulation steps per second"
+msgid "%1 per second"
+msgstr "%1 por segundo"
+
+msgctxt "speed"
+msgid "Slow"
+msgstr "Lento"
+
+msgctxt "speed"
+msgid "Fast"
+msgstr "Rápido"
+
+msgid "Keeping the world alive"
+msgstr "Manter vivo o mundo"
+
+msgid "Add new life"
+msgstr "Engadir vida nova"
+
+msgid "Left alone, every world calms down in the end. Konway can add new cells to keep it going."
+msgstr "Deixado á súa sorte, todo mundo acaba calmándose. Konway pode engadir células novas para que continúe."
+
+msgid "How much"
+msgstr "Cantidade"
+
+msgid "Higher values refill quiet areas sooner."
+msgstr "Os valores máis altos repoboan antes as zonas tranquilas."
+
+msgctxt "amount of new life"
+msgid "Quiet"
+msgstr "Tranquilo"
+
+msgctxt "amount of new life"
+msgid "Busy"
+msgstr "Animado"
+
+msgid "Where"
+msgstr "Onde"
+
+msgid "Konway looks for areas that have gone quiet and adds life there."
+msgstr "Konway busca as zonas que se calmaron e engade vida nelas."
+
+msgid "New cells arrive at random places on a timer, as in older versions of Konway."
+msgstr "As células novas chegan a lugares ao chou cada certo tempo, como nas versións antigas de Konway."
+
+msgid "Quiet Areas"
+msgstr "Zonas tranquilas"
+
+msgid "Anywhere"
+msgstr "En calquera sitio"
+
+msgid "Check every"
+msgstr "Comprobar cada"
+
+msgctxt "seconds"
+msgid "%1 s"
+msgstr "%1 s"
+
+msgid "Refill below"
+msgstr "Repoboar por debaixo de"
+
+msgid "New life arrives when fewer parts of the screen than this have living cells."
+msgstr "Chega vida nova cando a parte da pantalla con células vivas é menor ca esta."
+
+msgid "Surprise chance"
+msgstr "Probabilidade de sorpresa"
+
+msgid "Chance that a check adds something even when the screen is full enough."
+msgstr "Probabilidade de que unha comprobación engada algo aínda que a pantalla estea chea dabondo."
+
+msgid "What may appear"
+msgstr "Que pode aparecer"
+
+msgid "Small random groups. Gliders and other ready-made patterns need the Classic Life rule, which you can choose on the Rules tab."
+msgstr "Pequenos grupos ao chou. Os planadores e outros patróns xa feitos precisan a regra «Vida clásica», que pode escoller no separador «Regras»."
+
+msgid "Pattern choice"
+msgstr "Escolla de patróns"
+
+msgid "Mixed"
+msgstr "Mesturados"
+
+msgid "Famous patterns"
+msgstr "Patróns famosos"
+
+msgid "Small patterns"
+msgstr "Patróns pequenos"
+
+msgid "Extra growth seeds"
+msgstr "Máis sementes de crecemento"
+
+msgid "Chance that a growth seed is chosen instead of another pattern."
+msgstr "Probabilidade de que se escolla unha semente de crecemento no canto doutro patrón."
+
+msgid "Largest pattern"
+msgstr "Patrón máis grande"
+
+msgid "Patterns wider or taller than this are left out."
+msgstr "Os patróns máis anchos ou máis altos ca isto quedan fóra."
+
+msgid "cells"
+msgstr "células"
+
+msgid "No size limit"
+msgstr "Sen límite de tamaño"
+
+msgid "Mouse"
+msgstr "Rato"
+
+msgid "Draw on the desktop"
+msgstr "Debuxar no escritorio"
+
+msgid "Click to release a glider, or hold and drag to paint living cells."
+msgstr "Prema para soltar un planador, ou manteña premido e arrastre para pintar células vivas."
+
+msgid "Brush size"
+msgstr "Tamaño do pincel"
+
+msgid "World"
+msgstr "Mundo"
+
+msgid "Endless edges"
+msgstr "Bordos infinitos"
+
+msgid "What leaves the screen on one side comes back on the other."
+msgstr "O que sae da pantalla por un lado volve polo outro."
+
+msgid "Shapes break up when they reach the edge of the screen."
+msgstr "As formas desfanse ao chegaren ao bordo da pantalla."
+
+msgid "Cells at the start"
+msgstr "Células ao comezo"
+
+msgid "This is very crowded. Most cells will die in the first few steps."
+msgstr "Está moi cheo. A maioría das células morrerán nos primeiros pasos."
+
+msgid "How much of the screen is filled when a new world begins."
+msgstr "Canta pantalla está chea cando comeza un mundo novo."
+
+msgid "Pattern library"
+msgstr "Biblioteca de patróns"
+
+msgid "%1 patterns collected by Game of Life fans. Release one on the desktop to see it at work."
+msgstr "%1 patróns reunidos por afeccionados ao Xogo da vida. Solte un no escritorio para velo en acción."
+
+msgid "Kind of pattern"
+msgstr "Tipo de patrón"
+
+msgid "All kinds"
+msgstr "Todos os tipos"
+
+msgctxt "pattern kind, width and height"
+msgid "%1, %2 × %3 cells"
+msgstr "%1, %2 × %3 células"
+
+msgid "Release"
+msgstr "Soltar"
+
+msgid "No patterns match"
+msgstr "Non coincide ningún patrón"
+
+msgid "Classic"
+msgstr "Clásico"
+
+msgid "Crisp cells in the colors you choose."
+msgstr "Células nítidas nas cores que escolla."
+
+msgid "Flow"
+msgstr "Corrente"
+
+msgid "Soft shapes with colors that drift slowly across the screen."
+msgstr "Formas suaves con cores que esvaran amodo pola pantalla."
+
+msgid "Every cell is a woven knot, colored by its family."
+msgstr "Cada célula é un nó tecido, da cor da súa familia."
+
+msgid "Kilim"
+msgstr "Kilim"
+
+msgctxt "dark red natural dye"
+msgid "Madder"
+msgstr "Rubia"
+
+msgctxt "dark blue natural dye"
+msgid "Indigo"
+msgstr "Índigo"
+
+msgctxt "undyed light wool"
+msgid "Wool"
+msgstr "La"
+
+msgid "Look"
+msgstr "Aparencia"
+
+msgid "Color comes from"
+msgstr "A cor vén de"
+
+msgid "Each cell inherits the color of the cells it was born from, so groups stay recognizable."
+msgstr "Cada célula herda a cor das células das que naceu, así que os grupos seguen a recoñecerse."
+
+msgid "Colors lie across the screen like light, and cells take the color of the place they are in."
+msgstr "As cores esténdense pola pantalla como a luz, e as células collen a cor do lugar no que están."
+
+msgctxt "color comes from"
+msgid "Place"
+msgstr "Lugar"
+
+msgctxt "color comes from"
+msgid "Family"
+msgstr "Familia"
+
+msgid "Dye"
+msgstr "Tinguidura"
+
+msgid "The natural dye that sets the ground and yarn colors."
+msgstr "A tinguidura natural que define as cores do fondo e dos fíos."
+
+msgid "Smooth changes"
+msgstr "Cambios suaves"
+
+msgid "Cells grow and fade instead of switching at once. Turn it off to save power."
+msgstr "As células medran e esvaécense no canto de cambiar de golpe. Desactíveo para aforrar enerxía."
+
+msgid "Colors"
+msgstr "Cores"
+
+msgid "Show All %1 Palettes"
+msgstr "Amosar as %1 paletas"
+
+msgid "Show Fewer"
+msgstr "Amosar menos"
+
+msgid "Your own colors"
+msgstr "As súas propias cores"
+
+msgid "Change any of the three to make your own palette."
+msgstr "Cambie calquera das tres para crear a súa propia paleta."
+
+msgid "You are using your own palette."
+msgstr "Está a usar a súa propia paleta."
+
+msgid "Color of living cells"
+msgstr "Cor das células vivas"
+
+msgid "Living"
+msgstr "Vivas"
+
+msgid "Color of empty cells"
+msgstr "Cor das células baleiras"
+
+msgid "Empty"
+msgstr "Baleiras"
+
+msgid "Color behind the cells"
+msgstr "Cor detrás das células"
+
+msgid "Ground"
+msgstr "Fondo"
+
+msgid "Cells"
+msgstr "Células"
+
+msgid "Cell size"
+msgstr "Tamaño das células"
+
+msgid "Large cells look bold and calm. Small ones leave room for bigger patterns but need more power."
+msgstr "As células grandes vense firmes e tranquilas. As pequenas deixan sitio a patróns máis grandes, pero gastan máis."
+
+msgctxt "size in pixels"
+msgid "%1 px"
+msgstr "%1 px"
+
+msgctxt "cell size"
+msgid "Tiny"
+msgstr "Diminuto"
+
+msgctxt "cell size"
+msgid "Large"
+msgstr "Grande"
+
+msgid "Shape"
+msgstr "Forma"
+
+msgid "Squares"
+msgstr "Cadrados"
+
+msgid "Dots"
+msgstr "Puntos"
+
+msgid "Dots on a Grid"
+msgstr "Puntos nunha grade"
+
+msgid "Leave a trail"
+msgstr "Deixar un rastro"
+
+msgid "Cells fade away when they die instead of vanishing."
+msgstr "As células esvaécense ao morreren no canto de desapareceren."
+
+msgid "Trail length"
+msgstr "Lonxitude do rastro"
+
+msgid "%1 step"
+msgid_plural "%1 steps"
+msgstr[0] "%1 paso"
+msgstr[1] "%1 pasos"
+
+msgid "Off"
+msgstr "Desactivado"
+
+msgid "Slight"
+msgstr "Lixeira"
+
+msgid "Deep"
+msgstr "Profunda"
+
+msgid "Gentle"
+msgstr "Suave"
+
+msgid "Zen mode"
+msgstr "Modo zen"
+
+msgid "Make the world calmer"
+msgstr "Facer o mundo máis tranquilo"
+
+msgid "Softer movement, longer trails and gentler new life. The Zen profile turns this on too."
+msgstr "Movemento máis suave, rastros máis longos e vida nova máis delicada. O perfil «Zen» tamén o activa."
+
+msgid "Breathing"
+msgstr "Respiración"
+
+msgid "The speed rises and falls slowly, like breath."
+msgstr "A velocidade sobe e baixa amodo, coma a respiración."
+
+msgid "Long, soft trails"
+msgstr "Rastros longos e suaves"
+
+msgid "Gentle new life"
+msgstr "Vida nova delicada"
+
+msgid "Mostly drifting gliders instead of sudden crowds."
+msgstr "Sobre todo planadores á deriva no canto de multitudes repentinas."
+
+msgid "Dim in the evening"
+msgstr "Atenuar pola noite"
+
+msgid "Darkens the wallpaper during the hours you choose."
+msgstr "Escurece o fondo do escritorio durante as horas que escolla."
+
+msgid "How dark"
+msgstr "Escuridade"
+
+msgid "The preview above shows it now, whatever the time."
+msgstr "A vista previa de arriba amósao agora, sexa a hora que sexa."
+
+msgid "Hours"
+msgstr "Horas"
+
+msgid "Both times are the same, so the wallpaper never dims."
+msgstr "As dúas horas son iguais, así que o fondo nunca se atenúa."
+
+msgid "Dimming starts at"
+msgstr "A atenuación comeza ás"
+
+msgid "Dimming ends at"
+msgstr "A atenuación remata ás"
+
+msgid "Easy on the eyes"
+msgstr "Descanso para os ollos"
+
+msgid "Reduce contrast and flicker"
+msgstr "Reducir o contraste e o escintileo"
+
+msgid "Softens the colors, keeps the speed at 12 steps per second or less, and adds new life more slowly. This lowers the strain of flashing cells but is not a medical safeguard."
+msgstr "Suaviza as cores, limita a velocidade a 12 pasos por segundo e engade vida nova máis amodo. Así cansan menos as células que pestanexan, pero non é unha protección médica."
+
+msgid "Contrast"
+msgstr "Contraste"
+
+msgid "Color strength"
+msgstr "Intensidade das cores"
+
+msgid "Slow it down further"
+msgstr "Ralentizar aínda máis"
+
+msgid "Share of normal speed"
+msgstr "Parte da velocidade normal"
+
+msgid "Slow and soft, with large cells. For a calm background."
+msgstr "Lento e suave, con células grandes. Para un fondo tranquilo."
+
+msgid "Zen"
+msgstr "Zen"
+
+msgid "Always something going on, never in the way. A good start."
+msgstr "Sempre pasa algo, pero nunca estorba. Un bo comezo."
+
+msgid "Balanced"
+msgstr "Equilibrado"
+
+msgid "Lively"
+msgstr "Animado"
+
+msgid "Small, quick cells and a busy screen."
+msgstr "Células pequenas e rápidas e unha pantalla animada."
+
+msgid "Choose a profile"
+msgstr "Escolla un perfil"
+
+msgid "A profile sets speed, cell size and activity in one go. You can fine-tune everything on the other tabs."
+msgstr "Un perfil axusta dunha vez a velocidade, o tamaño das células e a actividade. Pode afinalo todo nos outros separadores."
+
+msgid "%1 step per second"
+msgid_plural "%1 steps per second"
+msgstr[0] "%1 paso por segundo"
+msgstr[1] "%1 pasos por segundo"
+
+msgid "You are using your own mix. Choosing a profile replaces its speed, cell size and activity."
+msgstr "Está a usar a súa propia mestura. Escoller un perfil substitúe a velocidade, o tamaño das células e a actividade."
+
+msgid "Start a new world"
+msgstr "Comezar un mundo novo"
+
+msgid "Clears the desktop and scatters new cells, right away."
+msgstr "Baleira o escritorio e espalla células novas ao momento."
+
+msgid "New World"
+msgstr "Mundo novo"
+
+msgid "Clock"
+msgstr "Reloxo"
+
+msgid "Show a clock in the middle of the world"
+msgstr "Amosar un reloxo no medio do mundo"
+
+msgid "Drawn from cells. Life flows around it and never covers it."
+msgstr "Debuxado con células. A vida flúe arredor del e nunca o tapa."
+
+msgid "Size"
+msgstr "Tamaño"
+
+msgctxt "clock size, e.g. 4 of 7"
+msgid "%1 of %2"
+msgstr "%1 de %2"
+
+msgid "Hour format"
+msgstr "Formato da hora"
+
+msgid "24-hour"
+msgstr "24 horas"
+
+msgid "12-hour"
+msgstr "12 horas"
+
+msgid "Show AM or PM"
+msgstr "Amosar AM ou PM"
+
+msgid "Two digits for the hour, as in 09:05"
+msgstr "Dúas cifras para a hora, como en 09:05"
+
+msgid "Keep time while Konway is paused"
+msgstr "Manter a hora mentres Konway está en pausa"
+
+msgid "Language"
+msgstr "Idioma"
+
+msgid "Language of Konway"
+msgstr "Idioma de Konway"
+
+msgid "Changes only Konway's texts. The rest of your system stays as it is."
+msgstr "Só cambia os textos de Konway. O resto do sistema queda como está."
+
+msgid "System language (%1)"
+msgstr "Idioma do sistema (%1)"
+
+msgid "Pause to save power"
+msgstr "Pausar para aforrar enerxía"
+
+msgid "Pause when windows cover the desktop"
+msgstr "Pausar cando as xanelas cubran o escritorio"
+
+msgid "There is no point in drawing what you cannot see. Konway stops and keeps its last picture until the desktop is visible again."
+msgstr "Non ten sentido debuxar o que non se ve. Konway detense e conserva a última imaxe ata que o escritorio volva ser visible."
+
+msgid "Pause once this much is covered"
+msgstr "Pausar cando se cubra esta parte"
+
+msgid "Konway pauses only when windows cover the whole screen."
+msgstr "Konway só se pausa cando as xanelas cobren a pantalla enteira."
+
+msgid "Konway keeps running until windows cover %1% of the screen, like the one in the picture. Smaller windows never stop it."
+msgstr "Konway segue a funcionar ata que as xanelas cobren o %1 % da pantalla, como a da imaxe. As xanelas máis pequenas nunca o deteñen."
+
+msgid "All windows open on the same screen count together, and a maximized window counts as the whole screen. Minimized windows and panels do not count. While you are on the desktop or a panel, Konway keeps running."
+msgstr "Todas as xanelas abertas na mesma pantalla contan xuntas, e unha xanela maximizada conta como a pantalla enteira. As xanelas minimizadas e os paneis non contan. Mentres estea no escritorio ou nun panel, Konway segue a funcionar."
+
+msgid "Also pause whenever you use another app"
+msgstr "Pausar tamén ao usar outra aplicación"
+
+msgid "Stops as soon as any window has the focus, however small it is. Konway then runs only while you are on the desktop or a panel."
+msgstr "Detense en canto calquera xanela ten o foco, por pequena que sexa. Konway funciona daquela só mentres estea no escritorio ou nun panel."
+
+msgid "Fine-tuning"
+msgstr "Axuste fino"
+
+msgid "Coarser world"
+msgstr "Mundo máis groso"
+
+msgid "Makes every cell this many times larger, so there is less to compute. The Cell size setting stays as it is."
+msgstr "Fai cada célula este número de veces máis grande, así hai menos que calcular. A opción «Tamaño das células» non cambia."
+
+msgctxt "multiplier"
+msgid "%1×"
+msgstr "%1×"
+
+msgid "Wake up only as often as needed"
+msgstr "Espertar só cando faga falta"
+
+msgid "Matches Konway's internal timer to the speed you chose. Best left on."
+msgstr "Axusta o temporizador interno de Konway á velocidade escollida. Mellor deixalo activado."
+
+msgid "Timer rate"
+msgstr "Frecuencia do temporizador"
+
+msgid "How many times per second Konway checks whether a step is due."
+msgstr "Cantas veces por segundo comproba Konway se toca dar un paso."
+
+msgid "Show technical details on the desktop"
+msgstr "Amosar detalles técnicos no escritorio"
+
+msgid "Adds an overlay and writes to the system log. Useful when you report a problem."
+msgstr "Engade información superposta e escribe no rexistro do sistema. Útil para informar dun problema."
+
+msgid "Classic Life"
+msgstr "Vida clásica"
+
+msgid "Conway's original. Gliders travel, small groups blink, crowds rise and calm down again."
+msgstr "A orixinal de Conway. Os planadores viaxan, os grupos pequenos pestanexan, as multitudes medran e volven calmarse."
+
+msgid "Konway is made for this one"
+msgstr "Konway está feito para esta"
+
+msgid "High Life"
+msgstr "High Life"
+
+msgid "Like Classic Life, but a little more fertile. Some shapes copy themselves."
+msgstr "Como a vida clásica, pero algo máis fértil. Algunhas formas cópianse a si mesmas."
+
+msgid "Day & Night"
+msgstr "Día e noite"
+
+msgid "Cells gather into large islands with restless shores."
+msgstr "As células xúntanse en grandes illas de beiras inquedas."
+
+msgid "Maze"
+msgstr "Labirinto"
+
+msgid "Corridors grow until they fill the screen, then almost everything stands still."
+msgstr "Os corredores medran ata encher a pantalla, e logo case todo se detén."
+
+msgid "Lace"
+msgstr "Encaixe"
+
+msgid "Cells never die. A lace pattern spreads until there is no room left."
+msgstr "As células nunca morren. Un encaixe esténdese ata que non queda sitio."
+
+msgid "Sparks"
+msgstr "Faíscas"
+
+msgid "Every cell lives for a single step, so the screen keeps bursting."
+msgstr "Cada célula vive un só paso, así que a pantalla non para de faiscar."
+
+msgid "Flickers strongly"
+msgstr "Escintila moito"
+
+msgid "Everything dies out. Only the new cells Konway adds will show up briefly."
+msgstr "Todo se extingue. Só se verán un momento as células novas que engada Konway."
+
+msgid "The screen flickers strongly. This is tiring to look at and can be risky for people sensitive to flashing light."
+msgstr "A pantalla escintila moito. Cansa a vista e pode ser arriscado para persoas sensibles ás luces intermitentes."
+
+msgid "Cells fill almost the whole screen and stay."
+msgstr "As células enchen case toda a pantalla e quedan."
+
+msgid "After a while almost everything stands still."
+msgstr "Ao cabo dun anaco case todo se detén."
+
+msgid "Life settles down, with a little movement here and there."
+msgstr "A vida cálmase, con algo de movemento aquí e alá."
+
+msgid "The world stays in motion."
+msgstr "O mundo segue en movemento."
+
+msgctxt "list of numbers, %1 is '2, 3' and %2 is the last one"
+msgid "%1 or %2"
+msgstr "%1 ou %2"
+
+msgid "An empty spot always stays empty."
+msgstr "Un oco baleiro sempre segue baleiro."
+
+msgid "A new cell is born on an empty spot when exactly %1 of the 8 neighbors are alive."
+msgstr "Nace unha célula nova nun oco baleiro cando exactamente %1 das 8 veciñas están vivas."
+
+msgid "Every living cell dies in the next step."
+msgstr "Toda célula viva morre no paso seguinte."
+
+msgid "A living cell never dies."
+msgstr "Unha célula viva nunca morre."
+
+msgid "A living cell stays alive with %1 living neighbors. Otherwise it dies."
+msgstr "Unha célula viva segue viva con %1 veciñas vivas. Se non, morre."
+
+msgid "How the world works"
+msgstr "Como funciona o mundo"
+
+msgid "Birth"
+msgstr "Nacemento"
+
+msgid "The right number of neighbors brings an empty spot to life."
+msgstr "O número axeitado de veciñas dálle vida a un oco baleiro."
+
+msgid "Staying alive"
+msgstr "Supervivencia"
+
+msgid "With enough company, a cell lives on."
+msgstr "Con compañía dabondo, unha célula segue a vivir."
+
+msgid "Dying"
+msgstr "Morte"
+
+msgid "Too lonely or too crowded, and it dies."
+msgstr "Demasiado soa ou demasiado apertada, morre."
+
+msgid "In every step, each cell counts how many of the 8 cells around it are alive. A rule is simply a list of which numbers mean birth and which mean staying alive. The pictures show Classic Life."
+msgstr "En cada paso, cada célula conta cantas das 8 células que a rodean están vivas. Unha regra é simplemente unha lista de que números significan nacer e cales seguir viva. As imaxes amosan a vida clásica."
+
+msgid "Choose a rule"
+msgstr "Escolla unha regra"
+
+msgctxt "%1 is the name of a rule"
+msgid "%1 in words"
+msgstr "%1, en palabras"
+
+msgid "Your own rule in words"
+msgstr "A súa propia regra, en palabras"
+
+msgctxt "%1 is a sentence about how a rule behaves"
+msgid "What to expect: %1"
+msgstr "Que agardar: %1"
+
+msgid "Make your own rule"
+msgstr "Cree a súa propia regra"
+
+msgid "Switch the numbers on and off and watch the preview above. In each picture the middle square is the cell itself, and the filled dots are its living neighbors."
+msgstr "Active e desactive os números e observe a vista previa de arriba. En cada imaxe, o cadrado do medio é a propia célula e os puntos cheos son as súas veciñas vivas."
+
+msgid "A new cell is born when it has this many living neighbors:"
+msgstr "Nace unha célula nova cando ten este número de veciñas vivas:"
+
+msgid "Born with %1 living neighbor"
+msgid_plural "Born with %1 living neighbors"
+msgstr[0] "Nace con %1 veciña viva"
+msgstr[1] "Nace con %1 veciñas vivas"
+
+msgid "A living cell stays alive when it has this many living neighbors:"
+msgstr "Unha célula viva segue viva cando ten este número de veciñas vivas:"
+
+msgid "Stays alive with %1 living neighbor"
+msgid_plural "Stays alive with %1 living neighbors"
+msgstr[0] "Segue viva con %1 veciña viva"
+msgstr[1] "Segue viva con %1 veciñas vivas"
+
+msgid "Good to know"
+msgstr "Convén saber"
+
+msgid "Gliders, guns and the other ready-made patterns are built for Classic Life. With another rule, Konway adds small random groups instead."
+msgstr "Os planadores, os canóns e os demais patróns xa feitos están pensados para a vida clásica. Con outra regra, Konway engade no seu canto pequenos grupos ao chou."
+
+msgid "Back to Classic Life"
+msgstr "Volver á vida clásica"
+
+msgid "Rule code"
+msgstr "Código da regra"
+
+msgid "The usual short form, for rules you find online: birth numbers after B, staying-alive numbers after S."
+msgstr "A forma curta habitual, para regras que atope en Internet: números de nacemento despois do B e de supervivencia despois do S."
+
+msgid "Not a valid code, so the rule stays as it is. It should look like B3/S23."
+msgstr "Non é un código válido, así que a regra queda como está. Debería parecerse a B3/S23."
+
+msgctxt "description of the wallpaper"
+msgid "Conway's Game of Life as a live wallpaper, simulated on the GPU."
+msgstr "O Xogo da vida de Conway como fondo de escritorio animado, simulado na tarxeta gráfica."

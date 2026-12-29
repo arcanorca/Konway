@@ -1,0 +1,824 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Konway\n"
+"Report-Msgid-Bugs-To: \n"
+"Language: sl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=(n%100==1 ? 0 : n%100==2 ? 1 : n%100==3 || n%100==4 ? 2 : 3);\n"
+
+msgid "Konway needs hardware-accelerated graphics (OpenGL or Vulkan), but Plasma is using software rendering on this system."
+msgstr "Konway potrebuje strojno pospešeno grafiko (OpenGL ali Vulkan), vendar Plasma v tem sistemu uporablja programsko izrisovanje."
+
+msgctxt "percentage"
+msgid "%1%"
+msgstr "%1 %"
+
+msgctxt "@title:tab"
+msgid "Start"
+msgstr "Začetek"
+
+msgctxt "@title:tab"
+msgid "Look"
+msgstr "Videz"
+
+msgctxt "@title:tab"
+msgid "Life"
+msgstr "Življenje"
+
+msgctxt "@title:tab"
+msgid "Rules"
+msgstr "Pravila"
+
+msgctxt "@title:tab"
+msgid "Comfort"
+msgstr "Udobje"
+
+msgctxt "@title:tab"
+msgid "Power"
+msgstr "Energija"
+
+msgid "Live preview at real size"
+msgstr "Živ predogled v dejanski velikosti"
+
+msgid "Show advanced settings"
+msgstr "Pokaži napredne nastavitve"
+
+msgid "Reset This Tab"
+msgstr "Ponastavi ta zavihek"
+
+msgid "Reset All…"
+msgstr "Ponastavi vse …"
+
+msgid "Reset all settings?"
+msgstr "Ali želite ponastaviti vse nastavitve?"
+
+msgid "Every Konway setting returns to its original value. Nothing changes on the desktop until you press Apply."
+msgstr "Vse nastavitve Konwaya se vrnejo na prvotne vrednosti. Na namizju se nič ne spremeni, dokler ne pritisnete »Uveljavi«."
+
+msgid "Gliders"
+msgstr "Jadralci"
+
+msgid "Spaceships"
+msgstr "Vesoljske ladje"
+
+msgid "Growth seeds"
+msgstr "Semena rasti"
+
+msgid "Blinkers"
+msgstr "Utripalci"
+
+msgid "Glider guns"
+msgstr "Topovi za jadralce"
+
+msgid "Still shapes"
+msgstr "Mirujoče oblike"
+
+msgid "Small shapes that cross the screen."
+msgstr "Majhne oblike, ki potujejo čez zaslon."
+
+msgid "Travelers"
+msgstr "Popotniki"
+
+msgid "A few cells that grow into a crowd."
+msgstr "Nekaj celic, iz katerih zraste množica."
+
+msgid "One may appear when a world starts, firing gliders."
+msgstr "Eden se lahko pojavi ob začetku sveta in izstreljuje jadralce."
+
+msgid "Larger travelers."
+msgstr "Večji popotniki."
+
+msgid "Stay in place and pulse."
+msgstr "Ostanejo na mestu in utripajo."
+
+msgid "Fire gliders without end."
+msgstr "Brez konca izstreljujejo jadralce."
+
+msgid "Quiet shapes that never change."
+msgstr "Mirne oblike, ki se nikoli ne spremenijo."
+
+msgid "Very quiet"
+msgstr "Zelo mirno"
+
+msgid "Calm"
+msgstr "Mirno"
+
+msgid "Moderate"
+msgstr "Zmerno"
+
+msgid "Busy"
+msgstr "Živahno"
+
+msgid "Very busy"
+msgstr "Zelo živahno"
+
+msgid "Pace"
+msgstr "Tempo"
+
+msgid "Speed"
+msgstr "Hitrost"
+
+msgid "How often the world takes a step. 1 to 3 is relaxing, above 6 is lively."
+msgstr "Kako pogosto svet naredi korak. Od 1 do 3 je sproščujoče, nad 6 je živahno."
+
+msgctxt "simulation steps per second"
+msgid "%1 per second"
+msgstr "%1 na sekundo"
+
+msgctxt "speed"
+msgid "Slow"
+msgstr "Počasi"
+
+msgctxt "speed"
+msgid "Fast"
+msgstr "Hitro"
+
+msgid "Keeping the world alive"
+msgstr "Ohranjanje sveta pri življenju"
+
+msgid "Add new life"
+msgstr "Dodajaj novo življenje"
+
+msgid "Left alone, every world calms down in the end. Konway can add new cells to keep it going."
+msgstr "Prepuščen sam sebi se vsak svet na koncu umiri. Konway lahko dodaja nove celice, da se nadaljuje."
+
+msgid "How much"
+msgstr "Koliko"
+
+msgid "Higher values refill quiet areas sooner."
+msgstr "Višje vrednosti prej napolnijo mirna območja."
+
+msgctxt "amount of new life"
+msgid "Quiet"
+msgstr "Mirno"
+
+msgctxt "amount of new life"
+msgid "Busy"
+msgstr "Živahno"
+
+msgid "Where"
+msgstr "Kje"
+
+msgid "Konway looks for areas that have gone quiet and adds life there."
+msgstr "Konway poišče območja, ki so se umirila, in tam doda življenje."
+
+msgid "New cells arrive at random places on a timer, as in older versions of Konway."
+msgstr "Nove celice se v rednih presledkih pojavljajo na naključnih mestih, kot v starejših različicah Konwaya."
+
+msgid "Quiet Areas"
+msgstr "Mirna območja"
+
+msgid "Anywhere"
+msgstr "Kjer koli"
+
+msgid "Check every"
+msgstr "Preveri vsakih"
+
+msgctxt "seconds"
+msgid "%1 s"
+msgstr "%1 s"
+
+msgid "Refill below"
+msgstr "Dopolni pod"
+
+msgid "New life arrives when fewer parts of the screen than this have living cells."
+msgstr "Novo življenje pride, ko je delov zaslona z živimi celicami manj kot toliko."
+
+msgid "Surprise chance"
+msgstr "Možnost presenečenja"
+
+msgid "Chance that a check adds something even when the screen is full enough."
+msgstr "Možnost, da preverjanje nekaj doda, tudi če je zaslon dovolj poln."
+
+msgid "What may appear"
+msgstr "Kaj se lahko pojavi"
+
+msgid "Small random groups. Gliders and other ready-made patterns need the Classic Life rule, which you can choose on the Rules tab."
+msgstr "Majhne naključne skupine. Jadralci in drugi pripravljeni vzorci potrebujejo pravilo »Klasično življenje«, ki ga lahko izberete na zavihku »Pravila«."
+
+msgid "Pattern choice"
+msgstr "Izbira vzorcev"
+
+msgid "Mixed"
+msgstr "Mešano"
+
+msgid "Famous patterns"
+msgstr "Slavni vzorci"
+
+msgid "Small patterns"
+msgstr "Majhni vzorci"
+
+msgid "Extra growth seeds"
+msgstr "Več semen rasti"
+
+msgid "Chance that a growth seed is chosen instead of another pattern."
+msgstr "Možnost, da je namesto drugega vzorca izbrano seme rasti."
+
+msgid "Largest pattern"
+msgstr "Največji vzorec"
+
+msgid "Patterns wider or taller than this are left out."
+msgstr "Širši ali višji vzorci so izpuščeni."
+
+msgid "cells"
+msgstr "celic"
+
+msgid "No size limit"
+msgstr "Brez omejitve velikosti"
+
+msgid "Mouse"
+msgstr "Miška"
+
+msgid "Draw on the desktop"
+msgstr "Riši po namizju"
+
+msgid "Click to release a glider, or hold and drag to paint living cells."
+msgstr "Kliknite, da izpustite jadralca, ali držite in povlecite, da slikate žive celice."
+
+msgid "Brush size"
+msgstr "Velikost čopiča"
+
+msgid "World"
+msgstr "Svet"
+
+msgid "Endless edges"
+msgstr "Neskončni robovi"
+
+msgid "What leaves the screen on one side comes back on the other."
+msgstr "Kar zapusti zaslon na eni strani, se vrne na drugi."
+
+msgid "Shapes break up when they reach the edge of the screen."
+msgstr "Oblike razpadejo, ko dosežejo rob zaslona."
+
+msgid "Cells at the start"
+msgstr "Celice na začetku"
+
+msgid "This is very crowded. Most cells will die in the first few steps."
+msgstr "Tu je velika gneča. Večina celic bo umrla v prvih nekaj korakih."
+
+msgid "How much of the screen is filled when a new world begins."
+msgstr "Kolikšen del zaslona je napolnjen, ko se začne nov svet."
+
+msgid "Pattern library"
+msgstr "Knjižnica vzorcev"
+
+msgid "%1 patterns collected by Game of Life fans. Release one on the desktop to see it at work."
+msgstr "Vzorci, ki so jih zbrali ljubitelji Igre življenja: %1. Izpustite enega na namizje in ga opazujte pri delu."
+
+msgid "Kind of pattern"
+msgstr "Vrsta vzorca"
+
+msgid "All kinds"
+msgstr "Vse vrste"
+
+msgctxt "pattern kind, width and height"
+msgid "%1, %2 × %3 cells"
+msgstr "%1, %2 × %3 celic"
+
+msgid "Release"
+msgstr "Izpusti"
+
+msgid "No patterns match"
+msgstr "Ni ustreznih vzorcev"
+
+msgid "Classic"
+msgstr "Klasično"
+
+msgid "Crisp cells in the colors you choose."
+msgstr "Ostre celice v barvah, ki jih izberete."
+
+msgid "Flow"
+msgstr "Tok"
+
+msgid "Soft shapes with colors that drift slowly across the screen."
+msgstr "Mehke oblike z barvami, ki počasi drsijo po zaslonu."
+
+msgid "Every cell is a woven knot, colored by its family."
+msgstr "Vsaka celica je stkan vozel v barvi svoje družine."
+
+msgid "Kilim"
+msgstr "Kilim"
+
+msgctxt "dark red natural dye"
+msgid "Madder"
+msgstr "Broščevec"
+
+msgctxt "dark blue natural dye"
+msgid "Indigo"
+msgstr "Indigo"
+
+msgctxt "undyed light wool"
+msgid "Wool"
+msgstr "Volna"
+
+msgid "Look"
+msgstr "Videz"
+
+msgid "Color comes from"
+msgstr "Barva izvira iz"
+
+msgid "Each cell inherits the color of the cells it was born from, so groups stay recognizable."
+msgstr "Vsaka celica podeduje barvo celic, iz katerih se je rodila, zato skupine ostanejo prepoznavne."
+
+msgid "Colors lie across the screen like light, and cells take the color of the place they are in."
+msgstr "Barve ležijo čez zaslon kot svetloba in celice prevzamejo barvo mesta, kjer so."
+
+msgctxt "color comes from"
+msgid "Place"
+msgstr "Mesta"
+
+msgctxt "color comes from"
+msgid "Family"
+msgstr "Družine"
+
+msgid "Dye"
+msgstr "Barvilo"
+
+msgid "The natural dye that sets the ground and yarn colors."
+msgstr "Naravno barvilo, ki določa barve podlage in preje."
+
+msgid "Smooth changes"
+msgstr "Mehki prehodi"
+
+msgid "Cells grow and fade instead of switching at once. Turn it off to save power."
+msgstr "Celice rastejo in bledijo, namesto da bi se zamenjale naenkrat. Izklopite, da prihranite energijo."
+
+msgid "Colors"
+msgstr "Barve"
+
+msgid "Show All %1 Palettes"
+msgstr "Pokaži vse palete (%1)"
+
+msgid "Show Fewer"
+msgstr "Pokaži manj"
+
+msgid "Your own colors"
+msgstr "Vaše lastne barve"
+
+msgid "Change any of the three to make your own palette."
+msgstr "Spremenite katero koli od treh in ustvarite svojo paleto."
+
+msgid "You are using your own palette."
+msgstr "Uporabljate svojo paleto."
+
+msgid "Color of living cells"
+msgstr "Barva živih celic"
+
+msgid "Living"
+msgstr "Žive"
+
+msgid "Color of empty cells"
+msgstr "Barva praznih celic"
+
+msgid "Empty"
+msgstr "Prazne"
+
+msgid "Color behind the cells"
+msgstr "Barva za celicami"
+
+msgid "Ground"
+msgstr "Podlaga"
+
+msgid "Cells"
+msgstr "Celice"
+
+msgid "Cell size"
+msgstr "Velikost celic"
+
+msgid "Large cells look bold and calm. Small ones leave room for bigger patterns but need more power."
+msgstr "Velike celice delujejo odločno in mirno. Majhne pustijo prostor večjim vzorcem, a potrebujejo več energije."
+
+msgctxt "size in pixels"
+msgid "%1 px"
+msgstr "%1 px"
+
+msgctxt "cell size"
+msgid "Tiny"
+msgstr "Drobne"
+
+msgctxt "cell size"
+msgid "Large"
+msgstr "Velike"
+
+msgid "Shape"
+msgstr "Oblika"
+
+msgid "Squares"
+msgstr "Kvadrati"
+
+msgid "Dots"
+msgstr "Pike"
+
+msgid "Dots on a Grid"
+msgstr "Pike na mreži"
+
+msgid "Leave a trail"
+msgstr "Puščaj sled"
+
+msgid "Cells fade away when they die instead of vanishing."
+msgstr "Umirajoče celice bledijo, namesto da bi izginile."
+
+msgid "Trail length"
+msgstr "Dolžina sledi"
+
+msgid "%1 step"
+msgid_plural "%1 steps"
+msgstr[0] "%1 korak"
+msgstr[1] "%1 koraka"
+msgstr[2] "%1 koraki"
+msgstr[3] "%1 korakov"
+
+msgid "Off"
+msgstr "Izklopljeno"
+
+msgid "Slight"
+msgstr "Rahlo"
+
+msgid "Deep"
+msgstr "Globoko"
+
+msgid "Gentle"
+msgstr "Nežno"
+
+msgid "Zen mode"
+msgstr "Način zen"
+
+msgid "Make the world calmer"
+msgstr "Umiri svet"
+
+msgid "Softer movement, longer trails and gentler new life. The Zen profile turns this on too."
+msgstr "Mehkejše gibanje, daljše sledi in nežnejše novo življenje. Vklopi ga tudi profil »Zen«."
+
+msgid "Breathing"
+msgstr "Dihanje"
+
+msgid "The speed rises and falls slowly, like breath."
+msgstr "Hitrost počasi narašča in upada, kot dih."
+
+msgid "Long, soft trails"
+msgstr "Dolge, mehke sledi"
+
+msgid "Gentle new life"
+msgstr "Nežno novo življenje"
+
+msgid "Mostly drifting gliders instead of sudden crowds."
+msgstr "Večinoma drseči jadralci namesto nenadnih množic."
+
+msgid "Dim in the evening"
+msgstr "Zatemni zvečer"
+
+msgid "Darkens the wallpaper during the hours you choose."
+msgstr "V izbranih urah potemni ozadje."
+
+msgid "How dark"
+msgstr "Kako temno"
+
+msgid "The preview above shows it now, whatever the time."
+msgstr "Zgornji predogled to pokaže zdaj, ne glede na uro."
+
+msgid "Hours"
+msgstr "Ure"
+
+msgid "Both times are the same, so the wallpaper never dims."
+msgstr "Oba časa sta enaka, zato se ozadje nikoli ne zatemni."
+
+msgid "Dimming starts at"
+msgstr "Začetek zatemnitve"
+
+msgid "Dimming ends at"
+msgstr "Konec zatemnitve"
+
+msgid "Easy on the eyes"
+msgstr "Prijazno očem"
+
+msgid "Reduce contrast and flicker"
+msgstr "Zmanjšaj kontrast in migetanje"
+
+msgid "Softens the colors, keeps the speed at 12 steps per second or less, and adds new life more slowly. This lowers the strain of flashing cells but is not a medical safeguard."
+msgstr "Zmehča barve, hitrost ohranja pri največ 12 korakih na sekundo in počasneje dodaja novo življenje. To zmanjša napor zaradi utripajočih celic, ni pa zdravstvena zaščita."
+
+msgid "Contrast"
+msgstr "Kontrast"
+
+msgid "Color strength"
+msgstr "Moč barv"
+
+msgid "Slow it down further"
+msgstr "Še bolj upočasni"
+
+msgid "Share of normal speed"
+msgstr "Delež običajne hitrosti"
+
+msgid "Slow and soft, with large cells. For a calm background."
+msgstr "Počasno in mehko, z velikimi celicami. Za mirno ozadje."
+
+msgid "Zen"
+msgstr "Zen"
+
+msgid "Always something going on, never in the way. A good start."
+msgstr "Vedno se nekaj dogaja, a nikoli ne moti. Dober začetek."
+
+msgid "Balanced"
+msgstr "Uravnoteženo"
+
+msgid "Lively"
+msgstr "Živahno"
+
+msgid "Small, quick cells and a busy screen."
+msgstr "Majhne, hitre celice in živahen zaslon."
+
+msgid "Choose a profile"
+msgstr "Izberite profil"
+
+msgid "A profile sets speed, cell size and activity in one go. You can fine-tune everything on the other tabs."
+msgstr "Profil naenkrat nastavi hitrost, velikost celic in živahnost. Vse lahko natančno prilagodite na drugih zavihkih."
+
+msgid "%1 step per second"
+msgid_plural "%1 steps per second"
+msgstr[0] "%1 korak na sekundo"
+msgstr[1] "%1 koraka na sekundo"
+msgstr[2] "%1 koraki na sekundo"
+msgstr[3] "%1 korakov na sekundo"
+
+msgid "You are using your own mix. Choosing a profile replaces its speed, cell size and activity."
+msgstr "Uporabljate svojo mešanico. Izbira profila zamenja hitrost, velikost celic in živahnost."
+
+msgid "Start a new world"
+msgstr "Začni nov svet"
+
+msgid "Clears the desktop and scatters new cells, right away."
+msgstr "Počisti namizje in takoj raztrese nove celice."
+
+msgid "New World"
+msgstr "Nov svet"
+
+msgid "Clock"
+msgstr "Ura"
+
+msgid "Show a clock in the middle of the world"
+msgstr "Pokaži uro sredi sveta"
+
+msgid "Drawn from cells. Life flows around it and never covers it."
+msgstr "Narisana iz celic. Življenje teče okoli nje in je nikoli ne prekrije."
+
+msgid "Size"
+msgstr "Velikost"
+
+msgctxt "clock size, e.g. 4 of 7"
+msgid "%1 of %2"
+msgstr "%1 od %2"
+
+msgid "Hour format"
+msgstr "Zapis ure"
+
+msgid "24-hour"
+msgstr "24-urni"
+
+msgid "12-hour"
+msgstr "12-urni"
+
+msgid "Show AM or PM"
+msgstr "Pokaži AM ali PM"
+
+msgid "Two digits for the hour, as in 09:05"
+msgstr "Dve števki za uro, kot v 09:05"
+
+msgid "Keep time while Konway is paused"
+msgstr "Kaži čas, medtem ko je Konway v premoru"
+
+msgid "Language"
+msgstr "Jezik"
+
+msgid "Language of Konway"
+msgstr "Jezik Konwaya"
+
+msgid "Changes only Konway's texts. The rest of your system stays as it is."
+msgstr "Spremeni samo besedila Konwaya. Preostali sistem ostane, kakršen je."
+
+msgid "System language (%1)"
+msgstr "Jezik sistema (%1)"
+
+msgid "Pause to save power"
+msgstr "Premor za varčevanje z energijo"
+
+msgid "Pause when windows cover the desktop"
+msgstr "Naredi premor, ko okna prekrijejo namizje"
+
+msgid "There is no point in drawing what you cannot see. Konway stops and keeps its last picture until the desktop is visible again."
+msgstr "Nima smisla risati tistega, česar ne vidite. Konway se ustavi in ohrani zadnjo sliko, dokler namizje ni spet vidno."
+
+msgid "Pause once this much is covered"
+msgstr "Naredi premor, ko je prekritega toliko"
+
+msgid "Konway pauses only when windows cover the whole screen."
+msgstr "Konway naredi premor samo, ko okna prekrijejo ves zaslon."
+
+msgid "Konway keeps running until windows cover %1% of the screen, like the one in the picture. Smaller windows never stop it."
+msgstr "Konway teče, dokler okna ne prekrijejo %1 % zaslona, kot tisto na sliki. Manjša okna ga nikoli ne ustavijo."
+
+msgid "All windows open on the same screen count together, and a maximized window counts as the whole screen. Minimized windows and panels do not count. While you are on the desktop or a panel, Konway keeps running."
+msgstr "Vsa okna, odprta na istem zaslonu, štejejo skupaj, razpeto okno pa šteje kot cel zaslon. Skrčena okna in pulti ne štejejo. Dokler ste na namizju ali pultu, Konway teče."
+
+msgid "Also pause whenever you use another app"
+msgstr "Naredi premor tudi ob uporabi drugega programa"
+
+msgid "Stops as soon as any window has the focus, however small it is. Konway then runs only while you are on the desktop or a panel."
+msgstr "Ustavi se, takoj ko je katero koli okno dejavno, pa naj bo še tako majhno. Konway tedaj teče samo, dokler ste na namizju ali pultu."
+
+msgid "Fine-tuning"
+msgstr "Natančna prilagoditev"
+
+msgid "Coarser world"
+msgstr "Bolj grob svet"
+
+msgid "Makes every cell this many times larger, so there is less to compute. The Cell size setting stays as it is."
+msgstr "Vsako celico tolikokrat poveča, zato je manj računanja. Nastavitev »Velikost celic« ostane enaka."
+
+msgctxt "multiplier"
+msgid "%1×"
+msgstr "%1×"
+
+msgid "Wake up only as often as needed"
+msgstr "Zbudi se le tako pogosto, kot je treba"
+
+msgid "Matches Konway's internal timer to the speed you chose. Best left on."
+msgstr "Prilagodi notranji časovnik Konwaya izbrani hitrosti. Najbolje je pustiti vklopljeno."
+
+msgid "Timer rate"
+msgstr "Frekvenca časovnika"
+
+msgid "How many times per second Konway checks whether a step is due."
+msgstr "Kolikokrat na sekundo Konway preveri, ali je čas za korak."
+
+msgid "Show technical details on the desktop"
+msgstr "Pokaži tehnične podrobnosti na namizju"
+
+msgid "Adds an overlay and writes to the system log. Useful when you report a problem."
+msgstr "Doda informacijski sloj in piše v sistemski dnevnik. Uporabno pri poročanju o težavi."
+
+msgid "Classic Life"
+msgstr "Klasično življenje"
+
+msgid "Conway's original. Gliders travel, small groups blink, crowds rise and calm down again."
+msgstr "Conwayev izvirnik. Jadralci potujejo, majhne skupine utripajo, množice rastejo in se spet umirijo."
+
+msgid "Konway is made for this one"
+msgstr "Konway je narejen za to pravilo"
+
+msgid "High Life"
+msgstr "High Life"
+
+msgid "Like Classic Life, but a little more fertile. Some shapes copy themselves."
+msgstr "Kot klasično življenje, le malo bolj plodno. Nekatere oblike se same kopirajo."
+
+msgid "Day & Night"
+msgstr "Dan in noč"
+
+msgid "Cells gather into large islands with restless shores."
+msgstr "Celice se zbirajo v velike otoke z nemirnimi obalami."
+
+msgid "Maze"
+msgstr "Labirint"
+
+msgid "Corridors grow until they fill the screen, then almost everything stands still."
+msgstr "Hodniki rastejo, dokler ne napolnijo zaslona, nato skoraj vse obstane."
+
+msgid "Lace"
+msgstr "Čipka"
+
+msgid "Cells never die. A lace pattern spreads until there is no room left."
+msgstr "Celice nikoli ne umrejo. Čipkast vzorec se širi, dokler ne zmanjka prostora."
+
+msgid "Sparks"
+msgstr "Iskre"
+
+msgid "Every cell lives for a single step, so the screen keeps bursting."
+msgstr "Vsaka celica živi en sam korak, zato zaslon neprestano iskri."
+
+msgid "Flickers strongly"
+msgstr "Močno migeta"
+
+msgid "Everything dies out. Only the new cells Konway adds will show up briefly."
+msgstr "Vse izumre. Za kratek čas se bodo pokazale samo nove celice, ki jih doda Konway."
+
+msgid "The screen flickers strongly. This is tiring to look at and can be risky for people sensitive to flashing light."
+msgstr "Zaslon močno migeta. Gledanje je utrujajoče in je lahko tvegano za ljudi, občutljive na utripajočo svetlobo."
+
+msgid "Cells fill almost the whole screen and stay."
+msgstr "Celice napolnijo skoraj ves zaslon in ostanejo."
+
+msgid "After a while almost everything stands still."
+msgstr "Čez nekaj časa skoraj vse obstane."
+
+msgid "Life settles down, with a little movement here and there."
+msgstr "Življenje se umiri, z nekaj gibanja tu in tam."
+
+msgid "The world stays in motion."
+msgstr "Svet ostane v gibanju."
+
+msgctxt "list of numbers, %1 is '2, 3' and %2 is the last one"
+msgid "%1 or %2"
+msgstr "%1 ali %2"
+
+msgid "An empty spot always stays empty."
+msgstr "Prazno mesto vedno ostane prazno."
+
+msgid "A new cell is born on an empty spot when exactly %1 of the 8 neighbors are alive."
+msgstr "Na praznem mestu se rodi nova celica, ko je od 8 sosed živih natanko %1."
+
+msgid "Every living cell dies in the next step."
+msgstr "Vsaka živa celica v naslednjem koraku umre."
+
+msgid "A living cell never dies."
+msgstr "Živa celica nikoli ne umre."
+
+msgid "A living cell stays alive with %1 living neighbors. Otherwise it dies."
+msgstr "Živa celica ostane živa, ko je število živih sosed %1. Sicer umre."
+
+msgid "How the world works"
+msgstr "Kako deluje svet"
+
+msgid "Birth"
+msgstr "Rojstvo"
+
+msgid "The right number of neighbors brings an empty spot to life."
+msgstr "Pravo število sosed oživi prazno mesto."
+
+msgid "Staying alive"
+msgstr "Preživetje"
+
+msgid "With enough company, a cell lives on."
+msgstr "Z dovolj družbe celica živi naprej."
+
+msgid "Dying"
+msgstr "Smrt"
+
+msgid "Too lonely or too crowded, and it dies."
+msgstr "Preveč osamljena ali preveč stisnjena celica umre."
+
+msgid "In every step, each cell counts how many of the 8 cells around it are alive. A rule is simply a list of which numbers mean birth and which mean staying alive. The pictures show Classic Life."
+msgstr "V vsakem koraku vsaka celica prešteje, koliko od 8 celic okoli nje je živih. Pravilo je preprosto seznam, katera števila pomenijo rojstvo in katera preživetje. Slike kažejo klasično življenje."
+
+msgid "Choose a rule"
+msgstr "Izberite pravilo"
+
+msgctxt "%1 is the name of a rule"
+msgid "%1 in words"
+msgstr "%1 z besedami"
+
+msgid "Your own rule in words"
+msgstr "Vaše lastno pravilo z besedami"
+
+msgctxt "%1 is a sentence about how a rule behaves"
+msgid "What to expect: %1"
+msgstr "Kaj pričakovati: %1"
+
+msgid "Make your own rule"
+msgstr "Naredite svoje pravilo"
+
+msgid "Switch the numbers on and off and watch the preview above. In each picture the middle square is the cell itself, and the filled dots are its living neighbors."
+msgstr "Vklapljajte in izklapljajte števila ter opazujte zgornji predogled. Na vsaki sliki je srednji kvadrat sama celica, polne pike pa so njene žive sosede."
+
+msgid "A new cell is born when it has this many living neighbors:"
+msgstr "Nova celica se rodi pri tem številu živih sosed:"
+
+msgid "Born with %1 living neighbor"
+msgid_plural "Born with %1 living neighbors"
+msgstr[0] "Rodi se z %1 živo sosedo"
+msgstr[1] "Rodi se z %1 živima sosedama"
+msgstr[2] "Rodi se s %1 živimi sosedami"
+msgstr[3] "Rodi se s %1 živimi sosedami"
+
+msgid "A living cell stays alive when it has this many living neighbors:"
+msgstr "Živa celica ostane živa pri tem številu živih sosed:"
+
+msgid "Stays alive with %1 living neighbor"
+msgid_plural "Stays alive with %1 living neighbors"
+msgstr[0] "Preživi z %1 živo sosedo"
+msgstr[1] "Preživi z %1 živima sosedama"
+msgstr[2] "Preživi s %1 živimi sosedami"
+msgstr[3] "Preživi s %1 živimi sosedami"
+
+msgid "Good to know"
+msgstr "Dobro je vedeti"
+
+msgid "Gliders, guns and the other ready-made patterns are built for Classic Life. With another rule, Konway adds small random groups instead."
+msgstr "Jadralci, topovi in drugi pripravljeni vzorci so narejeni za klasično življenje. Pri drugem pravilu Konway namesto njih dodaja majhne naključne skupine."
+
+msgid "Back to Classic Life"
+msgstr "Nazaj na klasično življenje"
+
+msgid "Rule code"
+msgstr "Koda pravila"
+
+msgid "The usual short form, for rules you find online: birth numbers after B, staying-alive numbers after S."
+msgstr "Običajen kratek zapis pravil, ki jih najdete na spletu: števila rojstva za B, števila preživetja za S."
+
+msgid "Not a valid code, so the rule stays as it is. It should look like B3/S23."
+msgstr "Koda ni veljavna, zato pravilo ostane, kakršno je. Videti bi morala biti kot B3/S23."
+
+msgctxt "description of the wallpaper"
+msgid "Conway's Game of Life as a live wallpaper, simulated on the GPU."
+msgstr "Conwayeva Igra življenja kot živo ozadje, simulirana na grafični kartici."

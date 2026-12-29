@@ -1,0 +1,820 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Konway\n"
+"Report-Msgid-Bugs-To: \n"
+"Language: ro\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n==1 ? 0 : (n==0 || (n%100 > 0 && n%100 < 20)) ? 1 : 2);\n"
+
+msgid "Konway needs hardware-accelerated graphics (OpenGL or Vulkan), but Plasma is using software rendering on this system."
+msgstr "Konway are nevoie de grafică accelerată hardware (OpenGL sau Vulkan), dar pe acest sistem Plasma folosește randarea software."
+
+msgctxt "percentage"
+msgid "%1%"
+msgstr "%1%"
+
+msgctxt "@title:tab"
+msgid "Start"
+msgstr "Început"
+
+msgctxt "@title:tab"
+msgid "Look"
+msgstr "Aspect"
+
+msgctxt "@title:tab"
+msgid "Life"
+msgstr "Viață"
+
+msgctxt "@title:tab"
+msgid "Rules"
+msgstr "Reguli"
+
+msgctxt "@title:tab"
+msgid "Comfort"
+msgstr "Confort"
+
+msgctxt "@title:tab"
+msgid "Power"
+msgstr "Energie"
+
+msgid "Live preview at real size"
+msgstr "Previzualizare în direct, la mărime reală"
+
+msgid "Show advanced settings"
+msgstr "Arată configurările avansate"
+
+msgid "Reset This Tab"
+msgstr "Resetează această filă"
+
+msgid "Reset All…"
+msgstr "Resetează tot…"
+
+msgid "Reset all settings?"
+msgstr "Resetați toate configurările?"
+
+msgid "Every Konway setting returns to its original value. Nothing changes on the desktop until you press Apply."
+msgstr "Toate configurările Konway revin la valoarea inițială. Nimic nu se schimbă pe birou până nu apăsați „Aplică”."
+
+msgid "Gliders"
+msgstr "Planoare"
+
+msgid "Spaceships"
+msgstr "Nave spațiale"
+
+msgid "Growth seeds"
+msgstr "Semințe de creștere"
+
+msgid "Blinkers"
+msgstr "Clipitoare"
+
+msgid "Glider guns"
+msgstr "Tunuri de planoare"
+
+msgid "Still shapes"
+msgstr "Forme nemișcate"
+
+msgid "Small shapes that cross the screen."
+msgstr "Forme mici care traversează ecranul."
+
+msgid "Travelers"
+msgstr "Călători"
+
+msgid "A few cells that grow into a crowd."
+msgstr "Câteva celule care devin o mulțime."
+
+msgid "One may appear when a world starts, firing gliders."
+msgstr "Unul poate apărea la începutul unei lumi, lansând planoare."
+
+msgid "Larger travelers."
+msgstr "Călători mai mari."
+
+msgid "Stay in place and pulse."
+msgstr "Rămân pe loc și pulsează."
+
+msgid "Fire gliders without end."
+msgstr "Lansează planoare la nesfârșit."
+
+msgid "Quiet shapes that never change."
+msgstr "Forme liniștite care nu se schimbă niciodată."
+
+msgid "Very quiet"
+msgstr "Foarte liniștit"
+
+msgid "Calm"
+msgstr "Liniștit"
+
+msgid "Moderate"
+msgstr "Moderat"
+
+msgid "Busy"
+msgstr "Animat"
+
+msgid "Very busy"
+msgstr "Foarte animat"
+
+msgid "Pace"
+msgstr "Ritm"
+
+msgid "Speed"
+msgstr "Viteză"
+
+msgid "How often the world takes a step. 1 to 3 is relaxing, above 6 is lively."
+msgstr "Cât de des face lumea un pas. Între 1 și 3 e relaxant, peste 6 e animat."
+
+msgctxt "simulation steps per second"
+msgid "%1 per second"
+msgstr "%1 pe secundă"
+
+msgctxt "speed"
+msgid "Slow"
+msgstr "Lent"
+
+msgctxt "speed"
+msgid "Fast"
+msgstr "Rapid"
+
+msgid "Keeping the world alive"
+msgstr "Menținerea lumii în viață"
+
+msgid "Add new life"
+msgstr "Adaugă viață nouă"
+
+msgid "Left alone, every world calms down in the end. Konway can add new cells to keep it going."
+msgstr "Lăsată de una singură, orice lume se liniștește până la urmă. Konway poate adăuga celule noi ca să continue."
+
+msgid "How much"
+msgstr "Cât de mult"
+
+msgid "Higher values refill quiet areas sooner."
+msgstr "Valorile mai mari repopulează mai repede zonele liniștite."
+
+msgctxt "amount of new life"
+msgid "Quiet"
+msgstr "Liniștit"
+
+msgctxt "amount of new life"
+msgid "Busy"
+msgstr "Animat"
+
+msgid "Where"
+msgstr "Unde"
+
+msgid "Konway looks for areas that have gone quiet and adds life there."
+msgstr "Konway caută zonele care s-au liniștit și adaugă viață acolo."
+
+msgid "New cells arrive at random places on a timer, as in older versions of Konway."
+msgstr "Celulele noi apar în locuri aleatoare la intervale regulate, ca în versiunile vechi de Konway."
+
+msgid "Quiet Areas"
+msgstr "Zone liniștite"
+
+msgid "Anywhere"
+msgstr "Oriunde"
+
+msgid "Check every"
+msgstr "Verifică la fiecare"
+
+msgctxt "seconds"
+msgid "%1 s"
+msgstr "%1 s"
+
+msgid "Refill below"
+msgstr "Repopulează sub"
+
+msgid "New life arrives when fewer parts of the screen than this have living cells."
+msgstr "Viața nouă apare când partea de ecran cu celule vii este mai mică decât aceasta."
+
+msgid "Surprise chance"
+msgstr "Șansă de surpriză"
+
+msgid "Chance that a check adds something even when the screen is full enough."
+msgstr "Șansa ca o verificare să adauge ceva chiar și când ecranul este destul de plin."
+
+msgid "What may appear"
+msgstr "Ce poate apărea"
+
+msgid "Small random groups. Gliders and other ready-made patterns need the Classic Life rule, which you can choose on the Rules tab."
+msgstr "Grupuri mici aleatoare. Planoarele și celelalte modele gata făcute au nevoie de regula „Viață clasică”, pe care o puteți alege în fila „Reguli”."
+
+msgid "Pattern choice"
+msgstr "Alegerea modelelor"
+
+msgid "Mixed"
+msgstr "Amestecate"
+
+msgid "Famous patterns"
+msgstr "Modele celebre"
+
+msgid "Small patterns"
+msgstr "Modele mici"
+
+msgid "Extra growth seeds"
+msgstr "Mai multe semințe de creștere"
+
+msgid "Chance that a growth seed is chosen instead of another pattern."
+msgstr "Șansa ca o sămânță de creștere să fie aleasă în locul altui model."
+
+msgid "Largest pattern"
+msgstr "Cel mai mare model"
+
+msgid "Patterns wider or taller than this are left out."
+msgstr "Modelele mai late sau mai înalte de atât sunt omise."
+
+msgid "cells"
+msgstr "celule"
+
+msgid "No size limit"
+msgstr "Fără limită de mărime"
+
+msgid "Mouse"
+msgstr "Maus"
+
+msgid "Draw on the desktop"
+msgstr "Desenează pe birou"
+
+msgid "Click to release a glider, or hold and drag to paint living cells."
+msgstr "Clic pentru a elibera un planor sau țineți apăsat și trageți pentru a picta celule vii."
+
+msgid "Brush size"
+msgstr "Mărimea pensulei"
+
+msgid "World"
+msgstr "Lume"
+
+msgid "Endless edges"
+msgstr "Margini nesfârșite"
+
+msgid "What leaves the screen on one side comes back on the other."
+msgstr "Ce iese din ecran pe o parte revine pe cealaltă."
+
+msgid "Shapes break up when they reach the edge of the screen."
+msgstr "Formele se destramă când ajung la marginea ecranului."
+
+msgid "Cells at the start"
+msgstr "Celule la început"
+
+msgid "This is very crowded. Most cells will die in the first few steps."
+msgstr "E foarte aglomerat. Cele mai multe celule vor muri în primii pași."
+
+msgid "How much of the screen is filled when a new world begins."
+msgstr "Cât din ecran este plin când începe o lume nouă."
+
+msgid "Pattern library"
+msgstr "Bibliotecă de modele"
+
+msgid "%1 patterns collected by Game of Life fans. Release one on the desktop to see it at work."
+msgstr "%1 modele adunate de pasionații Jocului vieții. Eliberați unul pe birou ca să-l vedeți la lucru."
+
+msgid "Kind of pattern"
+msgstr "Tip de model"
+
+msgid "All kinds"
+msgstr "Toate tipurile"
+
+msgctxt "pattern kind, width and height"
+msgid "%1, %2 × %3 cells"
+msgstr "%1, %2 × %3 celule"
+
+msgid "Release"
+msgstr "Eliberează"
+
+msgid "No patterns match"
+msgstr "Niciun model potrivit"
+
+msgid "Classic"
+msgstr "Clasic"
+
+msgid "Crisp cells in the colors you choose."
+msgstr "Celule clare în culorile alese de dumneavoastră."
+
+msgid "Flow"
+msgstr "Curent"
+
+msgid "Soft shapes with colors that drift slowly across the screen."
+msgstr "Forme moi cu culori care alunecă încet pe ecran."
+
+msgid "Every cell is a woven knot, colored by its family."
+msgstr "Fiecare celulă este un nod țesut, în culoarea familiei sale."
+
+msgid "Kilim"
+msgstr "Chilim"
+
+msgctxt "dark red natural dye"
+msgid "Madder"
+msgstr "Roibă"
+
+msgctxt "dark blue natural dye"
+msgid "Indigo"
+msgstr "Indigo"
+
+msgctxt "undyed light wool"
+msgid "Wool"
+msgstr "Lână"
+
+msgid "Look"
+msgstr "Aspect"
+
+msgid "Color comes from"
+msgstr "Culoarea vine din"
+
+msgid "Each cell inherits the color of the cells it was born from, so groups stay recognizable."
+msgstr "Fiecare celulă moștenește culoarea celulelor din care s-a născut, așa că grupurile rămân recognoscibile."
+
+msgid "Colors lie across the screen like light, and cells take the color of the place they are in."
+msgstr "Culorile se întind pe ecran ca lumina, iar celulele iau culoarea locului în care se află."
+
+msgctxt "color comes from"
+msgid "Place"
+msgstr "Loc"
+
+msgctxt "color comes from"
+msgid "Family"
+msgstr "Familie"
+
+msgid "Dye"
+msgstr "Vopsea"
+
+msgid "The natural dye that sets the ground and yarn colors."
+msgstr "Vopseaua naturală care stabilește culorile fondului și ale firelor."
+
+msgid "Smooth changes"
+msgstr "Schimbări line"
+
+msgid "Cells grow and fade instead of switching at once. Turn it off to save power."
+msgstr "Celulele cresc și se estompează în loc să se schimbe dintr-odată. Dezactivați pentru a economisi energie."
+
+msgid "Colors"
+msgstr "Culori"
+
+msgid "Show All %1 Palettes"
+msgstr "Arată toate cele %1 palete"
+
+msgid "Show Fewer"
+msgstr "Arată mai puține"
+
+msgid "Your own colors"
+msgstr "Culorile dumneavoastră"
+
+msgid "Change any of the three to make your own palette."
+msgstr "Schimbați oricare dintre cele trei pentru a crea propria paletă."
+
+msgid "You are using your own palette."
+msgstr "Folosiți propria paletă."
+
+msgid "Color of living cells"
+msgstr "Culoarea celulelor vii"
+
+msgid "Living"
+msgstr "Vii"
+
+msgid "Color of empty cells"
+msgstr "Culoarea celulelor goale"
+
+msgid "Empty"
+msgstr "Goale"
+
+msgid "Color behind the cells"
+msgstr "Culoarea din spatele celulelor"
+
+msgid "Ground"
+msgstr "Fond"
+
+msgid "Cells"
+msgstr "Celule"
+
+msgid "Cell size"
+msgstr "Mărimea celulelor"
+
+msgid "Large cells look bold and calm. Small ones leave room for bigger patterns but need more power."
+msgstr "Celulele mari arată ferm și calm. Cele mici lasă loc modelelor mai mari, dar consumă mai mult."
+
+msgctxt "size in pixels"
+msgid "%1 px"
+msgstr "%1 px"
+
+msgctxt "cell size"
+msgid "Tiny"
+msgstr "Minuscul"
+
+msgctxt "cell size"
+msgid "Large"
+msgstr "Mare"
+
+msgid "Shape"
+msgstr "Formă"
+
+msgid "Squares"
+msgstr "Pătrate"
+
+msgid "Dots"
+msgstr "Puncte"
+
+msgid "Dots on a Grid"
+msgstr "Puncte pe o grilă"
+
+msgid "Leave a trail"
+msgstr "Lasă o urmă"
+
+msgid "Cells fade away when they die instead of vanishing."
+msgstr "Celulele care mor se estompează în loc să dispară."
+
+msgid "Trail length"
+msgstr "Lungimea urmei"
+
+msgid "%1 step"
+msgid_plural "%1 steps"
+msgstr[0] "%1 pas"
+msgstr[1] "%1 pași"
+msgstr[2] "%1 de pași"
+
+msgid "Off"
+msgstr "Oprit"
+
+msgid "Slight"
+msgstr "Ușoară"
+
+msgid "Deep"
+msgstr "Adâncă"
+
+msgid "Gentle"
+msgstr "Blândă"
+
+msgid "Zen mode"
+msgstr "Mod zen"
+
+msgid "Make the world calmer"
+msgstr "Fă lumea mai calmă"
+
+msgid "Softer movement, longer trails and gentler new life. The Zen profile turns this on too."
+msgstr "Mișcare mai lină, urme mai lungi și viață nouă mai blândă. Profilul „Zen” îl pornește și el."
+
+msgid "Breathing"
+msgstr "Respirație"
+
+msgid "The speed rises and falls slowly, like breath."
+msgstr "Viteza crește și scade încet, ca respirația."
+
+msgid "Long, soft trails"
+msgstr "Urme lungi și line"
+
+msgid "Gentle new life"
+msgstr "Viață nouă blândă"
+
+msgid "Mostly drifting gliders instead of sudden crowds."
+msgstr "Mai ales planoare în derivă în loc de mulțimi bruște."
+
+msgid "Dim in the evening"
+msgstr "Întunecă seara"
+
+msgid "Darkens the wallpaper during the hours you choose."
+msgstr "Întunecă fundalul în orele alese de dumneavoastră."
+
+msgid "How dark"
+msgstr "Cât de întunecat"
+
+msgid "The preview above shows it now, whatever the time."
+msgstr "Previzualizarea de sus arată acum efectul, indiferent de oră."
+
+msgid "Hours"
+msgstr "Ore"
+
+msgid "Both times are the same, so the wallpaper never dims."
+msgstr "Cele două ore sunt identice, așa că fundalul nu se întunecă niciodată."
+
+msgid "Dimming starts at"
+msgstr "Întunecarea începe la"
+
+msgid "Dimming ends at"
+msgstr "Întunecarea se termină la"
+
+msgid "Easy on the eyes"
+msgstr "Odihnitor pentru ochi"
+
+msgid "Reduce contrast and flicker"
+msgstr "Redu contrastul și pâlpâirea"
+
+msgid "Softens the colors, keeps the speed at 12 steps per second or less, and adds new life more slowly. This lowers the strain of flashing cells but is not a medical safeguard."
+msgstr "Îndulcește culorile, ține viteza la cel mult 12 pași pe secundă și adaugă viață nouă mai încet. Astfel celulele care clipesc obosesc mai puțin, dar nu este o protecție medicală."
+
+msgid "Contrast"
+msgstr "Contrast"
+
+msgid "Color strength"
+msgstr "Intensitatea culorilor"
+
+msgid "Slow it down further"
+msgstr "Încetinește și mai mult"
+
+msgid "Share of normal speed"
+msgstr "Parte din viteza normală"
+
+msgid "Slow and soft, with large cells. For a calm background."
+msgstr "Lent și lin, cu celule mari. Pentru un fundal calm."
+
+msgid "Zen"
+msgstr "Zen"
+
+msgid "Always something going on, never in the way. A good start."
+msgstr "Mereu se întâmplă ceva, fără să deranjeze. Un început bun."
+
+msgid "Balanced"
+msgstr "Echilibrat"
+
+msgid "Lively"
+msgstr "Vioi"
+
+msgid "Small, quick cells and a busy screen."
+msgstr "Celule mici și rapide și un ecran animat."
+
+msgid "Choose a profile"
+msgstr "Alegeți un profil"
+
+msgid "A profile sets speed, cell size and activity in one go. You can fine-tune everything on the other tabs."
+msgstr "Un profil stabilește dintr-odată viteza, mărimea celulelor și activitatea. Puteți ajusta totul în celelalte file."
+
+msgid "%1 step per second"
+msgid_plural "%1 steps per second"
+msgstr[0] "%1 pas pe secundă"
+msgstr[1] "%1 pași pe secundă"
+msgstr[2] "%1 de pași pe secundă"
+
+msgid "You are using your own mix. Choosing a profile replaces its speed, cell size and activity."
+msgstr "Folosiți propria combinație. Alegerea unui profil înlocuiește viteza, mărimea celulelor și activitatea."
+
+msgid "Start a new world"
+msgstr "Începe o lume nouă"
+
+msgid "Clears the desktop and scatters new cells, right away."
+msgstr "Golește biroul și împrăștie imediat celule noi."
+
+msgid "New World"
+msgstr "Lume nouă"
+
+msgid "Clock"
+msgstr "Ceas"
+
+msgid "Show a clock in the middle of the world"
+msgstr "Arată un ceas în mijlocul lumii"
+
+msgid "Drawn from cells. Life flows around it and never covers it."
+msgstr "Desenat din celule. Viața curge în jurul lui și nu îl acoperă niciodată."
+
+msgid "Size"
+msgstr "Mărime"
+
+msgctxt "clock size, e.g. 4 of 7"
+msgid "%1 of %2"
+msgstr "%1 din %2"
+
+msgid "Hour format"
+msgstr "Formatul orei"
+
+msgid "24-hour"
+msgstr "24 de ore"
+
+msgid "12-hour"
+msgstr "12 ore"
+
+msgid "Show AM or PM"
+msgstr "Arată AM sau PM"
+
+msgid "Two digits for the hour, as in 09:05"
+msgstr "Două cifre pentru oră, ca în 09:05"
+
+msgid "Keep time while Konway is paused"
+msgstr "Păstrează ora cât timp Konway e în pauză"
+
+msgid "Language"
+msgstr "Limbă"
+
+msgid "Language of Konway"
+msgstr "Limba Konway"
+
+msgid "Changes only Konway's texts. The rest of your system stays as it is."
+msgstr "Schimbă doar textele Konway. Restul sistemului rămâne așa cum este."
+
+msgid "System language (%1)"
+msgstr "Limba sistemului (%1)"
+
+msgid "Pause to save power"
+msgstr "Pauză pentru economisirea energiei"
+
+msgid "Pause when windows cover the desktop"
+msgstr "Pauză când ferestrele acoperă biroul"
+
+msgid "There is no point in drawing what you cannot see. Konway stops and keeps its last picture until the desktop is visible again."
+msgstr "Nu are rost să desenăm ce nu se vede. Konway se oprește și păstrează ultima imagine până când biroul e din nou vizibil."
+
+msgid "Pause once this much is covered"
+msgstr "Pauză când e acoperit atât"
+
+msgid "Konway pauses only when windows cover the whole screen."
+msgstr "Konway intră în pauză doar când ferestrele acoperă tot ecranul."
+
+msgid "Konway keeps running until windows cover %1% of the screen, like the one in the picture. Smaller windows never stop it."
+msgstr "Konway continuă până când ferestrele acoperă %1% din ecran, ca aceea din imagine. Ferestrele mai mici nu îl opresc niciodată."
+
+msgid "All windows open on the same screen count together, and a maximized window counts as the whole screen. Minimized windows and panels do not count. While you are on the desktop or a panel, Konway keeps running."
+msgstr "Toate ferestrele deschise pe același ecran se adună, iar o fereastră maximizată contează ca tot ecranul. Ferestrele minimizate și panourile nu contează. Cât timp sunteți pe birou sau pe un panou, Konway continuă."
+
+msgid "Also pause whenever you use another app"
+msgstr "Pauză și când folosiți altă aplicație"
+
+msgid "Stops as soon as any window has the focus, however small it is. Konway then runs only while you are on the desktop or a panel."
+msgstr "Se oprește imediat ce o fereastră are focalizarea, oricât de mică ar fi. Konway rulează atunci doar cât timp sunteți pe birou sau pe un panou."
+
+msgid "Fine-tuning"
+msgstr "Reglaj fin"
+
+msgid "Coarser world"
+msgstr "Lume mai grosieră"
+
+msgid "Makes every cell this many times larger, so there is less to compute. The Cell size setting stays as it is."
+msgstr "Face fiecare celulă de atâtea ori mai mare, așa că e mai puțin de calculat. Configurarea „Mărimea celulelor” rămâne aceeași."
+
+msgctxt "multiplier"
+msgid "%1×"
+msgstr "%1×"
+
+msgid "Wake up only as often as needed"
+msgstr "Trezește-te doar cât e nevoie"
+
+msgid "Matches Konway's internal timer to the speed you chose. Best left on."
+msgstr "Potrivește cronometrul intern Konway cu viteza aleasă. E mai bine să rămână pornit."
+
+msgid "Timer rate"
+msgstr "Frecvența cronometrului"
+
+msgid "How many times per second Konway checks whether a step is due."
+msgstr "De câte ori pe secundă verifică Konway dacă e timpul pentru un pas."
+
+msgid "Show technical details on the desktop"
+msgstr "Arată detalii tehnice pe birou"
+
+msgid "Adds an overlay and writes to the system log. Useful when you report a problem."
+msgstr "Adaugă informații suprapuse și scrie în jurnalul de sistem. Util când raportați o problemă."
+
+msgid "Classic Life"
+msgstr "Viață clasică"
+
+msgid "Conway's original. Gliders travel, small groups blink, crowds rise and calm down again."
+msgstr "Originalul lui Conway. Planoarele călătoresc, grupurile mici clipesc, mulțimile cresc și se liniștesc din nou."
+
+msgid "Konway is made for this one"
+msgstr "Konway e făcut pentru aceasta"
+
+msgid "High Life"
+msgstr "High Life"
+
+msgid "Like Classic Life, but a little more fertile. Some shapes copy themselves."
+msgstr "Ca viața clasică, dar puțin mai fertilă. Unele forme se copiază singure."
+
+msgid "Day & Night"
+msgstr "Zi și noapte"
+
+msgid "Cells gather into large islands with restless shores."
+msgstr "Celulele se adună în insule mari cu țărmuri neliniștite."
+
+msgid "Maze"
+msgstr "Labirint"
+
+msgid "Corridors grow until they fill the screen, then almost everything stands still."
+msgstr "Coridoarele cresc până umplu ecranul, apoi aproape totul stă pe loc."
+
+msgid "Lace"
+msgstr "Dantelă"
+
+msgid "Cells never die. A lace pattern spreads until there is no room left."
+msgstr "Celulele nu mor niciodată. O dantelă se întinde până nu mai rămâne loc."
+
+msgid "Sparks"
+msgstr "Scântei"
+
+msgid "Every cell lives for a single step, so the screen keeps bursting."
+msgstr "Fiecare celulă trăiește un singur pas, așa că ecranul scânteiază mereu."
+
+msgid "Flickers strongly"
+msgstr "Pâlpâie puternic"
+
+msgid "Everything dies out. Only the new cells Konway adds will show up briefly."
+msgstr "Totul moare. Doar celulele noi adăugate de Konway se vor vedea puțin timp."
+
+msgid "The screen flickers strongly. This is tiring to look at and can be risky for people sensitive to flashing light."
+msgstr "Ecranul pâlpâie puternic. E obositor de privit și poate fi riscant pentru persoanele sensibile la lumini intermitente."
+
+msgid "Cells fill almost the whole screen and stay."
+msgstr "Celulele umplu aproape tot ecranul și rămân acolo."
+
+msgid "After a while almost everything stands still."
+msgstr "După o vreme aproape totul stă pe loc."
+
+msgid "Life settles down, with a little movement here and there."
+msgstr "Viața se liniștește, cu puțină mișcare ici și colo."
+
+msgid "The world stays in motion."
+msgstr "Lumea rămâne în mișcare."
+
+msgctxt "list of numbers, %1 is '2, 3' and %2 is the last one"
+msgid "%1 or %2"
+msgstr "%1 sau %2"
+
+msgid "An empty spot always stays empty."
+msgstr "Un loc gol rămâne mereu gol."
+
+msgid "A new cell is born on an empty spot when exactly %1 of the 8 neighbors are alive."
+msgstr "O celulă nouă se naște pe un loc gol când exact %1 dintre cei 8 vecini sunt vii."
+
+msgid "Every living cell dies in the next step."
+msgstr "Orice celulă vie moare la pasul următor."
+
+msgid "A living cell never dies."
+msgstr "O celulă vie nu moare niciodată."
+
+msgid "A living cell stays alive with %1 living neighbors. Otherwise it dies."
+msgstr "O celulă vie rămâne în viață cu %1 vecini vii. Altfel moare."
+
+msgid "How the world works"
+msgstr "Cum funcționează lumea"
+
+msgid "Birth"
+msgstr "Naștere"
+
+msgid "The right number of neighbors brings an empty spot to life."
+msgstr "Numărul potrivit de vecini dă viață unui loc gol."
+
+msgid "Staying alive"
+msgstr "Supraviețuire"
+
+msgid "With enough company, a cell lives on."
+msgstr "Cu destulă companie, o celulă trăiește mai departe."
+
+msgid "Dying"
+msgstr "Moarte"
+
+msgid "Too lonely or too crowded, and it dies."
+msgstr "Prea singură sau prea înghesuită, moare."
+
+msgid "In every step, each cell counts how many of the 8 cells around it are alive. A rule is simply a list of which numbers mean birth and which mean staying alive. The pictures show Classic Life."
+msgstr "La fiecare pas, fiecare celulă numără câte dintre cele 8 celule din jur sunt vii. O regulă e doar o listă cu numerele care înseamnă naștere și cele care înseamnă supraviețuire. Imaginile arată viața clasică."
+
+msgid "Choose a rule"
+msgstr "Alegeți o regulă"
+
+msgctxt "%1 is the name of a rule"
+msgid "%1 in words"
+msgstr "%1 în cuvinte"
+
+msgid "Your own rule in words"
+msgstr "Propria regulă în cuvinte"
+
+msgctxt "%1 is a sentence about how a rule behaves"
+msgid "What to expect: %1"
+msgstr "La ce să vă așteptați: %1"
+
+msgid "Make your own rule"
+msgstr "Creați propria regulă"
+
+msgid "Switch the numbers on and off and watch the preview above. In each picture the middle square is the cell itself, and the filled dots are its living neighbors."
+msgstr "Porniți și opriți numerele și urmăriți previzualizarea de sus. În fiecare imagine, pătratul din mijloc e celula însăși, iar punctele pline sunt vecinii ei vii."
+
+msgid "A new cell is born when it has this many living neighbors:"
+msgstr "O celulă nouă se naște când are atâția vecini vii:"
+
+msgid "Born with %1 living neighbor"
+msgid_plural "Born with %1 living neighbors"
+msgstr[0] "Se naște cu %1 vecin viu"
+msgstr[1] "Se naște cu %1 vecini vii"
+msgstr[2] "Se naște cu %1 de vecini vii"
+
+msgid "A living cell stays alive when it has this many living neighbors:"
+msgstr "O celulă vie rămâne în viață când are atâția vecini vii:"
+
+msgid "Stays alive with %1 living neighbor"
+msgid_plural "Stays alive with %1 living neighbors"
+msgstr[0] "Supraviețuiește cu %1 vecin viu"
+msgstr[1] "Supraviețuiește cu %1 vecini vii"
+msgstr[2] "Supraviețuiește cu %1 de vecini vii"
+
+msgid "Good to know"
+msgstr "Bine de știut"
+
+msgid "Gliders, guns and the other ready-made patterns are built for Classic Life. With another rule, Konway adds small random groups instead."
+msgstr "Planoarele, tunurile și celelalte modele gata făcute sunt create pentru viața clasică. Cu altă regulă, Konway adaugă în schimb grupuri mici aleatoare."
+
+msgid "Back to Classic Life"
+msgstr "Înapoi la viața clasică"
+
+msgid "Rule code"
+msgstr "Codul regulii"
+
+msgid "The usual short form, for rules you find online: birth numbers after B, staying-alive numbers after S."
+msgstr "Forma scurtă obișnuită, pentru regulile găsite pe internet: numerele de naștere după B, cele de supraviețuire după S."
+
+msgid "Not a valid code, so the rule stays as it is. It should look like B3/S23."
+msgstr "Codul nu e valid, așa că regula rămâne neschimbată. Ar trebui să semene cu B3/S23."
+
+msgctxt "description of the wallpaper"
+msgid "Conway's Game of Life as a live wallpaper, simulated on the GPU."
+msgstr "Jocul vieții al lui Conway ca fundal animat, simulat pe placa grafică."

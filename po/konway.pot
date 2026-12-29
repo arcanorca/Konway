@@ -17,10 +17,9 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
 
-msgid "The preview needs graphics acceleration, and so does Konway."
+msgid "Konway needs hardware-accelerated graphics (OpenGL or Vulkan), but Plasma is using software rendering on this system."
 msgstr ""
 
-#, javascript-format
 msgctxt "percentage"
 msgid "%1%"
 msgstr ""
@@ -594,6 +593,18 @@ msgstr ""
 msgid "Keep time while Konway is paused"
 msgstr ""
 
+msgid "Language"
+msgstr ""
+
+msgid "Language of Konway"
+msgstr ""
+
+msgid "Changes only Konway's texts. The rest of your system stays as it is."
+msgstr ""
+
+msgid "System language (%1)"
+msgstr ""
+
 msgid "Pause to save power"
 msgstr ""
 
@@ -609,7 +620,6 @@ msgstr ""
 msgid "Konway pauses only when windows cover the whole screen."
 msgstr ""
 
-#, javascript-format
 msgid "Konway keeps running until windows cover %1% of the screen, like the one in the picture. Smaller windows never stop it."
 msgstr ""
 
@@ -808,4 +818,8 @@ msgid "The usual short form, for rules you find online: birth numbers after B, s
 msgstr ""
 
 msgid "Not a valid code, so the rule stays as it is. It should look like B3/S23."
+msgstr ""
+
+msgctxt "description of the wallpaper"
+msgid "Conway's Game of Life as a live wallpaper, simulated on the GPU."
 msgstr ""

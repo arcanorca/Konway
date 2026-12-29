@@ -47,7 +47,7 @@ ColumnLayout {
         Kirigami.Icon {
             Layout.preferredWidth: Kirigami.Units.iconSizes.small
             Layout.preferredHeight: Kirigami.Units.iconSizes.small
-            source: "arrow-right"
+            source: L10n.rightToLeft ? "arrow-left" : "arrow-right"
         }
         Rectangle {
             Layout.preferredWidth: Math.round(Kirigami.Units.gridUnit * 0.75)

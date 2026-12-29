@@ -1,0 +1,816 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Konway\n"
+"Report-Msgid-Bugs-To: \n"
+"Language: pa\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+msgid "Konway needs hardware-accelerated graphics (OpenGL or Vulkan), but Plasma is using software rendering on this system."
+msgstr "Konway ਨੂੰ ਹਾਰਡਵੇਅਰ ਨਾਲ ਤੇਜ਼ ਕੀਤੀ ਗਰਾਫਿਕਸ (OpenGL ਜਾਂ Vulkan) ਚਾਹੀਦੀ ਹੈ, ਪਰ ਇਸ ਸਿਸਟਮ ਉੱਤੇ ਪਲਾਜ਼ਮਾ ਸਾਫਟਵੇਅਰ ਰੈਂਡਰਿੰਗ ਵਰਤ ਰਿਹਾ ਹੈ।"
+
+msgctxt "percentage"
+msgid "%1%"
+msgstr "%1%"
+
+msgctxt "@title:tab"
+msgid "Start"
+msgstr "ਸ਼ੁਰੂਆਤ"
+
+msgctxt "@title:tab"
+msgid "Look"
+msgstr "ਦਿੱਖ"
+
+msgctxt "@title:tab"
+msgid "Life"
+msgstr "ਜੀਵਨ"
+
+msgctxt "@title:tab"
+msgid "Rules"
+msgstr "ਨਿਯਮ"
+
+msgctxt "@title:tab"
+msgid "Comfort"
+msgstr "ਆਰਾਮ"
+
+msgctxt "@title:tab"
+msgid "Power"
+msgstr "ਊਰਜਾ"
+
+msgid "Live preview at real size"
+msgstr "ਅਸਲ ਆਕਾਰ ਵਿੱਚ ਲਾਈਵ ਝਲਕ"
+
+msgid "Show advanced settings"
+msgstr "ਤਕਨੀਕੀ ਸੈਟਿੰਗਾਂ ਵੇਖਾਓ"
+
+msgid "Reset This Tab"
+msgstr "ਇਹ ਟੈਬ ਮੁੜ-ਸੈੱਟ ਕਰੋ"
+
+msgid "Reset All…"
+msgstr "ਸਭ ਮੁੜ-ਸੈੱਟ ਕਰੋ…"
+
+msgid "Reset all settings?"
+msgstr "ਸਾਰੀਆਂ ਸੈਟਿੰਗਾਂ ਮੁੜ-ਸੈੱਟ ਕਰਨੀਆਂ ਹਨ?"
+
+msgid "Every Konway setting returns to its original value. Nothing changes on the desktop until you press Apply."
+msgstr "Konway ਦੀਆਂ ਸਾਰੀਆਂ ਸੈਟਿੰਗਾਂ ਆਪਣੇ ਅਸਲ ਮੁੱਲ ਉੱਤੇ ਮੁੜ ਆਉਂਦੀਆਂ ਹਨ। ਜਦੋਂ ਤੱਕ ਤੁਸੀਂ “ਲਾਗੂ ਕਰੋ” ਨਹੀਂ ਦਬਾਉਂਦੇ, ਡੈਸਕਟਾਪ ਉੱਤੇ ਕੁਝ ਨਹੀਂ ਬਦਲਦਾ।"
+
+msgid "Gliders"
+msgstr "ਗਲਾਈਡਰ"
+
+msgid "Spaceships"
+msgstr "ਪੁਲਾੜ ਜਹਾਜ਼"
+
+msgid "Growth seeds"
+msgstr "ਵਾਧੇ ਦੇ ਬੀਜ"
+
+msgid "Blinkers"
+msgstr "ਟਿਮਟਿਮਾਉਣ ਵਾਲੇ"
+
+msgid "Glider guns"
+msgstr "ਗਲਾਈਡਰ ਤੋਪਾਂ"
+
+msgid "Still shapes"
+msgstr "ਟਿਕੀਆਂ ਸ਼ਕਲਾਂ"
+
+msgid "Small shapes that cross the screen."
+msgstr "ਛੋਟੀਆਂ ਸ਼ਕਲਾਂ ਜੋ ਸਕਰੀਨ ਪਾਰ ਕਰਦੀਆਂ ਹਨ।"
+
+msgid "Travelers"
+msgstr "ਮੁਸਾਫ਼ਰ"
+
+msgid "A few cells that grow into a crowd."
+msgstr "ਕੁਝ ਸੈੱਲ ਜੋ ਵਧ ਕੇ ਭੀੜ ਬਣ ਜਾਂਦੇ ਹਨ।"
+
+msgid "One may appear when a world starts, firing gliders."
+msgstr "ਨਵੀਂ ਦੁਨੀਆ ਸ਼ੁਰੂ ਹੋਣ ਵੇਲੇ ਇੱਕ ਦਿਸ ਸਕਦੀ ਹੈ, ਜੋ ਗਲਾਈਡਰ ਦਾਗਦੀ ਹੈ।"
+
+msgid "Larger travelers."
+msgstr "ਵੱਡੇ ਮੁਸਾਫ਼ਰ।"
+
+msgid "Stay in place and pulse."
+msgstr "ਆਪਣੀ ਥਾਂ ਰਹਿ ਕੇ ਧੜਕਦੇ ਹਨ।"
+
+msgid "Fire gliders without end."
+msgstr "ਲਗਾਤਾਰ ਗਲਾਈਡਰ ਦਾਗਦੀਆਂ ਹਨ।"
+
+msgid "Quiet shapes that never change."
+msgstr "ਸ਼ਾਂਤ ਸ਼ਕਲਾਂ ਜੋ ਕਦੇ ਨਹੀਂ ਬਦਲਦੀਆਂ।"
+
+msgid "Very quiet"
+msgstr "ਬਹੁਤ ਸ਼ਾਂਤ"
+
+msgid "Calm"
+msgstr "ਸ਼ਾਂਤ"
+
+msgid "Moderate"
+msgstr "ਦਰਮਿਆਨਾ"
+
+msgid "Busy"
+msgstr "ਰੌਣਕ ਵਾਲਾ"
+
+msgid "Very busy"
+msgstr "ਬਹੁਤ ਰੌਣਕ ਵਾਲਾ"
+
+msgid "Pace"
+msgstr "ਲੈਅ"
+
+msgid "Speed"
+msgstr "ਗਤੀ"
+
+msgid "How often the world takes a step. 1 to 3 is relaxing, above 6 is lively."
+msgstr "ਦੁਨੀਆ ਕਿੰਨੀ ਵਾਰ ਕਦਮ ਪੁੱਟਦੀ ਹੈ। 1 ਤੋਂ 3 ਸਕੂਨ ਦਿੰਦਾ ਹੈ, 6 ਤੋਂ ਉੱਪਰ ਰੌਣਕ ਹੁੰਦੀ ਹੈ।"
+
+msgctxt "simulation steps per second"
+msgid "%1 per second"
+msgstr "%1 ਪ੍ਰਤੀ ਸਕਿੰਟ"
+
+msgctxt "speed"
+msgid "Slow"
+msgstr "ਹੌਲੀ"
+
+msgctxt "speed"
+msgid "Fast"
+msgstr "ਤੇਜ਼"
+
+msgid "Keeping the world alive"
+msgstr "ਦੁਨੀਆ ਨੂੰ ਜਿਉਂਦਾ ਰੱਖਣਾ"
+
+msgid "Add new life"
+msgstr "ਨਵਾਂ ਜੀਵਨ ਜੋੜੋ"
+
+msgid "Left alone, every world calms down in the end. Konway can add new cells to keep it going."
+msgstr "ਇਕੱਲੀ ਛੱਡੀ ਹਰ ਦੁਨੀਆ ਅਖੀਰ ਸ਼ਾਂਤ ਹੋ ਜਾਂਦੀ ਹੈ। Konway ਉਸ ਨੂੰ ਚੱਲਦਾ ਰੱਖਣ ਲਈ ਨਵੇਂ ਸੈੱਲ ਜੋੜ ਸਕਦਾ ਹੈ।"
+
+msgid "How much"
+msgstr "ਕਿੰਨਾ"
+
+msgid "Higher values refill quiet areas sooner."
+msgstr "ਵੱਧ ਮੁੱਲ ਨਾਲ ਸ਼ਾਂਤ ਥਾਵਾਂ ਛੇਤੀ ਭਰਦੀਆਂ ਹਨ।"
+
+msgctxt "amount of new life"
+msgid "Quiet"
+msgstr "ਸ਼ਾਂਤ"
+
+msgctxt "amount of new life"
+msgid "Busy"
+msgstr "ਰੌਣਕ ਵਾਲਾ"
+
+msgid "Where"
+msgstr "ਕਿੱਥੇ"
+
+msgid "Konway looks for areas that have gone quiet and adds life there."
+msgstr "Konway ਸ਼ਾਂਤ ਹੋ ਚੁੱਕੀਆਂ ਥਾਵਾਂ ਲੱਭ ਕੇ ਉੱਥੇ ਜੀਵਨ ਜੋੜਦਾ ਹੈ।"
+
+msgid "New cells arrive at random places on a timer, as in older versions of Konway."
+msgstr "ਨਵੇਂ ਸੈੱਲ ਸਮੇਂ-ਸਮੇਂ ਉੱਤੇ ਕਿਤੇ ਵੀ ਆ ਜਾਂਦੇ ਹਨ, ਜਿਵੇਂ Konway ਦੇ ਪੁਰਾਣੇ ਵਰਜ਼ਨਾਂ ਵਿੱਚ।"
+
+msgid "Quiet Areas"
+msgstr "ਸ਼ਾਂਤ ਥਾਵਾਂ"
+
+msgid "Anywhere"
+msgstr "ਕਿਤੇ ਵੀ"
+
+msgid "Check every"
+msgstr "ਪੜਤਾਲ ਦਾ ਵਕਫ਼ਾ"
+
+msgctxt "seconds"
+msgid "%1 s"
+msgstr "%1 ਸਕਿੰਟ"
+
+msgid "Refill below"
+msgstr "ਇਸ ਤੋਂ ਘੱਟ ਹੋਣ ਉੱਤੇ ਭਰੋ"
+
+msgid "New life arrives when fewer parts of the screen than this have living cells."
+msgstr "ਜਦੋਂ ਸਕਰੀਨ ਦੇ ਇਸ ਤੋਂ ਘੱਟ ਹਿੱਸੇ ਵਿੱਚ ਜਿਉਂਦੇ ਸੈੱਲ ਹੋਣ, ਨਵਾਂ ਜੀਵਨ ਆਉਂਦਾ ਹੈ।"
+
+msgid "Surprise chance"
+msgstr "ਹੈਰਾਨੀ ਦੀ ਸੰਭਾਵਨਾ"
+
+msgid "Chance that a check adds something even when the screen is full enough."
+msgstr "ਸਕਰੀਨ ਕਾਫ਼ੀ ਭਰੀ ਹੋਣ ਉੱਤੇ ਵੀ ਪੜਤਾਲ ਦੇ ਕੁਝ ਜੋੜਨ ਦੀ ਸੰਭਾਵਨਾ।"
+
+msgid "What may appear"
+msgstr "ਕੀ ਦਿਸ ਸਕਦਾ ਹੈ"
+
+msgid "Small random groups. Gliders and other ready-made patterns need the Classic Life rule, which you can choose on the Rules tab."
+msgstr "ਛੋਟੇ ਰਲਵੇਂ ਸਮੂਹ। ਗਲਾਈਡਰਾਂ ਅਤੇ ਹੋਰ ਤਿਆਰ ਪੈਟਰਨਾਂ ਲਈ “ਕਲਾਸਿਕ ਜੀਵਨ” ਨਿਯਮ ਚਾਹੀਦਾ ਹੈ, ਜੋ ਤੁਸੀਂ “ਨਿਯਮ” ਟੈਬ ਵਿੱਚ ਚੁਣ ਸਕਦੇ ਹੋ।"
+
+msgid "Pattern choice"
+msgstr "ਪੈਟਰਨ ਦੀ ਚੋਣ"
+
+msgid "Mixed"
+msgstr "ਰਲੇ-ਮਿਲੇ"
+
+msgid "Famous patterns"
+msgstr "ਮਸ਼ਹੂਰ ਪੈਟਰਨ"
+
+msgid "Small patterns"
+msgstr "ਛੋਟੇ ਪੈਟਰਨ"
+
+msgid "Extra growth seeds"
+msgstr "ਵਾਧੇ ਦੇ ਹੋਰ ਬੀਜ"
+
+msgid "Chance that a growth seed is chosen instead of another pattern."
+msgstr "ਕਿਸੇ ਹੋਰ ਪੈਟਰਨ ਦੀ ਥਾਂ ਵਾਧੇ ਦਾ ਬੀਜ ਚੁਣੇ ਜਾਣ ਦੀ ਸੰਭਾਵਨਾ।"
+
+msgid "Largest pattern"
+msgstr "ਸਭ ਤੋਂ ਵੱਡਾ ਪੈਟਰਨ"
+
+msgid "Patterns wider or taller than this are left out."
+msgstr "ਇਸ ਤੋਂ ਚੌੜੇ ਜਾਂ ਉੱਚੇ ਪੈਟਰਨ ਛੱਡ ਦਿੱਤੇ ਜਾਂਦੇ ਹਨ।"
+
+msgid "cells"
+msgstr "ਸੈੱਲ"
+
+msgid "No size limit"
+msgstr "ਆਕਾਰ ਦੀ ਕੋਈ ਹੱਦ ਨਹੀਂ"
+
+msgid "Mouse"
+msgstr "ਮਾਊਸ"
+
+msgid "Draw on the desktop"
+msgstr "ਡੈਸਕਟਾਪ ਉੱਤੇ ਵਾਹੋ"
+
+msgid "Click to release a glider, or hold and drag to paint living cells."
+msgstr "ਗਲਾਈਡਰ ਛੱਡਣ ਲਈ ਕਲਿੱਕ ਕਰੋ, ਜਾਂ ਦਬਾ ਕੇ ਖਿੱਚੋ ਤੇ ਜਿਉਂਦੇ ਸੈੱਲ ਵਾਹੋ।"
+
+msgid "Brush size"
+msgstr "ਬੁਰਸ਼ ਦਾ ਆਕਾਰ"
+
+msgid "World"
+msgstr "ਦੁਨੀਆ"
+
+msgid "Endless edges"
+msgstr "ਬੇਅੰਤ ਕਿਨਾਰੇ"
+
+msgid "What leaves the screen on one side comes back on the other."
+msgstr "ਜੋ ਸਕਰੀਨ ਦੇ ਇੱਕ ਪਾਸਿਓਂ ਨਿਕਲਦਾ ਹੈ, ਦੂਜੇ ਪਾਸਿਓਂ ਮੁੜ ਆਉਂਦਾ ਹੈ।"
+
+msgid "Shapes break up when they reach the edge of the screen."
+msgstr "ਸਕਰੀਨ ਦੇ ਕਿਨਾਰੇ ਪਹੁੰਚ ਕੇ ਸ਼ਕਲਾਂ ਟੁੱਟ ਜਾਂਦੀਆਂ ਹਨ।"
+
+msgid "Cells at the start"
+msgstr "ਸ਼ੁਰੂ ਵਿੱਚ ਸੈੱਲ"
+
+msgid "This is very crowded. Most cells will die in the first few steps."
+msgstr "ਇੱਥੇ ਬਹੁਤ ਭੀੜ ਹੈ। ਬਹੁਤੇ ਸੈੱਲ ਪਹਿਲੇ ਕੁਝ ਕਦਮਾਂ ਵਿੱਚ ਮਰ ਜਾਣਗੇ।"
+
+msgid "How much of the screen is filled when a new world begins."
+msgstr "ਨਵੀਂ ਦੁਨੀਆ ਸ਼ੁਰੂ ਹੋਣ ਵੇਲੇ ਸਕਰੀਨ ਕਿੰਨੀ ਭਰੀ ਹੋਵੇ।"
+
+msgid "Pattern library"
+msgstr "ਪੈਟਰਨ ਲਾਇਬ੍ਰੇਰੀ"
+
+msgid "%1 patterns collected by Game of Life fans. Release one on the desktop to see it at work."
+msgstr "ਗੇਮ ਆਫ਼ ਲਾਈਫ਼ ਦੇ ਸ਼ੌਕੀਨਾਂ ਦੇ ਇਕੱਠੇ ਕੀਤੇ %1 ਪੈਟਰਨ। ਕਿਸੇ ਇੱਕ ਨੂੰ ਡੈਸਕਟਾਪ ਉੱਤੇ ਛੱਡ ਕੇ ਉਸ ਦਾ ਕੰਮ ਵੇਖੋ।"
+
+msgid "Kind of pattern"
+msgstr "ਪੈਟਰਨ ਦੀ ਕਿਸਮ"
+
+msgid "All kinds"
+msgstr "ਸਾਰੀਆਂ ਕਿਸਮਾਂ"
+
+msgctxt "pattern kind, width and height"
+msgid "%1, %2 × %3 cells"
+msgstr "%1, %2 × %3 ਸੈੱਲ"
+
+msgid "Release"
+msgstr "ਛੱਡੋ"
+
+msgid "No patterns match"
+msgstr "ਕੋਈ ਪੈਟਰਨ ਨਹੀਂ ਮਿਲਿਆ"
+
+msgid "Classic"
+msgstr "ਕਲਾਸਿਕ"
+
+msgid "Crisp cells in the colors you choose."
+msgstr "ਤੁਹਾਡੇ ਚੁਣੇ ਰੰਗਾਂ ਵਿੱਚ ਸਾਫ਼ ਸੈੱਲ।"
+
+msgid "Flow"
+msgstr "ਵਹਾਅ"
+
+msgid "Soft shapes with colors that drift slowly across the screen."
+msgstr "ਨਰਮ ਸ਼ਕਲਾਂ, ਜਿਨ੍ਹਾਂ ਦੇ ਰੰਗ ਸਕਰੀਨ ਉੱਤੇ ਹੌਲੀ-ਹੌਲੀ ਵਹਿੰਦੇ ਹਨ।"
+
+msgid "Every cell is a woven knot, colored by its family."
+msgstr "ਹਰ ਸੈੱਲ ਇੱਕ ਬੁਣੀ ਹੋਈ ਗੰਢ ਹੈ, ਆਪਣੇ ਪਰਿਵਾਰ ਦੇ ਰੰਗ ਵਿੱਚ।"
+
+msgid "Kilim"
+msgstr "ਕਿਲਿਮ"
+
+msgctxt "dark red natural dye"
+msgid "Madder"
+msgstr "ਮਜੀਠ"
+
+msgctxt "dark blue natural dye"
+msgid "Indigo"
+msgstr "ਨੀਲ"
+
+msgctxt "undyed light wool"
+msgid "Wool"
+msgstr "ਉੱਨ"
+
+msgid "Look"
+msgstr "ਦਿੱਖ"
+
+msgid "Color comes from"
+msgstr "ਰੰਗ ਕਿੱਥੋਂ ਆਵੇ"
+
+msgid "Each cell inherits the color of the cells it was born from, so groups stay recognizable."
+msgstr "ਹਰ ਸੈੱਲ ਉਨ੍ਹਾਂ ਸੈੱਲਾਂ ਦਾ ਰੰਗ ਲੈਂਦਾ ਹੈ ਜਿਨ੍ਹਾਂ ਤੋਂ ਉਹ ਜੰਮਿਆ, ਇਸ ਲਈ ਸਮੂਹ ਪਛਾਣੇ ਜਾਂਦੇ ਹਨ।"
+
+msgid "Colors lie across the screen like light, and cells take the color of the place they are in."
+msgstr "ਰੰਗ ਸਕਰੀਨ ਉੱਤੇ ਚਾਨਣ ਵਾਂਗ ਫੈਲਦੇ ਹਨ, ਅਤੇ ਸੈੱਲ ਆਪਣੀ ਥਾਂ ਦਾ ਰੰਗ ਲੈ ਲੈਂਦੇ ਹਨ।"
+
+msgctxt "color comes from"
+msgid "Place"
+msgstr "ਥਾਂ"
+
+msgctxt "color comes from"
+msgid "Family"
+msgstr "ਪਰਿਵਾਰ"
+
+msgid "Dye"
+msgstr "ਰੰਗਤ"
+
+msgid "The natural dye that sets the ground and yarn colors."
+msgstr "ਕੁਦਰਤੀ ਰੰਗਤ, ਜੋ ਜ਼ਮੀਨ ਅਤੇ ਧਾਗਿਆਂ ਦੇ ਰੰਗ ਤੈਅ ਕਰਦੀ ਹੈ।"
+
+msgid "Smooth changes"
+msgstr "ਸਹਿਜ ਤਬਦੀਲੀਆਂ"
+
+msgid "Cells grow and fade instead of switching at once. Turn it off to save power."
+msgstr "ਸੈੱਲ ਇਕਦਮ ਬਦਲਣ ਦੀ ਥਾਂ ਵਧਦੇ ਅਤੇ ਫਿੱਕੇ ਪੈਂਦੇ ਹਨ। ਊਰਜਾ ਬਚਾਉਣ ਲਈ ਬੰਦ ਕਰੋ।"
+
+msgid "Colors"
+msgstr "ਰੰਗ"
+
+msgid "Show All %1 Palettes"
+msgstr "ਸਾਰੇ %1 ਪੈਲੇਟ ਵੇਖਾਓ"
+
+msgid "Show Fewer"
+msgstr "ਘੱਟ ਵੇਖਾਓ"
+
+msgid "Your own colors"
+msgstr "ਤੁਹਾਡੇ ਆਪਣੇ ਰੰਗ"
+
+msgid "Change any of the three to make your own palette."
+msgstr "ਆਪਣਾ ਪੈਲੇਟ ਬਣਾਉਣ ਲਈ ਤਿੰਨਾਂ ਵਿੱਚੋਂ ਕੋਈ ਵੀ ਬਦਲੋ।"
+
+msgid "You are using your own palette."
+msgstr "ਤੁਸੀਂ ਆਪਣਾ ਪੈਲੇਟ ਵਰਤ ਰਹੇ ਹੋ।"
+
+msgid "Color of living cells"
+msgstr "ਜਿਉਂਦੇ ਸੈੱਲਾਂ ਦਾ ਰੰਗ"
+
+msgid "Living"
+msgstr "ਜਿਉਂਦੇ"
+
+msgid "Color of empty cells"
+msgstr "ਖਾਲੀ ਸੈੱਲਾਂ ਦਾ ਰੰਗ"
+
+msgid "Empty"
+msgstr "ਖਾਲੀ"
+
+msgid "Color behind the cells"
+msgstr "ਸੈੱਲਾਂ ਦੇ ਪਿੱਛੇ ਦਾ ਰੰਗ"
+
+msgid "Ground"
+msgstr "ਜ਼ਮੀਨ"
+
+msgid "Cells"
+msgstr "ਸੈੱਲ"
+
+msgid "Cell size"
+msgstr "ਸੈੱਲ ਦਾ ਆਕਾਰ"
+
+msgid "Large cells look bold and calm. Small ones leave room for bigger patterns but need more power."
+msgstr "ਵੱਡੇ ਸੈੱਲ ਉੱਘੜਵੇਂ ਅਤੇ ਸ਼ਾਂਤ ਲੱਗਦੇ ਹਨ। ਛੋਟੇ ਸੈੱਲ ਵੱਡੇ ਪੈਟਰਨਾਂ ਲਈ ਥਾਂ ਛੱਡਦੇ ਹਨ ਪਰ ਵੱਧ ਊਰਜਾ ਲੈਂਦੇ ਹਨ।"
+
+msgctxt "size in pixels"
+msgid "%1 px"
+msgstr "%1 px"
+
+msgctxt "cell size"
+msgid "Tiny"
+msgstr "ਨਿੱਕਾ"
+
+msgctxt "cell size"
+msgid "Large"
+msgstr "ਵੱਡਾ"
+
+msgid "Shape"
+msgstr "ਸ਼ਕਲ"
+
+msgid "Squares"
+msgstr "ਚੌਰਸ"
+
+msgid "Dots"
+msgstr "ਬਿੰਦੀਆਂ"
+
+msgid "Dots on a Grid"
+msgstr "ਜਾਲੀ ਉੱਤੇ ਬਿੰਦੀਆਂ"
+
+msgid "Leave a trail"
+msgstr "ਨਿਸ਼ਾਨ ਛੱਡੋ"
+
+msgid "Cells fade away when they die instead of vanishing."
+msgstr "ਸੈੱਲ ਮਰਨ ਵੇਲੇ ਗਾਇਬ ਹੋਣ ਦੀ ਥਾਂ ਫਿੱਕੇ ਪੈਂਦੇ ਜਾਂਦੇ ਹਨ।"
+
+msgid "Trail length"
+msgstr "ਨਿਸ਼ਾਨ ਦੀ ਲੰਬਾਈ"
+
+msgid "%1 step"
+msgid_plural "%1 steps"
+msgstr[0] "%1 ਕਦਮ"
+msgstr[1] "%1 ਕਦਮ"
+
+msgid "Off"
+msgstr "ਬੰਦ"
+
+msgid "Slight"
+msgstr "ਹਲਕਾ"
+
+msgid "Deep"
+msgstr "ਡੂੰਘਾ"
+
+msgid "Gentle"
+msgstr "ਕੋਮਲ"
+
+msgid "Zen mode"
+msgstr "ਜ਼ੈੱਨ ਮੋਡ"
+
+msgid "Make the world calmer"
+msgstr "ਦੁਨੀਆ ਨੂੰ ਹੋਰ ਸ਼ਾਂਤ ਬਣਾਓ"
+
+msgid "Softer movement, longer trails and gentler new life. The Zen profile turns this on too."
+msgstr "ਨਰਮ ਚਾਲ, ਲੰਮੇ ਨਿਸ਼ਾਨ ਅਤੇ ਕੋਮਲ ਨਵਾਂ ਜੀਵਨ। “ਜ਼ੈੱਨ” ਪਰੋਫਾਈਲ ਵੀ ਇਸ ਨੂੰ ਚਾਲੂ ਕਰਦਾ ਹੈ।"
+
+msgid "Breathing"
+msgstr "ਸਾਹ"
+
+msgid "The speed rises and falls slowly, like breath."
+msgstr "ਗਤੀ ਸਾਹ ਵਾਂਗ ਹੌਲੀ-ਹੌਲੀ ਵਧਦੀ ਤੇ ਘਟਦੀ ਹੈ।"
+
+msgid "Long, soft trails"
+msgstr "ਲੰਮੇ, ਨਰਮ ਨਿਸ਼ਾਨ"
+
+msgid "Gentle new life"
+msgstr "ਕੋਮਲ ਨਵਾਂ ਜੀਵਨ"
+
+msgid "Mostly drifting gliders instead of sudden crowds."
+msgstr "ਅਚਾਨਕ ਭੀੜ ਦੀ ਥਾਂ ਬਹੁਤਾ ਕਰਕੇ ਤੈਰਦੇ ਗਲਾਈਡਰ।"
+
+msgid "Dim in the evening"
+msgstr "ਸ਼ਾਮ ਨੂੰ ਮੱਧਮ ਕਰੋ"
+
+msgid "Darkens the wallpaper during the hours you choose."
+msgstr "ਤੁਹਾਡੇ ਚੁਣੇ ਘੰਟਿਆਂ ਦੌਰਾਨ ਵਾਲਪੇਪਰ ਗੂੜ੍ਹਾ ਕਰਦਾ ਹੈ।"
+
+msgid "How dark"
+msgstr "ਕਿੰਨਾ ਹਨੇਰਾ"
+
+msgid "The preview above shows it now, whatever the time."
+msgstr "ਉੱਪਰਲੀ ਝਲਕ ਇਸ ਨੂੰ ਹੁਣੇ ਵੇਖਾਉਂਦੀ ਹੈ, ਸਮਾਂ ਜੋ ਵੀ ਹੋਵੇ।"
+
+msgid "Hours"
+msgstr "ਘੰਟੇ"
+
+msgid "Both times are the same, so the wallpaper never dims."
+msgstr "ਦੋਵੇਂ ਸਮੇਂ ਇੱਕੋ ਹਨ, ਇਸ ਲਈ ਵਾਲਪੇਪਰ ਕਦੇ ਮੱਧਮ ਨਹੀਂ ਹੁੰਦਾ।"
+
+msgid "Dimming starts at"
+msgstr "ਮੱਧਮ ਹੋਣਾ ਸ਼ੁਰੂ"
+
+msgid "Dimming ends at"
+msgstr "ਮੱਧਮ ਹੋਣਾ ਖ਼ਤਮ"
+
+msgid "Easy on the eyes"
+msgstr "ਅੱਖਾਂ ਲਈ ਆਰਾਮਦਾਇਕ"
+
+msgid "Reduce contrast and flicker"
+msgstr "ਕੰਟਰਾਸਟ ਅਤੇ ਟਿਮਟਿਮਾਹਟ ਘਟਾਓ"
+
+msgid "Softens the colors, keeps the speed at 12 steps per second or less, and adds new life more slowly. This lowers the strain of flashing cells but is not a medical safeguard."
+msgstr "ਰੰਗ ਨਰਮ ਕਰਦਾ ਹੈ, ਗਤੀ 12 ਕਦਮ ਪ੍ਰਤੀ ਸਕਿੰਟ ਜਾਂ ਘੱਟ ਰੱਖਦਾ ਹੈ ਅਤੇ ਨਵਾਂ ਜੀਵਨ ਹੌਲੀ ਜੋੜਦਾ ਹੈ। ਇਸ ਨਾਲ ਟਿਮਟਿਮਾਉਂਦੇ ਸੈੱਲਾਂ ਦੀ ਥਕਾਵਟ ਘਟਦੀ ਹੈ, ਪਰ ਇਹ ਡਾਕਟਰੀ ਸੁਰੱਖਿਆ ਨਹੀਂ ਹੈ।"
+
+msgid "Contrast"
+msgstr "ਕੰਟਰਾਸਟ"
+
+msgid "Color strength"
+msgstr "ਰੰਗ ਦੀ ਤੀਬਰਤਾ"
+
+msgid "Slow it down further"
+msgstr "ਹੋਰ ਹੌਲੀ ਕਰੋ"
+
+msgid "Share of normal speed"
+msgstr "ਆਮ ਗਤੀ ਦਾ ਹਿੱਸਾ"
+
+msgid "Slow and soft, with large cells. For a calm background."
+msgstr "ਹੌਲੀ ਤੇ ਨਰਮ, ਵੱਡੇ ਸੈੱਲਾਂ ਨਾਲ। ਸ਼ਾਂਤ ਬੈਕਗਰਾਊਂਡ ਲਈ।"
+
+msgid "Zen"
+msgstr "ਜ਼ੈੱਨ"
+
+msgid "Always something going on, never in the way. A good start."
+msgstr "ਹਮੇਸ਼ਾ ਕੁਝ ਨਾ ਕੁਝ ਹੁੰਦਾ ਹੈ, ਪਰ ਕਦੇ ਰਾਹ ਵਿੱਚ ਨਹੀਂ ਆਉਂਦਾ। ਚੰਗੀ ਸ਼ੁਰੂਆਤ।"
+
+msgid "Balanced"
+msgstr "ਸੰਤੁਲਿਤ"
+
+msgid "Lively"
+msgstr "ਜੋਸ਼ੀਲਾ"
+
+msgid "Small, quick cells and a busy screen."
+msgstr "ਛੋਟੇ, ਤੇਜ਼ ਸੈੱਲ ਅਤੇ ਰੌਣਕ ਵਾਲੀ ਸਕਰੀਨ।"
+
+msgid "Choose a profile"
+msgstr "ਪਰੋਫਾਈਲ ਚੁਣੋ"
+
+msgid "A profile sets speed, cell size and activity in one go. You can fine-tune everything on the other tabs."
+msgstr "ਪਰੋਫਾਈਲ ਗਤੀ, ਸੈੱਲ ਦਾ ਆਕਾਰ ਅਤੇ ਸਰਗਰਮੀ ਇੱਕੋ ਵਾਰ ਤੈਅ ਕਰਦਾ ਹੈ। ਬਾਕੀ ਟੈਬਾਂ ਵਿੱਚ ਤੁਸੀਂ ਸਭ ਕੁਝ ਬਾਰੀਕੀ ਨਾਲ ਬਦਲ ਸਕਦੇ ਹੋ।"
+
+msgid "%1 step per second"
+msgid_plural "%1 steps per second"
+msgstr[0] "%1 ਕਦਮ ਪ੍ਰਤੀ ਸਕਿੰਟ"
+msgstr[1] "%1 ਕਦਮ ਪ੍ਰਤੀ ਸਕਿੰਟ"
+
+msgid "You are using your own mix. Choosing a profile replaces its speed, cell size and activity."
+msgstr "ਤੁਸੀਂ ਆਪਣਾ ਮਿਸ਼ਰਣ ਵਰਤ ਰਹੇ ਹੋ। ਪਰੋਫਾਈਲ ਚੁਣਨ ਨਾਲ ਗਤੀ, ਸੈੱਲ ਦਾ ਆਕਾਰ ਅਤੇ ਸਰਗਰਮੀ ਬਦਲ ਜਾਂਦੀ ਹੈ।"
+
+msgid "Start a new world"
+msgstr "ਨਵੀਂ ਦੁਨੀਆ ਸ਼ੁਰੂ ਕਰੋ"
+
+msgid "Clears the desktop and scatters new cells, right away."
+msgstr "ਡੈਸਕਟਾਪ ਖਾਲੀ ਕਰਕੇ ਤੁਰੰਤ ਨਵੇਂ ਸੈੱਲ ਖਿਲਾਰਦਾ ਹੈ।"
+
+msgid "New World"
+msgstr "ਨਵੀਂ ਦੁਨੀਆ"
+
+msgid "Clock"
+msgstr "ਘੜੀ"
+
+msgid "Show a clock in the middle of the world"
+msgstr "ਦੁਨੀਆ ਦੇ ਵਿਚਕਾਰ ਘੜੀ ਵੇਖਾਓ"
+
+msgid "Drawn from cells. Life flows around it and never covers it."
+msgstr "ਸੈੱਲਾਂ ਨਾਲ ਬਣੀ। ਜੀਵਨ ਇਸ ਦੇ ਆਲੇ-ਦੁਆਲੇ ਵਹਿੰਦਾ ਹੈ ਅਤੇ ਇਸ ਨੂੰ ਕਦੇ ਨਹੀਂ ਢਕਦਾ।"
+
+msgid "Size"
+msgstr "ਆਕਾਰ"
+
+msgctxt "clock size, e.g. 4 of 7"
+msgid "%1 of %2"
+msgstr "%2 ਵਿੱਚੋਂ %1"
+
+msgid "Hour format"
+msgstr "ਘੰਟੇ ਦਾ ਫਾਰਮੈਟ"
+
+msgid "24-hour"
+msgstr "24 ਘੰਟੇ"
+
+msgid "12-hour"
+msgstr "12 ਘੰਟੇ"
+
+msgid "Show AM or PM"
+msgstr "AM ਜਾਂ PM ਵੇਖਾਓ"
+
+msgid "Two digits for the hour, as in 09:05"
+msgstr "ਘੰਟੇ ਲਈ ਦੋ ਅੰਕ, ਜਿਵੇਂ 09:05"
+
+msgid "Keep time while Konway is paused"
+msgstr "Konway ਰੁਕਿਆ ਹੋਵੇ ਤਾਂ ਵੀ ਸਮਾਂ ਚੱਲਦਾ ਰਹੇ"
+
+msgid "Language"
+msgstr "ਭਾਸ਼ਾ"
+
+msgid "Language of Konway"
+msgstr "Konway ਦੀ ਭਾਸ਼ਾ"
+
+msgid "Changes only Konway's texts. The rest of your system stays as it is."
+msgstr "ਸਿਰਫ਼ Konway ਦੀ ਲਿਖਤ ਬਦਲਦਾ ਹੈ। ਬਾਕੀ ਸਿਸਟਮ ਉਵੇਂ ਹੀ ਰਹਿੰਦਾ ਹੈ।"
+
+msgid "System language (%1)"
+msgstr "ਸਿਸਟਮ ਦੀ ਭਾਸ਼ਾ (%1)"
+
+msgid "Pause to save power"
+msgstr "ਊਰਜਾ ਬਚਾਉਣ ਲਈ ਰੁਕੋ"
+
+msgid "Pause when windows cover the desktop"
+msgstr "ਜਦੋਂ ਵਿੰਡੋਆਂ ਡੈਸਕਟਾਪ ਢਕ ਲੈਣ ਤਾਂ ਰੁਕੋ"
+
+msgid "There is no point in drawing what you cannot see. Konway stops and keeps its last picture until the desktop is visible again."
+msgstr "ਜੋ ਦਿਸਦਾ ਨਹੀਂ, ਉਸ ਨੂੰ ਵਾਹੁਣ ਦਾ ਕੋਈ ਫ਼ਾਇਦਾ ਨਹੀਂ। Konway ਰੁਕ ਜਾਂਦਾ ਹੈ ਅਤੇ ਡੈਸਕਟਾਪ ਮੁੜ ਦਿਸਣ ਤੱਕ ਆਪਣੀ ਆਖਰੀ ਤਸਵੀਰ ਰੱਖਦਾ ਹੈ।"
+
+msgid "Pause once this much is covered"
+msgstr "ਇੰਨਾ ਢਕਣ ਉੱਤੇ ਰੁਕੋ"
+
+msgid "Konway pauses only when windows cover the whole screen."
+msgstr "Konway ਉਦੋਂ ਹੀ ਰੁਕਦਾ ਹੈ ਜਦੋਂ ਵਿੰਡੋਆਂ ਪੂਰੀ ਸਕਰੀਨ ਢਕ ਲੈਣ।"
+
+msgid "Konway keeps running until windows cover %1% of the screen, like the one in the picture. Smaller windows never stop it."
+msgstr "ਜਦੋਂ ਤੱਕ ਵਿੰਡੋਆਂ ਸਕਰੀਨ ਦਾ %1% ਨਹੀਂ ਢਕਦੀਆਂ, Konway ਚੱਲਦਾ ਰਹਿੰਦਾ ਹੈ, ਜਿਵੇਂ ਤਸਵੀਰ ਵਿੱਚ ਹੈ। ਇਸ ਤੋਂ ਛੋਟੀਆਂ ਵਿੰਡੋਆਂ ਇਸ ਨੂੰ ਕਦੇ ਨਹੀਂ ਰੋਕਦੀਆਂ।"
+
+msgid "All windows open on the same screen count together, and a maximized window counts as the whole screen. Minimized windows and panels do not count. While you are on the desktop or a panel, Konway keeps running."
+msgstr "ਇੱਕੋ ਸਕਰੀਨ ਉੱਤੇ ਖੁੱਲ੍ਹੀਆਂ ਸਾਰੀਆਂ ਵਿੰਡੋਆਂ ਇਕੱਠੀਆਂ ਗਿਣੀਆਂ ਜਾਂਦੀਆਂ ਹਨ, ਅਤੇ ਪੂਰੀ ਫੈਲਾਈ ਵਿੰਡੋ ਪੂਰੀ ਸਕਰੀਨ ਗਿਣੀ ਜਾਂਦੀ ਹੈ। ਘੱਟੋ-ਘੱਟ ਕੀਤੀਆਂ ਵਿੰਡੋਆਂ ਅਤੇ ਪੈਨਲ ਨਹੀਂ ਗਿਣੇ ਜਾਂਦੇ। ਜਦੋਂ ਤੱਕ ਤੁਸੀਂ ਡੈਸਕਟਾਪ ਜਾਂ ਪੈਨਲ ਉੱਤੇ ਹੋ, Konway ਚੱਲਦਾ ਰਹਿੰਦਾ ਹੈ।"
+
+msgid "Also pause whenever you use another app"
+msgstr "ਹੋਰ ਐਪ ਵਰਤਣ ਵੇਲੇ ਵੀ ਰੁਕੋ"
+
+msgid "Stops as soon as any window has the focus, however small it is. Konway then runs only while you are on the desktop or a panel."
+msgstr "ਕਿਸੇ ਵੀ ਵਿੰਡੋ ਉੱਤੇ ਫੋਕਸ ਆਉਂਦੇ ਹੀ ਰੁਕ ਜਾਂਦਾ ਹੈ, ਭਾਵੇਂ ਉਹ ਕਿੰਨੀ ਵੀ ਛੋਟੀ ਹੋਵੇ। ਫਿਰ Konway ਸਿਰਫ਼ ਉਦੋਂ ਚੱਲਦਾ ਹੈ ਜਦੋਂ ਤੁਸੀਂ ਡੈਸਕਟਾਪ ਜਾਂ ਪੈਨਲ ਉੱਤੇ ਹੋ।"
+
+msgid "Fine-tuning"
+msgstr "ਬਾਰੀਕ ਸੈਟਿੰਗ"
+
+msgid "Coarser world"
+msgstr "ਮੋਟੀ ਦੁਨੀਆ"
+
+msgid "Makes every cell this many times larger, so there is less to compute. The Cell size setting stays as it is."
+msgstr "ਹਰ ਸੈੱਲ ਨੂੰ ਇੰਨੇ ਗੁਣਾ ਵੱਡਾ ਕਰਦਾ ਹੈ, ਤਾਂ ਜੋ ਹਿਸਾਬ ਘੱਟ ਹੋਵੇ। “ਸੈੱਲ ਦਾ ਆਕਾਰ” ਸੈਟਿੰਗ ਉਹੀ ਰਹਿੰਦੀ ਹੈ।"
+
+msgctxt "multiplier"
+msgid "%1×"
+msgstr "%1×"
+
+msgid "Wake up only as often as needed"
+msgstr "ਸਿਰਫ਼ ਲੋੜ ਪੈਣ ਉੱਤੇ ਜਾਗੋ"
+
+msgid "Matches Konway's internal timer to the speed you chose. Best left on."
+msgstr "Konway ਦੇ ਅੰਦਰੂਨੀ ਟਾਈਮਰ ਨੂੰ ਤੁਹਾਡੀ ਚੁਣੀ ਗਤੀ ਨਾਲ ਮਿਲਾਉਂਦਾ ਹੈ। ਚਾਲੂ ਰੱਖਣਾ ਹੀ ਬਿਹਤਰ ਹੈ।"
+
+msgid "Timer rate"
+msgstr "ਟਾਈਮਰ ਦੀ ਦਰ"
+
+msgid "How many times per second Konway checks whether a step is due."
+msgstr "Konway ਇੱਕ ਸਕਿੰਟ ਵਿੱਚ ਕਿੰਨੀ ਵਾਰ ਵੇਖਦਾ ਹੈ ਕਿ ਕਦਮ ਦਾ ਸਮਾਂ ਹੋਇਆ ਜਾਂ ਨਹੀਂ।"
+
+msgid "Show technical details on the desktop"
+msgstr "ਡੈਸਕਟਾਪ ਉੱਤੇ ਤਕਨੀਕੀ ਵੇਰਵੇ ਵੇਖਾਓ"
+
+msgid "Adds an overlay and writes to the system log. Useful when you report a problem."
+msgstr "ਸਕਰੀਨ ਉੱਤੇ ਜਾਣਕਾਰੀ ਵੇਖਾਉਂਦਾ ਹੈ ਅਤੇ ਸਿਸਟਮ ਲਾਗ ਵਿੱਚ ਲਿਖਦਾ ਹੈ। ਸਮੱਸਿਆ ਦੱਸਣ ਵੇਲੇ ਕੰਮ ਆਉਂਦਾ ਹੈ।"
+
+msgid "Classic Life"
+msgstr "ਕਲਾਸਿਕ ਜੀਵਨ"
+
+msgid "Conway's original. Gliders travel, small groups blink, crowds rise and calm down again."
+msgstr "ਕੌਨਵੇ ਦਾ ਅਸਲ ਨਿਯਮ। ਗਲਾਈਡਰ ਘੁੰਮਦੇ ਹਨ, ਛੋਟੇ ਸਮੂਹ ਟਿਮਟਿਮਾਉਂਦੇ ਹਨ, ਭੀੜਾਂ ਵਧਦੀਆਂ ਹਨ ਤੇ ਫਿਰ ਸ਼ਾਂਤ ਹੋ ਜਾਂਦੀਆਂ ਹਨ।"
+
+msgid "Konway is made for this one"
+msgstr "Konway ਇਸੇ ਲਈ ਬਣਿਆ ਹੈ"
+
+msgid "High Life"
+msgstr "ਹਾਈ ਲਾਈਫ਼"
+
+msgid "Like Classic Life, but a little more fertile. Some shapes copy themselves."
+msgstr "ਕਲਾਸਿਕ ਜੀਵਨ ਵਰਗਾ, ਪਰ ਥੋੜ੍ਹਾ ਵੱਧ ਉਪਜਾਊ। ਕੁਝ ਸ਼ਕਲਾਂ ਆਪਣੀ ਨਕਲ ਆਪ ਬਣਾਉਂਦੀਆਂ ਹਨ।"
+
+msgid "Day & Night"
+msgstr "ਦਿਨ ਅਤੇ ਰਾਤ"
+
+msgid "Cells gather into large islands with restless shores."
+msgstr "ਸੈੱਲ ਬੇਚੈਨ ਕਿਨਾਰਿਆਂ ਵਾਲੇ ਵੱਡੇ ਟਾਪੂਆਂ ਵਿੱਚ ਇਕੱਠੇ ਹੁੰਦੇ ਹਨ।"
+
+msgid "Maze"
+msgstr "ਭੁੱਲ-ਭੁਲੱਈਆ"
+
+msgid "Corridors grow until they fill the screen, then almost everything stands still."
+msgstr "ਗਲਿਆਰੇ ਸਕਰੀਨ ਭਰਨ ਤੱਕ ਵਧਦੇ ਹਨ, ਫਿਰ ਲਗਭਗ ਸਭ ਕੁਝ ਰੁਕ ਜਾਂਦਾ ਹੈ।"
+
+msgid "Lace"
+msgstr "ਲੇਸ"
+
+msgid "Cells never die. A lace pattern spreads until there is no room left."
+msgstr "ਸੈੱਲ ਕਦੇ ਨਹੀਂ ਮਰਦੇ। ਲੇਸ ਦਾ ਨਮੂਨਾ ਥਾਂ ਮੁੱਕਣ ਤੱਕ ਫੈਲਦਾ ਹੈ।"
+
+msgid "Sparks"
+msgstr "ਚੰਗਿਆੜੇ"
+
+msgid "Every cell lives for a single step, so the screen keeps bursting."
+msgstr "ਹਰ ਸੈੱਲ ਸਿਰਫ਼ ਇੱਕ ਕਦਮ ਜਿਉਂਦਾ ਹੈ, ਇਸ ਲਈ ਸਕਰੀਨ ਲਗਾਤਾਰ ਚਮਕਦੀ ਹੈ।"
+
+msgid "Flickers strongly"
+msgstr "ਬਹੁਤ ਟਿਮਟਿਮਾਉਂਦਾ ਹੈ"
+
+msgid "Everything dies out. Only the new cells Konway adds will show up briefly."
+msgstr "ਸਭ ਕੁਝ ਮਰ ਜਾਂਦਾ ਹੈ। ਸਿਰਫ਼ Konway ਦੇ ਜੋੜੇ ਨਵੇਂ ਸੈੱਲ ਥੋੜ੍ਹੀ ਦੇਰ ਦਿਸਣਗੇ।"
+
+msgid "The screen flickers strongly. This is tiring to look at and can be risky for people sensitive to flashing light."
+msgstr "ਸਕਰੀਨ ਬਹੁਤ ਟਿਮਟਿਮਾਉਂਦੀ ਹੈ। ਵੇਖਣਾ ਥਕਾਊ ਹੈ ਅਤੇ ਟਿਮਟਿਮਾਉਂਦੀ ਰੌਸ਼ਨੀ ਤੋਂ ਸੰਵੇਦਨਸ਼ੀਲ ਲੋਕਾਂ ਲਈ ਖ਼ਤਰਨਾਕ ਹੋ ਸਕਦਾ ਹੈ।"
+
+msgid "Cells fill almost the whole screen and stay."
+msgstr "ਸੈੱਲ ਲਗਭਗ ਪੂਰੀ ਸਕਰੀਨ ਭਰ ਦਿੰਦੇ ਹਨ ਅਤੇ ਟਿਕੇ ਰਹਿੰਦੇ ਹਨ।"
+
+msgid "After a while almost everything stands still."
+msgstr "ਕੁਝ ਸਮੇਂ ਬਾਅਦ ਲਗਭਗ ਸਭ ਕੁਝ ਰੁਕ ਜਾਂਦਾ ਹੈ।"
+
+msgid "Life settles down, with a little movement here and there."
+msgstr "ਜੀਵਨ ਸ਼ਾਂਤ ਹੋ ਜਾਂਦਾ ਹੈ, ਇੱਥੇ-ਉੱਥੇ ਥੋੜ੍ਹੀ ਹਿਲਜੁਲ ਰਹਿੰਦੀ ਹੈ।"
+
+msgid "The world stays in motion."
+msgstr "ਦੁਨੀਆ ਚੱਲਦੀ ਰਹਿੰਦੀ ਹੈ।"
+
+msgctxt "list of numbers, %1 is '2, 3' and %2 is the last one"
+msgid "%1 or %2"
+msgstr "%1 ਜਾਂ %2"
+
+msgid "An empty spot always stays empty."
+msgstr "ਖਾਲੀ ਥਾਂ ਹਮੇਸ਼ਾ ਖਾਲੀ ਰਹਿੰਦੀ ਹੈ।"
+
+msgid "A new cell is born on an empty spot when exactly %1 of the 8 neighbors are alive."
+msgstr "ਜਦੋਂ 8 ਗੁਆਂਢੀਆਂ ਵਿੱਚੋਂ ਠੀਕ %1 ਜਿਉਂਦੇ ਹੋਣ, ਖਾਲੀ ਥਾਂ ਉੱਤੇ ਨਵਾਂ ਸੈੱਲ ਜੰਮਦਾ ਹੈ।"
+
+msgid "Every living cell dies in the next step."
+msgstr "ਹਰ ਜਿਉਂਦਾ ਸੈੱਲ ਅਗਲੇ ਕਦਮ ਵਿੱਚ ਮਰ ਜਾਂਦਾ ਹੈ।"
+
+msgid "A living cell never dies."
+msgstr "ਜਿਉਂਦਾ ਸੈੱਲ ਕਦੇ ਨਹੀਂ ਮਰਦਾ।"
+
+msgid "A living cell stays alive with %1 living neighbors. Otherwise it dies."
+msgstr "ਜਿਉਂਦਾ ਸੈੱਲ %1 ਜਿਉਂਦੇ ਗੁਆਂਢੀਆਂ ਨਾਲ ਜਿਉਂਦਾ ਰਹਿੰਦਾ ਹੈ। ਨਹੀਂ ਤਾਂ ਮਰ ਜਾਂਦਾ ਹੈ।"
+
+msgid "How the world works"
+msgstr "ਦੁਨੀਆ ਕਿਵੇਂ ਚੱਲਦੀ ਹੈ"
+
+msgid "Birth"
+msgstr "ਜਨਮ"
+
+msgid "The right number of neighbors brings an empty spot to life."
+msgstr "ਗੁਆਂਢੀਆਂ ਦੀ ਸਹੀ ਗਿਣਤੀ ਖਾਲੀ ਥਾਂ ਵਿੱਚ ਜਾਨ ਪਾ ਦਿੰਦੀ ਹੈ।"
+
+msgid "Staying alive"
+msgstr "ਜਿਉਂਦੇ ਰਹਿਣਾ"
+
+msgid "With enough company, a cell lives on."
+msgstr "ਕਾਫ਼ੀ ਸਾਥ ਹੋਵੇ ਤਾਂ ਸੈੱਲ ਜਿਉਂਦਾ ਰਹਿੰਦਾ ਹੈ।"
+
+msgid "Dying"
+msgstr "ਮੌਤ"
+
+msgid "Too lonely or too crowded, and it dies."
+msgstr "ਬਹੁਤ ਇਕੱਲਾ ਜਾਂ ਬਹੁਤ ਭੀੜ ਵਿੱਚ ਹੋਵੇ ਤਾਂ ਉਹ ਮਰ ਜਾਂਦਾ ਹੈ।"
+
+msgid "In every step, each cell counts how many of the 8 cells around it are alive. A rule is simply a list of which numbers mean birth and which mean staying alive. The pictures show Classic Life."
+msgstr "ਹਰ ਕਦਮ ਉੱਤੇ ਹਰ ਸੈੱਲ ਗਿਣਦਾ ਹੈ ਕਿ ਉਸ ਦੇ ਆਲੇ-ਦੁਆਲੇ ਦੇ 8 ਸੈੱਲਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਜਿਉਂਦੇ ਹਨ। ਨਿਯਮ ਬੱਸ ਇੱਕ ਸੂਚੀ ਹੈ ਕਿ ਕਿਹੜੀਆਂ ਗਿਣਤੀਆਂ ਦਾ ਮਤਲਬ ਜਨਮ ਹੈ ਅਤੇ ਕਿਹੜੀਆਂ ਦਾ ਜਿਉਂਦੇ ਰਹਿਣਾ। ਤਸਵੀਰਾਂ ਕਲਾਸਿਕ ਜੀਵਨ ਵੇਖਾਉਂਦੀਆਂ ਹਨ।"
+
+msgid "Choose a rule"
+msgstr "ਨਿਯਮ ਚੁਣੋ"
+
+msgctxt "%1 is the name of a rule"
+msgid "%1 in words"
+msgstr "%1, ਸ਼ਬਦਾਂ ਵਿੱਚ"
+
+msgid "Your own rule in words"
+msgstr "ਤੁਹਾਡਾ ਆਪਣਾ ਨਿਯਮ, ਸ਼ਬਦਾਂ ਵਿੱਚ"
+
+msgctxt "%1 is a sentence about how a rule behaves"
+msgid "What to expect: %1"
+msgstr "ਕੀ ਉਮੀਦ ਰੱਖੀਏ: %1"
+
+msgid "Make your own rule"
+msgstr "ਆਪਣਾ ਨਿਯਮ ਬਣਾਓ"
+
+msgid "Switch the numbers on and off and watch the preview above. In each picture the middle square is the cell itself, and the filled dots are its living neighbors."
+msgstr "ਗਿਣਤੀਆਂ ਚਾਲੂ-ਬੰਦ ਕਰੋ ਅਤੇ ਉੱਪਰਲੀ ਝਲਕ ਵੇਖੋ। ਹਰ ਤਸਵੀਰ ਵਿੱਚ ਵਿਚਕਾਰਲਾ ਚੌਰਸ ਆਪ ਸੈੱਲ ਹੈ, ਅਤੇ ਭਰੀਆਂ ਬਿੰਦੀਆਂ ਉਸ ਦੇ ਜਿਉਂਦੇ ਗੁਆਂਢੀ ਹਨ।"
+
+msgid "A new cell is born when it has this many living neighbors:"
+msgstr "ਇੰਨੇ ਜਿਉਂਦੇ ਗੁਆਂਢੀ ਹੋਣ ਉੱਤੇ ਨਵਾਂ ਸੈੱਲ ਜੰਮਦਾ ਹੈ:"
+
+msgid "Born with %1 living neighbor"
+msgid_plural "Born with %1 living neighbors"
+msgstr[0] "%1 ਜਿਉਂਦੇ ਗੁਆਂਢੀ ਨਾਲ ਜੰਮਦਾ ਹੈ"
+msgstr[1] "%1 ਜਿਉਂਦੇ ਗੁਆਂਢੀਆਂ ਨਾਲ ਜੰਮਦਾ ਹੈ"
+
+msgid "A living cell stays alive when it has this many living neighbors:"
+msgstr "ਇੰਨੇ ਜਿਉਂਦੇ ਗੁਆਂਢੀ ਹੋਣ ਉੱਤੇ ਜਿਉਂਦਾ ਸੈੱਲ ਜਿਉਂਦਾ ਰਹਿੰਦਾ ਹੈ:"
+
+msgid "Stays alive with %1 living neighbor"
+msgid_plural "Stays alive with %1 living neighbors"
+msgstr[0] "%1 ਜਿਉਂਦੇ ਗੁਆਂਢੀ ਨਾਲ ਬਚਦਾ ਹੈ"
+msgstr[1] "%1 ਜਿਉਂਦੇ ਗੁਆਂਢੀਆਂ ਨਾਲ ਬਚਦਾ ਹੈ"
+
+msgid "Good to know"
+msgstr "ਜਾਣਨ ਯੋਗ"
+
+msgid "Gliders, guns and the other ready-made patterns are built for Classic Life. With another rule, Konway adds small random groups instead."
+msgstr "ਗਲਾਈਡਰ, ਤੋਪਾਂ ਅਤੇ ਹੋਰ ਤਿਆਰ ਪੈਟਰਨ ਕਲਾਸਿਕ ਜੀਵਨ ਲਈ ਬਣੇ ਹਨ। ਹੋਰ ਨਿਯਮ ਨਾਲ Konway ਉਨ੍ਹਾਂ ਦੀ ਥਾਂ ਛੋਟੇ ਰਲਵੇਂ ਸਮੂਹ ਜੋੜਦਾ ਹੈ।"
+
+msgid "Back to Classic Life"
+msgstr "ਕਲਾਸਿਕ ਜੀਵਨ ਉੱਤੇ ਮੁੜੋ"
+
+msgid "Rule code"
+msgstr "ਨਿਯਮ ਕੋਡ"
+
+msgid "The usual short form, for rules you find online: birth numbers after B, staying-alive numbers after S."
+msgstr "ਇੰਟਰਨੈੱਟ ਉੱਤੇ ਮਿਲਦੇ ਨਿਯਮਾਂ ਦਾ ਆਮ ਛੋਟਾ ਰੂਪ: B ਤੋਂ ਬਾਅਦ ਜਨਮ ਦੀਆਂ ਗਿਣਤੀਆਂ, S ਤੋਂ ਬਾਅਦ ਬਚਣ ਦੀਆਂ ਗਿਣਤੀਆਂ।"
+
+msgid "Not a valid code, so the rule stays as it is. It should look like B3/S23."
+msgstr "ਕੋਡ ਠੀਕ ਨਹੀਂ ਹੈ, ਇਸ ਲਈ ਨਿਯਮ ਉਹੀ ਰਹਿੰਦਾ ਹੈ। ਇਹ B3/S23 ਵਰਗਾ ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ।"
+
+msgctxt "description of the wallpaper"
+msgid "Conway's Game of Life as a live wallpaper, simulated on the GPU."
+msgstr "ਕੌਨਵੇ ਦੀ ਗੇਮ ਆਫ਼ ਲਾਈਫ਼ ਲਾਈਵ ਵਾਲਪੇਪਰ ਵਜੋਂ, ਗਰਾਫਿਕਸ ਕਾਰਡ ਉੱਤੇ ਚੱਲਦੀ।"

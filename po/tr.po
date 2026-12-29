@@ -9,10 +9,9 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
-msgid "The preview needs graphics acceleration, and so does Konway."
-msgstr "Önizleme için grafik hızlandırma gerekiyor, Konway için de."
+msgid "Konway needs hardware-accelerated graphics (OpenGL or Vulkan), but Plasma is using software rendering on this system."
+msgstr "Konway için donanım hızlandırmalı grafik (OpenGL veya Vulkan) gerekiyor, ama Plasma bu sistemde yazılımla çizim yapıyor."
 
-#, javascript-format
 msgctxt "percentage"
 msgid "%1%"
 msgstr "%%1"
@@ -586,6 +585,18 @@ msgstr "Saat iki haneli olsun, 09:05 gibi"
 msgid "Keep time while Konway is paused"
 msgstr "Konway dururken de saat işlesin"
 
+msgid "Language"
+msgstr "Dil"
+
+msgid "Language of Konway"
+msgstr "Konway'in dili"
+
+msgid "Changes only Konway's texts. The rest of your system stays as it is."
+msgstr "Yalnızca Konway'in metinlerini değiştirir. Sistemin geri kalanı olduğu gibi kalır."
+
+msgid "System language (%1)"
+msgstr "Sistem dili (%1)"
+
 msgid "Pause to save power"
 msgstr "Güç tasarrufu için durdur"
 
@@ -601,7 +612,6 @@ msgstr "Bu kadarı kaplanınca dur"
 msgid "Konway pauses only when windows cover the whole screen."
 msgstr "Konway yalnızca pencereler ekranın tamamını kaplayınca durur."
 
-#, javascript-format
 msgid "Konway keeps running until windows cover %1% of the screen, like the one in the picture. Smaller windows never stop it."
 msgstr "Pencereler ekranın %%1 kadarını kaplayana kadar Konway çalışmaya devam eder. Resimdeki pencere bu büyüklükte. Daha küçük pencereler onu durdurmaz."
 
@@ -801,3 +811,7 @@ msgstr "İnternette bulacağın kuralların kısa yazımı: B'den sonra doğum s
 
 msgid "Not a valid code, so the rule stays as it is. It should look like B3/S23."
 msgstr "Geçerli bir kod değil, bu yüzden kural olduğu gibi kalır. B3/S23 gibi görünmeli."
+
+msgctxt "description of the wallpaper"
+msgid "Conway's Game of Life as a live wallpaper, simulated on the GPU."
+msgstr "Conway'in Yaşam Oyunu, ekran kartında işleyen canlı bir duvar kâğıdı olarak."

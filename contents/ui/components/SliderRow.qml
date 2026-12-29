@@ -13,7 +13,7 @@ SettingRow {
     property real stepSize: 0.05
     property real value: 0
     // function(value) -> string
-    property var formatter: v => i18ndc("plasma_wallpaper_com.github.arcanorca.konway", "percentage", "%1%", Math.round(v * 100))
+    property var formatter: v => L10n.trc("percentage", "%1%", Math.round(v * 100))
     property string fromLabel: ""
     property string toLabel: ""
 
