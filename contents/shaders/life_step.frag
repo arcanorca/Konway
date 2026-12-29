@@ -12,7 +12,6 @@ layout(std140, binding = 0) uniform buf {
     float wrapEdges;
     float seedMode;
     float applyStamp;
-    float applyKill;
     float bornMask;
     float surviveMask;
     vec4 clockRect;
@@ -25,12 +24,13 @@ layout(std140, binding = 0) uniform buf {
 
 layout(binding = 1) uniform sampler2D prevState;
 layout(binding = 2) uniform sampler2D stampTexture;
-layout(binding = 3) uniform sampler2D killTexture;
 
+// Sine-free hash: sin() of large arguments differs between GPUs.
 float hash21(vec2 p)
 {
-    vec2 seeded = p + vec2(ubuf.randomSeed * 0.73, ubuf.randomSeed * 1.37);
-    return fract(sin(dot(seeded, vec2(127.1, 311.7))) * 43758.5453123);
+    vec3 p3 = fract(vec3(p.xyx) * 0.1031 + ubuf.randomSeed * 0.0137);
+    p3 += dot(p3, p3.yzx + 33.33);
+    return fract((p3.x + p3.y) * p3.z);
 }
 
 float smoothHashNoise(vec2 p)
@@ -51,7 +51,8 @@ float sampleAlive(vec2 pixel)
 {
     vec2 coord = pixel;
     if (ubuf.wrapEdges > 0.5) {
-        coord = mod(coord + ubuf.texSize, ubuf.texSize);
+        // Neighbours are at most one cell outside. Avoids mod(), which may round to texSize.
+        coord += ubuf.texSize * (vec2(lessThan(coord, vec2(0.0))) - vec2(greaterThanEqual(coord, ubuf.texSize)));
     } else {
         if (coord.x < 0.0 || coord.y < 0.0 || coord.x >= ubuf.texSize.x || coord.y >= ubuf.texSize.y) {
             return 0.0;
@@ -64,9 +65,16 @@ float sampleAlive(vec2 pixel)
 
 float isRuleBitSet(float mask, float neighborCount)
 {
-    float bit = exp2(neighborCount);
-    float shifted = floor(mask / bit);
-    return step(0.5, mod(shifted, 2.0));
+    // Exact powers of two: exp2() is only approximate on some GPUs, and a result slightly
+    // above 8.0 would make every birth fail.
+    float bit = 1.0;
+    for (int i = 0; i < 8; ++i) {
+        if (float(i) + 0.5 < neighborCount) {
+            bit *= 2.0;
+        }
+    }
+    float shifted = floor(mask / bit + 0.001);
+    return step(1.0, mod(shifted + 0.25, 2.0));
 }
 
 bool isInsideClockIsolation(vec2 pixel)
@@ -103,7 +111,9 @@ void main()
         float baseThreshold = mix(0.90, 0.42, clamp(ubuf.density, 0.01, 0.90));
         float patchBias = smoothstep(0.40, 0.82, largeScale) * 0.12;
         float threshold = clamp(baseThreshold - patchBias, 0.35, 0.98);
-        alive = organic > threshold ? 1.0 : 0.0;
+        // Organic patches on top of an even scatter that covers `density` of the grid.
+        float scatter = hash21(pixel + vec2(211.0, 89.0));
+        alive = (organic > threshold || scatter < ubuf.density) ? 1.0 : 0.0;
     } else {
         float neighbors = 0.0;
         for (int oy = -1; oy <= 1; ++oy) {
@@ -122,13 +132,10 @@ void main()
         alive = current > 0.5 ? survive : born;
     }
 
-    if (ubuf.applyKill > 0.5) {
-        float kill = step(0.5, texture(killTexture, (pixel + vec2(0.5)) / ubuf.texSize).r);
-        alive *= (1.0 - kill);
-    }
     if (ubuf.applyStamp > 0.5) {
-        float stamp = step(0.5, texture(stampTexture, (pixel + vec2(0.5)) / ubuf.texSize).r);
-        alive = max(alive, stamp);
+        // Red = new cell. Blue without red = clear this cell to make room for a pattern.
+        vec4 stamp = texture(stampTexture, (pixel + vec2(0.5)) / ubuf.texSize);
+        alive = max(alive * (1.0 - step(0.5, stamp.b)), step(0.5, stamp.r));
     }
     if (isInsideClockIsolation(pixel)) {
         alive = 0.0;

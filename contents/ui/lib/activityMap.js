@@ -409,12 +409,21 @@ function buildSoup(center, size, fill, rng) {
     return cells;
 }
 
+// Gliders are the usual traveller; the larger ship appears only if its category allows it.
+function pickShip(ctx, largeChance, rng) {
+    if (!ctx.allowGliders) {
+        return "lwss";
+    }
+    return ctx.allowSpaceships && !ctx.chill && rng() < largeChance ? "lwss" : "glider";
+}
+
 function kindWeights(state, ctx, summary, hasStale) {
     var w = { bloom: 1.0, drift: 0.9, stir: 0.0, soup: 0.6 };
-    if (hasStale && ctx.allowShips) {
+    var ships = ctx.lifeRule && (ctx.allowGliders || ctx.allowSpaceships);
+    if (hasStale) {
         w.stir = 1.3 + Math.min(1.5, summary.stale.length * 0.15);
     }
-    if (!ctx.allowShips || !ctx.lifeRule) {
+    if (!ships) {
         w.drift = 0;
         w.stir = 0;
     }
@@ -451,7 +460,7 @@ function rememberAction(state, kind, tile, nowSec) {
 }
 
 // ctx: { nowSec, liveliness, chill, gridW, gridH, wrap, lifeRule,
-//        allowShips, allowGrowth, clock: {x,y,w,h,pad} | null }
+//        allowGliders, allowSpaceships, allowGrowth, clock: {x,y,w,h,pad} | null }
 // Returns null (do nothing) or { kind, cells?, center, tile, pressure }.
 function decide(state, ctx, rng) {
     var random = rng || Math.random;
@@ -501,7 +510,7 @@ function decide(state, ctx, rng) {
         } else {
             tile = weightedPick(pool, function (t) { return t.age; }, random);
             center = tileCenterCell(state, tile, ctx);
-            var shipId = (!ctx.chill && random() < 0.3) ? "lwss" : "glider";
+            var shipId = pickShip(ctx, 0.3, random);
             var headings = shipId === "glider" ? DIAGONALS : ORTHOGONALS;
             // Launch from the side whose approach lane is emptiest.
             var travel = pickHeading(state, ctx, center, headings, 24, random, -1);
@@ -519,7 +528,7 @@ function decide(state, ctx, rng) {
         center = tileCenterCell(state, tile, ctx);
 
         if (kind === "drift") {
-            var driftShip = (!ctx.chill && random() < 0.25) ? "lwss" : "glider";
+            var driftShip = pickShip(ctx, 0.25, random);
             var driftHeadings = driftShip === "glider" ? DIAGONALS : ORTHOGONALS;
             var go = pickHeading(state, ctx, center, driftHeadings, 40, random, 1);
             cells = placeShip(driftShip, go, center);

@@ -137,12 +137,6 @@ ColumnLayout {
         cfg_simDownscale = preset.simDownscale;
         cfg_syncFpsWithTps = preset.syncFpsWithTps;
         cfg_maxFps = preset.maxFps;
-        cfg_pauseWhenHidden = preset.pauseWhenHidden;
-        cfg_photosensitiveSafe = preset.photosensitiveSafe;
-        cfg_safeContrast = preset.safeContrast;
-        cfg_safeSaturation = preset.safeSaturation;
-        cfg_safeUltraLowTpsEnabled = preset.safeUltraLowTpsEnabled;
-        cfg_safeUltraLowTps = preset.safeUltraLowTps;
         cfg_clockScale = preset.clockScale;
         presetApplyInProgress = false;
     }
@@ -190,7 +184,7 @@ ColumnLayout {
             return i18n("Relaxing profile: slow ticks, soft contrast, gentle injections, long fades and a gently breathing tempo.");
         }
         if (name === "Quiet") {
-            return i18n("Lower motion profile: reduced TPS, lighter injection, and Pause when hidden enabled.");
+            return i18n("Lower motion profile: reduced TPS and lighter injection.");
         }
         if (name === "Balanced") {
             return i18n("Middle-ground profile: balanced speed and activity.");
@@ -344,12 +338,6 @@ ColumnLayout {
     onCfg_simDownscaleChanged: markPresetCustom()
     onCfg_syncFpsWithTpsChanged: markPresetCustom()
     onCfg_maxFpsChanged: markPresetCustom()
-    onCfg_pauseWhenHiddenChanged: markPresetCustom()
-    onCfg_photosensitiveSafeChanged: markPresetCustom()
-    onCfg_safeContrastChanged: markPresetCustom()
-    onCfg_safeSaturationChanged: markPresetCustom()
-    onCfg_safeUltraLowTpsEnabledChanged: markPresetCustom()
-    onCfg_safeUltraLowTpsChanged: markPresetCustom()
     onCfg_clockScaleChanged: markPresetCustom()
 
     Component.onCompleted: {

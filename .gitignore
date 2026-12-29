@@ -6,3 +6,6 @@
 # Qt/QML local caches
 *.qmlc
 *.jsc
+
+# Python
+__pycache__/

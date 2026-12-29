@@ -61,8 +61,6 @@ var coreCuratedIds = [
     "diehard"
 ]
 
-var builtinGosperRle = "x = 36, y = 9, rule = B3/S23\n24bo11b$22bobo11b$12bo10bobo12b$11bo11bob2o9b$2o8bo12bo11b$2o8bo11bobo11b$10bo10bobo11b$11bo10bo12b$12b12o!"
-
 var clockGlyphs = ({
     "0": ["01110", "10001", "10001", "10001", "10001", "10001", "01110"],
     "1": ["00100", "01100", "00100", "00100", "00100", "00100", "01110"],

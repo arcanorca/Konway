@@ -40,6 +40,20 @@ def infer_tags(stem: str, category: str) -> List[str]:
     return sorted(tags)
 
 
+def normalize_rule(rule: str) -> str:
+    """Return the B/S form of a rule. Older files use the survival/birth form, such as 23/3."""
+    compact = re.sub(r"\s+", "", rule).upper()
+    match = re.fullmatch(r"B([0-8]*)/S([0-8]*)", compact)
+    if match:
+        born, survive = match.groups()
+    else:
+        match = re.fullmatch(r"([0-8]*)/([0-8]*)", compact)
+        if not match:
+            raise ValueError(f"unsupported rule '{rule}'")
+        survive, born = match.groups()
+    return f"B{''.join(sorted(born))}/S{''.join(sorted(survive))}"
+
+
 def parse_rle(path: Path, hard_cell_limit: int = 250_000) -> Dict[str, object]:
     header_x = 0
     header_y = 0
@@ -108,7 +122,7 @@ def parse_rle(path: Path, hard_cell_limit: int = 250_000) -> Dict[str, object]:
     return {
         "bboxW": max(header_x, max_x),
         "bboxH": max(header_y, max_y),
-        "rule": str(rule).upper(),
+        "rule": normalize_rule(str(rule)),
         "period": period,
         "speed": speed,
         "cells": cells,
