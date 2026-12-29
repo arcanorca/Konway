@@ -54,6 +54,7 @@ Item {
     property bool cfg_allowLargePatterns
     property string cfg_previewPatternId
     property string cfg_previewSeedRequest
+    property double cfg_previewSize
     property bool cfg_cursorDrawEnabled
     property int cfg_cursorBrushSize
 
@@ -162,6 +163,31 @@ Item {
         }
     }
 
+    // The live preview's share of the window's height, 0 when it is closed. Like the two
+    // above it is saved at once, so resizing never asks for Apply.
+    property real previewSize: cfg_previewSize
+    readonly property real smallestPreview: Kirigami.Units.gridUnit * 3
+    readonly property real largestPreview: Math.max(smallestPreview, height - Kirigami.Units.gridUnit * 13)
+
+    function resizePreview(newHeight) {
+        // Less than half of the smallest size closes it.
+        previewSize = newHeight < smallestPreview / 2 ? 0
+            : Math.max(smallestPreview, Math.min(largestPreview, newHeight)) / Math.max(1, height);
+    }
+
+    function savePreviewSize() {
+        const size = previewSize;
+        if (desktopConfiguration) {
+            desktopConfiguration["previewSize"] = size;
+            // Plasma itself writes to disk only on Apply.
+            if (typeof desktopConfiguration.writeConfig === "function") {
+                desktopConfiguration.writeConfig();
+            }
+        }
+        cfg_previewSize = size;
+        previewSize = Qt.binding(() => cfg_previewSize);
+    }
+
     // Everything a profile decides. Safety and pause settings are the user's own.
     readonly property var profileKeys: [
         "cellSize", "tps", "initialDensity", "injectIntervalMs", "minAliveRatio", "rarePatternChance",
@@ -255,8 +281,10 @@ Item {
         }
 
         LivePreview {
+            id: livePreview
+            visible: root.previewSize > 0
             Layout.fillWidth: true
-            Layout.preferredHeight: Math.round(Math.max(Kirigami.Units.gridUnit * 5, Math.min(Kirigami.Units.gridUnit * 14, root.height * 0.22)))
+            Layout.preferredHeight: Math.round(Math.max(root.smallestPreview, Math.min(root.largestPreview, root.height * root.previewSize)))
             Layout.margins: Kirigami.Units.largeSpacing
             Layout.bottomMargin: 0
 
@@ -298,11 +326,23 @@ Item {
             }
         }
 
+        PreviewHandle {
+            Layout.fillWidth: true
+            Layout.leftMargin: Kirigami.Units.largeSpacing
+            Layout.rightMargin: Kirigami.Units.largeSpacing
+            open: root.previewSize > 0
+            onDragged: distance => root.resizePreview((root.previewSize > 0 ? livePreview.height : 0) + distance)
+            onDropped: root.savePreviewSize()
+            onToggled: {
+                root.previewSize = root.previewSize > 0 ? 0 : root.defaults.previewSize;
+                root.savePreviewSize();
+            }
+        }
+
         Loader {
             id: pageLoader
             Layout.fillWidth: true
             Layout.fillHeight: true
-            Layout.topMargin: Kirigami.Units.smallSpacing
 
             readonly property string page: root.currentTab.source
             onPageChanged: setSource(page, { "cfg": root })

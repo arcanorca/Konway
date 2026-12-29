@@ -5,6 +5,8 @@ QtObject {
     function plural(n) { return Number((n != 1)); }
     readonly property var texts: ({
         "Konway needs hardware-accelerated graphics (OpenGL or Vulkan), but Plasma is using software rendering on this system.": "Konway графикаи шитобонидашудаи сахтафзорӣ (OpenGL ё Vulkan)-ро талаб мекунад, аммо Plasma дар ин система тасвири нармафзориро истифода мебарад.",
+        "Hide Live Preview": "Пинҳон кардани пешнамоиш",
+        "Show Live Preview": "Нишон додани пешнамоиш",
         "percentage\u0004%1%": "%1%",
         "@title:tab\u0004Start": "Оғоз",
         "@title:tab\u0004Look": "Намуд",

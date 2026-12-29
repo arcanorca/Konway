@@ -11,6 +11,12 @@ msgstr ""
 msgid "Konway needs hardware-accelerated graphics (OpenGL or Vulkan), but Plasma is using software rendering on this system."
 msgstr "Teastaíonn grafaic luasghéaraithe ag crua-earraí (OpenGL nó Vulkan) ó Konway, ach tá Plasma ag úsáid rindreáil bogearraí ar an gcóras seo."
 
+msgid "Hide Live Preview"
+msgstr "Folaigh an réamhamharc"
+
+msgid "Show Live Preview"
+msgstr "Taispeáin an réamhamharc"
+
 msgctxt "percentage"
 msgid "%1%"
 msgstr "%1%"

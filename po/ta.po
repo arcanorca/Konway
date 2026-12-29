@@ -11,6 +11,12 @@ msgstr ""
 msgid "Konway needs hardware-accelerated graphics (OpenGL or Vulkan), but Plasma is using software rendering on this system."
 msgstr "Konway-க்கு வன்பொருள் முடுக்கம் உள்ள வரைகலை (OpenGL அல்லது Vulkan) தேவை, ஆனால் இந்தக் கணினியில் பிளாஸ்மா மென்பொருள் வரைதலைப் பயன்படுத்துகிறது."
 
+msgid "Hide Live Preview"
+msgstr "முன்தோற்றத்தை மறை"
+
+msgid "Show Live Preview"
+msgstr "முன்தோற்றத்தைக் காட்டு"
+
 msgctxt "percentage"
 msgid "%1%"
 msgstr "%1%"

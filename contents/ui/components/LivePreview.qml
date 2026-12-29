@@ -36,9 +36,10 @@ Rectangle {
     readonly property bool windowOpen: Window.visibility !== Window.Hidden
     readonly property bool canDraw: GraphicsInfo.api !== GraphicsInfo.Software
     // Tall cells would leave only a few rows, too few for anything to live in, so the
-    // world may be larger than the visible part.
+    // world may be larger than the visible part. It grows a dozen rows at a time, because
+    // every new size starts a new world.
     readonly property int gridW: Math.max(24, Math.ceil(width / cellSize))
-    readonly property int gridH: Math.max(24, Math.ceil(height / cellSize))
+    readonly property int gridH: Math.max(24, Math.ceil(height / cellSize / 12) * 12)
 
     property int generation: 0
     property int quietSteps: 0

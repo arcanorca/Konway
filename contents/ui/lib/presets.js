@@ -30,6 +30,7 @@ var defaults = {
     maxPatternSize: 96,
     allowLargePatterns: false,
     previewPatternId: "glider",
+    previewSize: 0.16,
     cursorDrawEnabled: true,
     cursorBrushSize: 2,
     palette: "Calm Dark",

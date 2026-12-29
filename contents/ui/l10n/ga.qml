@@ -5,6 +5,8 @@ QtObject {
     function plural(n) { return Number((n==1 ? 0 : n==2 ? 1 : n<7 ? 2 : n<11 ? 3 : 4)); }
     readonly property var texts: ({
         "Konway needs hardware-accelerated graphics (OpenGL or Vulkan), but Plasma is using software rendering on this system.": "Teastaíonn grafaic luasghéaraithe ag crua-earraí (OpenGL nó Vulkan) ó Konway, ach tá Plasma ag úsáid rindreáil bogearraí ar an gcóras seo.",
+        "Hide Live Preview": "Folaigh an réamhamharc",
+        "Show Live Preview": "Taispeáin an réamhamharc",
         "percentage\u0004%1%": "%1%",
         "@title:tab\u0004Start": "Tosach",
         "@title:tab\u0004Look": "Cuma",

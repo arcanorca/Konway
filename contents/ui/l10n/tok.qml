@@ -5,6 +5,8 @@ QtObject {
     function plural(n) { return Number(0); }
     readonly property var texts: ({
         "Konway needs hardware-accelerated graphics (OpenGL or Vulkan), but Plasma is using software rendering on this system.": "ilo Konway li wile e ilo sitelen pi wawa mute (OpenGL anu Vulkan). taso ilo Plasma li sitelen kepeken ilo sona taso.",
+        "Hide Live Preview": "o len e sitelen tawa",
+        "Show Live Preview": "o lukin e sitelen tawa",
         "percentage\u0004%1%": "%1%",
         "@title:tab\u0004Start": "open",
         "@title:tab\u0004Look": "lukin",
