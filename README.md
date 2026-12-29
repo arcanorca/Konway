@@ -4,7 +4,7 @@
   <img src="assets/konway-logo.svg" alt="Konway logo" width="220">
 </p>
 
-Conway's Game of Life as a live wallpaper for KDE Plasma 6. The simulation runs on the GPU, and the code is free software (GPL-3.0-or-later).
+Conway's Game of Life as a live wallpaper for KDE Plasma 6. The simulation runs on the GPU, and the project is free and open source.
 
 <p align="center">
   <img src="assets/demo.gif" alt="Konway on a Plasma desktop, switching between Classic palettes, Flow and the Kilim dyes" width="800">
@@ -116,15 +116,13 @@ A small world at the top of the window shows every change at real size before yo
 
 ## Features
 
-- **GPU simulation:** the world lives in a texture and a shader computes each generation, so there is no per-cell CPU loop.
-- **Adaptive auto-injection:** classic Life settles into a few static blinkers and still lifes. Konway reduces the grid to a small activity map on the GPU, finds the areas that have gone quiet, and responds there: growth seeds (R-pentomino, Acorn and other long-lived patterns) in empty areas, gliders drifting across empty space, small random soups, and gliders aimed at leftover clusters that have stopped changing. One slider sets how busy the screen is kept. The older timer-based injector is still available, and injection can be switched off for a strictly deterministic run.
-- **Zen mode:** a relaxing profile with a slowly breathing tempo, long soft trails, gentle injections (mostly drifting gliders), and an optional evening dim on a schedule.
-- **Profiles:** Zen, Balanced and Lively set speed, cell size and activity together.
-- **48 palettes:** Catppuccin, Dracula, Nord, Gruvbox, Tokyo Night, Rose Pine, Kanagawa, One Dark, Solarized Dark, Game Boy, Commodore 64 and more, plus fully custom colors and three cell shapes.
-- **Clock overlay:** 24-hour or 12-hour with optional AM/PM and leading zero, in seven sizes. Cells never grow into it, and it keeps ticking while the simulation is paused (can be turned off).
-- **Rules without the jargon:** pick a ready-made rule or build one by clicking pictures, and read in plain words what it does. Codes work too: Life (`B3/S23`), HighLife (`B36/S23`), Day & Night (`B3678/S34678`), Seeds (`B2/S`) and others.
-- **Comfort options:** fading phosphor-style trails, contrast and saturation limits, and a speed limiter.
-- **Power:** pauses once windows cover most of the screen (90% by default), keeps the last frame visible while paused, and lowers detail automatically if the grid gets too dense.
+- **Never stands still.** Left alone, Life settles into a few blinking leftovers. Konway notices where the screen has gone quiet and sends something new there: a glider, a growth seed or a handful of random cells. One slider sets how much, and you can turn it off.
+- **Runs on the graphics card.** A shader computes every step, so there is no per-cell work on the CPU.
+- **Knows when to rest.** It pauses once windows cover most of the screen, 90% by default, and while the screen is locked. The last frame stays visible.
+- **Your own rules.** Pick a ready-made one, or build your own by clicking pictures and read in plain words what it does. Codes such as `B36/S23` work too.
+- **Zen mode.** A slower, breathing tempo, long soft trails, gentle new life and an optional evening dim.
+- **Easy on the eyes.** Fading trails, and a switch that reduces contrast and flicker.
+- **65 languages.** The settings follow your system, or the language you choose.
 
 ## Settings tabs
 
@@ -195,24 +193,16 @@ Bug reports, ideas and patches are welcome in the [issues](https://github.com/ar
 
 ### 0.3.0
 
-- New settings window: a live preview you can resize or hide, picture cards for profiles, looks and rules, and an explanation for every option. Saved settings carry over.
-- New: rules are explained in pictures and plain words, and you can build your own.
 - New looks: Flow and Kilim. Kilim comes in three dyes and with eight ground patterns.
-- New: the settings in 65 languages, following the system or chosen by hand.
-- Fixed: scrolling through the settings changed sliders on the way.
-- Fixed: the wallpaper went blank as soon as any window had focus, however small. A paused world now keeps its last frame, and "Pause when inactive" is off by default.
-- New: pauses only once windows cover a chosen share of that screen (90% by default). Overlapping windows count once; a maximized window counts as the whole screen.
-- Fixed: Classic injection never measured the screen, ignored disabled categories and kept sending the same spaceship ([#4](https://github.com/arcanorca/Konway/issues/4)), and filled the log with `grabToImage` errors ([#3](https://github.com/arcanorca/Konway/issues/3)).
-- Fixed: turning every pattern category off turned them all back on.
-- Fixed: a second click could stamp the first glider again, and quick drags left gaps.
-- Fixed: the startup glider gun was damaged before it could fire, and the first seconds stood still.
-- Fixed: high seed intensity froze the desktop for a moment.
-- Fixed: choosing a profile silently switched Safe mode off.
-- Fixed: the last pattern preview was replayed at every login.
-- The rule arithmetic no longer depends on how a graphics card rounds, and the world restarts if the graphics context is lost.
-- The install command in this README now also works on a first install.
+- New settings window with a live preview you can resize or hide. Saved settings carry over.
+- Rules are explained in pictures and plain words, and you can build your own.
+- The settings speak 65 languages, following the system or chosen by hand.
+- Pauses once windows cover a chosen share of the screen (90% by default), while the screen is locked, and on Wayland while power saving has turned it off.
+- Fixed: the wallpaper went blank as soon as any window had focus. "Pause when inactive" is now off by default.
+- Fixed: Classic injection ignored disabled categories and kept sending the same spaceship ([#4](https://github.com/arcanorca/Konway/issues/4)), and filled the log with errors ([#3](https://github.com/arcanorca/Konway/issues/3)).
+- Fixed: gaps in quick mouse drags, a broken startup glider gun, and a short freeze at high seed intensity.
+- Fixed: choosing a profile switched Safe mode off, and turning every pattern category off turned them all back on.
 - A notice explains when Plasma is using software rendering.
-- Konway stops while the screen is locked, on both Wayland and X11, and while power saving has turned the screen off on Wayland.
 
 ### 0.2.0
 
