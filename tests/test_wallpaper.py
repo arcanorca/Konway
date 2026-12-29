@@ -346,6 +346,38 @@ def test_coverage_threshold():
     assert world.cells()
 
 
+def test_nothing_piles_up_while_no_frames_are_drawn():
+    for style in ("Adaptive", "Classic"):
+        world = Wallpaper(autoInject=True, injectionStyle=style, injectIntervalMs=500, liveliness=1.0)
+        world.wait("generation > 5 && stampApplied")
+        # What Wayland does while the screen is off or locked: no frame is ever reported.
+        world.js("windowEvents.enabled = false")
+        world.wait("frameStalled")
+        generation = world.js("generation")
+        queued = world.js("stampCanvas.pendingCells.length")
+        failures = world.js("tileProbeFailureStreak")
+        world.spin(4)
+        assert world.js("generation") == generation, style
+        assert world.js("stampCanvas.pendingCells.length") == queued, style
+        assert world.js("tileProbeFailureStreak") <= failures + 1, style
+        world.js("windowEvents.enabled = true")
+        world.wait(f"!frameStalled && generation > {int(generation)} + 5")
+        world.view.close()
+
+
+def test_locked_screen_pauses_the_world():
+    world = Wallpaper()
+    world.wait("worldSettled && lockLoader.item !== null")
+    world.js("lockLoader.item.dbusActiveChanged(true)")
+    world.spin(0.1)
+    assert not world.js("renderRunning")
+    generation = world.js("generation")
+    world.spin(0.5)
+    assert world.js("generation") == generation and world.cells()
+    world.js("lockLoader.item.dbusActiveChanged(false)")
+    world.wait(f"generation > {int(generation)} + 3")
+
+
 def test_second_click_does_not_repeat_the_first():
     world = Wallpaper(initialDensity=0.05)
     world.wait("simulationInitialized && stampApplied")

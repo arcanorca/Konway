@@ -212,6 +212,7 @@ Bug reports, ideas and patches are welcome in the [issues](https://github.com/ar
 - The rule arithmetic no longer depends on how a graphics card rounds, and the world restarts if the graphics context is lost.
 - The install command in this README now also works on a first install.
 - A notice explains when Plasma is using software rendering.
+- Konway stops while the screen is locked, on both Wayland and X11, and while power saving has turned the screen off on Wayland.
 
 ### 0.2.0
 
