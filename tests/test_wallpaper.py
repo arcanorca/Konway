@@ -198,16 +198,18 @@ def test_families_keep_different_colours():
 
 
 def test_kilim_blinkers_stay_on_the_cloth():
+    from PySide6.QtCore import Qt
     world = Wallpaper(visualStyle="Kilim", initialDensity=0.05, cursorBrushSize=1)
     world.wait("simulationInitialized && stampApplied && worldSettled")
     world.hold()
 
     def shown():
-        image = world.image()
+        # Averaged over each cell, because single wool fibres can be much lighter.
+        image = world.image().scaled(COLS, ROWS, mode=Qt.TransformationMode.SmoothTransformation)
         out = {}
         for x in range(COLS):
             for y in range(ROWS):
-                c = image.pixelColor(x * CELL + 5, y * CELL + 5)
+                c = image.pixelColor(x, y)
                 out[x, y] = max(c.red(), c.green(), c.blue())
         return out
 
@@ -228,6 +230,30 @@ def test_kilim_blinkers_stay_on_the_cloth():
             now = shown()
             assert min(now[c] for c in cross) > 130, [now[c] for c in cross]
             world.spin(0.05)
+
+
+def test_kilim_is_woven_from_the_wool_photograph():
+    world = Wallpaper(visualStyle="Kilim", kilimDye="Madder", initialDensity=0.05)
+    world.wait("simulationInitialized && stampApplied && worldSettled")
+    world.hold()
+
+    def ground():
+        image = world.image()
+        reds = [image.pixelColor(x, y).red() for x in range(0, COLS * CELL, 3) for y in range(0, ROWS * CELL, 3)
+                if max(image.pixelColor(x, y).green(), image.pixelColor(x, y).blue()) < 50]
+        mean = sum(reds) / len(reds)
+        return mean, (sum((r - mean) ** 2 for r in reds) / len(reds)) ** 0.5
+
+    for again in range(2):
+        mean, spread = ground()
+        # Without the photograph the ground is flat, or nearly black.
+        assert 78 < mean < 102, (again, mean)
+        assert spread > 5, (again, spread)
+        world.set(visualStyle="Classic")
+        world.spin(0.3)
+        world.set(visualStyle="Kilim")
+        world.wait("livingSurface.phase === 1")
+        world.spin(0.5)
 
 
 def test_startup_draws_a_world_at_every_intensity():

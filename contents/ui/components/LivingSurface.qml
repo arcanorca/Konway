@@ -110,6 +110,18 @@ Item {
 
         ShaderEffect {
             property var stateTexture: surface.stateTexture
+            property var woolTexture: ShaderEffectSource {
+                sourceItem: Image {
+                    width: 512
+                    height: 512
+                    source: Qt.resolvedUrl("../../textures/wool.jpg")
+                }
+                textureSize: Qt.size(512, 512)
+                wrapMode: ShaderEffectSource.Repeat
+                mipmap: true
+                smooth: true
+                live: false
+            }
             property real phase: surface.phase
             property vector2d texSize: surface.gridSize
             property real cellPx: surface.cellPx

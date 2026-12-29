@@ -1,6 +1,7 @@
 #version 440
 
 // Kilim: every cell is a patch of weft-faced weave, coloured by family from five yarns.
+// The weave itself is a photograph of real wool tapestry, see ../textures/CREDITS.md.
 
 layout(location = 0) in vec2 qt_TexCoord0;
 layout(location = 0) out vec4 fragColor;
@@ -22,10 +23,13 @@ layout(std140, binding = 0) uniform buf {
 } ubuf;
 
 layout(binding = 1) uniform sampler2D stateTexture;
+layout(binding = 2) uniform sampler2D woolTexture;
 
 // Same as in life_step.frag.
 const float HOLD = 3.0;
 const float FADE = 4.0;
+// Weft threads in one repeat of the wool photograph.
+const float WOOL_WEFTS = 54.0;
 
 vec3 yarnColor(float stored)
 {
@@ -40,6 +44,17 @@ vec3 yarnColor(float stored)
 void main()
 {
     vec2 p = qt_TexCoord0 * ubuf.texSize;
+
+    // Light and shade of the wool, 0.5 on average. Each repeat is moved sideways along a
+    // weft, so the same spot never lines up into a pattern. Mipmaps average the weave away
+    // when a thread gets too thin to draw, so small cells never shimmer.
+    float threads = clamp(floor(ubuf.cellPx / 5.0 + 0.5), 2.0, 6.0);
+    vec2 woolPos = p * threads / WOOL_WEFTS;
+    woolPos.x += 0.382 * floor(woolPos.y);
+    float wool = texture(woolTexture, woolPos).r - 0.5;
+
+    // Yarn bulges over the edge of its cell where the weave does.
+    p += vec2(0.22, 0.14) * wool;
     vec2 cellIndex = clamp(floor(p), vec2(0.0), ubuf.texSize - vec2(1.0));
     vec4 cell = texture(stateTexture, (cellIndex + vec2(0.5)) / ubuf.texSize);
     float ease = ubuf.phase * ubuf.phase * (3.0 - 2.0 * ubuf.phase);
@@ -63,22 +78,8 @@ void main()
     // Mixed as light, not as sRGB values: half-faded yarn stays a clear color.
     vec3 color = sqrt(mix(ground * ground, yarn * yarn, cover)) * (1.0 + 0.04 * abrash);
 
-    // Weft threads run across, passing over the warps in brick order. The relief fades
-    // out when a thread gets too thin to draw, so small cells never shimmer.
-    float threads = clamp(floor(ubuf.cellPx / 5.0 + 0.5), 2.0, 6.0);
-    float detail = smoothstep(1.5, 3.6, ubuf.cellPx / threads);
-    if (detail > 0.0) {
-        // The same relief looks stronger on pale wool, so it is eased there.
-        float depth = 0.34 - 0.14 * ground.g;
-        float across = p.y * threads + 0.16 * sin(p.x * 1.1 + 0.7 * sin(p.y * 0.9));
-        float row = floor(across);
-        float along = p.x * 1.5 + 0.5 * mod(row, 2.0);
-        float bead = floor(along);
-        vec2 local = vec2(along - bead, across - row) - vec2(0.5);
-        float relief = 0.22 - 1.1 * local.x * local.x - 1.5 * local.y * local.y;
-        float fibre = fract(sin(bead * 12.9898 + row * 78.233) * 437.5853) - 0.5;
-        color *= 1.0 + detail * (depth * relief + 0.07 * fibre - 0.05 * local.y);
-    }
+    // The same relief looks stronger on pale wool, so it is eased there.
+    color *= 1.0 + (1.1 - 0.62 * ground.g) * wool;
 
     float luma = dot(color, vec3(0.2126, 0.7152, 0.0722));
     color = mix(vec3(luma), color, ubuf.saturation);

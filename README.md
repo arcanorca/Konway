@@ -130,6 +130,8 @@ kquitapp6 plasmashell && kstart plasmashell
 
 GPL-3.0-or-later. Built with KDE Plasma 6, Qt 6 (QML/JS), GLSL.
 
+The wool in the Kilim look is a CC0 photograph from the Cooper Hewitt, Smithsonian Design Museum ([credits](contents/textures/CREDITS.md)).
+
 <p align="center">
   <i>Dedicated to the memory of John Horton Conway.</i>
 </p>
