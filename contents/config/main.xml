@@ -135,6 +135,10 @@
       <label>Monotonic token used to request seed preview</label>
       <default></default>
     </entry>
+    <entry name="previewSize" type="Double">
+      <label>Live preview in the settings, as a share of the window's height; 0 when closed</label>
+      <default>0.16</default>
+    </entry>
     <entry name="cursorDrawEnabled" type="Bool">
       <label>Enable mouse drawing for seeding</label>
       <default>true</default>

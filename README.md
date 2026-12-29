@@ -195,7 +195,7 @@ Bug reports, ideas and patches are welcome in the [issues](https://github.com/ar
 
 ### 0.3.0
 
-- New settings window: a live preview, picture cards for profiles, looks and rules, and an explanation for every option. Saved settings carry over.
+- New settings window: a live preview you can resize or hide, picture cards for profiles, looks and rules, and an explanation for every option. Saved settings carry over.
 - New: rules are explained in pictures and plain words, and you can build your own.
 - New looks: Flow and Kilim. Kilim comes in three dyes and with eight ground patterns.
 - New: the settings in 65 languages, following the system or chosen by hand.

@@ -5,6 +5,8 @@ QtObject {
     function plural(n) { return Number((n != 1)); }
     readonly property var texts: ({
         "Konway needs hardware-accelerated graphics (OpenGL or Vulkan), but Plasma is using software rendering on this system.": "Konway-ക്ക് ഹാർഡ്‌വെയർ ത്വരണമുള്ള ഗ്രാഫിക്സ് (OpenGL അല്ലെങ്കിൽ Vulkan) വേണം, പക്ഷേ ഈ സിസ്റ്റത്തിൽ പ്ലാസ്മ സോഫ്റ്റ്‌വെയർ റെൻഡറിങ് ആണ് ഉപയോഗിക്കുന്നത്.",
+        "Hide Live Preview": "പ്രിവ്യൂ മറയ്ക്കുക",
+        "Show Live Preview": "പ്രിവ്യൂ കാണിക്കുക",
         "percentage\u0004%1%": "%1%",
         "@title:tab\u0004Start": "തുടക്കം",
         "@title:tab\u0004Look": "രൂപഭാവം",

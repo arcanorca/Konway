@@ -11,6 +11,12 @@ msgstr ""
 msgid "Konway needs hardware-accelerated graphics (OpenGL or Vulkan), but Plasma is using software rendering on this system."
 msgstr "Konway precisa gráficos con aceleración por hardware (OpenGL ou Vulkan), pero Plasma está a usar a renderización por software neste sistema."
 
+msgid "Hide Live Preview"
+msgstr "Agochar a vista previa"
+
+msgid "Show Live Preview"
+msgstr "Amosar a vista previa"
+
 msgctxt "percentage"
 msgid "%1%"
 msgstr "%1 %"

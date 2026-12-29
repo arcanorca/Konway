@@ -5,6 +5,8 @@ QtObject {
     function plural(n) { return Number((n==1 ? 0 : (n==0 || (n%100 > 0 && n%100 < 20)) ? 1 : 2)); }
     readonly property var texts: ({
         "Konway needs hardware-accelerated graphics (OpenGL or Vulkan), but Plasma is using software rendering on this system.": "Konway are nevoie de grafică accelerată hardware (OpenGL sau Vulkan), dar pe acest sistem Plasma folosește randarea software.",
+        "Hide Live Preview": "Ascunde previzualizarea",
+        "Show Live Preview": "Arată previzualizarea",
         "percentage\u0004%1%": "%1%",
         "@title:tab\u0004Start": "Început",
         "@title:tab\u0004Look": "Aspect",

@@ -108,7 +108,7 @@ test("settings window knows every setting", () => {
     assert.deepStrictEqual(declared.filter((key) => !saved.includes(key)), []);
     // "Reset" has to reach everything except the profile name and the one-off requests.
     const reset = Array.from(window.matchAll(/keys: \[([^\]]*)\]/g), (m) => JSON.parse("[" + m[1] + "]")).flat();
-    assert.deepStrictEqual(saved.filter((key) => !reset.includes(key)).sort(), ["preset", "previewSeedRequest", ...unused].sort());
+    assert.deepStrictEqual(saved.filter((key) => !reset.includes(key)).sort(), ["preset", "previewSeedRequest", "previewSize", ...unused].sort());
 });
 
 // The catalogs are QML; their texts are plain JSON between the parentheses.
