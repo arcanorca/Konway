@@ -4,7 +4,7 @@
   <img src="assets/konway-logo.svg" alt="Konway logo" width="220">
 </p>
 
-Conway's Game of Life as a live wallpaper for KDE Plasma 6. The simulation runs on the GPU, and the project is free and open source.
+Conway's Game of Life as a live wallpaper for KDE Plasma 6. The simulation runs on the GPU, and the code is free software (GPL-3.0-or-later).
 
 <p align="center">
   <img src="assets/demo.gif" alt="Konway on a Plasma desktop, switching between Classic palettes, Flow and the Kilim dyes" width="800">
