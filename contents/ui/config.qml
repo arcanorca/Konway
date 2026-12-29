@@ -1,14 +1,20 @@
 import QtQuick
 import QtQuick.Controls as QQC2
 import QtQuick.Layouts
-import QtCore
 import org.kde.kirigami as Kirigami
+import "components"
+import "lib/looks.js" as Looks
 import "lib/presets.js" as Presets
+import "lib/rules.js" as Rules
 import "lib/conwayQuotes.js" as QuoteData
 
-ColumnLayout {
+Item {
     id: root
-    spacing: Kirigami.Units.smallSpacing
+
+    // The Plasma dialog scrolls whatever is taller than itself. Asking for little keeps
+    // the tabs, preview and buttons in place while only the page scrolls.
+    implicitWidth: Kirigami.Units.gridUnit * 30
+    implicitHeight: Kirigami.Units.gridUnit * 20
 
     property var configDialog
     property var wallpaperConfiguration
@@ -28,7 +34,6 @@ ColumnLayout {
 
     property int cfg_cellSize
     property int cfg_tps
-    property int cfg_stepsPerFrame
     property bool cfg_wrapEdges
     property string cfg_ruleString
     property double cfg_initialDensity
@@ -58,6 +63,10 @@ ColumnLayout {
     property string cfg_cellShape
     property bool cfg_dyingFadeEnabled
     property int cfg_dyingFadeTicks
+    property string cfg_visualStyle
+    property string cfg_flowColorSource
+    property string cfg_kilimDye
+    property bool cfg_smoothMotion
 
     property bool cfg_chillMode
     property double cfg_chillBreathing
@@ -78,6 +87,8 @@ ColumnLayout {
     property bool cfg_syncFpsWithTps
     property int cfg_maxFps
     property bool cfg_pauseWhenHidden
+    property bool cfg_pauseWhenCovered
+    property int cfg_pauseCoverPercent
 
     // Shared by every tab: reveals the rarely needed controls.
     property bool showAdvanced: false
@@ -86,273 +97,123 @@ ColumnLayout {
     property bool presetTrackingReady: false
     property string currentConwayQuote: ""
 
-    Settings {
-        id: quoteState
-        category: "KonwaySettings"
-        property int nextQuoteIndex: 0
-    }
-
-    readonly property var conwayQuotes: QuoteData.quotes
     readonly property var defaults: Presets.defaults
     readonly property var practicalPresetOrder: Presets.practicalPresetOrder
     readonly property var practicalPresets: Presets.practicalPresets
 
-    readonly property var tabs: [
-        { "source": "configGeneral.qml", "label": i18n("General"), "icon": "configure" },
-        { "source": "configSimulation.qml", "label": i18n("Simulation"), "icon": "applications-science" },
-        { "source": "configActivity.qml", "label": i18n("Activity"), "icon": "games-config-board" },
-        { "source": "configAppearance.qml", "label": i18n("Appearance"), "icon": "preferences-desktop-color" },
-        { "source": "configChill.qml", "label": i18n("Zen"), "icon": "weather-clear-night" },
-        { "source": "configPerformance.qml", "label": i18n("Performance"), "icon": "speedometer" },
-        { "source": "configSafety.qml", "label": i18n("Safety"), "icon": "security-high" }
-    ]
+    readonly property var ruleMasks: Rules.parseRule(cfg_ruleString)
+    // Classic's colors do not apply to the other looks; pictures use these two instead.
+    readonly property bool classicLook: Looks.normalizeStyle(cfg_visualStyle) === "Classic"
+    readonly property var lookColors: Looks.overlayColors(cfg_visualStyle, cfg_kilimDye)
+    readonly property color inkColor: classicLook ? cfg_aliveColor : lookColors.ink
+    readonly property color groundColor: classicLook ? cfg_backgroundColor : lookColors.ground
 
+    readonly property var tabs: [
+        { source: "configGeneral.qml", label: i18ndc("plasma_wallpaper_com.github.arcanorca.konway", "@title:tab", "Start"), icon: "go-home", keys: ["reseedRequest", "clockMode", "clockHourFormat", "clockShowAmPm", "clockLeadingZero", "clockWhilePaused", "clockScale"] },
+        { source: "configAppearance.qml", label: i18ndc("plasma_wallpaper_com.github.arcanorca.konway", "@title:tab", "Look"), icon: "preferences-desktop-color", keys: ["visualStyle", "flowColorSource", "kilimDye", "smoothMotion", "palette", "aliveColor", "deadColor", "backgroundColor", "cellShape", "cellSize", "dyingFadeEnabled", "dyingFadeTicks"] },
+        { source: "configActivity.qml", label: i18ndc("plasma_wallpaper_com.github.arcanorca.konway", "@title:tab", "Life"), icon: "media-playback-start", keys: ["tps", "wrapEdges", "initialDensity", "autoInject", "injectionStyle", "liveliness", "injectIntervalMs", "minAliveRatio", "rarePatternChance", "forcedInjectChance", "injectorMode", "categoryWeights", "enabledCategories", "maxPatternSize", "allowLargePatterns", "previewPatternId", "cursorDrawEnabled", "cursorBrushSize"] },
+        { source: "configRules.qml", label: i18ndc("plasma_wallpaper_com.github.arcanorca.konway", "@title:tab", "Rules"), icon: "view-grid", keys: ["ruleString"] },
+        { source: "configComfort.qml", label: i18ndc("plasma_wallpaper_com.github.arcanorca.konway", "@title:tab", "Comfort"), icon: "weather-clear-night", keys: ["chillMode", "chillBreathing", "chillSoftFade", "chillGentleInjection", "chillDimEnabled", "chillDimLevel", "chillDimStart", "chillDimEnd", "photosensitiveSafe", "safeContrast", "safeSaturation", "safeUltraLowTpsEnabled", "safeUltraLowTps"] },
+        { source: "configPerformance.qml", label: i18ndc("plasma_wallpaper_com.github.arcanorca.konway", "@title:tab", "Power"), icon: "battery-profile-powersave", keys: ["pauseWhenCovered", "pauseCoverPercent", "pauseWhenHidden", "simDownscale", "syncFpsWithTps", "maxFps", "debugLogging"] }
+    ]
+    readonly property var currentTab: tabs[tabBar.currentIndex]
+
+    // Plasma 6.3 and older only hand over the dialog, not the configuration itself.
+    readonly property var desktopConfiguration: wallpaperConfiguration
+        || (configDialog ? configDialog.wallpaperConfiguration : null)
+
+    function newToken() {
+        return Date.now() + "-" + Math.floor(Math.random() * 1000000);
+    }
+
+    // These two act on the desktop right away, without Apply.
     function triggerReseed() {
-        const token = String(Date.now()) + "-" + String(Math.floor(Math.random() * 1000000));
-        cfg_reseedRequest = token;
-        if (wallpaperConfiguration) {
-            wallpaperConfiguration["reseedRequest"] = token;
+        cfg_reseedRequest = newToken();
+        if (desktopConfiguration) {
+            desktopConfiguration["reseedRequest"] = cfg_reseedRequest;
         }
     }
+
+    function plantPattern(patternId) {
+        cfg_previewPatternId = patternId;
+        cfg_previewSeedRequest = newToken();
+        if (desktopConfiguration) {
+            desktopConfiguration["previewPatternId"] = cfg_previewPatternId;
+            desktopConfiguration["previewSeedRequest"] = cfg_previewSeedRequest;
+        }
+    }
+
+    // Everything a profile decides. Safety and pause settings are the user's own.
+    readonly property var profileKeys: [
+        "cellSize", "tps", "initialDensity", "injectIntervalMs", "minAliveRatio", "rarePatternChance",
+        "forcedInjectChance", "liveliness", "chillMode", "simDownscale", "syncFpsWithTps", "maxFps", "clockScale"
+    ]
 
     function applyPracticalPreset(name) {
         const preset = practicalPresets[name];
         if (!preset) {
             return;
         }
-
         presetApplyInProgress = true;
         cfg_preset = name;
-        cfg_cellSize = preset.cellSize;
-        cfg_tps = preset.tps;
-        cfg_stepsPerFrame = preset.stepsPerFrame;
-        cfg_initialDensity = preset.initialDensity;
         cfg_autoInject = true;
-        cfg_injectIntervalMs = preset.injectIntervalMs;
-        cfg_minAliveRatio = preset.minAliveRatio;
-        cfg_rarePatternChance = preset.rarePatternChance;
-        cfg_forcedInjectChance = preset.forcedInjectChance;
-        cfg_liveliness = preset.liveliness;
-        cfg_chillMode = preset.chillMode;
-        cfg_simDownscale = preset.simDownscale;
-        cfg_syncFpsWithTps = preset.syncFpsWithTps;
-        cfg_maxFps = preset.maxFps;
-        cfg_clockScale = preset.clockScale;
+        for (const key of profileKeys) {
+            if (preset[key] !== undefined) {
+                root["cfg_" + key] = preset[key];
+            }
+        }
         presetApplyInProgress = false;
     }
 
-    function presetTagline(name) {
-        if (name === "Zen") {
-            return i18n("Slow, soft and calm. Turns on Zen mode.");
-        }
-        if (name === "Quiet") {
-            return i18n("Minimal motion, light on resources.");
-        }
-        if (name === "Balanced") {
-            return i18n("Steady activity for everyday use.");
-        }
-        if (name === "Lively") {
-            return i18n("Faster ticks and a busier screen.");
-        }
-        if (name === "Showcase") {
-            return i18n("Dense, fast and eye-catching.");
-        }
-        return "";
-    }
-
-    function presetIcon(name) {
-        if (name === "Zen") {
-            return "weather-clear-night";
-        }
-        if (name === "Quiet") {
-            return "audio-volume-low";
-        }
-        if (name === "Balanced") {
-            return "games-config-board";
-        }
-        if (name === "Lively") {
-            return "media-playback-start";
-        }
-        if (name === "Showcase") {
-            return "starred-symbolic";
-        }
-        return "configure";
-    }
-
-    function presetDescription(name) {
-        if (name === "Zen") {
-            return i18n("Relaxing profile: slow ticks, soft contrast, gentle injections, long fades and a gently breathing tempo.");
-        }
-        if (name === "Quiet") {
-            return i18n("Lower motion profile: reduced TPS and lighter injection.");
-        }
-        if (name === "Balanced") {
-            return i18n("Middle-ground profile: balanced speed and activity.");
-        }
-        if (name === "Lively") {
-            return i18n("Higher-energy profile: faster ticks with more frequent activity updates.");
-        }
-        if (name === "Showcase") {
-            return i18n("Maximum visual profile: high simulation speed and denser active scenes.");
-        }
-        return i18n("Custom profile: manual values are active.");
-    }
-
     function markPresetCustom() {
-        if (!presetTrackingReady) {
-            return;
-        }
-        if (!presetApplyInProgress && cfg_preset !== "Custom") {
+        if (presetTrackingReady && !presetApplyInProgress) {
             cfg_preset = "Custom";
         }
     }
 
-    function rotateConwayQuote() {
-        if (!conwayQuotes || conwayQuotes.length === 0) {
-            currentConwayQuote = "";
-            return;
+    function resetKeys(keys) {
+        for (const key of keys) {
+            if (defaults[key] !== undefined) {
+                root["cfg_" + key] = defaults[key];
+            }
         }
-        let index = Number(quoteState.nextQuoteIndex);
-        if (!isFinite(index) || index < 0) {
-            index = 0;
-        }
-        index = Math.floor(index) % conwayQuotes.length;
-        currentConwayQuote = conwayQuotes[index];
-        quoteState.nextQuoteIndex = (index + 1) % conwayQuotes.length;
-    }
-
-    function resetGeneralDefaults() {
-        cfg_reseedRequest = defaults.reseedRequest;
-        cfg_clockMode = defaults.clockMode;
-        cfg_clockHourFormat = defaults.clockHourFormat;
-        cfg_clockShowAmPm = defaults.clockShowAmPm;
-        cfg_clockLeadingZero = defaults.clockLeadingZero;
-        cfg_clockWhilePaused = defaults.clockWhilePaused;
-        applyPracticalPreset(defaults.preset);
-    }
-
-    function resetSimulationDefaults() {
-        cfg_cellSize = defaults.cellSize;
-        cfg_tps = defaults.tps;
-        cfg_stepsPerFrame = defaults.stepsPerFrame;
-        cfg_wrapEdges = defaults.wrapEdges;
-        cfg_ruleString = defaults.ruleString;
-        cfg_initialDensity = defaults.initialDensity;
-        cfg_debugLogging = defaults.debugLogging;
-    }
-
-    function resetActivityDefaults() {
-        cfg_autoInject = defaults.autoInject;
-        cfg_injectionStyle = defaults.injectionStyle;
-        cfg_liveliness = defaults.liveliness;
-        cfg_injectIntervalMs = defaults.injectIntervalMs;
-        cfg_minAliveRatio = defaults.minAliveRatio;
-        cfg_rarePatternChance = defaults.rarePatternChance;
-        cfg_forcedInjectChance = defaults.forcedInjectChance;
-        cfg_injectorMode = defaults.injectorMode;
-        cfg_categoryWeights = defaults.categoryWeights;
-        cfg_enabledCategories = defaults.enabledCategories;
-        cfg_maxPatternSize = defaults.maxPatternSize;
-        cfg_allowLargePatterns = defaults.allowLargePatterns;
-        cfg_previewPatternId = defaults.previewPatternId;
-        cfg_cursorDrawEnabled = defaults.cursorDrawEnabled;
-        cfg_cursorBrushSize = defaults.cursorBrushSize;
-    }
-
-    function resetAppearanceDefaults() {
-        cfg_palette = defaults.palette;
-        cfg_aliveColor = defaults.aliveColor;
-        cfg_deadColor = defaults.deadColor;
-        cfg_backgroundColor = defaults.backgroundColor;
-        cfg_cellShape = defaults.cellShape;
-        cfg_dyingFadeEnabled = defaults.dyingFadeEnabled;
-        cfg_dyingFadeTicks = defaults.dyingFadeTicks;
-    }
-
-    function resetChillDefaults() {
-        cfg_chillMode = defaults.chillMode;
-        cfg_chillBreathing = defaults.chillBreathing;
-        cfg_chillSoftFade = defaults.chillSoftFade;
-        cfg_chillGentleInjection = defaults.chillGentleInjection;
-        cfg_chillDimEnabled = defaults.chillDimEnabled;
-        cfg_chillDimLevel = defaults.chillDimLevel;
-        cfg_chillDimStart = defaults.chillDimStart;
-        cfg_chillDimEnd = defaults.chillDimEnd;
-    }
-
-    function resetPerformanceDefaults() {
-        cfg_simDownscale = defaults.simDownscale;
-        cfg_syncFpsWithTps = defaults.syncFpsWithTps;
-        cfg_maxFps = defaults.maxFps;
-        cfg_stepsPerFrame = defaults.stepsPerFrame;
-        cfg_pauseWhenHidden = defaults.pauseWhenHidden;
-    }
-
-    function resetSafetyDefaults() {
-        cfg_photosensitiveSafe = defaults.photosensitiveSafe;
-        cfg_safeContrast = defaults.safeContrast;
-        cfg_safeSaturation = defaults.safeSaturation;
-        cfg_safeUltraLowTpsEnabled = defaults.safeUltraLowTpsEnabled;
-        cfg_safeUltraLowTps = defaults.safeUltraLowTps;
-    }
-
-    function resetAllDefaults() {
-        resetGeneralDefaults();
-        resetSimulationDefaults();
-        resetActivityDefaults();
-        resetAppearanceDefaults();
-        resetChillDefaults();
-        resetPerformanceDefaults();
-        resetSafetyDefaults();
     }
 
     function resetCurrentTab() {
-        const source = tabs[tabBar.currentIndex].source;
-        if (source === "configGeneral.qml") {
-            resetGeneralDefaults();
-        } else if (source === "configSimulation.qml") {
-            resetSimulationDefaults();
-        } else if (source === "configActivity.qml") {
-            resetActivityDefaults();
-        } else if (source === "configAppearance.qml") {
-            resetAppearanceDefaults();
-        } else if (source === "configChill.qml") {
-            resetChillDefaults();
-        } else if (source === "configPerformance.qml") {
-            resetPerformanceDefaults();
-        } else if (source === "configSafety.qml") {
-            resetSafetyDefaults();
+        if (tabBar.currentIndex === 0) {
+            applyPracticalPreset(defaults.preset);
         }
+        resetKeys(currentTab.keys);
     }
 
-    onCfg_cellSizeChanged: markPresetCustom()
-    onCfg_tpsChanged: markPresetCustom()
-    onCfg_stepsPerFrameChanged: markPresetCustom()
-    onCfg_initialDensityChanged: markPresetCustom()
-    onCfg_injectIntervalMsChanged: markPresetCustom()
-    onCfg_minAliveRatioChanged: markPresetCustom()
-    onCfg_rarePatternChanceChanged: markPresetCustom()
-    onCfg_forcedInjectChanceChanged: markPresetCustom()
-    onCfg_livelinessChanged: markPresetCustom()
-    onCfg_chillModeChanged: markPresetCustom()
-    onCfg_simDownscaleChanged: markPresetCustom()
-    onCfg_syncFpsWithTpsChanged: markPresetCustom()
-    onCfg_maxFpsChanged: markPresetCustom()
-    onCfg_clockScaleChanged: markPresetCustom()
+    function resetAllDefaults() {
+        presetApplyInProgress = true;
+        for (const tab of tabs) {
+            resetKeys(tab.keys);
+        }
+        cfg_preset = defaults.preset;
+        presetApplyInProgress = false;
+    }
 
     Component.onCompleted: {
-        rotateConwayQuote();
+        for (const key of profileKeys.concat(["autoInject"])) {
+            root["cfg_" + key + "Changed"].connect(markPresetCustom);
+        }
+        const quotes = QuoteData.quotes;
+        if (quotes && quotes.length > 0) {
+            currentConwayQuote = quotes[Math.floor(Math.random() * quotes.length)];
+        }
         presetTrackingReady = true;
     }
 
-    // ---- Tab strip ------------------------------------------------------------------
-    RowLayout {
-        Layout.fillWidth: true
-        spacing: Kirigami.Units.largeSpacing
+    ColumnLayout {
+        anchors.fill: parent
+        spacing: 0
 
         QQC2.TabBar {
             id: tabBar
             Layout.fillWidth: true
+            readonly property bool roomForText: width > Kirigami.Units.gridUnit * 31
 
             Repeater {
                 model: root.tabs
@@ -360,81 +221,104 @@ ColumnLayout {
                     required property var modelData
                     text: modelData.label
                     icon.name: modelData.icon
-                    display: root.width < Kirigami.Units.gridUnit * 56 ? QQC2.AbstractButton.IconOnly : QQC2.AbstractButton.TextBesideIcon
-                    width: implicitWidth
-                    QQC2.ToolTip.visible: hovered
-                    QQC2.ToolTip.text: modelData.label
+                    display: tabBar.roomForText ? QQC2.AbstractButton.TextBesideIcon : QQC2.AbstractButton.TextOnly
                 }
             }
         }
 
-        QQC2.Switch {
-            text: i18n("Advanced")
-            checked: root.showAdvanced
-            onToggled: root.showAdvanced = checked
-            QQC2.ToolTip.visible: hovered
-            QQC2.ToolTip.delay: Kirigami.Units.toolTipDelay
-            QQC2.ToolTip.text: i18n("Show rarely needed controls on every tab")
-        }
-    }
-
-    Loader {
-        id: pageLoader
-        Layout.fillWidth: true
-        Layout.fillHeight: true
-
-        function loadCurrentPage() {
-            setSource(root.tabs[tabBar.currentIndex].source, { "cfg": root });
-        }
-
-        Component.onCompleted: loadCurrentPage()
-    }
-
-    Connections {
-        target: tabBar
-        function onCurrentIndexChanged() {
-            pageLoader.loadCurrentPage();
-        }
-    }
-
-    Kirigami.Separator {
-        Layout.fillWidth: true
-    }
-
-    // ---- Footer ---------------------------------------------------------------------
-    RowLayout {
-        Layout.fillWidth: true
-        spacing: Kirigami.Units.largeSpacing
-
-        QQC2.Label {
+        LivePreview {
             Layout.fillWidth: true
-            visible: currentConwayQuote.length > 0 && root.width > Kirigami.Units.gridUnit * 36
-            text: "“" + currentConwayQuote + "” — John Horton Conway"
-            wrapMode: Text.WordWrap
-            maximumLineCount: 2
-            elide: Text.ElideRight
-            font.pointSize: Kirigami.Theme.smallFont.pointSize
-            font.italic: true
-            color: Kirigami.Theme.disabledTextColor
+            Layout.preferredHeight: Math.round(Math.max(Kirigami.Units.gridUnit * 5, Math.min(Kirigami.Units.gridUnit * 14, root.height * 0.22)))
+            Layout.margins: Kirigami.Units.largeSpacing
+            Layout.bottomMargin: 0
+
+            look: Looks.normalizeStyle(root.cfg_visualStyle)
+            colorFromKin: root.cfg_flowColorSource === "Family"
+            dye: root.cfg_kilimDye
+            smoothMotion: root.cfg_smoothMotion
+            aliveColor: root.cfg_aliveColor
+            deadColor: root.cfg_deadColor
+            groundColor: root.cfg_backgroundColor
+            cellShape: root.cfg_cellShape
+            fading: root.cfg_dyingFadeEnabled || (root.cfg_chillMode && root.cfg_chillSoftFade)
+            fadeTicks: root.cfg_chillMode && root.cfg_chillSoftFade ? Math.max(4, root.cfg_dyingFadeTicks) : root.cfg_dyingFadeTicks
+            safe: root.cfg_photosensitiveSafe
+            contrast: root.cfg_safeContrast
+            saturation: root.cfg_safeSaturation
+            cellSize: Math.max(2, root.cfg_cellSize) * Math.max(1, root.cfg_simDownscale)
+            stepsPerSecond: root.cfg_photosensitiveSafe
+                ? Math.min(12, root.cfg_tps * (root.cfg_safeUltraLowTpsEnabled ? root.cfg_safeUltraLowTps : 1))
+                : root.cfg_tps
+            bornMask: root.ruleMasks.born
+            surviveMask: root.ruleMasks.survive
+            wrap: root.cfg_wrapEdges
+            liveliness: !root.cfg_autoInject ? -1 : (root.cfg_photosensitiveSafe ? Math.min(0.45, root.cfg_liveliness) : root.cfg_liveliness)
+            // The dimming shows while its page is open, whatever the time.
+            dim: root.cfg_chillMode && root.cfg_chillDimEnabled && root.currentTab.source === "configComfort.qml" ? root.cfg_chillDimLevel : 0
+
+            QQC2.Label {
+                anchors { left: parent.left; bottom: parent.bottom; margins: Kirigami.Units.smallSpacing }
+                padding: Kirigami.Units.smallSpacing
+                text: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Live preview at real size")
+                font: Kirigami.Theme.smallFont
+                color: "white"
+                background: Rectangle {
+                    radius: 4
+                    color: Qt.rgba(0, 0, 0, 0.6)
+                }
+            }
         }
 
-        QQC2.Button {
-            text: root.width < Kirigami.Units.gridUnit * 30 ? "" : i18n("Reset This Tab")
-            icon.name: "edit-undo"
-            onClicked: root.resetCurrentTab()
+        Loader {
+            id: pageLoader
+            Layout.fillWidth: true
+            Layout.fillHeight: true
+            Layout.topMargin: Kirigami.Units.smallSpacing
+
+            readonly property string page: root.currentTab.source
+            onPageChanged: setSource(page, { "cfg": root })
         }
 
-        QQC2.Button {
-            text: i18n("Reset All…")
-            icon.name: "edit-reset"
-            onClicked: resetAllDialog.open()
+        Kirigami.Separator {
+            Layout.fillWidth: true
+        }
+
+        RowLayout {
+            Layout.fillWidth: true
+            Layout.margins: Kirigami.Units.smallSpacing
+            Layout.leftMargin: Kirigami.Units.largeSpacing
+            spacing: Kirigami.Units.smallSpacing
+
+            QQC2.Switch {
+                text: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Show advanced settings")
+                checked: root.showAdvanced
+                onToggled: root.showAdvanced = checked
+            }
+
+            Item {
+                Layout.fillWidth: true
+            }
+
+            QQC2.Button {
+                text: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Reset This Tab")
+                icon.name: "edit-undo"
+                flat: true
+                onClicked: root.resetCurrentTab()
+            }
+
+            QQC2.Button {
+                text: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Reset All…")
+                icon.name: "edit-reset"
+                flat: true
+                onClicked: resetAllDialog.open()
+            }
         }
     }
 
     Kirigami.PromptDialog {
         id: resetAllDialog
-        title: i18n("Reset all settings?")
-        subtitle: i18n("Every Konway option returns to its default value. This only takes effect when you press Apply.")
+        title: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Reset all settings?")
+        subtitle: i18nd("plasma_wallpaper_com.github.arcanorca.konway", "Every Konway setting returns to its original value. Nothing changes on the desktop until you press Apply.")
         standardButtons: Kirigami.Dialog.Ok | Kirigami.Dialog.Cancel
         onAccepted: root.resetAllDefaults()
     }

@@ -27,6 +27,8 @@ const rules = load("contents/ui/lib/rules.js", ["parseRule", "LIFE"]);
 const startup = load("contents/ui/lib/startup.js", ["coverageFromIntensity"]);
 const coverage = load("contents/ui/lib/coverage.js", ["coveredFraction"]);
 const activity = load("contents/ui/lib/activityMap.js", ["createState", "ingest", "decide"]);
+const miniLife = load("contents/ui/lib/miniLife.js", ["createWorld", "sprinkle", "stamp", "step", "judgeRule"]);
+const ruleBook = load("contents/ui/lib/ruleBook.js", ["presets", "presetFor"]);
 const presets = load("contents/ui/lib/presets.js", ["defaults", "practicalPresets", "practicalPresetOrder"]);
 const patterns = load("contents/patterns/patternData.js", ["patternIndex", "patternCellsById"]);
 
@@ -55,6 +57,75 @@ test("startup coverage rises from 0.5% to 100%", () => {
     for (let v = 0.1; v <= 1; v += 0.05) {
         assert.ok(startup.coverageFromIntensity(v) > startup.coverageFromIntensity(v - 0.05));
     }
+});
+
+test("thumbnail world follows the rule cell by cell", () => {
+    for (const code of ["B3/S23", "B36/S23", "B3678/S34678", "B2/S", "B3/S012345678"]) {
+        const { born, survive } = rules.parseRule(code);
+        const world = miniLife.createWorld(19, 13);
+        miniLife.sprinkle(world, 0.35, 5);
+        for (let generation = 0; generation < 20; ++generation) {
+            const before = world.cells;
+            const expected = Array.from(before, (now, i) => {
+                let n = 0;
+                for (const dy of [-1, 0, 1]) {
+                    for (const dx of [-1, 0, 1]) {
+                        const x = (i % 19 + dx + 19) % 19;
+                        const y = (Math.floor(i / 19) + dy + 13) % 13;
+                        n += (dx || dy) ? before[y * 19 + x] : 0;
+                    }
+                }
+                return ((now ? survive : born) >> n) & 1;
+            });
+            const result = miniLife.step(world, born, survive);
+            assert.deepStrictEqual(Array.from(world.cells), expected, code);
+            assert.strictEqual(result.alive, expected.reduce((a, b) => a + b, 0));
+            assert.strictEqual(result.changed, expected.filter((cell, i) => cell !== before[i]).length);
+        }
+    }
+});
+
+test("rules: every card is a valid rule and behaves as its text says", () => {
+    const expected = { life: "busy", highlife: "busy", daynight: "still", maze: "still", lace: "still", seeds: "flicker" };
+    for (const preset of ruleBook.presets) {
+        const rule = rules.parseRule(preset.rule);
+        assert.strictEqual(rule.normalized, preset.rule);
+        assert.strictEqual(ruleBook.presetFor(rule.normalized), preset.id);
+        assert.strictEqual(miniLife.judgeRule(rule.born, rule.survive), expected[preset.id], preset.id);
+    }
+    assert.strictEqual(ruleBook.presetFor("B1/S1"), "");
+    assert.strictEqual(miniLife.judgeRule(0, 0), "empty");
+    assert.strictEqual(miniLife.judgeRule(1, 0), "flicker");
+});
+
+test("settings window knows every setting", () => {
+    const window = read("contents/ui/config.qml");
+    const saved = Array.from(read("contents/config/main.xml").matchAll(/<entry name="(\w+)"/g), (m) => m[1]);
+    const declared = Array.from(window.matchAll(/property \w+ cfg_(\w+)/g), (m) => m[1]);
+    const unused = ["stepsPerFrame"];
+    assert.deepStrictEqual(saved.filter((key) => !declared.includes(key)), unused);
+    assert.deepStrictEqual(declared.filter((key) => !saved.includes(key)), []);
+    // "Reset" has to reach everything except the profile name and the one-off requests.
+    const reset = Array.from(window.matchAll(/keys: \[([^\]]*)\]/g), (m) => JSON.parse("[" + m[1] + "]")).flat();
+    assert.deepStrictEqual(saved.filter((key) => !reset.includes(key)).sort(), ["preset", "previewSeedRequest", ...unused].sort());
+});
+
+test("Turkish covers every text in the settings", () => {
+    const quoted = '"((?:[^"\\\\]|\\\\.)*)"';
+    const translated = new Set(Array.from(read("po/tr.po").matchAll(new RegExp("^msgid " + quoted + "\n(?:msgid_plural .*\n)?msgstr(?:\\[0\\])? \"(?!\")", "gm")), (m) => m[1]));
+    const folders = ["contents/ui", "contents/ui/components"];
+    let texts = 0;
+    for (const folder of folders) {
+        for (const file of fs.readdirSync(path.join(root, folder)).filter((name) => name.endsWith(".qml"))) {
+            const source = read(path.join(folder, file));
+            const call = new RegExp("i18nd(c?)p?\\(\"plasma_wallpaper_com\\.github\\.arcanorca\\.konway\", " + quoted + "(?:, " + quoted + ")?", "g");
+            for (const [, context, first, second] of source.matchAll(call)) {
+                texts += 1;
+                assert.ok(translated.has(context ? second : first), file + ": " + (context ? second : first));
+            }
+        }
+    }
+    assert.ok(texts > 200);
 });
 
 test("window coverage matches a pixel count", () => {
