@@ -23,6 +23,10 @@ layout(std140, binding = 0) uniform buf {
 
 layout(binding = 1) uniform sampler2D stateTexture;
 
+// Same as in life_step.frag.
+const float HOLD = 3.0;
+const float FADE = 4.0;
+
 vec3 yarnColor(float stored)
 {
     float k = max(stored * 255.0 - 1.0, 0.0) / 254.0 * 5.0;
@@ -40,27 +44,24 @@ void main()
     vec4 cell = texture(stateTexture, (cellIndex + vec2(0.5)) / ubuf.texSize);
     float ease = ubuf.phase * ubuf.phase * (3.0 - 2.0 * ubuf.phase);
 
-    // Yarn is either there or not, because blending it with the ground turns both to mud.
-    // Stitches are drawn in and pulled out along the thread, and a worn one leaves a mark in
-    // the ground's own hue.
-    float drawn = clamp((ease * 1.2 - (p.x - cellIndex.x)) / 0.2, 0.0, 1.0);
+    // Most cells of a busy area are born and die again within a few generations. Drawing
+    // each of these changes flickers, so a dead stitch stays for HOLD generations and fades
+    // over the next FADE. A cell reborn meanwhile continues from what is still showing.
     float cover;
-    float worn = 0.0;
     if (cell.r > 0.5) {
-        cover = cell.g < 0.002 ? drawn : 1.0;
+        float code = cell.g * 255.0;
+        cover = code < 3.5 ? mix(floor(code + 0.5) / 3.0, 1.0, ease) : 1.0;
     } else {
-        cover = cell.g > 0.998 ? 1.0 - drawn : 0.0;
-        float gone = (1.0 - cell.g) * 255.0 + ease;
-        worn = clamp(1.0 - gone / 9.0, 0.0, 1.0);
+        float gone = (1.0 - cell.g) * 255.0 + ubuf.phase;
+        cover = 1.0 - smoothstep(HOLD, HOLD + FADE, gone);
     }
 
     // Abrash: slow bands where one dye bath ends and the next begins.
     float abrash = 0.5 * sin(p.y * 0.19 + 1.0) + 0.5 * sin(p.y * 0.071 + 0.6 * sin(p.x * 0.03));
     vec3 ground = ubuf.groundColor.rgb;
-    // Lighter on dark grounds, darker on pale ones.
-    vec3 field = ground * (1.0 + worn * (ground.g < 0.5 ? 0.20 : -0.04));
     vec3 yarn = mix(ground, yarnColor(cell.b), ubuf.contrast);
-    vec3 color = mix(field, yarn, cover) * (1.0 + 0.04 * abrash);
+    // Mixed as light, not as sRGB values: half-faded yarn stays a clear color.
+    vec3 color = sqrt(mix(ground * ground, yarn * yarn, cover)) * (1.0 + 0.04 * abrash);
 
     // Weft threads run across, passing over the warps in brick order. The relief fades
     // out when a thread gets too thin to draw, so small cells never shimmer.

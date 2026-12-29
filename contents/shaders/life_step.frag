@@ -47,6 +47,10 @@ float smoothHashNoise(vec2 p)
     return mix(mix(a, b, u.x), mix(c, d, u.x), u.y);
 }
 
+// How long Kilim keeps a dead stitch before it fades, in generations. Same in kilim.frag.
+const float HOLD = 3.0;
+const float FADE = 4.0;
+
 vec4 sampleCell(vec2 pixel)
 {
     vec2 coord = pixel;
@@ -172,12 +176,21 @@ void main()
     }
 
     if (trackLineage) {
-        // Green: age in generations while alive, 255 - generations since death afterwards.
+        // Green, dead: 255 - generations since death.
+        // Green, alive: 0..3 in the generation of birth, then 4 and up, one per generation.
+        // The birth value tells how much of an earlier stitch was still showing (3 = all of
+        // it), so a cell that blinks can stay on the cloth instead of flashing.
         // Blue: hue. Newborns take the mean hue of their live neighbours plus a small drift;
         // cells that did not grow from neighbours (seeds, stamps) take one from their place.
         float tick = 1.0 / 255.0;
         if (aliveBinary > 0.5) {
-            dying = prevAlive > 0.5 ? min(prevDying + tick, 1.0) : 0.0;
+            if (prevAlive > 0.5) {
+                dying = min(max(prevDying, 3.0 * tick) + tick, 1.0);
+            } else {
+                float gone = (1.0 - prevDying) * 255.0 + 1.0;
+                float left = prevSample.b > 0.002 ? clamp((HOLD + FADE - gone) / FADE, 0.0, 1.0) : 0.0;
+                dying = floor(left * 3.0 + 0.5) * tick;
+            }
         } else {
             dying = prevAlive > 0.5 ? 1.0 : max(prevDying - tick, 0.0);
         }
@@ -187,7 +200,10 @@ void main()
 
         float hue = prevSample.b;
         if (aliveBinary > 0.5 && (prevAlive < 0.5 || hue < 0.5 * tick)) {
-            if (dot(kin, kin) > 0.01) {
+            if (dying > 0.5 * tick && dying < 3.5 * tick) {
+                // Still on the cloth: keep the hue it had.
+                hue = prevSample.b;
+            } else if (dot(kin, kin) > 0.01) {
                 float drift = (hash21(pixel + vec2(ubuf.lineageEpoch * 61.0, 7.0)) - 0.5) * 0.07;
                 hue = encodeHue(atan(kin.y, kin.x) / 6.2831853 + 1.0 + drift);
             } else {

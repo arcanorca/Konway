@@ -24,9 +24,13 @@ Item {
     property real flowTime: Math.random() * flowPeriod
     readonly property real flowPeriod: 20 * Math.PI
 
-    readonly property int frameMs: 50
-    readonly property real easeMs: Math.min(260, 800 / Math.max(0.1, stepsPerSecond))
-    // Above eight generations a second there is no room left for a transition.
+    // Kilim changes slowly over the whole generation, Flow quickly and then rests.
+    readonly property bool slowChange: style === "Kilim"
+    readonly property int frameMs: slowChange ? 66 : 50
+    readonly property real easeMs: slowChange
+        ? Math.min(600, 1000 / Math.max(0.1, stepsPerSecond))
+        : Math.min(260, 800 / Math.max(0.1, stepsPerSecond))
+    // Above about eight generations a second there is no room left for a transition.
     readonly property bool easing: smoothMotion && visible && style !== "Classic" && easeMs >= 2 * frameMs
     readonly property real cellPx: width * Screen.devicePixelRatio / Math.max(1, gridSize.x)
     readonly property var dyes: Looks.dyeSet(dye)

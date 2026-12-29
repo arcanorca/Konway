@@ -197,6 +197,39 @@ def test_families_keep_different_colours():
     assert len(hues) >= 3, f"all cells share a yarn: {hues}"
 
 
+def test_kilim_blinkers_stay_on_the_cloth():
+    world = Wallpaper(visualStyle="Kilim", initialDensity=0.05, cursorBrushSize=1)
+    world.wait("simulationInitialized && stampApplied && worldSettled")
+    world.hold()
+
+    def shown():
+        image = world.image()
+        out = {}
+        for x in range(COLS):
+            for y in range(ROWS):
+                c = image.pixelColor(x * CELL + 5, y * CELL + 5)
+                out[x, y] = max(c.red(), c.green(), c.blue())
+        return out
+
+    seen = shown()
+    quiet = [(x, y) for x in range(9, COLS - 9) for y in range(9, ROWS - 9)
+             if all(seen[x + dx, y + dy] < 130 for dx in range(-8, 9) for dy in range(-8, 9))]
+    assert quiet, "no quiet place for a blinker"
+    x, y = quiet[0]
+    world.js(f"paintStroke({(x - 1) * CELL + 5}, {y * CELL + 5}, {(x + 1) * CELL + 5}, {y * CELL + 5})")
+    world.wait("stampPainted")
+    for _ in range(3):
+        world.step()
+        world.wait("livingSurface.phase === 1")
+    cross = [(x, y), (x - 1, y), (x + 1, y), (x, y - 1), (x, y + 1)]
+    for _ in range(6):
+        world.step()
+        for _ in range(4):
+            now = shown()
+            assert min(now[c] for c in cross) > 130, [now[c] for c in cross]
+            world.spin(0.05)
+
+
 def test_startup_draws_a_world_at_every_intensity():
     for intensity, low, high in ((0.05, 0.005, 0.12), (0.5, 0.04, 0.20), (0.8, 0.3, 0.9)):
         world = Wallpaper(initialDensity=intensity)
