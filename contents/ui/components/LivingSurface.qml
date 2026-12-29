@@ -1,0 +1,124 @@
+import QtQuick
+import QtQuick.Window
+import "../lib/looks.js" as Looks
+
+// Draws the Flow and Kilim looks. Classic keeps its own pass in main.qml and creates
+// nothing here.
+Item {
+    id: surface
+
+    property string style: "Classic"
+    property var stateTexture: null
+    property vector2d gridSize: Qt.vector2d(1, 1)
+    property bool colorFromKin: false
+    property string dye: "Madder"
+    property bool smoothMotion: true
+    property real stepsPerSecond: 3
+    property real contrast: 1.0
+    property real saturation: 1.0
+
+    // Progress of the change between two generations. 1 means at rest: nothing is redrawn.
+    property real phase: 1.0
+    // Position of the Flow light field. All its rates are multiples of 0.1 (see flow.vert),
+    // so it can wrap here without a visible jump.
+    property real flowTime: Math.random() * flowPeriod
+    readonly property real flowPeriod: 20 * Math.PI
+
+    readonly property int frameMs: 50
+    readonly property real easeMs: Math.min(260, 800 / Math.max(0.1, stepsPerSecond))
+    // Above eight generations a second there is no room left for a transition.
+    readonly property bool easing: smoothMotion && visible && style !== "Classic" && easeMs >= 2 * frameMs
+    readonly property real cellPx: width * Screen.devicePixelRatio / Math.max(1, gridSize.x)
+    readonly property var dyes: Looks.dyeSet(dye)
+
+    property real easeStart: 0
+    property real lastFlowUpdate: 0
+
+    onEasingChanged: {
+        if (!easing) {
+            motionTimer.stop();
+            phase = 1.0;
+        }
+    }
+
+    function advanceFlow(now) {
+        const elapsed = Math.max(0, Math.min(1000, now - lastFlowUpdate));
+        lastFlowUpdate = now;
+        flowTime = (flowTime + elapsed * 0.000035) % flowPeriod;
+    }
+
+    // Called after each generation.
+    function worldStepped() {
+        if (style === "Classic" || !visible) {
+            return;
+        }
+        const now = Date.now();
+        advanceFlow(now);
+        if (easing) {
+            easeStart = now;
+            phase = 0.0;
+            motionTimer.restart();
+        }
+    }
+
+    Timer {
+        id: motionTimer
+        repeat: true
+        interval: surface.frameMs
+        onTriggered: {
+            const now = Date.now();
+            surface.advanceFlow(now);
+            // A clock set backwards must not leave the transition hanging.
+            const progress = now < surface.easeStart ? 1.0 : (now - surface.easeStart) / surface.easeMs;
+            surface.phase = Math.min(1.0, progress);
+            if (surface.phase >= 1.0) {
+                stop();
+            }
+        }
+    }
+
+    Loader {
+        anchors.fill: parent
+        sourceComponent: surface.style === "Flow" ? flowPass : (surface.style === "Kilim" ? kilimPass : null)
+    }
+
+    Component {
+        id: flowPass
+
+        ShaderEffect {
+            property var stateTexture: surface.stateTexture
+            property real phase: surface.phase
+            property vector2d texSize: surface.gridSize
+            property real cellPx: surface.cellPx
+            property real flowTime: surface.flowTime
+            property real colorFromKin: surface.colorFromKin ? 1.0 : 0.0
+            property real contrast: surface.contrast
+            property real saturation: surface.saturation
+
+            mesh: GridMesh { resolution: Qt.size(64, 36) }
+            vertexShader: Qt.resolvedUrl("../../shaders/flow.vert.qsb")
+            fragmentShader: Qt.resolvedUrl("../../shaders/flow.frag.qsb")
+        }
+    }
+
+    Component {
+        id: kilimPass
+
+        ShaderEffect {
+            property var stateTexture: surface.stateTexture
+            property real phase: surface.phase
+            property vector2d texSize: surface.gridSize
+            property real cellPx: surface.cellPx
+            property real contrast: surface.contrast
+            property real saturation: surface.saturation
+            property color groundColor: surface.dyes.ground
+            property color yarn0: surface.dyes.yarns[0]
+            property color yarn1: surface.dyes.yarns[1]
+            property color yarn2: surface.dyes.yarns[2]
+            property color yarn3: surface.dyes.yarns[3]
+            property color yarn4: surface.dyes.yarns[4]
+
+            fragmentShader: Qt.resolvedUrl("../../shaders/kilim.frag.qsb")
+        }
+    }
+}

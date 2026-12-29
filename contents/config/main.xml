@@ -170,6 +170,22 @@
       <label>Dying-cell transition length in ticks</label>
       <default>1</default>
     </entry>
+    <entry name="visualStyle" type="String">
+      <label>Look of the world: Classic, Flow or Kilim</label>
+      <default>Classic</default>
+    </entry>
+    <entry name="flowColorSource" type="String">
+      <label>What colors the cells in Flow: Place or Family</label>
+      <default>Place</default>
+    </entry>
+    <entry name="kilimDye" type="String">
+      <label>Dye set used by Kilim: Madder, Indigo or Wool</label>
+      <default>Madder</default>
+    </entry>
+    <entry name="smoothMotion" type="Bool">
+      <label>Ease cells in and out between generations in Flow and Kilim</label>
+      <default>true</default>
+    </entry>
   </group>
 
   <group name="Chill">

@@ -1,0 +1,75 @@
+#version 440
+
+layout(location = 0) in vec2 cellCoord;
+layout(location = 1) in vec3 groundColor;
+layout(location = 2) in vec3 lightColor;
+layout(location = 0) out vec4 fragColor;
+
+layout(std140, binding = 0) uniform buf {
+    mat4 qt_Matrix;
+    float qt_Opacity;
+    float phase;
+    vec2 texSize;
+    float cellPx;
+    float flowTime;
+    float colorFromKin;
+    float contrast;
+    float saturation;
+} ubuf;
+
+layout(binding = 1) uniform sampler2D stateTexture;
+
+// Size of a cell between two generations: 0 is absent, 1 is full grown.
+float cellSize(vec4 cell, float ease)
+{
+    if (cell.r > 0.5) {
+        return cell.g < 0.002 ? ease : 1.0;
+    }
+    return cell.g > 0.998 ? 1.0 - ease : 0.0;
+}
+
+// Fourier fit of oklch(0.83, 0.125, hue): same lightness and chroma as the light field.
+vec3 kinColor(float stored)
+{
+    float angle = max(stored * 255.0 - 1.0, 0.0) / 254.0 * 6.2831853;
+    float c = cos(angle);
+    float s = sin(angle);
+    return vec3(0.7252, 0.7602, 0.7416)
+        + c * vec3(0.3268, -0.1220, -0.0112)
+        + s * vec3(0.1300, 0.0004, -0.3238)
+        + (2.0 * c * c - 1.0) * vec3(-0.0544, -0.0004, 0.0447)
+        + (2.0 * s * c) * vec3(-0.0440, -0.0032, -0.0013);
+}
+
+void main()
+{
+    vec2 cellIndex = clamp(floor(cellCoord), vec2(0.0), ubuf.texSize - vec2(1.0));
+    vec4 cell = texture(stateTexture, (cellIndex + vec2(0.5)) / ubuf.texSize);
+    vec3 color = groundColor;
+
+    float gone = (1.0 - cell.g) * 255.0 + ubuf.phase;
+    if (cell.r > 0.5 || gone < 30.0) {
+        float ease = ubuf.phase * ubuf.phase * (3.0 - 2.0 * ubuf.phase);
+        float size = cellSize(cell, ease);
+        float dist = length(cellCoord - cellIndex - vec2(0.5));
+        vec3 light = ubuf.colorFromKin > 0.5 ? kinColor(cell.b) : lightColor;
+
+        if (cell.r < 0.5) {
+            float dust = exp(-gone / 7.0) * (1.0 - smoothstep(0.10, 0.45, dist));
+            color = mix(color, light * 0.56, 0.55 * dust);
+        }
+        if (size > 0.0) {
+            float edge = 1.2 / max(ubuf.cellPx, 1.0);
+            float radius = 0.44 * sqrt(size);
+            float body = (1.0 - smoothstep(radius - edge, radius + edge, dist)) * smoothstep(0.0, 0.15, size);
+            color = mix(color, light, body);
+        }
+    }
+
+    color = mix(groundColor, color, ubuf.contrast);
+    float luma = dot(color, vec3(0.2126, 0.7152, 0.0722));
+    color = mix(vec3(luma), color, ubuf.saturation);
+    // Half a step of noise keeps the dark gradient free of visible bands.
+    color += (fract(52.9829189 * fract(dot(gl_FragCoord.xy, vec2(0.06711056, 0.00583715)))) - 0.5) / 255.0;
+    fragColor = vec4(clamp(color, 0.0, 1.0), 1.0) * ubuf.qt_Opacity;
+}
