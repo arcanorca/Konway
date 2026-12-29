@@ -199,9 +199,6 @@ def test_families_keep_different_colours():
 
 def test_kilim_blinkers_stay_on_the_cloth():
     from PySide6.QtCore import Qt
-    world = Wallpaper(visualStyle="Kilim", initialDensity=0.05, cursorBrushSize=1)
-    world.wait("simulationInitialized && stampApplied && worldSettled")
-    world.hold()
 
     def shown():
         # Averaged over each cell, because single wool fibres can be much lighter.
@@ -213,9 +210,19 @@ def test_kilim_blinkers_stay_on_the_cloth():
                 out[x, y] = max(c.red(), c.green(), c.blue())
         return out
 
-    seen = shown()
-    quiet = [(x, y) for x in range(9, COLS - 9) for y in range(9, ROWS - 9)
-             if all(seen[x + dx, y + dy] < 130 for dx in range(-8, 9) for dy in range(-8, 9))]
+    # Worlds start at random, and some have no room for a blinker of our own.
+    for _ in range(12):
+        world = Wallpaper(visualStyle="Kilim", initialDensity=0.05, cursorBrushSize=1)
+        world.wait("simulationInitialized && stampApplied && worldSettled")
+        world.hold()
+        # A cell born in the last generation only shows once its transition is over.
+        world.wait("livingSurface.phase === 1")
+        seen = shown()
+        quiet = [(x, y) for x in range(9, COLS - 9) for y in range(9, ROWS - 9)
+                 if all(seen[x + dx, y + dy] < 130 for dx in range(-8, 9) for dy in range(-8, 9))]
+        if quiet:
+            break
+        world.view.close()
     assert quiet, "no quiet place for a blinker"
     x, y = quiet[0]
     world.js(f"paintStroke({(x - 1) * CELL + 5}, {y * CELL + 5}, {(x + 1) * CELL + 5}, {y * CELL + 5})")

@@ -30,6 +30,8 @@ const float HOLD = 3.0;
 const float FADE = 4.0;
 // Weft threads in one repeat of the wool photograph.
 const float WOOL_WEFTS = 54.0;
+// Cells from a diamond of the ground pattern to the small cross beside it.
+const float MOTIF_HALF = 13.0;
 
 vec3 yarnColor(float stored)
 {
@@ -39,6 +41,26 @@ vec3 yarnColor(float stored)
     if (k < 3.0) return ubuf.yarn2.rgb;
     if (k < 4.0) return ubuf.yarn3.rgb;
     return ubuf.yarn4.rgb;
+}
+
+// Ground pattern, one stitch per cell: stepped diamonds with a crosslet inside and small
+// crosses between, drawn after the border of an Anatolian kilim (see CREDITS.md).
+float motif(vec2 cellIndex)
+{
+    vec2 q = mod(cellIndex - floor(ubuf.texSize * 0.5), 2.0 * MOTIF_HALF);
+    vec2 toDiamond = min(q, 2.0 * MOTIF_HALF - q);
+    // Every second diamond sits half a repeat across and down.
+    if (toDiamond.x + toDiamond.y > MOTIF_HALF) toDiamond = abs(vec2(MOTIF_HALF) - toDiamond);
+    float reach = toDiamond.x + toDiamond.y;
+    float along = max(toDiamond.x, toDiamond.y);
+    float side = min(toDiamond.x, toDiamond.y);
+    if (abs(reach - 8.0) < 0.5) return 1.0;
+    if (reach < 8.0) {
+        bool crosslet = (side < 0.5 && along < 5.5) || (side < 1.5 && abs(along - 3.0) < 0.5);
+        return crosslet ? 1.0 : -0.4;
+    }
+    // The small cross stands where four diamonds meet.
+    return MOTIF_HALF - along + side < 1.5 ? 1.0 : 0.0;
 }
 
 void main()
@@ -73,13 +95,15 @@ void main()
 
     // Abrash: slow bands where one dye bath ends and the next begins.
     float abrash = 0.5 * sin(p.y * 0.19 + 1.0) + 0.5 * sin(p.y * 0.071 + 0.6 * sin(p.x * 0.03));
+    // The pattern is lighter than a dark ground and a little darker than a pale one.
     vec3 ground = ubuf.groundColor.rgb;
+    ground *= 1.0 + (0.25 - 0.4 * ground.g) * motif(cellIndex);
     vec3 yarn = mix(ground, yarnColor(cell.b), ubuf.contrast);
     // Mixed as light, not as sRGB values: half-faded yarn stays a clear color.
     vec3 color = sqrt(mix(ground * ground, yarn * yarn, cover)) * (1.0 + 0.04 * abrash);
 
     // The same relief looks stronger on pale wool, so it is eased there.
-    color *= 1.0 + (1.1 - 0.62 * ground.g) * wool;
+    color *= 1.0 + (1.15 - 0.8 * ubuf.groundColor.g) * wool;
 
     float luma = dot(color, vec3(0.2126, 0.7152, 0.0722));
     color = mix(vec3(luma), color, ubuf.saturation);
