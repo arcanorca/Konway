@@ -40,23 +40,27 @@ void main()
     vec4 cell = texture(stateTexture, (cellIndex + vec2(0.5)) / ubuf.texSize);
     float ease = ubuf.phase * ubuf.phase * (3.0 - 2.0 * ubuf.phase);
 
-    // How much of the yarn shows. New stitches start muted and settle in over a few
-    // generations, worn ones fade slowly, so busy areas do not flicker.
+    // Yarn is either there or not, because blending it with the ground turns both to mud.
+    // Stitches are drawn in and pulled out along the thread, and a worn one leaves a mark in
+    // the ground's own hue.
+    float drawn = clamp((ease * 1.2 - (p.x - cellIndex.x)) / 0.2, 0.0, 1.0);
     float cover;
+    float worn = 0.0;
     if (cell.r > 0.5) {
-        float age = cell.g * 255.0;
-        cover = mix(0.74, 1.0, clamp((age + ease - 1.0) / 4.0, 0.0, 1.0));
-        cover *= age < 0.5 ? ease : 1.0;
+        cover = cell.g < 0.002 ? drawn : 1.0;
     } else {
-        float gone = (1.0 - cell.g) * 255.0;
-        cover = gone < 0.5 ? mix(0.60, 0.24, ease) : 0.24 * exp(-(gone + ease - 1.0) / 9.0);
-        cover *= step(gone, 60.0);
+        cover = cell.g > 0.998 ? 1.0 - drawn : 0.0;
+        float gone = (1.0 - cell.g) * 255.0 + ease;
+        worn = clamp(1.0 - gone / 9.0, 0.0, 1.0);
     }
 
     // Abrash: slow bands where one dye bath ends and the next begins.
     float abrash = 0.5 * sin(p.y * 0.19 + 1.0) + 0.5 * sin(p.y * 0.071 + 0.6 * sin(p.x * 0.03));
-    vec3 yarn = mix(ubuf.groundColor.rgb, yarnColor(cell.b), ubuf.contrast);
-    vec3 color = mix(ubuf.groundColor.rgb, yarn, cover) * (1.0 + 0.055 * abrash);
+    vec3 ground = ubuf.groundColor.rgb;
+    // Lighter on dark grounds, darker on pale ones.
+    vec3 field = ground * (1.0 + worn * (ground.g < 0.5 ? 0.20 : -0.04));
+    vec3 yarn = mix(ground, yarnColor(cell.b), ubuf.contrast);
+    vec3 color = mix(field, yarn, cover) * (1.0 + 0.04 * abrash);
 
     // Weft threads run across, passing over the warps in brick order. The relief fades
     // out when a thread gets too thin to draw, so small cells never shimmer.
@@ -64,7 +68,7 @@ void main()
     float detail = smoothstep(1.5, 3.6, ubuf.cellPx / threads);
     if (detail > 0.0) {
         // The same relief looks stronger on pale wool, so it is eased there.
-        float depth = 0.46 - 0.22 * ubuf.groundColor.g;
+        float depth = 0.34 - 0.14 * ground.g;
         float across = p.y * threads + 0.16 * sin(p.x * 1.1 + 0.7 * sin(p.y * 0.9));
         float row = floor(across);
         float along = p.x * 1.5 + 0.5 * mod(row, 2.0);
@@ -72,7 +76,7 @@ void main()
         vec2 local = vec2(along - bead, across - row) - vec2(0.5);
         float relief = 0.22 - 1.1 * local.x * local.x - 1.5 * local.y * local.y;
         float fibre = fract(sin(bead * 12.9898 + row * 78.233) * 437.5853) - 0.5;
-        color *= 1.0 + detail * (depth * relief + 0.10 * fibre - 0.05 * local.y);
+        color *= 1.0 + detail * (depth * relief + 0.07 * fibre - 0.05 * local.y);
     }
 
     float luma = dot(color, vec3(0.2126, 0.7152, 0.0722));

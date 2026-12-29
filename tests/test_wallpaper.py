@@ -193,7 +193,7 @@ def test_families_keep_different_colours():
     world.hold()
     image = world.image()
     colours = [image.pixelColor(x * CELL + 5, y * CELL + 5) for x in range(COLS) for y in range(ROWS)]
-    hues = {c.hue() // 40 for c in colours if max(c.red(), c.green(), c.blue()) > 110}
+    hues = {c.hue() // 40 for c in colours if max(c.red(), c.green(), c.blue()) > 130}
     assert len(hues) >= 3, f"all cells share a yarn: {hues}"
 
 
