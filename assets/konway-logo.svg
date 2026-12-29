@@ -1,16 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="8 8 240 240">
   <title>Konway</title>
-  <!-- A glider flies down and right and leaves bands of kilim colour behind.
+  <!-- A glider flies down and right and leaves five bands of colour behind.
        One band is 21 units, half a cell. Bands run on under the next one, so no seam shows. -->
   <defs>
     <clipPath id="tile"><rect x="8" y="8" width="240" height="240" rx="54"/></clipPath>
   </defs>
   <g clip-path="url(#tile)">
-    <path fill="#1a1a1a" d="M8 8H248V248H8Z"/>
-    <path fill="#7A2A2A" d="M0 0H60V56L92 88V98H0Z"/>
-    <path fill="#D9553F" d="M50 0H88L113 25H71V67L50 46ZM0 88H92L113 109H29V151L0 122Z"/>
-    <path fill="#EFE6D2" d="M92 46H134L155 67V77H123V119L92 88ZM166 88H176L197 109V119H166ZM50 130H165V161H81V203L50 172Z"/>
-    <path fill="#2C6B48" d="M113 67H155L176 88V98H144V130H134L113 109ZM166 109H197L218 130V140H166ZM71 151H155V120H186V182H102V214H92L71 193Z"/>
-    <path fill="#50C878" d="M134 88H176V130H218V214H92V172H176V130H134Z"/>
+    <path fill="#D8D5DE" d="M8 8H248V248H8Z"/>
+    <path fill="#6B5B9A" d="M0 0H60V56L92 88V98H0Z"/>
+    <path fill="#3D62A8" d="M50 0H88L113 25V35H81V77L50 46ZM0 88H92L113 109V119H39V161L0 122Z"/>
+    <path fill="#E2B34C" d="M71 25H113L134 46V56H102V98L71 67ZM29 109H113L134 130V140H60V182L29 151Z"/>
+    <path fill="#4C9A66" d="M92 46H134L155 67V77H123V119L92 88ZM166 88H176L197 109V119H166ZM50 130H165V161H81V203L50 172Z"/>
+    <path fill="#C4453F" d="M113 67H155L176 88V98H144V130H134L113 109ZM166 109H197L218 130V140H166ZM71 151H155V120H186V182H102V214H92L71 193Z"/>
+    <path fill="#2A2833" d="M134 88H176V130H218V214H92V172H176V130H134Z"/>
   </g>
 </svg>
