@@ -1,0 +1,854 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Konway\n"
+"Report-Msgid-Bugs-To: \n"
+"Language: ja\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Konway needs hardware-accelerated graphics (OpenGL or Vulkan), but Plasma is using software rendering on this system."
+msgstr "Konway にはハードウェアアクセラレーション対応のグラフィックス (OpenGL または Vulkan) が必要ですが、このシステムの Plasma はソフトウェアレンダリングを使用しています。"
+
+msgctxt "percentage"
+msgid "%1%"
+msgstr "%1%"
+
+msgctxt "@title:tab"
+msgid "Start"
+msgstr "はじめに"
+
+msgctxt "@title:tab"
+msgid "Look"
+msgstr "外観"
+
+msgctxt "@title:tab"
+msgid "Life"
+msgstr "生命"
+
+msgctxt "@title:tab"
+msgid "Rules"
+msgstr "ルール"
+
+msgctxt "@title:tab"
+msgid "Comfort"
+msgstr "快適さ"
+
+msgctxt "@title:tab"
+msgid "Power"
+msgstr "電力"
+
+msgid "Live preview at real size"
+msgstr "実寸のライブプレビュー"
+
+msgid "Show advanced settings"
+msgstr "詳細設定を表示"
+
+msgid "Reset This Tab"
+msgstr "このタブをリセット"
+
+msgid "Reset All…"
+msgstr "すべてリセット…"
+
+msgid "Reset all settings?"
+msgstr "すべての設定をリセットしますか？"
+
+msgid "Every Konway setting returns to its original value. Nothing changes on the desktop until you press Apply."
+msgstr "Konway のすべての設定が元の値に戻ります。「適用」を押すまでデスクトップは変わりません。"
+
+msgid "Gliders"
+msgstr "グライダー"
+
+msgid "Spaceships"
+msgstr "宇宙船"
+
+msgid "Growth seeds"
+msgstr "成長の種"
+
+msgid "Blinkers"
+msgstr "ブリンカー"
+
+msgid "Glider guns"
+msgstr "グライダー銃"
+
+msgid "Still shapes"
+msgstr "静かな形"
+
+msgid "Small shapes that cross the screen."
+msgstr "画面を横切る小さな形。"
+
+msgid "Travelers"
+msgstr "旅人"
+
+msgid "A few cells that grow into a crowd."
+msgstr "数個のセルが大きな群れに育ちます。"
+
+msgid "One may appear when a world starts, firing gliders."
+msgstr "世界の始まりに現れて、グライダーを撃ち出すことがあります。"
+
+msgid "Larger travelers."
+msgstr "より大きな旅人。"
+
+msgid "Stay in place and pulse."
+msgstr "その場にとどまって脈打ちます。"
+
+msgid "Fire gliders without end."
+msgstr "グライダーを際限なく撃ち出します。"
+
+msgid "Quiet shapes that never change."
+msgstr "決して変化しない静かな形。"
+
+msgid "Very quiet"
+msgstr "とても静か"
+
+msgid "Calm"
+msgstr "静か"
+
+msgid "Moderate"
+msgstr "ほどほど"
+
+msgid "Busy"
+msgstr "にぎやか"
+
+msgid "Very busy"
+msgstr "とてもにぎやか"
+
+msgid "Pace"
+msgstr "テンポ"
+
+msgid "Speed"
+msgstr "速さ"
+
+msgid "How often the world takes a step. 1 to 3 is relaxing, above 6 is lively."
+msgstr "世界が 1 ステップ進む頻度です。1 ~ 3 はゆったり、6 を超えると活発になります。"
+
+msgctxt "simulation steps per second"
+msgid "%1 per second"
+msgstr "毎秒 %1"
+
+msgctxt "speed"
+msgid "Slow"
+msgstr "遅い"
+
+msgctxt "speed"
+msgid "Fast"
+msgstr "速い"
+
+msgid "Keeping the world alive"
+msgstr "世界を生かし続ける"
+
+msgid "Add new life"
+msgstr "新しい生命を加える"
+
+msgid "Left alone, every world calms down in the end. Konway can add new cells to keep it going."
+msgstr "放っておくと、どの世界もいつかは静まります。Konway は新しいセルを加えて世界を続けさせることができます。"
+
+msgid "How much"
+msgstr "量"
+
+msgid "Higher values refill quiet areas sooner."
+msgstr "値が大きいほど、静かな場所が早く満たされます。"
+
+msgctxt "amount of new life"
+msgid "Quiet"
+msgstr "静か"
+
+msgctxt "amount of new life"
+msgid "Busy"
+msgstr "にぎやか"
+
+msgid "Where"
+msgstr "場所"
+
+msgid "Konway looks for areas that have gone quiet and adds life there."
+msgstr "Konway は静かになった場所を探して、そこに生命を加えます。"
+
+msgid "New cells arrive at random places on a timer, as in older versions of Konway."
+msgstr "以前の Konway と同じように、新しいセルが一定の間隔でランダムな場所に現れます。"
+
+msgid "Quiet Areas"
+msgstr "静かな場所"
+
+msgid "Anywhere"
+msgstr "どこでも"
+
+msgid "Check every"
+msgstr "確認の間隔"
+
+msgctxt "seconds"
+msgid "%1 s"
+msgstr "%1 秒"
+
+msgid "Refill below"
+msgstr "補充する基準"
+
+msgid "New life arrives when fewer parts of the screen than this have living cells."
+msgstr "画面のうち生きたセルのある部分がこれより少なくなると、新しい生命が現れます。"
+
+msgid "Surprise chance"
+msgstr "サプライズの確率"
+
+msgid "Chance that a check adds something even when the screen is full enough."
+msgstr "画面が十分に埋まっていても、確認時に何かが加わる確率です。"
+
+msgid "What may appear"
+msgstr "現れるもの"
+
+msgid "Small random groups. Gliders and other ready-made patterns need the Classic Life rule, which you can choose on the Rules tab."
+msgstr "ランダムな小さな集まり。グライダーなどの既製パターンには「クラシックライフ」のルールが必要です。「ルール」タブで選べます。"
+
+msgid "Pattern choice"
+msgstr "パターンの選び方"
+
+msgid "Mixed"
+msgstr "混合"
+
+msgid "Famous patterns"
+msgstr "有名なパターン"
+
+msgid "Small patterns"
+msgstr "小さなパターン"
+
+msgid "Extra growth seeds"
+msgstr "成長の種を増やす"
+
+msgid "Chance that a growth seed is chosen instead of another pattern."
+msgstr "ほかのパターンの代わりに成長の種が選ばれる確率です。"
+
+msgid "Largest pattern"
+msgstr "最大のパターン"
+
+msgid "Patterns wider or taller than this are left out."
+msgstr "これより幅や高さの大きいパターンは使われません。"
+
+msgid "cells"
+msgstr "セル"
+
+msgid "No size limit"
+msgstr "サイズの制限なし"
+
+msgid "Mouse"
+msgstr "マウス"
+
+msgid "Draw on the desktop"
+msgstr "デスクトップに描く"
+
+msgid "Click to release a glider, or hold and drag to paint living cells."
+msgstr "クリックでグライダーを放ち、押したままドラッグで生きたセルを描きます。"
+
+msgid "Brush size"
+msgstr "ブラシのサイズ"
+
+msgid "World"
+msgstr "世界"
+
+msgid "Endless edges"
+msgstr "終わりのない端"
+
+msgid "What leaves the screen on one side comes back on the other."
+msgstr "画面の片側から出たものは反対側から戻ってきます。"
+
+msgid "Shapes break up when they reach the edge of the screen."
+msgstr "形は画面の端に届くと崩れます。"
+
+msgid "Cells at the start"
+msgstr "最初のセル"
+
+msgid "This is very crowded. Most cells will die in the first few steps."
+msgstr "とても混み合っています。ほとんどのセルは最初の数ステップで死にます。"
+
+msgid "How much of the screen is filled when a new world begins."
+msgstr "新しい世界の始まりに画面がどれだけ埋まっているか。"
+
+msgid "Pattern library"
+msgstr "パターンライブラリ"
+
+msgid "%1 patterns collected by Game of Life fans. Release one on the desktop to see it at work."
+msgstr "ライフゲームの愛好家が集めた %1 個のパターン。デスクトップに放って動きを見てみましょう。"
+
+msgid "Kind of pattern"
+msgstr "パターンの種類"
+
+msgid "All kinds"
+msgstr "すべての種類"
+
+msgctxt "pattern kind, width and height"
+msgid "%1, %2 × %3 cells"
+msgstr "%1、%2 × %3 セル"
+
+msgid "Release"
+msgstr "放つ"
+
+msgid "No patterns match"
+msgstr "一致するパターンはありません"
+
+msgid "Classic"
+msgstr "クラシック"
+
+msgid "Crisp cells in the colors you choose."
+msgstr "お好みの色のくっきりしたセル。"
+
+msgid "Flow"
+msgstr "フロー"
+
+msgid "Soft shapes with colors that drift slowly across the screen."
+msgstr "画面をゆっくり流れる色をまとった、やわらかな形。"
+
+msgid "Every cell is a woven knot, colored by its family."
+msgstr "どのセルも、家族の色で織られたひとつの結び目です。"
+
+msgid "Kilim"
+msgstr "キリム"
+
+msgctxt "dark red natural dye"
+msgid "Madder"
+msgstr "茜"
+
+msgctxt "dark blue natural dye"
+msgid "Indigo"
+msgstr "藍"
+
+msgctxt "undyed light wool"
+msgid "Wool"
+msgstr "羊毛"
+
+msgctxt "woven pattern"
+msgid "Diamonds"
+msgstr "ひし形"
+
+msgctxt "woven pattern"
+msgid "Combs"
+msgstr "くし"
+
+msgctxt "woven pattern"
+msgid "Hooks"
+msgstr "かぎ"
+
+msgctxt "woven pattern"
+msgid "Branches"
+msgstr "枝"
+
+msgctxt "woven pattern"
+msgid "Hexagons"
+msgstr "六角形"
+
+msgctxt "woven pattern"
+msgid "Crosses"
+msgstr "十字"
+
+msgctxt "woven pattern"
+msgid "Dancers"
+msgstr "踊り手"
+
+msgctxt "woven pattern"
+msgid "Stars"
+msgstr "星"
+
+msgctxt "woven pattern"
+msgid "Plain"
+msgstr "無地"
+
+msgid "Look"
+msgstr "外観"
+
+msgid "Color comes from"
+msgstr "色の由来"
+
+msgid "Each cell inherits the color of the cells it was born from, so groups stay recognizable."
+msgstr "それぞれのセルは生みの親のセルの色を受け継ぐので、群れを見分けられます。"
+
+msgid "Colors lie across the screen like light, and cells take the color of the place they are in."
+msgstr "色が光のように画面に広がり、セルは今いる場所の色になります。"
+
+msgctxt "color comes from"
+msgid "Place"
+msgstr "場所"
+
+msgctxt "color comes from"
+msgid "Family"
+msgstr "家族"
+
+msgid "Dye"
+msgstr "染料"
+
+msgid "The natural dye that sets the ground and yarn colors."
+msgstr "地と糸の色を決める天然の染料です。"
+
+msgid "Pattern"
+msgstr "模様"
+
+msgid "The motif woven into the ground. It stays still while the cells live on top of it."
+msgstr "地に織り込まれた模様です。模様は動かず、セルはその上で生きます。"
+
+msgid "Smooth changes"
+msgstr "なめらかな変化"
+
+msgid "Cells grow and fade instead of switching at once. Turn it off to save power."
+msgstr "セルは一瞬で切り替わらず、育ったり薄れたりします。オフにすると電力を節約できます。"
+
+msgid "Colors"
+msgstr "色"
+
+msgid "Show All %1 Palettes"
+msgstr "%1 個のパレットをすべて表示"
+
+msgid "Show Fewer"
+msgstr "表示を減らす"
+
+msgid "Your own colors"
+msgstr "自分の色"
+
+msgid "Change any of the three to make your own palette."
+msgstr "3 つのうちどれかを変えると、自分だけのパレットになります。"
+
+msgid "You are using your own palette."
+msgstr "自分のパレットを使用中です。"
+
+msgid "Color of living cells"
+msgstr "生きたセルの色"
+
+msgid "Living"
+msgstr "生"
+
+msgid "Color of empty cells"
+msgstr "空のセルの色"
+
+msgid "Empty"
+msgstr "空"
+
+msgid "Color behind the cells"
+msgstr "セルの後ろの色"
+
+msgid "Ground"
+msgstr "地"
+
+msgid "Cells"
+msgstr "セル"
+
+msgid "Cell size"
+msgstr "セルのサイズ"
+
+msgid "Large cells look bold and calm. Small ones leave room for bigger patterns but need more power."
+msgstr "大きなセルは力強く落ち着いて見えます。小さなセルは大きなパターンに場所を譲りますが、電力を多く使います。"
+
+msgctxt "size in pixels"
+msgid "%1 px"
+msgstr "%1 px"
+
+msgctxt "cell size"
+msgid "Tiny"
+msgstr "極小"
+
+msgctxt "cell size"
+msgid "Large"
+msgstr "大"
+
+msgid "Shape"
+msgstr "形"
+
+msgid "Squares"
+msgstr "四角"
+
+msgid "Dots"
+msgstr "丸"
+
+msgid "Dots on a Grid"
+msgstr "格子の上の丸"
+
+msgid "Leave a trail"
+msgstr "跡を残す"
+
+msgid "Cells fade away when they die instead of vanishing."
+msgstr "死んだセルは急に消えず、薄れていきます。"
+
+msgid "Trail length"
+msgstr "跡の長さ"
+
+msgid "%1 step"
+msgid_plural "%1 steps"
+msgstr[0] "%1 ステップ"
+
+msgid "Off"
+msgstr "オフ"
+
+msgid "Slight"
+msgstr "わずか"
+
+msgid "Deep"
+msgstr "深い"
+
+msgid "Gentle"
+msgstr "やさしい"
+
+msgid "Zen mode"
+msgstr "禅モード"
+
+msgid "Make the world calmer"
+msgstr "世界をより静かに"
+
+msgid "Softer movement, longer trails and gentler new life. The Zen profile turns this on too."
+msgstr "動きはやわらかく、跡は長く、新しい生命は穏やかに。「禅」プロファイルでもオンになります。"
+
+msgid "Breathing"
+msgstr "呼吸"
+
+msgid "The speed rises and falls slowly, like breath."
+msgstr "速さが呼吸のようにゆっくり上下します。"
+
+msgid "Long, soft trails"
+msgstr "長くやわらかな跡"
+
+msgid "Gentle new life"
+msgstr "穏やかな新しい生命"
+
+msgid "Mostly drifting gliders instead of sudden crowds."
+msgstr "突然の群れではなく、主に漂うグライダーが現れます。"
+
+msgid "Dim in the evening"
+msgstr "夜は暗くする"
+
+msgid "Darkens the wallpaper during the hours you choose."
+msgstr "選んだ時間帯に壁紙を暗くします。"
+
+msgid "How dark"
+msgstr "暗さ"
+
+msgid "The preview above shows it now, whatever the time."
+msgstr "時刻に関係なく、上のプレビューに今すぐ表示されます。"
+
+msgid "Hours"
+msgstr "時間帯"
+
+msgid "Both times are the same, so the wallpaper never dims."
+msgstr "開始と終了が同じ時刻なので、壁紙は暗くなりません。"
+
+msgid "Dimming starts at"
+msgstr "暗くし始める時刻"
+
+msgid "Dimming ends at"
+msgstr "暗くし終える時刻"
+
+msgid "Easy on the eyes"
+msgstr "目にやさしく"
+
+msgid "Reduce contrast and flicker"
+msgstr "コントラストとちらつきを抑える"
+
+msgid "Softens the colors, keeps the speed at 12 steps per second or less, and adds new life more slowly. This lowers the strain of flashing cells but is not a medical safeguard."
+msgstr "色をやわらげ、速さを毎秒 12 ステップ以下に保ち、新しい生命をゆっくり加えます。点滅による負担を減らしますが、医学的な保護ではありません。"
+
+msgid "Contrast"
+msgstr "コントラスト"
+
+msgid "Color strength"
+msgstr "色の強さ"
+
+msgid "Slow it down further"
+msgstr "さらに遅くする"
+
+msgid "Share of normal speed"
+msgstr "通常の速さに対する割合"
+
+msgid "Slow and soft, with large cells. For a calm background."
+msgstr "大きなセルでゆっくりやわらかく。落ち着いた背景に。"
+
+msgid "Zen"
+msgstr "禅"
+
+msgid "Always something going on, never in the way. A good start."
+msgstr "いつも何かが起きているのに、邪魔になりません。最初におすすめです。"
+
+msgid "Balanced"
+msgstr "バランス"
+
+msgid "Lively"
+msgstr "活発"
+
+msgid "Small, quick cells and a busy screen."
+msgstr "小さく素早いセルと、にぎやかな画面。"
+
+msgid "Choose a profile"
+msgstr "プロファイルを選ぶ"
+
+msgid "A profile sets speed, cell size and activity in one go. You can fine-tune everything on the other tabs."
+msgstr "プロファイルは速さ、セルのサイズ、活発さをまとめて設定します。細かな調整はほかのタブでできます。"
+
+msgid "%1 step per second"
+msgid_plural "%1 steps per second"
+msgstr[0] "毎秒 %1 ステップ"
+
+msgid "You are using your own mix. Choosing a profile replaces its speed, cell size and activity."
+msgstr "自分で組み合わせた設定を使用中です。プロファイルを選ぶと、速さ、セルのサイズ、活発さが置き換わります。"
+
+msgid "Start a new world"
+msgstr "新しい世界を始める"
+
+msgid "Clears the desktop and scatters new cells, right away."
+msgstr "デスクトップを消去し、すぐに新しいセルをまきます。"
+
+msgid "New World"
+msgstr "新しい世界"
+
+msgid "Clock"
+msgstr "時計"
+
+msgid "Show a clock in the middle of the world"
+msgstr "世界の中央に時計を表示"
+
+msgid "Drawn from cells. Life flows around it and never covers it."
+msgstr "セルで描かれます。生命は時計のまわりを流れ、決して覆いません。"
+
+msgid "Size"
+msgstr "サイズ"
+
+msgctxt "clock size, e.g. 4 of 7"
+msgid "%1 of %2"
+msgstr "%1 / %2"
+
+msgid "Hour format"
+msgstr "時刻の形式"
+
+msgid "24-hour"
+msgstr "24 時間"
+
+msgid "12-hour"
+msgstr "12 時間"
+
+msgid "Show AM or PM"
+msgstr "AM または PM を表示"
+
+msgid "Two digits for the hour, as in 09:05"
+msgstr "時を 2 桁で表示 (例: 09:05)"
+
+msgid "Keep time while Konway is paused"
+msgstr "Konway の一時停止中も時計を動かす"
+
+msgid "Language"
+msgstr "言語"
+
+msgid "Language of Konway"
+msgstr "Konway の言語"
+
+msgid "Changes only Konway's texts. The rest of your system stays as it is."
+msgstr "Konway の文章だけが変わります。システムのほかの部分はそのままです。"
+
+msgid "System language (%1)"
+msgstr "システムの言語 (%1)"
+
+msgid "Pause to save power"
+msgstr "一時停止して電力を節約"
+
+msgid "Pause when windows cover the desktop"
+msgstr "ウィンドウがデスクトップを覆ったら一時停止"
+
+msgid "There is no point in drawing what you cannot see. Konway stops and keeps its last picture until the desktop is visible again."
+msgstr "見えないものを描いても意味がありません。Konway は停止し、デスクトップが再び見えるまで最後の画面を保ちます。"
+
+msgid "Pause once this much is covered"
+msgstr "これだけ覆われたら一時停止"
+
+msgid "Konway pauses only when windows cover the whole screen."
+msgstr "Konway はウィンドウが画面全体を覆ったときだけ一時停止します。"
+
+msgid "Konway keeps running until windows cover %1% of the screen, like the one in the picture. Smaller windows never stop it."
+msgstr "ウィンドウが画面の %1% を覆うまで Konway は動き続けます。絵のウィンドウがその大きさです。それより小さいウィンドウで止まることはありません。"
+
+msgid "All windows open on the same screen count together, and a maximized window counts as the whole screen. Minimized windows and panels do not count. While you are on the desktop or a panel, Konway keeps running."
+msgstr "同じ画面で開いているすべてのウィンドウを合わせて数え、最大化したウィンドウは画面全体とみなします。最小化したウィンドウとパネルは数えません。デスクトップやパネルを操作している間、Konway は動き続けます。"
+
+msgid "Also pause whenever you use another app"
+msgstr "ほかのアプリの使用中も一時停止"
+
+msgid "Stops as soon as any window has the focus, however small it is. Konway then runs only while you are on the desktop or a panel."
+msgstr "どんなに小さくても、ウィンドウがフォーカスを得るとすぐ止まります。その場合、Konway はデスクトップやパネルを操作している間だけ動きます。"
+
+msgid "Fine-tuning"
+msgstr "微調整"
+
+msgid "Coarser world"
+msgstr "より粗い世界"
+
+msgid "Makes every cell this many times larger, so there is less to compute. The Cell size setting stays as it is."
+msgstr "すべてのセルをこの倍率で大きくし、計算を減らします。「セルのサイズ」の設定は変わりません。"
+
+msgctxt "multiplier"
+msgid "%1×"
+msgstr "%1×"
+
+msgid "Wake up only as often as needed"
+msgstr "必要なときだけ起動する"
+
+msgid "Matches Konway's internal timer to the speed you chose. Best left on."
+msgstr "Konway の内部タイマーを選んだ速さに合わせます。オンのままにするのがおすすめです。"
+
+msgid "Timer rate"
+msgstr "タイマーの頻度"
+
+msgid "How many times per second Konway checks whether a step is due."
+msgstr "次のステップの時間かどうかを Konway が毎秒何回確認するか。"
+
+msgid "Show technical details on the desktop"
+msgstr "デスクトップに技術情報を表示"
+
+msgid "Adds an overlay and writes to the system log. Useful when you report a problem."
+msgstr "情報を重ねて表示し、システムログに書き込みます。問題を報告するときに役立ちます。"
+
+msgid "Classic Life"
+msgstr "クラシックライフ"
+
+msgid "Conway's original. Gliders travel, small groups blink, crowds rise and calm down again."
+msgstr "コンウェイのオリジナル。グライダーが旅をし、小さな集まりが点滅し、群れが生まれてはまた静まります。"
+
+msgid "Konway is made for this one"
+msgstr "Konway はこのルールのために作られています"
+
+msgid "High Life"
+msgstr "ハイライフ"
+
+msgid "Like Classic Life, but a little more fertile. Some shapes copy themselves."
+msgstr "クラシックライフに似ていますが、少し増えやすくなっています。自分を複製する形もあります。"
+
+msgid "Day & Night"
+msgstr "昼と夜"
+
+msgid "Cells gather into large islands with restless shores."
+msgstr "セルが集まって、岸辺のざわめく大きな島になります。"
+
+msgid "Maze"
+msgstr "迷路"
+
+msgid "Corridors grow until they fill the screen, then almost everything stands still."
+msgstr "通路が画面を埋めるまで伸び、その後ほとんどすべてが止まります。"
+
+msgid "Lace"
+msgstr "レース"
+
+msgid "Cells never die. A lace pattern spreads until there is no room left."
+msgstr "セルは決して死にません。レース模様が、場所がなくなるまで広がります。"
+
+msgid "Sparks"
+msgstr "火花"
+
+msgid "Every cell lives for a single step, so the screen keeps bursting."
+msgstr "どのセルも 1 ステップしか生きないので、画面がはじけ続けます。"
+
+msgid "Flickers strongly"
+msgstr "激しくちらつきます"
+
+msgid "Everything dies out. Only the new cells Konway adds will show up briefly."
+msgstr "すべてが死に絶えます。Konway が加える新しいセルだけが少しの間見えます。"
+
+msgid "The screen flickers strongly. This is tiring to look at and can be risky for people sensitive to flashing light."
+msgstr "画面が激しくちらつきます。見ていて疲れやすく、点滅する光に敏感な方には危険な場合があります。"
+
+msgid "Cells fill almost the whole screen and stay."
+msgstr "セルが画面のほぼ全体を埋めて、そのまま残ります。"
+
+msgid "After a while almost everything stands still."
+msgstr "しばらくすると、ほとんどすべてが止まります。"
+
+msgid "Life settles down, with a little movement here and there."
+msgstr "生命は落ち着き、ところどころに少し動きが残ります。"
+
+msgid "The world stays in motion."
+msgstr "世界は動き続けます。"
+
+msgctxt "list of numbers, %1 is '2, 3' and %2 is the last one"
+msgid "%1 or %2"
+msgstr "%1 または %2"
+
+msgid "An empty spot always stays empty."
+msgstr "空の場所はいつまでも空のままです。"
+
+msgid "A new cell is born on an empty spot when exactly %1 of the 8 neighbors are alive."
+msgstr "8 つの隣のうちちょうど %1 個が生きていると、空の場所に新しいセルが生まれます。"
+
+msgid "Every living cell dies in the next step."
+msgstr "生きたセルはすべて次のステップで死にます。"
+
+msgid "A living cell never dies."
+msgstr "生きたセルは決して死にません。"
+
+msgid "A living cell stays alive with %1 living neighbors. Otherwise it dies."
+msgstr "生きたセルは、生きた隣が %1 個なら生き続けます。それ以外なら死にます。"
+
+msgid "How the world works"
+msgstr "世界のしくみ"
+
+msgid "Birth"
+msgstr "誕生"
+
+msgid "The right number of neighbors brings an empty spot to life."
+msgstr "隣の数がちょうどよいと、空の場所に命が宿ります。"
+
+msgid "Staying alive"
+msgstr "生存"
+
+msgid "With enough company, a cell lives on."
+msgstr "仲間が十分にいれば、セルは生き続けます。"
+
+msgid "Dying"
+msgstr "死"
+
+msgid "Too lonely or too crowded, and it dies."
+msgstr "孤独すぎても混みすぎても、セルは死にます。"
+
+msgid "In every step, each cell counts how many of the 8 cells around it are alive. A rule is simply a list of which numbers mean birth and which mean staying alive. The pictures show Classic Life."
+msgstr "各ステップで、それぞれのセルが周囲の 8 つのセルのうち生きている数を数えます。ルールとは、どの数が誕生を、どの数が生存を意味するかの一覧にすぎません。絵はクラシックライフの例です。"
+
+msgid "Choose a rule"
+msgstr "ルールを選ぶ"
+
+msgctxt "%1 is the name of a rule"
+msgid "%1 in words"
+msgstr "言葉で説明: %1"
+
+msgid "Your own rule in words"
+msgstr "あなたのルールを言葉で説明"
+
+msgctxt "%1 is a sentence about how a rule behaves"
+msgid "What to expect: %1"
+msgstr "予想される動き: %1"
+
+msgid "Make your own rule"
+msgstr "自分のルールを作る"
+
+msgid "Switch the numbers on and off and watch the preview above. In each picture the middle square is the cell itself, and the filled dots are its living neighbors."
+msgstr "数字をオン・オフして、上のプレビューを見てみましょう。それぞれの絵で、中央の四角がセル自身、塗りつぶされた丸が生きた隣です。"
+
+msgid "A new cell is born when it has this many living neighbors:"
+msgstr "生きた隣がこの数のとき、新しいセルが生まれます:"
+
+msgid "Born with %1 living neighbor"
+msgid_plural "Born with %1 living neighbors"
+msgstr[0] "生きた隣が %1 個で誕生"
+
+msgid "A living cell stays alive when it has this many living neighbors:"
+msgstr "生きた隣がこの数のとき、生きたセルは生き続けます:"
+
+msgid "Stays alive with %1 living neighbor"
+msgid_plural "Stays alive with %1 living neighbors"
+msgstr[0] "生きた隣が %1 個で生存"
+
+msgid "Good to know"
+msgstr "知っておくと便利"
+
+msgid "Gliders, guns and the other ready-made patterns are built for Classic Life. With another rule, Konway adds small random groups instead."
+msgstr "グライダーや銃などの既製パターンは、クラシックライフのために作られています。ほかのルールでは、代わりにランダムな小さな集まりが加わります。"
+
+msgid "Back to Classic Life"
+msgstr "クラシックライフに戻る"
+
+msgid "Rule code"
+msgstr "ルールコード"
+
+msgid "The usual short form, for rules you find online: birth numbers after B, staying-alive numbers after S."
+msgstr "ネットで見つかるルールで一般的な短い書き方です。B の後が誕生の数、S の後が生存の数です。"
+
+msgid "Not a valid code, so the rule stays as it is. It should look like B3/S23."
+msgstr "有効なコードではないため、ルールはそのままです。B3/S23 のような形にしてください。"
+
+msgctxt "description of the wallpaper"
+msgid "Conway's Game of Life as a live wallpaper, simulated on the GPU."
+msgstr "コンウェイのライフゲームを、グラフィックカードで計算するライブ壁紙に。"

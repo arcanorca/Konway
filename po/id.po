@@ -1,0 +1,854 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Konway\n"
+"Report-Msgid-Bugs-To: \n"
+"Language: id\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Konway needs hardware-accelerated graphics (OpenGL or Vulkan), but Plasma is using software rendering on this system."
+msgstr "Konway memerlukan grafis dengan akselerasi perangkat keras (OpenGL atau Vulkan), tetapi Plasma memakai perenderan perangkat lunak di sistem ini."
+
+msgctxt "percentage"
+msgid "%1%"
+msgstr "%1%"
+
+msgctxt "@title:tab"
+msgid "Start"
+msgstr "Mulai"
+
+msgctxt "@title:tab"
+msgid "Look"
+msgstr "Tampilan"
+
+msgctxt "@title:tab"
+msgid "Life"
+msgstr "Kehidupan"
+
+msgctxt "@title:tab"
+msgid "Rules"
+msgstr "Aturan"
+
+msgctxt "@title:tab"
+msgid "Comfort"
+msgstr "Kenyamanan"
+
+msgctxt "@title:tab"
+msgid "Power"
+msgstr "Daya"
+
+msgid "Live preview at real size"
+msgstr "Pratinjau langsung dalam ukuran asli"
+
+msgid "Show advanced settings"
+msgstr "Tampilkan pengaturan lanjutan"
+
+msgid "Reset This Tab"
+msgstr "Atur Ulang Tab Ini"
+
+msgid "Reset All…"
+msgstr "Atur Ulang Semua…"
+
+msgid "Reset all settings?"
+msgstr "Atur ulang semua pengaturan?"
+
+msgid "Every Konway setting returns to its original value. Nothing changes on the desktop until you press Apply."
+msgstr "Semua pengaturan Konway kembali ke nilai semula. Tidak ada yang berubah di desktop sampai Anda menekan “Terapkan”."
+
+msgid "Gliders"
+msgstr "Pesawat luncur"
+
+msgid "Spaceships"
+msgstr "Pesawat antariksa"
+
+msgid "Growth seeds"
+msgstr "Benih pertumbuhan"
+
+msgid "Blinkers"
+msgstr "Pengedip"
+
+msgid "Glider guns"
+msgstr "Meriam pesawat luncur"
+
+msgid "Still shapes"
+msgstr "Bentuk diam"
+
+msgid "Small shapes that cross the screen."
+msgstr "Bentuk kecil yang melintasi layar."
+
+msgid "Travelers"
+msgstr "Pengembara"
+
+msgid "A few cells that grow into a crowd."
+msgstr "Beberapa sel yang tumbuh menjadi kerumunan."
+
+msgid "One may appear when a world starts, firing gliders."
+msgstr "Satu bisa muncul saat dunia dimulai dan menembakkan pesawat luncur."
+
+msgid "Larger travelers."
+msgstr "Pengembara yang lebih besar."
+
+msgid "Stay in place and pulse."
+msgstr "Tetap di tempat dan berdenyut."
+
+msgid "Fire gliders without end."
+msgstr "Menembakkan pesawat luncur tanpa henti."
+
+msgid "Quiet shapes that never change."
+msgstr "Bentuk tenang yang tidak pernah berubah."
+
+msgid "Very quiet"
+msgstr "Sangat tenang"
+
+msgid "Calm"
+msgstr "Tenang"
+
+msgid "Moderate"
+msgstr "Sedang"
+
+msgid "Busy"
+msgstr "Ramai"
+
+msgid "Very busy"
+msgstr "Sangat ramai"
+
+msgid "Pace"
+msgstr "Tempo"
+
+msgid "Speed"
+msgstr "Kecepatan"
+
+msgid "How often the world takes a step. 1 to 3 is relaxing, above 6 is lively."
+msgstr "Seberapa sering dunia melangkah. 1 sampai 3 terasa santai, di atas 6 terasa hidup."
+
+msgctxt "simulation steps per second"
+msgid "%1 per second"
+msgstr "%1 per detik"
+
+msgctxt "speed"
+msgid "Slow"
+msgstr "Lambat"
+
+msgctxt "speed"
+msgid "Fast"
+msgstr "Cepat"
+
+msgid "Keeping the world alive"
+msgstr "Menjaga dunia tetap hidup"
+
+msgid "Add new life"
+msgstr "Tambahkan kehidupan baru"
+
+msgid "Left alone, every world calms down in the end. Konway can add new cells to keep it going."
+msgstr "Jika dibiarkan, setiap dunia akhirnya mereda. Konway dapat menambahkan sel baru agar terus berjalan."
+
+msgid "How much"
+msgstr "Seberapa banyak"
+
+msgid "Higher values refill quiet areas sooner."
+msgstr "Nilai yang lebih tinggi mengisi area tenang lebih cepat."
+
+msgctxt "amount of new life"
+msgid "Quiet"
+msgstr "Tenang"
+
+msgctxt "amount of new life"
+msgid "Busy"
+msgstr "Ramai"
+
+msgid "Where"
+msgstr "Di mana"
+
+msgid "Konway looks for areas that have gone quiet and adds life there."
+msgstr "Konway mencari area yang sudah tenang dan menambahkan kehidupan di sana."
+
+msgid "New cells arrive at random places on a timer, as in older versions of Konway."
+msgstr "Sel baru datang di tempat acak secara berkala, seperti di versi lama Konway."
+
+msgid "Quiet Areas"
+msgstr "Area Tenang"
+
+msgid "Anywhere"
+msgstr "Di Mana Saja"
+
+msgid "Check every"
+msgstr "Periksa setiap"
+
+msgctxt "seconds"
+msgid "%1 s"
+msgstr "%1 dtk"
+
+msgid "Refill below"
+msgstr "Isi ulang di bawah"
+
+msgid "New life arrives when fewer parts of the screen than this have living cells."
+msgstr "Kehidupan baru datang saat bagian layar yang berisi sel hidup lebih sedikit dari ini."
+
+msgid "Surprise chance"
+msgstr "Peluang kejutan"
+
+msgid "Chance that a check adds something even when the screen is full enough."
+msgstr "Peluang pemeriksaan menambahkan sesuatu meskipun layar sudah cukup penuh."
+
+msgid "What may appear"
+msgstr "Apa yang bisa muncul"
+
+msgid "Small random groups. Gliders and other ready-made patterns need the Classic Life rule, which you can choose on the Rules tab."
+msgstr "Kelompok kecil acak. Pesawat luncur dan pola siap pakai lain memerlukan aturan “Kehidupan Klasik”, yang bisa dipilih di tab “Aturan”."
+
+msgid "Pattern choice"
+msgstr "Pilihan pola"
+
+msgid "Mixed"
+msgstr "Campuran"
+
+msgid "Famous patterns"
+msgstr "Pola terkenal"
+
+msgid "Small patterns"
+msgstr "Pola kecil"
+
+msgid "Extra growth seeds"
+msgstr "Benih pertumbuhan tambahan"
+
+msgid "Chance that a growth seed is chosen instead of another pattern."
+msgstr "Peluang benih pertumbuhan dipilih sebagai ganti pola lain."
+
+msgid "Largest pattern"
+msgstr "Pola terbesar"
+
+msgid "Patterns wider or taller than this are left out."
+msgstr "Pola yang lebih lebar atau lebih tinggi dari ini dilewati."
+
+msgid "cells"
+msgstr "sel"
+
+msgid "No size limit"
+msgstr "Tanpa batas ukuran"
+
+msgid "Mouse"
+msgstr "Tetikus"
+
+msgid "Draw on the desktop"
+msgstr "Menggambar di desktop"
+
+msgid "Click to release a glider, or hold and drag to paint living cells."
+msgstr "Klik untuk melepas pesawat luncur, atau tahan dan seret untuk melukis sel hidup."
+
+msgid "Brush size"
+msgstr "Ukuran kuas"
+
+msgid "World"
+msgstr "Dunia"
+
+msgid "Endless edges"
+msgstr "Tepi tanpa akhir"
+
+msgid "What leaves the screen on one side comes back on the other."
+msgstr "Yang keluar dari satu sisi layar kembali dari sisi lainnya."
+
+msgid "Shapes break up when they reach the edge of the screen."
+msgstr "Bentuk terurai saat mencapai tepi layar."
+
+msgid "Cells at the start"
+msgstr "Sel di awal"
+
+msgid "This is very crowded. Most cells will die in the first few steps."
+msgstr "Ini sangat padat. Kebanyakan sel akan mati dalam beberapa langkah pertama."
+
+msgid "How much of the screen is filled when a new world begins."
+msgstr "Seberapa banyak layar terisi saat dunia baru dimulai."
+
+msgid "Pattern library"
+msgstr "Pustaka pola"
+
+msgid "%1 patterns collected by Game of Life fans. Release one on the desktop to see it at work."
+msgstr "%1 pola yang dikumpulkan penggemar Permainan Kehidupan. Lepaskan satu di desktop untuk melihatnya bekerja."
+
+msgid "Kind of pattern"
+msgstr "Jenis pola"
+
+msgid "All kinds"
+msgstr "Semua jenis"
+
+msgctxt "pattern kind, width and height"
+msgid "%1, %2 × %3 cells"
+msgstr "%1, %2 × %3 sel"
+
+msgid "Release"
+msgstr "Lepaskan"
+
+msgid "No patterns match"
+msgstr "Tidak ada pola yang cocok"
+
+msgid "Classic"
+msgstr "Klasik"
+
+msgid "Crisp cells in the colors you choose."
+msgstr "Sel tajam dalam warna pilihan Anda."
+
+msgid "Flow"
+msgstr "Arus"
+
+msgid "Soft shapes with colors that drift slowly across the screen."
+msgstr "Bentuk lembut dengan warna yang hanyut perlahan di layar."
+
+msgid "Every cell is a woven knot, colored by its family."
+msgstr "Setiap sel adalah simpul tenun, berwarna sesuai keluarganya."
+
+msgid "Kilim"
+msgstr "Kilim"
+
+msgctxt "dark red natural dye"
+msgid "Madder"
+msgstr "Merah mengkudu"
+
+msgctxt "dark blue natural dye"
+msgid "Indigo"
+msgstr "Nila"
+
+msgctxt "undyed light wool"
+msgid "Wool"
+msgstr "Wol"
+
+msgctxt "woven pattern"
+msgid "Diamonds"
+msgstr "Belah ketupat"
+
+msgctxt "woven pattern"
+msgid "Combs"
+msgstr "Sisir"
+
+msgctxt "woven pattern"
+msgid "Hooks"
+msgstr "Kait"
+
+msgctxt "woven pattern"
+msgid "Branches"
+msgstr "Ranting"
+
+msgctxt "woven pattern"
+msgid "Hexagons"
+msgstr "Segi enam"
+
+msgctxt "woven pattern"
+msgid "Crosses"
+msgstr "Silang"
+
+msgctxt "woven pattern"
+msgid "Dancers"
+msgstr "Penari"
+
+msgctxt "woven pattern"
+msgid "Stars"
+msgstr "Bintang"
+
+msgctxt "woven pattern"
+msgid "Plain"
+msgstr "Polos"
+
+msgid "Look"
+msgstr "Tampilan"
+
+msgid "Color comes from"
+msgstr "Warna berasal dari"
+
+msgid "Each cell inherits the color of the cells it was born from, so groups stay recognizable."
+msgstr "Setiap sel mewarisi warna sel yang melahirkannya, sehingga kelompok tetap bisa dikenali."
+
+msgid "Colors lie across the screen like light, and cells take the color of the place they are in."
+msgstr "Warna terhampar di layar seperti cahaya, dan sel mengambil warna tempatnya berada."
+
+msgctxt "color comes from"
+msgid "Place"
+msgstr "Tempat"
+
+msgctxt "color comes from"
+msgid "Family"
+msgstr "Keluarga"
+
+msgid "Dye"
+msgstr "Pewarna"
+
+msgid "The natural dye that sets the ground and yarn colors."
+msgstr "Pewarna alami yang menentukan warna dasar dan benang."
+
+msgid "Pattern"
+msgstr "Pola"
+
+msgid "The motif woven into the ground. It stays still while the cells live on top of it."
+msgstr "Motif yang ditenun pada dasar. Motif ini diam, sementara sel hidup di atasnya."
+
+msgid "Smooth changes"
+msgstr "Perubahan halus"
+
+msgid "Cells grow and fade instead of switching at once. Turn it off to save power."
+msgstr "Sel tumbuh dan memudar alih-alih berganti seketika. Matikan untuk menghemat daya."
+
+msgid "Colors"
+msgstr "Warna"
+
+msgid "Show All %1 Palettes"
+msgstr "Tampilkan Semua %1 Palet"
+
+msgid "Show Fewer"
+msgstr "Tampilkan Lebih Sedikit"
+
+msgid "Your own colors"
+msgstr "Warna Anda sendiri"
+
+msgid "Change any of the three to make your own palette."
+msgstr "Ubah salah satu dari ketiganya untuk membuat palet sendiri."
+
+msgid "You are using your own palette."
+msgstr "Anda memakai palet sendiri."
+
+msgid "Color of living cells"
+msgstr "Warna sel hidup"
+
+msgid "Living"
+msgstr "Hidup"
+
+msgid "Color of empty cells"
+msgstr "Warna sel kosong"
+
+msgid "Empty"
+msgstr "Kosong"
+
+msgid "Color behind the cells"
+msgstr "Warna di belakang sel"
+
+msgid "Ground"
+msgstr "Dasar"
+
+msgid "Cells"
+msgstr "Sel"
+
+msgid "Cell size"
+msgstr "Ukuran sel"
+
+msgid "Large cells look bold and calm. Small ones leave room for bigger patterns but need more power."
+msgstr "Sel besar tampak tegas dan tenang. Sel kecil memberi ruang bagi pola yang lebih besar tetapi memerlukan lebih banyak daya."
+
+msgctxt "size in pixels"
+msgid "%1 px"
+msgstr "%1 px"
+
+msgctxt "cell size"
+msgid "Tiny"
+msgstr "Mungil"
+
+msgctxt "cell size"
+msgid "Large"
+msgstr "Besar"
+
+msgid "Shape"
+msgstr "Bentuk"
+
+msgid "Squares"
+msgstr "Kotak"
+
+msgid "Dots"
+msgstr "Titik"
+
+msgid "Dots on a Grid"
+msgstr "Titik pada Kisi"
+
+msgid "Leave a trail"
+msgstr "Tinggalkan jejak"
+
+msgid "Cells fade away when they die instead of vanishing."
+msgstr "Sel memudar saat mati, bukan langsung hilang."
+
+msgid "Trail length"
+msgstr "Panjang jejak"
+
+msgid "%1 step"
+msgid_plural "%1 steps"
+msgstr[0] "%1 langkah"
+
+msgid "Off"
+msgstr "Mati"
+
+msgid "Slight"
+msgstr "Ringan"
+
+msgid "Deep"
+msgstr "Dalam"
+
+msgid "Gentle"
+msgstr "Lembut"
+
+msgid "Zen mode"
+msgstr "Mode zen"
+
+msgid "Make the world calmer"
+msgstr "Buat dunia lebih tenang"
+
+msgid "Softer movement, longer trails and gentler new life. The Zen profile turns this on too."
+msgstr "Gerakan lebih lembut, jejak lebih panjang, dan kehidupan baru yang lebih halus. Profil “Zen” juga menyalakannya."
+
+msgid "Breathing"
+msgstr "Napas"
+
+msgid "The speed rises and falls slowly, like breath."
+msgstr "Kecepatan naik dan turun perlahan, seperti napas."
+
+msgid "Long, soft trails"
+msgstr "Jejak panjang dan lembut"
+
+msgid "Gentle new life"
+msgstr "Kehidupan baru yang lembut"
+
+msgid "Mostly drifting gliders instead of sudden crowds."
+msgstr "Terutama pesawat luncur yang hanyut, bukan kerumunan mendadak."
+
+msgid "Dim in the evening"
+msgstr "Redupkan di malam hari"
+
+msgid "Darkens the wallpaper during the hours you choose."
+msgstr "Menggelapkan wallpaper pada jam yang Anda pilih."
+
+msgid "How dark"
+msgstr "Seberapa gelap"
+
+msgid "The preview above shows it now, whatever the time."
+msgstr "Pratinjau di atas menampilkannya sekarang, pukul berapa pun."
+
+msgid "Hours"
+msgstr "Jam"
+
+msgid "Both times are the same, so the wallpaper never dims."
+msgstr "Kedua waktu sama, jadi wallpaper tidak pernah meredup."
+
+msgid "Dimming starts at"
+msgstr "Mulai meredup pukul"
+
+msgid "Dimming ends at"
+msgstr "Selesai meredup pukul"
+
+msgid "Easy on the eyes"
+msgstr "Nyaman di mata"
+
+msgid "Reduce contrast and flicker"
+msgstr "Kurangi kontras dan kedipan"
+
+msgid "Softens the colors, keeps the speed at 12 steps per second or less, and adds new life more slowly. This lowers the strain of flashing cells but is not a medical safeguard."
+msgstr "Melembutkan warna, menjaga kecepatan paling tinggi 12 langkah per detik, dan menambahkan kehidupan baru lebih lambat. Ini mengurangi lelah akibat sel yang berkedip tetapi bukan perlindungan medis."
+
+msgid "Contrast"
+msgstr "Kontras"
+
+msgid "Color strength"
+msgstr "Kekuatan warna"
+
+msgid "Slow it down further"
+msgstr "Perlambat lagi"
+
+msgid "Share of normal speed"
+msgstr "Bagian dari kecepatan normal"
+
+msgid "Slow and soft, with large cells. For a calm background."
+msgstr "Lambat dan lembut, dengan sel besar. Untuk latar yang tenang."
+
+msgid "Zen"
+msgstr "Zen"
+
+msgid "Always something going on, never in the way. A good start."
+msgstr "Selalu ada yang terjadi, tetapi tidak pernah mengganggu. Awal yang baik."
+
+msgid "Balanced"
+msgstr "Seimbang"
+
+msgid "Lively"
+msgstr "Hidup"
+
+msgid "Small, quick cells and a busy screen."
+msgstr "Sel kecil yang cepat dan layar yang ramai."
+
+msgid "Choose a profile"
+msgstr "Pilih profil"
+
+msgid "A profile sets speed, cell size and activity in one go. You can fine-tune everything on the other tabs."
+msgstr "Profil mengatur kecepatan, ukuran sel, dan aktivitas sekaligus. Semuanya bisa disetel di tab lain."
+
+msgid "%1 step per second"
+msgid_plural "%1 steps per second"
+msgstr[0] "%1 langkah per detik"
+
+msgid "You are using your own mix. Choosing a profile replaces its speed, cell size and activity."
+msgstr "Anda memakai campuran sendiri. Memilih profil akan mengganti kecepatan, ukuran sel, dan aktivitasnya."
+
+msgid "Start a new world"
+msgstr "Mulai dunia baru"
+
+msgid "Clears the desktop and scatters new cells, right away."
+msgstr "Mengosongkan desktop dan langsung menebar sel baru."
+
+msgid "New World"
+msgstr "Dunia Baru"
+
+msgid "Clock"
+msgstr "Jam"
+
+msgid "Show a clock in the middle of the world"
+msgstr "Tampilkan jam di tengah dunia"
+
+msgid "Drawn from cells. Life flows around it and never covers it."
+msgstr "Digambar dari sel. Kehidupan mengalir di sekitarnya dan tidak pernah menutupinya."
+
+msgid "Size"
+msgstr "Ukuran"
+
+msgctxt "clock size, e.g. 4 of 7"
+msgid "%1 of %2"
+msgstr "%1 dari %2"
+
+msgid "Hour format"
+msgstr "Format jam"
+
+msgid "24-hour"
+msgstr "24 jam"
+
+msgid "12-hour"
+msgstr "12 jam"
+
+msgid "Show AM or PM"
+msgstr "Tampilkan AM atau PM"
+
+msgid "Two digits for the hour, as in 09:05"
+msgstr "Dua digit untuk jam, seperti 09:05"
+
+msgid "Keep time while Konway is paused"
+msgstr "Jam tetap berjalan saat Konway dijeda"
+
+msgid "Language"
+msgstr "Bahasa"
+
+msgid "Language of Konway"
+msgstr "Bahasa Konway"
+
+msgid "Changes only Konway's texts. The rest of your system stays as it is."
+msgstr "Hanya mengubah teks Konway. Bagian lain sistem tetap seperti semula."
+
+msgid "System language (%1)"
+msgstr "Bahasa sistem (%1)"
+
+msgid "Pause to save power"
+msgstr "Jeda untuk menghemat daya"
+
+msgid "Pause when windows cover the desktop"
+msgstr "Jeda saat jendela menutupi desktop"
+
+msgid "There is no point in drawing what you cannot see. Konway stops and keeps its last picture until the desktop is visible again."
+msgstr "Tidak ada gunanya menggambar yang tidak terlihat. Konway berhenti dan mempertahankan gambar terakhirnya sampai desktop terlihat lagi."
+
+msgid "Pause once this much is covered"
+msgstr "Jeda setelah tertutup sebanyak ini"
+
+msgid "Konway pauses only when windows cover the whole screen."
+msgstr "Konway hanya dijeda saat jendela menutupi seluruh layar."
+
+msgid "Konway keeps running until windows cover %1% of the screen, like the one in the picture. Smaller windows never stop it."
+msgstr "Konway terus berjalan sampai jendela menutupi %1% layar, seperti yang ada di gambar. Jendela yang lebih kecil tidak pernah menghentikannya."
+
+msgid "All windows open on the same screen count together, and a maximized window counts as the whole screen. Minimized windows and panels do not count. While you are on the desktop or a panel, Konway keeps running."
+msgstr "Semua jendela yang terbuka di layar yang sama dihitung bersama, dan jendela yang dimaksimalkan dihitung sebagai seluruh layar. Jendela yang diminimalkan dan panel tidak dihitung. Selama Anda berada di desktop atau panel, Konway terus berjalan."
+
+msgid "Also pause whenever you use another app"
+msgstr "Jeda juga saat memakai aplikasi lain"
+
+msgid "Stops as soon as any window has the focus, however small it is. Konway then runs only while you are on the desktop or a panel."
+msgstr "Berhenti begitu ada jendela yang mendapat fokus, sekecil apa pun. Konway lalu berjalan hanya saat Anda berada di desktop atau panel."
+
+msgid "Fine-tuning"
+msgstr "Penyetelan halus"
+
+msgid "Coarser world"
+msgstr "Dunia lebih kasar"
+
+msgid "Makes every cell this many times larger, so there is less to compute. The Cell size setting stays as it is."
+msgstr "Memperbesar setiap sel sekian kali, sehingga lebih sedikit yang dihitung. Pengaturan “Ukuran sel” tidak berubah."
+
+msgctxt "multiplier"
+msgid "%1×"
+msgstr "%1×"
+
+msgid "Wake up only as often as needed"
+msgstr "Bangun hanya seperlunya"
+
+msgid "Matches Konway's internal timer to the speed you chose. Best left on."
+msgstr "Menyesuaikan pewaktu internal Konway dengan kecepatan pilihan Anda. Sebaiknya biarkan menyala."
+
+msgid "Timer rate"
+msgstr "Laju pewaktu"
+
+msgid "How many times per second Konway checks whether a step is due."
+msgstr "Berapa kali per detik Konway memeriksa apakah sudah waktunya melangkah."
+
+msgid "Show technical details on the desktop"
+msgstr "Tampilkan rincian teknis di desktop"
+
+msgid "Adds an overlay and writes to the system log. Useful when you report a problem."
+msgstr "Menambahkan lapisan informasi dan menulis ke log sistem. Berguna saat melaporkan masalah."
+
+msgid "Classic Life"
+msgstr "Kehidupan Klasik"
+
+msgid "Conway's original. Gliders travel, small groups blink, crowds rise and calm down again."
+msgstr "Aturan asli Conway. Pesawat luncur mengembara, kelompok kecil berkedip, kerumunan tumbuh lalu tenang kembali."
+
+msgid "Konway is made for this one"
+msgstr "Konway dibuat untuk yang satu ini"
+
+msgid "High Life"
+msgstr "High Life"
+
+msgid "Like Classic Life, but a little more fertile. Some shapes copy themselves."
+msgstr "Seperti Kehidupan Klasik, tetapi sedikit lebih subur. Beberapa bentuk menyalin dirinya sendiri."
+
+msgid "Day & Night"
+msgstr "Siang & Malam"
+
+msgid "Cells gather into large islands with restless shores."
+msgstr "Sel berkumpul menjadi pulau besar dengan pantai yang gelisah."
+
+msgid "Maze"
+msgstr "Labirin"
+
+msgid "Corridors grow until they fill the screen, then almost everything stands still."
+msgstr "Lorong tumbuh sampai memenuhi layar, lalu hampir semuanya diam."
+
+msgid "Lace"
+msgstr "Renda"
+
+msgid "Cells never die. A lace pattern spreads until there is no room left."
+msgstr "Sel tidak pernah mati. Pola renda menyebar sampai tidak ada tempat tersisa."
+
+msgid "Sparks"
+msgstr "Percikan"
+
+msgid "Every cell lives for a single step, so the screen keeps bursting."
+msgstr "Setiap sel hanya hidup satu langkah, jadi layar terus memercik."
+
+msgid "Flickers strongly"
+msgstr "Berkedip kuat"
+
+msgid "Everything dies out. Only the new cells Konway adds will show up briefly."
+msgstr "Semuanya mati. Hanya sel baru yang ditambahkan Konway yang tampak sebentar."
+
+msgid "The screen flickers strongly. This is tiring to look at and can be risky for people sensitive to flashing light."
+msgstr "Layar berkedip kuat. Ini melelahkan untuk dilihat dan bisa berisiko bagi orang yang peka terhadap cahaya berkedip."
+
+msgid "Cells fill almost the whole screen and stay."
+msgstr "Sel memenuhi hampir seluruh layar dan menetap."
+
+msgid "After a while almost everything stands still."
+msgstr "Setelah beberapa saat hampir semuanya diam."
+
+msgid "Life settles down, with a little movement here and there."
+msgstr "Kehidupan mereda, dengan sedikit gerakan di sana-sini."
+
+msgid "The world stays in motion."
+msgstr "Dunia tetap bergerak."
+
+msgctxt "list of numbers, %1 is '2, 3' and %2 is the last one"
+msgid "%1 or %2"
+msgstr "%1 atau %2"
+
+msgid "An empty spot always stays empty."
+msgstr "Tempat kosong selalu tetap kosong."
+
+msgid "A new cell is born on an empty spot when exactly %1 of the 8 neighbors are alive."
+msgstr "Sel baru lahir di tempat kosong saat tepat %1 dari 8 tetangga hidup."
+
+msgid "Every living cell dies in the next step."
+msgstr "Setiap sel hidup mati pada langkah berikutnya."
+
+msgid "A living cell never dies."
+msgstr "Sel hidup tidak pernah mati."
+
+msgid "A living cell stays alive with %1 living neighbors. Otherwise it dies."
+msgstr "Sel hidup tetap hidup dengan %1 tetangga hidup. Jika tidak, sel itu mati."
+
+msgid "How the world works"
+msgstr "Cara kerja dunia"
+
+msgid "Birth"
+msgstr "Lahir"
+
+msgid "The right number of neighbors brings an empty spot to life."
+msgstr "Jumlah tetangga yang tepat menghidupkan tempat kosong."
+
+msgid "Staying alive"
+msgstr "Bertahan hidup"
+
+msgid "With enough company, a cell lives on."
+msgstr "Dengan teman yang cukup, sel terus hidup."
+
+msgid "Dying"
+msgstr "Mati"
+
+msgid "Too lonely or too crowded, and it dies."
+msgstr "Terlalu sepi atau terlalu sesak, sel pun mati."
+
+msgid "In every step, each cell counts how many of the 8 cells around it are alive. A rule is simply a list of which numbers mean birth and which mean staying alive. The pictures show Classic Life."
+msgstr "Pada setiap langkah, setiap sel menghitung berapa dari 8 sel di sekelilingnya yang hidup. Aturan hanyalah daftar angka mana yang berarti lahir dan mana yang berarti bertahan hidup. Gambar ini menunjukkan Kehidupan Klasik."
+
+msgid "Choose a rule"
+msgstr "Pilih aturan"
+
+msgctxt "%1 is the name of a rule"
+msgid "%1 in words"
+msgstr "%1 dalam kata-kata"
+
+msgid "Your own rule in words"
+msgstr "Aturan Anda dalam kata-kata"
+
+msgctxt "%1 is a sentence about how a rule behaves"
+msgid "What to expect: %1"
+msgstr "Yang akan terjadi: %1"
+
+msgid "Make your own rule"
+msgstr "Buat aturan sendiri"
+
+msgid "Switch the numbers on and off and watch the preview above. In each picture the middle square is the cell itself, and the filled dots are its living neighbors."
+msgstr "Nyalakan dan matikan angka, lalu perhatikan pratinjau di atas. Di setiap gambar, kotak tengah adalah sel itu sendiri, dan titik penuh adalah tetangganya yang hidup."
+
+msgid "A new cell is born when it has this many living neighbors:"
+msgstr "Sel baru lahir jika tetangga hidupnya sebanyak ini:"
+
+msgid "Born with %1 living neighbor"
+msgid_plural "Born with %1 living neighbors"
+msgstr[0] "Lahir dengan %1 tetangga hidup"
+
+msgid "A living cell stays alive when it has this many living neighbors:"
+msgstr "Sel hidup tetap hidup jika tetangga hidupnya sebanyak ini:"
+
+msgid "Stays alive with %1 living neighbor"
+msgid_plural "Stays alive with %1 living neighbors"
+msgstr[0] "Bertahan dengan %1 tetangga hidup"
+
+msgid "Good to know"
+msgstr "Perlu diketahui"
+
+msgid "Gliders, guns and the other ready-made patterns are built for Classic Life. With another rule, Konway adds small random groups instead."
+msgstr "Pesawat luncur, meriam, dan pola siap pakai lain dibuat untuk Kehidupan Klasik. Dengan aturan lain, Konway menambahkan kelompok kecil acak sebagai gantinya."
+
+msgid "Back to Classic Life"
+msgstr "Kembali ke Kehidupan Klasik"
+
+msgid "Rule code"
+msgstr "Kode aturan"
+
+msgid "The usual short form, for rules you find online: birth numbers after B, staying-alive numbers after S."
+msgstr "Bentuk pendek yang lazim, untuk aturan yang Anda temukan di internet: angka lahir setelah B, angka bertahan setelah S."
+
+msgid "Not a valid code, so the rule stays as it is. It should look like B3/S23."
+msgstr "Bukan kode yang valid, jadi aturannya tetap. Bentuknya harus seperti B3/S23."
+
+msgctxt "description of the wallpaper"
+msgid "Conway's Game of Life as a live wallpaper, simulated on the GPU."
+msgstr "Permainan Kehidupan Conway sebagai wallpaper hidup, disimulasikan di kartu grafis."

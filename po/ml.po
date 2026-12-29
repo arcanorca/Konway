@@ -1,0 +1,858 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Konway\n"
+"Report-Msgid-Bugs-To: \n"
+"Language: ml\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Konway needs hardware-accelerated graphics (OpenGL or Vulkan), but Plasma is using software rendering on this system."
+msgstr "Konway-ക്ക് ഹാർഡ്‌വെയർ ത്വരണമുള്ള ഗ്രാഫിക്സ് (OpenGL അല്ലെങ്കിൽ Vulkan) വേണം, പക്ഷേ ഈ സിസ്റ്റത്തിൽ പ്ലാസ്മ സോഫ്റ്റ്‌വെയർ റെൻഡറിങ് ആണ് ഉപയോഗിക്കുന്നത്."
+
+msgctxt "percentage"
+msgid "%1%"
+msgstr "%1%"
+
+msgctxt "@title:tab"
+msgid "Start"
+msgstr "തുടക്കം"
+
+msgctxt "@title:tab"
+msgid "Look"
+msgstr "രൂപഭാവം"
+
+msgctxt "@title:tab"
+msgid "Life"
+msgstr "ജീവൻ"
+
+msgctxt "@title:tab"
+msgid "Rules"
+msgstr "നിയമങ്ങൾ"
+
+msgctxt "@title:tab"
+msgid "Comfort"
+msgstr "സൗകര്യം"
+
+msgctxt "@title:tab"
+msgid "Power"
+msgstr "ഊർജം"
+
+msgid "Live preview at real size"
+msgstr "യഥാർത്ഥ വലുപ്പത്തിൽ തത്സമയ പ്രിവ്യൂ"
+
+msgid "Show advanced settings"
+msgstr "വിപുലമായ ക്രമീകരണങ്ങൾ കാണിക്കുക"
+
+msgid "Reset This Tab"
+msgstr "ഈ ടാബ് പുനഃസജ്ജമാക്കുക"
+
+msgid "Reset All…"
+msgstr "എല്ലാം പുനഃസജ്ജമാക്കുക…"
+
+msgid "Reset all settings?"
+msgstr "എല്ലാ ക്രമീകരണങ്ങളും പുനഃസജ്ജമാക്കണോ?"
+
+msgid "Every Konway setting returns to its original value. Nothing changes on the desktop until you press Apply."
+msgstr "Konway-യുടെ എല്ലാ ക്രമീകരണങ്ങളും ആദ്യത്തെ മൂല്യത്തിലേക്ക് മടങ്ങും. “പ്രയോഗിക്കുക” അമർത്തുന്നതുവരെ പണിയിടത്തിൽ ഒന്നും മാറില്ല."
+
+msgid "Gliders"
+msgstr "ഗ്ലൈഡറുകൾ"
+
+msgid "Spaceships"
+msgstr "ബഹിരാകാശ കപ്പലുകൾ"
+
+msgid "Growth seeds"
+msgstr "വളർച്ചാ വിത്തുകൾ"
+
+msgid "Blinkers"
+msgstr "മിന്നുന്നവ"
+
+msgid "Glider guns"
+msgstr "ഗ്ലൈഡർ തോക്കുകൾ"
+
+msgid "Still shapes"
+msgstr "നിശ്ചല രൂപങ്ങൾ"
+
+msgid "Small shapes that cross the screen."
+msgstr "സ്ക്രീൻ കടന്നുപോകുന്ന ചെറിയ രൂപങ്ങൾ."
+
+msgid "Travelers"
+msgstr "സഞ്ചാരികൾ"
+
+msgid "A few cells that grow into a crowd."
+msgstr "ആൾക്കൂട്ടമായി വളരുന്ന ഏതാനും കോശങ്ങൾ."
+
+msgid "One may appear when a world starts, firing gliders."
+msgstr "പുതിയ ലോകം തുടങ്ങുമ്പോൾ ഒരെണ്ണം വന്ന് ഗ്ലൈഡറുകൾ തൊടുത്തേക്കാം."
+
+msgid "Larger travelers."
+msgstr "വലിയ സഞ്ചാരികൾ."
+
+msgid "Stay in place and pulse."
+msgstr "സ്ഥലത്തുതന്നെ നിന്ന് തുടിക്കുന്നു."
+
+msgid "Fire gliders without end."
+msgstr "നിർത്താതെ ഗ്ലൈഡറുകൾ തൊടുക്കുന്നു."
+
+msgid "Quiet shapes that never change."
+msgstr "ഒരിക്കലും മാറാത്ത ശാന്തമായ രൂപങ്ങൾ."
+
+msgid "Very quiet"
+msgstr "വളരെ ശാന്തം"
+
+msgid "Calm"
+msgstr "ശാന്തം"
+
+msgid "Moderate"
+msgstr "മിതം"
+
+msgid "Busy"
+msgstr "സജീവം"
+
+msgid "Very busy"
+msgstr "വളരെ സജീവം"
+
+msgid "Pace"
+msgstr "താളം"
+
+msgid "Speed"
+msgstr "വേഗത"
+
+msgid "How often the world takes a step. 1 to 3 is relaxing, above 6 is lively."
+msgstr "ലോകം എത്ര കൂടെക്കൂടെ ഒരു ചുവട് വയ്ക്കുന്നു. 1 മുതൽ 3 വരെ ശാന്തം, 6-നു മുകളിൽ സജീവം."
+
+msgctxt "simulation steps per second"
+msgid "%1 per second"
+msgstr "സെക്കൻഡിൽ %1"
+
+msgctxt "speed"
+msgid "Slow"
+msgstr "പതുക്കെ"
+
+msgctxt "speed"
+msgid "Fast"
+msgstr "വേഗം"
+
+msgid "Keeping the world alive"
+msgstr "ലോകത്തെ ജീവനോടെ നിലനിർത്തൽ"
+
+msgid "Add new life"
+msgstr "പുതിയ ജീവൻ ചേർക്കുക"
+
+msgid "Left alone, every world calms down in the end. Konway can add new cells to keep it going."
+msgstr "തനിയെ വിട്ടാൽ ഏതു ലോകവും ഒടുവിൽ ശാന്തമാകും. അത് തുടരാൻ Konway-ക്ക് പുതിയ കോശങ്ങൾ ചേർക്കാനാകും."
+
+msgid "How much"
+msgstr "എത്ര"
+
+msgid "Higher values refill quiet areas sooner."
+msgstr "ഉയർന്ന മൂല്യങ്ങൾ ശാന്തമായ ഇടങ്ങൾ വേഗം നിറയ്ക്കും."
+
+msgctxt "amount of new life"
+msgid "Quiet"
+msgstr "ശാന്തം"
+
+msgctxt "amount of new life"
+msgid "Busy"
+msgstr "സജീവം"
+
+msgid "Where"
+msgstr "എവിടെ"
+
+msgid "Konway looks for areas that have gone quiet and adds life there."
+msgstr "ശാന്തമായ ഇടങ്ങൾ Konway കണ്ടെത്തി അവിടെ ജീവൻ ചേർക്കുന്നു."
+
+msgid "New cells arrive at random places on a timer, as in older versions of Konway."
+msgstr "Konway-യുടെ പഴയ പതിപ്പുകളിലെപ്പോലെ, പുതിയ കോശങ്ങൾ ഇടയ്ക്കിടെ എവിടെയെങ്കിലും വരുന്നു."
+
+msgid "Quiet Areas"
+msgstr "ശാന്തമായ ഇടങ്ങൾ"
+
+msgid "Anywhere"
+msgstr "എവിടെയും"
+
+msgid "Check every"
+msgstr "പരിശോധനയുടെ ഇടവേള"
+
+msgctxt "seconds"
+msgid "%1 s"
+msgstr "%1 സെ"
+
+msgid "Refill below"
+msgstr "ഇതിൽ കുറഞ്ഞാൽ നിറയ്ക്കുക"
+
+msgid "New life arrives when fewer parts of the screen than this have living cells."
+msgstr "സ്ക്രീനിൽ ജീവനുള്ള കോശങ്ങളുടെ പങ്ക് ഇതിലും കുറയുമ്പോൾ പുതിയ ജീവൻ എത്തുന്നു."
+
+msgid "Surprise chance"
+msgstr "അപ്രതീക്ഷിത സാധ്യത"
+
+msgid "Chance that a check adds something even when the screen is full enough."
+msgstr "സ്ക്രീൻ വേണ്ടത്ര നിറഞ്ഞിരുന്നാലും പരിശോധന എന്തെങ്കിലും ചേർക്കാനുള്ള സാധ്യത."
+
+msgid "What may appear"
+msgstr "എന്തൊക്കെ വരാം"
+
+msgid "Small random groups. Gliders and other ready-made patterns need the Classic Life rule, which you can choose on the Rules tab."
+msgstr "ചെറിയ ക്രമരഹിത കൂട്ടങ്ങൾ. ഗ്ലൈഡറുകൾക്കും മറ്റു തയ്യാർ പാറ്റേണുകൾക്കും “ക്ലാസിക് ജീവൻ” നിയമം വേണം; അത് “നിയമങ്ങൾ” ടാബിൽ തിരഞ്ഞെടുക്കാം."
+
+msgid "Pattern choice"
+msgstr "പാറ്റേണുകളുടെ തിരഞ്ഞെടുപ്പ്"
+
+msgid "Mixed"
+msgstr "കലർന്നവ"
+
+msgid "Famous patterns"
+msgstr "പ്രശസ്ത പാറ്റേണുകൾ"
+
+msgid "Small patterns"
+msgstr "ചെറിയ പാറ്റേണുകൾ"
+
+msgid "Extra growth seeds"
+msgstr "കൂടുതൽ വളർച്ചാ വിത്തുകൾ"
+
+msgid "Chance that a growth seed is chosen instead of another pattern."
+msgstr "മറ്റൊരു പാറ്റേണിനു പകരം വളർച്ചാ വിത്ത് തിരഞ്ഞെടുക്കാനുള്ള സാധ്യത."
+
+msgid "Largest pattern"
+msgstr "ഏറ്റവും വലിയ പാറ്റേൺ"
+
+msgid "Patterns wider or taller than this are left out."
+msgstr "ഇതിലും വീതിയോ ഉയരമോ ഉള്ള പാറ്റേണുകൾ ഒഴിവാക്കും."
+
+msgid "cells"
+msgstr "കോശങ്ങൾ"
+
+msgid "No size limit"
+msgstr "വലുപ്പ പരിധിയില്ല"
+
+msgid "Mouse"
+msgstr "മൗസ്"
+
+msgid "Draw on the desktop"
+msgstr "പണിയിടത്തിൽ വരയ്ക്കുക"
+
+msgid "Click to release a glider, or hold and drag to paint living cells."
+msgstr "ഗ്ലൈഡർ വിടാൻ ക്ലിക്ക് ചെയ്യുക, അല്ലെങ്കിൽ അമർത്തി വലിച്ച് ജീവനുള്ള കോശങ്ങൾ വരയ്ക്കുക."
+
+msgid "Brush size"
+msgstr "ബ്രഷിന്റെ വലുപ്പം"
+
+msgid "World"
+msgstr "ലോകം"
+
+msgid "Endless edges"
+msgstr "അനന്തമായ അരികുകൾ"
+
+msgid "What leaves the screen on one side comes back on the other."
+msgstr "സ്ക്രീനിന്റെ ഒരു വശത്തുകൂടി പോകുന്നത് മറുവശത്തുകൂടി തിരിച്ചുവരും."
+
+msgid "Shapes break up when they reach the edge of the screen."
+msgstr "സ്ക്രീനിന്റെ അരികിലെത്തുമ്പോൾ രൂപങ്ങൾ ചിതറും."
+
+msgid "Cells at the start"
+msgstr "തുടക്കത്തിലെ കോശങ്ങൾ"
+
+msgid "This is very crowded. Most cells will die in the first few steps."
+msgstr "ഇവിടെ നല്ല തിരക്കാണ്. മിക്ക കോശങ്ങളും ആദ്യത്തെ ഏതാനും ചുവടുകളിൽ മരിക്കും."
+
+msgid "How much of the screen is filled when a new world begins."
+msgstr "പുതിയ ലോകം തുടങ്ങുമ്പോൾ സ്ക്രീൻ എത്ര നിറഞ്ഞിരിക്കണം."
+
+msgid "Pattern library"
+msgstr "പാറ്റേൺ ശേഖരം"
+
+msgid "%1 patterns collected by Game of Life fans. Release one on the desktop to see it at work."
+msgstr "ഗെയിം ഓഫ് ലൈഫ് പ്രേമികൾ ശേഖരിച്ച %1 പാറ്റേണുകൾ. ഒരെണ്ണം പണിയിടത്തിൽ വിട്ട് അത് പ്രവർത്തിക്കുന്നത് കാണൂ."
+
+msgid "Kind of pattern"
+msgstr "പാറ്റേണിന്റെ തരം"
+
+msgid "All kinds"
+msgstr "എല്ലാ തരങ്ങളും"
+
+msgctxt "pattern kind, width and height"
+msgid "%1, %2 × %3 cells"
+msgstr "%1, %2 × %3 കോശങ്ങൾ"
+
+msgid "Release"
+msgstr "വിടുക"
+
+msgid "No patterns match"
+msgstr "യോജിക്കുന്ന പാറ്റേൺ ഇല്ല"
+
+msgid "Classic"
+msgstr "ക്ലാസിക്"
+
+msgid "Crisp cells in the colors you choose."
+msgstr "നിങ്ങൾ തിരഞ്ഞെടുക്കുന്ന നിറങ്ങളിൽ വ്യക്തമായ കോശങ്ങൾ."
+
+msgid "Flow"
+msgstr "ഒഴുക്ക്"
+
+msgid "Soft shapes with colors that drift slowly across the screen."
+msgstr "സ്ക്രീനിലൂടെ പതുക്കെ ഒഴുകുന്ന നിറങ്ങളുള്ള മൃദുവായ രൂപങ്ങൾ."
+
+msgid "Every cell is a woven knot, colored by its family."
+msgstr "ഓരോ കോശവും സ്വന്തം കുടുംബത്തിന്റെ നിറത്തിൽ നെയ്ത ഒരു കെട്ടാണ്."
+
+msgid "Kilim"
+msgstr "കിലിം"
+
+msgctxt "dark red natural dye"
+msgid "Madder"
+msgstr "മഞ്ചട്ടി"
+
+msgctxt "dark blue natural dye"
+msgid "Indigo"
+msgstr "നീലം"
+
+msgctxt "undyed light wool"
+msgid "Wool"
+msgstr "കമ്പിളി"
+
+msgctxt "woven pattern"
+msgid "Diamonds"
+msgstr "സമഭുജങ്ങൾ"
+
+msgctxt "woven pattern"
+msgid "Combs"
+msgstr "ചീപ്പുകൾ"
+
+msgctxt "woven pattern"
+msgid "Hooks"
+msgstr "കൊളുത്തുകൾ"
+
+msgctxt "woven pattern"
+msgid "Branches"
+msgstr "ചില്ലകൾ"
+
+msgctxt "woven pattern"
+msgid "Hexagons"
+msgstr "ഷഡ്ഭുജങ്ങൾ"
+
+msgctxt "woven pattern"
+msgid "Crosses"
+msgstr "അധികചിഹ്നങ്ങൾ"
+
+msgctxt "woven pattern"
+msgid "Dancers"
+msgstr "നർത്തകർ"
+
+msgctxt "woven pattern"
+msgid "Stars"
+msgstr "നക്ഷത്രങ്ങൾ"
+
+msgctxt "woven pattern"
+msgid "Plain"
+msgstr "ലളിതം"
+
+msgid "Look"
+msgstr "ശൈലി"
+
+msgid "Color comes from"
+msgstr "നിറം എവിടെനിന്ന്"
+
+msgid "Each cell inherits the color of the cells it was born from, so groups stay recognizable."
+msgstr "ഓരോ കോശത്തിനും അത് പിറന്ന കോശങ്ങളുടെ നിറം കിട്ടുന്നു, അതിനാൽ കൂട്ടങ്ങളെ തിരിച്ചറിയാം."
+
+msgid "Colors lie across the screen like light, and cells take the color of the place they are in."
+msgstr "നിറങ്ങൾ വെളിച്ചംപോലെ സ്ക്രീനിൽ പരക്കുന്നു; കോശങ്ങൾ തങ്ങൾ നിൽക്കുന്ന ഇടത്തിന്റെ നിറം എടുക്കുന്നു."
+
+msgctxt "color comes from"
+msgid "Place"
+msgstr "ഇടം"
+
+msgctxt "color comes from"
+msgid "Family"
+msgstr "കുടുംബം"
+
+msgid "Dye"
+msgstr "ചായം"
+
+msgid "The natural dye that sets the ground and yarn colors."
+msgstr "നിലത്തിന്റെയും നൂലുകളുടെയും നിറം നിശ്ചയിക്കുന്ന പ്രകൃതിദത്ത ചായം."
+
+msgid "Pattern"
+msgstr "ചിത്രപ്പണി"
+
+msgid "The motif woven into the ground. It stays still while the cells live on top of it."
+msgstr "നിലത്തിൽ നെയ്തുചേർത്ത രൂപം. അത് അനങ്ങാതെ നിൽക്കുന്നു, കോശങ്ങൾ അതിനു മുകളിൽ ജീവിക്കുന്നു."
+
+msgid "Smooth changes"
+msgstr "മൃദുവായ മാറ്റങ്ങൾ"
+
+msgid "Cells grow and fade instead of switching at once. Turn it off to save power."
+msgstr "കോശങ്ങൾ പെട്ടെന്നു മാറാതെ വളരുകയും മങ്ങുകയും ചെയ്യുന്നു. ഊർജം ലാഭിക്കാൻ ഇത് ഓഫാക്കുക."
+
+msgid "Colors"
+msgstr "നിറങ്ങൾ"
+
+msgid "Show All %1 Palettes"
+msgstr "എല്ലാ %1 പാലറ്റുകളും കാണിക്കുക"
+
+msgid "Show Fewer"
+msgstr "കുറച്ചു കാണിക്കുക"
+
+msgid "Your own colors"
+msgstr "നിങ്ങളുടെ സ്വന്തം നിറങ്ങൾ"
+
+msgid "Change any of the three to make your own palette."
+msgstr "സ്വന്തം പാലറ്റ് ഉണ്ടാക്കാൻ മൂന്നിൽ ഏതെങ്കിലും മാറ്റുക."
+
+msgid "You are using your own palette."
+msgstr "നിങ്ങൾ സ്വന്തം പാലറ്റ് ഉപയോഗിക്കുന്നു."
+
+msgid "Color of living cells"
+msgstr "ജീവനുള്ള കോശങ്ങളുടെ നിറം"
+
+msgid "Living"
+msgstr "ജീവനുള്ളവ"
+
+msgid "Color of empty cells"
+msgstr "ഒഴിഞ്ഞ കോശങ്ങളുടെ നിറം"
+
+msgid "Empty"
+msgstr "ഒഴിഞ്ഞവ"
+
+msgid "Color behind the cells"
+msgstr "കോശങ്ങൾക്കു പിന്നിലെ നിറം"
+
+msgid "Ground"
+msgstr "നിലം"
+
+msgid "Cells"
+msgstr "കോശങ്ങൾ"
+
+msgid "Cell size"
+msgstr "കോശത്തിന്റെ വലുപ്പം"
+
+msgid "Large cells look bold and calm. Small ones leave room for bigger patterns but need more power."
+msgstr "വലിയ കോശങ്ങൾ വ്യക്തവും ശാന്തവുമായി കാണുന്നു. ചെറിയവ വലിയ പാറ്റേണുകൾക്ക് ഇടം നൽകുന്നു, പക്ഷേ കൂടുതൽ ഊർജം വേണം."
+
+msgctxt "size in pixels"
+msgid "%1 px"
+msgstr "%1 px"
+
+msgctxt "cell size"
+msgid "Tiny"
+msgstr "തീരെ ചെറുത്"
+
+msgctxt "cell size"
+msgid "Large"
+msgstr "വലുത്"
+
+msgid "Shape"
+msgstr "ആകൃതി"
+
+msgid "Squares"
+msgstr "ചതുരങ്ങൾ"
+
+msgid "Dots"
+msgstr "കുത്തുകൾ"
+
+msgid "Dots on a Grid"
+msgstr "ഗ്രിഡിൽ കുത്തുകൾ"
+
+msgid "Leave a trail"
+msgstr "പാട് അവശേഷിപ്പിക്കുക"
+
+msgid "Cells fade away when they die instead of vanishing."
+msgstr "കോശങ്ങൾ മരിക്കുമ്പോൾ പെട്ടെന്നു മറയാതെ മങ്ങിപ്പോകുന്നു."
+
+msgid "Trail length"
+msgstr "പാടിന്റെ നീളം"
+
+msgid "%1 step"
+msgid_plural "%1 steps"
+msgstr[0] "%1 ചുവട്"
+msgstr[1] "%1 ചുവടുകൾ"
+
+msgid "Off"
+msgstr "ഓഫ്"
+
+msgid "Slight"
+msgstr "നേരിയത്"
+
+msgid "Deep"
+msgstr "ആഴമുള്ളത്"
+
+msgid "Gentle"
+msgstr "സൗമ്യം"
+
+msgid "Zen mode"
+msgstr "സെൻ രീതി"
+
+msgid "Make the world calmer"
+msgstr "ലോകത്തെ ശാന്തമാക്കുക"
+
+msgid "Softer movement, longer trails and gentler new life. The Zen profile turns this on too."
+msgstr "മൃദുവായ ചലനം, നീണ്ട പാടുകൾ, സൗമ്യമായ പുതിയ ജീവൻ. “സെൻ” പ്രൊഫൈലും ഇത് ഓണാക്കുന്നു."
+
+msgid "Breathing"
+msgstr "ശ്വാസം"
+
+msgid "The speed rises and falls slowly, like breath."
+msgstr "വേഗത ശ്വാസംപോലെ പതുക്കെ കൂടുകയും കുറയുകയും ചെയ്യുന്നു."
+
+msgid "Long, soft trails"
+msgstr "നീണ്ട, മൃദുവായ പാടുകൾ"
+
+msgid "Gentle new life"
+msgstr "സൗമ്യമായ പുതിയ ജീവൻ"
+
+msgid "Mostly drifting gliders instead of sudden crowds."
+msgstr "പെട്ടെന്നുള്ള ആൾക്കൂട്ടങ്ങൾക്കു പകരം കൂടുതലും ഒഴുകുന്ന ഗ്ലൈഡറുകൾ."
+
+msgid "Dim in the evening"
+msgstr "വൈകുന്നേരം മങ്ങിക്കുക"
+
+msgid "Darkens the wallpaper during the hours you choose."
+msgstr "നിങ്ങൾ തിരഞ്ഞെടുക്കുന്ന മണിക്കൂറുകളിൽ വാൾപേപ്പർ ഇരുണ്ടതാക്കുന്നു."
+
+msgid "How dark"
+msgstr "എത്ര ഇരുട്ട്"
+
+msgid "The preview above shows it now, whatever the time."
+msgstr "സമയം ഏതായാലും മുകളിലെ പ്രിവ്യൂ ഇത് ഇപ്പോൾത്തന്നെ കാണിക്കുന്നു."
+
+msgid "Hours"
+msgstr "മണിക്കൂറുകൾ"
+
+msgid "Both times are the same, so the wallpaper never dims."
+msgstr "രണ്ടു സമയവും ഒന്നാണ്, അതിനാൽ വാൾപേപ്പർ ഒരിക്കലും മങ്ങില്ല."
+
+msgid "Dimming starts at"
+msgstr "മങ്ങൽ തുടങ്ങുന്നത്"
+
+msgid "Dimming ends at"
+msgstr "മങ്ങൽ തീരുന്നത്"
+
+msgid "Easy on the eyes"
+msgstr "കണ്ണിന് സുഖകരം"
+
+msgid "Reduce contrast and flicker"
+msgstr "കോൺട്രാസ്റ്റും മിന്നലും കുറയ്ക്കുക"
+
+msgid "Softens the colors, keeps the speed at 12 steps per second or less, and adds new life more slowly. This lowers the strain of flashing cells but is not a medical safeguard."
+msgstr "നിറങ്ങൾ മൃദുവാക്കുന്നു, വേഗത സെക്കൻഡിൽ 12 ചുവടോ അതിൽ കുറവോ ആയി നിർത്തുന്നു, പുതിയ ജീവൻ പതുക്കെ ചേർക്കുന്നു. മിന്നുന്ന കോശങ്ങൾ മൂലമുള്ള ക്ഷീണം കുറയ്ക്കുന്നു, പക്ഷേ ഇത് വൈദ്യപരമായ സുരക്ഷയല്ല."
+
+msgid "Contrast"
+msgstr "കോൺട്രാസ്റ്റ്"
+
+msgid "Color strength"
+msgstr "നിറത്തിന്റെ തീവ്രത"
+
+msgid "Slow it down further"
+msgstr "ഇനിയും പതുക്കെയാക്കുക"
+
+msgid "Share of normal speed"
+msgstr "സാധാരണ വേഗതയുടെ പങ്ക്"
+
+msgid "Slow and soft, with large cells. For a calm background."
+msgstr "വലിയ കോശങ്ങളോടെ പതുക്കെ, മൃദുവായി. ശാന്തമായ പശ്ചാത്തലത്തിന്."
+
+msgid "Zen"
+msgstr "സെൻ"
+
+msgid "Always something going on, never in the way. A good start."
+msgstr "എപ്പോഴും എന്തെങ്കിലും നടക്കുന്നു, പക്ഷേ ഒരിക്കലും തടസ്സമാകില്ല. നല്ല തുടക്കം."
+
+msgid "Balanced"
+msgstr "സന്തുലിതം"
+
+msgid "Lively"
+msgstr "ഊർജസ്വലം"
+
+msgid "Small, quick cells and a busy screen."
+msgstr "ചെറുതും വേഗമേറിയതുമായ കോശങ്ങളും സജീവമായ സ്ക്രീനും."
+
+msgid "Choose a profile"
+msgstr "പ്രൊഫൈൽ തിരഞ്ഞെടുക്കുക"
+
+msgid "A profile sets speed, cell size and activity in one go. You can fine-tune everything on the other tabs."
+msgstr "വേഗത, കോശത്തിന്റെ വലുപ്പം, സജീവത എന്നിവ പ്രൊഫൈൽ ഒറ്റയടിക്ക് ക്രമീകരിക്കുന്നു. മറ്റു ടാബുകളിൽ എല്ലാം സൂക്ഷ്മമായി മാറ്റാം."
+
+msgid "%1 step per second"
+msgid_plural "%1 steps per second"
+msgstr[0] "സെക്കൻഡിൽ %1 ചുവട്"
+msgstr[1] "സെക്കൻഡിൽ %1 ചുവടുകൾ"
+
+msgid "You are using your own mix. Choosing a profile replaces its speed, cell size and activity."
+msgstr "നിങ്ങൾ സ്വന്തം മിശ്രിതം ഉപയോഗിക്കുന്നു. പ്രൊഫൈൽ തിരഞ്ഞെടുത്താൽ വേഗതയും കോശത്തിന്റെ വലുപ്പവും സജീവതയും മാറും."
+
+msgid "Start a new world"
+msgstr "പുതിയ ലോകം തുടങ്ങുക"
+
+msgid "Clears the desktop and scatters new cells, right away."
+msgstr "പണിയിടം ഒഴിപ്പിച്ച് ഉടനെ പുതിയ കോശങ്ങൾ വിതറുന്നു."
+
+msgid "New World"
+msgstr "പുതിയ ലോകം"
+
+msgid "Clock"
+msgstr "ക്ലോക്ക്"
+
+msgid "Show a clock in the middle of the world"
+msgstr "ലോകത്തിന്റെ നടുവിൽ ക്ലോക്ക് കാണിക്കുക"
+
+msgid "Drawn from cells. Life flows around it and never covers it."
+msgstr "കോശങ്ങൾകൊണ്ട് വരച്ചത്. ജീവൻ അതിനു ചുറ്റും ഒഴുകുന്നു, ഒരിക്കലും മറയ്ക്കുന്നില്ല."
+
+msgid "Size"
+msgstr "വലുപ്പം"
+
+msgctxt "clock size, e.g. 4 of 7"
+msgid "%1 of %2"
+msgstr "%2-ൽ %1"
+
+msgid "Hour format"
+msgstr "സമയ ഫോർമാറ്റ്"
+
+msgid "24-hour"
+msgstr "24 മണിക്കൂർ"
+
+msgid "12-hour"
+msgstr "12 മണിക്കൂർ"
+
+msgid "Show AM or PM"
+msgstr "AM അല്ലെങ്കിൽ PM കാണിക്കുക"
+
+msgid "Two digits for the hour, as in 09:05"
+msgstr "മണിക്കൂറിന് രണ്ടക്കം, 09:05 പോലെ"
+
+msgid "Keep time while Konway is paused"
+msgstr "Konway നിന്നിരിക്കുമ്പോഴും സമയം കാണിക്കുക"
+
+msgid "Language"
+msgstr "ഭാഷ"
+
+msgid "Language of Konway"
+msgstr "Konway-യുടെ ഭാഷ"
+
+msgid "Changes only Konway's texts. The rest of your system stays as it is."
+msgstr "Konway-യുടെ എഴുത്തുകൾ മാത്രം മാറ്റുന്നു. സിസ്റ്റത്തിന്റെ ബാക്കി അതേപടി തുടരും."
+
+msgid "System language (%1)"
+msgstr "സിസ്റ്റം ഭാഷ (%1)"
+
+msgid "Pause to save power"
+msgstr "ഊർജം ലാഭിക്കാൻ നിർത്തുക"
+
+msgid "Pause when windows cover the desktop"
+msgstr "ജാലകങ്ങൾ പണിയിടം മറയ്ക്കുമ്പോൾ നിർത്തുക"
+
+msgid "There is no point in drawing what you cannot see. Konway stops and keeps its last picture until the desktop is visible again."
+msgstr "കാണാനാകാത്തത് വരയ്ക്കുന്നതിൽ കാര്യമില്ല. Konway നിൽക്കുകയും പണിയിടം വീണ്ടും കാണുന്നതുവരെ അവസാന ചിത്രം നിലനിർത്തുകയും ചെയ്യും."
+
+msgid "Pause once this much is covered"
+msgstr "ഇത്രയും മറഞ്ഞാൽ നിർത്തുക"
+
+msgid "Konway pauses only when windows cover the whole screen."
+msgstr "ജാലകങ്ങൾ സ്ക്രീൻ മുഴുവൻ മറയ്ക്കുമ്പോൾ മാത്രമേ Konway നിൽക്കൂ."
+
+msgid "Konway keeps running until windows cover %1% of the screen, like the one in the picture. Smaller windows never stop it."
+msgstr "ചിത്രത്തിലേതുപോലെ, ജാലകങ്ങൾ സ്ക്രീനിന്റെ %1% മറയ്ക്കുന്നതുവരെ Konway പ്രവർത്തിക്കും. അതിലും ചെറിയ ജാലകങ്ങൾ അതിനെ ഒരിക്കലും നിർത്തില്ല."
+
+msgid "All windows open on the same screen count together, and a maximized window counts as the whole screen. Minimized windows and panels do not count. While you are on the desktop or a panel, Konway keeps running."
+msgstr "ഒരേ സ്ക്രീനിൽ തുറന്ന എല്ലാ ജാലകങ്ങളും ഒരുമിച്ചാണ് കണക്കാക്കുന്നത്; വലുതാക്കിയ ജാലകം മുഴുവൻ സ്ക്രീനായി കണക്കാക്കും. ചെറുതാക്കിയ ജാലകങ്ങളും പാനലുകളും കണക്കിലെടുക്കില്ല. നിങ്ങൾ പണിയിടത്തിലോ പാനലിലോ ആയിരിക്കുമ്പോൾ Konway പ്രവർത്തിക്കും."
+
+msgid "Also pause whenever you use another app"
+msgstr "മറ്റൊരു ആപ്പ് ഉപയോഗിക്കുമ്പോഴും നിർത്തുക"
+
+msgid "Stops as soon as any window has the focus, however small it is. Konway then runs only while you are on the desktop or a panel."
+msgstr "എത്ര ചെറുതായാലും, ഏതെങ്കിലും ജാലകം സജീവമായാലുടൻ നിൽക്കും. പിന്നെ നിങ്ങൾ പണിയിടത്തിലോ പാനലിലോ ആയിരിക്കുമ്പോൾ മാത്രമേ Konway പ്രവർത്തിക്കൂ."
+
+msgid "Fine-tuning"
+msgstr "സൂക്ഷ്മ ക്രമീകരണം"
+
+msgid "Coarser world"
+msgstr "പരുക്കൻ ലോകം"
+
+msgid "Makes every cell this many times larger, so there is less to compute. The Cell size setting stays as it is."
+msgstr "ഓരോ കോശത്തെയും ഇത്ര മടങ്ങ് വലുതാക്കുന്നു, അതിനാൽ കണക്കുകൂട്ടൽ കുറയും. “കോശത്തിന്റെ വലുപ്പം” ക്രമീകരണം മാറില്ല."
+
+msgctxt "multiplier"
+msgid "%1×"
+msgstr "%1×"
+
+msgid "Wake up only as often as needed"
+msgstr "ആവശ്യമുള്ളപ്പോൾ മാത്രം ഉണരുക"
+
+msgid "Matches Konway's internal timer to the speed you chose. Best left on."
+msgstr "Konway-യുടെ ആന്തരിക ടൈമർ നിങ്ങൾ തിരഞ്ഞെടുത്ത വേഗതയുമായി പൊരുത്തപ്പെടുത്തുന്നു. ഓണാക്കി വയ്ക്കുന്നതാണ് നല്ലത്."
+
+msgid "Timer rate"
+msgstr "ടൈമറിന്റെ നിരക്ക്"
+
+msgid "How many times per second Konway checks whether a step is due."
+msgstr "ചുവടിനു സമയമായോ എന്ന് Konway സെക്കൻഡിൽ എത്ര തവണ നോക്കുന്നു."
+
+msgid "Show technical details on the desktop"
+msgstr "പണിയിടത്തിൽ സാങ്കേതിക വിവരങ്ങൾ കാണിക്കുക"
+
+msgid "Adds an overlay and writes to the system log. Useful when you report a problem."
+msgstr "സ്ക്രീനിൽ വിവരങ്ങൾ കാണിക്കുകയും സിസ്റ്റം ലോഗിൽ എഴുതുകയും ചെയ്യുന്നു. പ്രശ്നം അറിയിക്കുമ്പോൾ ഉപകരിക്കും."
+
+msgid "Classic Life"
+msgstr "ക്ലാസിക് ജീവൻ"
+
+msgid "Conway's original. Gliders travel, small groups blink, crowds rise and calm down again."
+msgstr "കോൺവേയുടെ മൂലനിയമം. ഗ്ലൈഡറുകൾ സഞ്ചരിക്കുന്നു, ചെറിയ കൂട്ടങ്ങൾ മിന്നുന്നു, ആൾക്കൂട്ടങ്ങൾ വളർന്ന് വീണ്ടും ശാന്തമാകുന്നു."
+
+msgid "Konway is made for this one"
+msgstr "Konway ഇതിനായാണ് നിർമ്മിച്ചത്"
+
+msgid "High Life"
+msgstr "High Life"
+
+msgid "Like Classic Life, but a little more fertile. Some shapes copy themselves."
+msgstr "ക്ലാസിക് ജീവൻ പോലെ, പക്ഷേ അല്പം കൂടുതൽ ഫലഭൂയിഷ്ഠം. ചില രൂപങ്ങൾ സ്വയം പകർത്തുന്നു."
+
+msgid "Day & Night"
+msgstr "പകലും രാത്രിയും"
+
+msgid "Cells gather into large islands with restless shores."
+msgstr "കോശങ്ങൾ അസ്വസ്ഥമായ തീരങ്ങളുള്ള വലിയ ദ്വീപുകളായി ചേരുന്നു."
+
+msgid "Maze"
+msgstr "നൂലാമാല"
+
+msgid "Corridors grow until they fill the screen, then almost everything stands still."
+msgstr "ഇടനാഴികൾ സ്ക്രീൻ നിറയുംവരെ വളരുന്നു, പിന്നെ മിക്കവാറും എല്ലാം നിൽക്കുന്നു."
+
+msgid "Lace"
+msgstr "ലേസ്"
+
+msgid "Cells never die. A lace pattern spreads until there is no room left."
+msgstr "കോശങ്ങൾ ഒരിക്കലും മരിക്കുന്നില്ല. ഇടം തീരുംവരെ ലേസ് പാറ്റേൺ പടരുന്നു."
+
+msgid "Sparks"
+msgstr "തീപ്പൊരികൾ"
+
+msgid "Every cell lives for a single step, so the screen keeps bursting."
+msgstr "ഓരോ കോശവും ഒരു ചുവട് മാത്രം ജീവിക്കുന്നു, അതിനാൽ സ്ക്രീൻ നിർത്താതെ പൊരി ചിതറുന്നു."
+
+msgid "Flickers strongly"
+msgstr "ശക്തമായി മിന്നുന്നു"
+
+msgid "Everything dies out. Only the new cells Konway adds will show up briefly."
+msgstr "എല്ലാം മരിച്ചുപോകും. Konway ചേർക്കുന്ന പുതിയ കോശങ്ങൾ മാത്രം അല്പനേരം കാണാം."
+
+msgid "The screen flickers strongly. This is tiring to look at and can be risky for people sensitive to flashing light."
+msgstr "സ്ക്രീൻ ശക്തമായി മിന്നുന്നു. കാണാൻ ക്ഷീണിപ്പിക്കുന്നതാണ്; മിന്നുന്ന വെളിച്ചത്തോട് സംവേദനക്ഷമതയുള്ളവർക്ക് അപകടകരമാകാം."
+
+msgid "Cells fill almost the whole screen and stay."
+msgstr "കോശങ്ങൾ മിക്കവാറും സ്ക്രീൻ മുഴുവൻ നിറഞ്ഞ് അവിടെത്തന്നെ നിൽക്കുന്നു."
+
+msgid "After a while almost everything stands still."
+msgstr "കുറച്ചു കഴിഞ്ഞ് മിക്കവാറും എല്ലാം നിൽക്കുന്നു."
+
+msgid "Life settles down, with a little movement here and there."
+msgstr "ജീവൻ ശാന്തമാകുന്നു, അവിടവിടെ അല്പം ചലനം ബാക്കിയാകും."
+
+msgid "The world stays in motion."
+msgstr "ലോകം ചലിച്ചുകൊണ്ടേയിരിക്കും."
+
+msgctxt "list of numbers, %1 is '2, 3' and %2 is the last one"
+msgid "%1 or %2"
+msgstr "%1 അല്ലെങ്കിൽ %2"
+
+msgid "An empty spot always stays empty."
+msgstr "ഒഴിഞ്ഞ ഇടം എപ്പോഴും ഒഴിഞ്ഞുകിടക്കും."
+
+msgid "A new cell is born on an empty spot when exactly %1 of the 8 neighbors are alive."
+msgstr "8 അയൽക്കാരിൽ കൃത്യം %1 എണ്ണം ജീവനോടെയുള്ളപ്പോൾ ഒഴിഞ്ഞ ഇടത്തിൽ പുതിയ കോശം പിറക്കുന്നു."
+
+msgid "Every living cell dies in the next step."
+msgstr "ജീവനുള്ള ഓരോ കോശവും അടുത്ത ചുവടിൽ മരിക്കുന്നു."
+
+msgid "A living cell never dies."
+msgstr "ജീവനുള്ള കോശം ഒരിക്കലും മരിക്കുന്നില്ല."
+
+msgid "A living cell stays alive with %1 living neighbors. Otherwise it dies."
+msgstr "ജീവനുള്ള %1 അയൽക്കാരുണ്ടെങ്കിൽ ജീവനുള്ള കോശം അതിജീവിക്കും. ഇല്ലെങ്കിൽ മരിക്കും."
+
+msgid "How the world works"
+msgstr "ലോകം പ്രവർത്തിക്കുന്നത് എങ്ങനെ"
+
+msgid "Birth"
+msgstr "ജനനം"
+
+msgid "The right number of neighbors brings an empty spot to life."
+msgstr "അയൽക്കാരുടെ ശരിയായ എണ്ണം ഒഴിഞ്ഞ ഇടത്തിന് ജീവൻ നൽകുന്നു."
+
+msgid "Staying alive"
+msgstr "അതിജീവനം"
+
+msgid "With enough company, a cell lives on."
+msgstr "മതിയായ കൂട്ടുണ്ടെങ്കിൽ കോശം ജീവിച്ചുകൊണ്ടിരിക്കും."
+
+msgid "Dying"
+msgstr "മരണം"
+
+msgid "Too lonely or too crowded, and it dies."
+msgstr "ഒറ്റപ്പെട്ടാലോ തിരക്കേറിയാലോ അത് മരിക്കും."
+
+msgid "In every step, each cell counts how many of the 8 cells around it are alive. A rule is simply a list of which numbers mean birth and which mean staying alive. The pictures show Classic Life."
+msgstr "ഓരോ ചുവടിലും, ഓരോ കോശവും ചുറ്റുമുള്ള 8 കോശങ്ങളിൽ എത്രയെണ്ണം ജീവനോടെയുണ്ടെന്ന് എണ്ണുന്നു. ഏത് എണ്ണങ്ങൾ ജനനം, ഏത് അതിജീവനം എന്ന പട്ടിക മാത്രമാണ് നിയമം. ചിത്രങ്ങൾ ക്ലാസിക് ജീവൻ കാണിക്കുന്നു."
+
+msgid "Choose a rule"
+msgstr "നിയമം തിരഞ്ഞെടുക്കുക"
+
+msgctxt "%1 is the name of a rule"
+msgid "%1 in words"
+msgstr "%1, വാക്കുകളിൽ"
+
+msgid "Your own rule in words"
+msgstr "നിങ്ങളുടെ സ്വന്തം നിയമം, വാക്കുകളിൽ"
+
+msgctxt "%1 is a sentence about how a rule behaves"
+msgid "What to expect: %1"
+msgstr "എന്തു പ്രതീക്ഷിക്കാം: %1"
+
+msgid "Make your own rule"
+msgstr "സ്വന്തം നിയമം ഉണ്ടാക്കുക"
+
+msgid "Switch the numbers on and off and watch the preview above. In each picture the middle square is the cell itself, and the filled dots are its living neighbors."
+msgstr "സംഖ്യകൾ ഓണും ഓഫും ആക്കി മുകളിലെ പ്രിവ്യൂ നോക്കുക. ഓരോ ചിത്രത്തിലും നടുവിലെ ചതുരം കോശം തന്നെയാണ്; നിറഞ്ഞ കുത്തുകൾ അതിന്റെ ജീവനുള്ള അയൽക്കാരും."
+
+msgid "A new cell is born when it has this many living neighbors:"
+msgstr "ജീവനുള്ള ഇത്ര അയൽക്കാരുള്ളപ്പോൾ പുതിയ കോശം പിറക്കുന്നു:"
+
+msgid "Born with %1 living neighbor"
+msgid_plural "Born with %1 living neighbors"
+msgstr[0] "ജീവനുള്ള %1 അയൽക്കാരനോടെ പിറക്കുന്നു"
+msgstr[1] "ജീവനുള്ള %1 അയൽക്കാരോടെ പിറക്കുന്നു"
+
+msgid "A living cell stays alive when it has this many living neighbors:"
+msgstr "ജീവനുള്ള ഇത്ര അയൽക്കാരുള്ളപ്പോൾ ജീവനുള്ള കോശം അതിജീവിക്കുന്നു:"
+
+msgid "Stays alive with %1 living neighbor"
+msgid_plural "Stays alive with %1 living neighbors"
+msgstr[0] "ജീവനുള്ള %1 അയൽക്കാരനോടെ അതിജീവിക്കുന്നു"
+msgstr[1] "ജീവനുള്ള %1 അയൽക്കാരോടെ അതിജീവിക്കുന്നു"
+
+msgid "Good to know"
+msgstr "അറിഞ്ഞിരിക്കാൻ"
+
+msgid "Gliders, guns and the other ready-made patterns are built for Classic Life. With another rule, Konway adds small random groups instead."
+msgstr "ഗ്ലൈഡറുകളും തോക്കുകളും മറ്റു തയ്യാർ പാറ്റേണുകളും ക്ലാസിക് ജീവനുവേണ്ടി നിർമ്മിച്ചവയാണ്. മറ്റൊരു നിയമത്തിൽ, Konway അവയ്ക്കു പകരം ചെറിയ ക്രമരഹിത കൂട്ടങ്ങൾ ചേർക്കുന്നു."
+
+msgid "Back to Classic Life"
+msgstr "ക്ലാസിക് ജീവനിലേക്ക് മടങ്ങുക"
+
+msgid "Rule code"
+msgstr "നിയമ കോഡ്"
+
+msgid "The usual short form, for rules you find online: birth numbers after B, staying-alive numbers after S."
+msgstr "ഇന്റർനെറ്റിൽ കാണുന്ന നിയമങ്ങളുടെ പതിവു ചുരുക്കെഴുത്ത്: B-ക്കു ശേഷം ജനന സംഖ്യകൾ, S-നു ശേഷം അതിജീവന സംഖ്യകൾ."
+
+msgid "Not a valid code, so the rule stays as it is. It should look like B3/S23."
+msgstr "ഇത് സാധുവായ കോഡല്ല, അതിനാൽ നിയമം അതേപടി തുടരും. B3/S23 പോലെ ആയിരിക്കണം."
+
+msgctxt "description of the wallpaper"
+msgid "Conway's Game of Life as a live wallpaper, simulated on the GPU."
+msgstr "ഗ്രാഫിക്സ് കാർഡിൽ പ്രവർത്തിക്കുന്ന, ജീവനുള്ള വാൾപേപ്പറായി കോൺവേയുടെ ഗെയിം ഓഫ് ലൈഫ്."

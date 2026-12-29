@@ -1,0 +1,862 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Konway\n"
+"Report-Msgid-Bugs-To: \n"
+"Language: lt\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+msgid "Konway needs hardware-accelerated graphics (OpenGL or Vulkan), but Plasma is using software rendering on this system."
+msgstr "„Konway“ reikia aparatiškai spartinamos grafikos (OpenGL arba Vulkan), bet Plasma šioje sistemoje naudoja programinį vaizdavimą."
+
+msgctxt "percentage"
+msgid "%1%"
+msgstr "%1%"
+
+msgctxt "@title:tab"
+msgid "Start"
+msgstr "Pradžia"
+
+msgctxt "@title:tab"
+msgid "Look"
+msgstr "Išvaizda"
+
+msgctxt "@title:tab"
+msgid "Life"
+msgstr "Gyvybė"
+
+msgctxt "@title:tab"
+msgid "Rules"
+msgstr "Taisyklės"
+
+msgctxt "@title:tab"
+msgid "Comfort"
+msgstr "Patogumas"
+
+msgctxt "@title:tab"
+msgid "Power"
+msgstr "Energija"
+
+msgid "Live preview at real size"
+msgstr "Gyva peržiūra tikru dydžiu"
+
+msgid "Show advanced settings"
+msgstr "Rodyti išplėstines nuostatas"
+
+msgid "Reset This Tab"
+msgstr "Atstatyti šią kortelę"
+
+msgid "Reset All…"
+msgstr "Atstatyti viską…"
+
+msgid "Reset all settings?"
+msgstr "Atstatyti visas nuostatas?"
+
+msgid "Every Konway setting returns to its original value. Nothing changes on the desktop until you press Apply."
+msgstr "Visos „Konway“ nuostatos grįš į pradines reikšmes. Darbalaukyje niekas nepasikeis, kol nepaspausite „Taikyti“."
+
+msgid "Gliders"
+msgstr "Sklandytuvai"
+
+msgid "Spaceships"
+msgstr "Erdvėlaiviai"
+
+msgid "Growth seeds"
+msgstr "Augimo sėklos"
+
+msgid "Blinkers"
+msgstr "Mirksiukai"
+
+msgid "Glider guns"
+msgstr "Sklandytuvų patrankos"
+
+msgid "Still shapes"
+msgstr "Nejudančios figūros"
+
+msgid "Small shapes that cross the screen."
+msgstr "Mažos figūros, keliaujančios per ekraną."
+
+msgid "Travelers"
+msgstr "Keliautojai"
+
+msgid "A few cells that grow into a crowd."
+msgstr "Kelios ląstelės, išaugančios į minią."
+
+msgid "One may appear when a world starts, firing gliders."
+msgstr "Viena gali pasirodyti pasaulio pradžioje ir šaudyti sklandytuvus."
+
+msgid "Larger travelers."
+msgstr "Didesni keliautojai."
+
+msgid "Stay in place and pulse."
+msgstr "Lieka vietoje ir pulsuoja."
+
+msgid "Fire gliders without end."
+msgstr "Be galo šaudo sklandytuvus."
+
+msgid "Quiet shapes that never change."
+msgstr "Ramios figūros, kurios niekada nesikeičia."
+
+msgid "Very quiet"
+msgstr "Labai ramu"
+
+msgid "Calm"
+msgstr "Ramu"
+
+msgid "Moderate"
+msgstr "Vidutiniškai"
+
+msgid "Busy"
+msgstr "Judru"
+
+msgid "Very busy"
+msgstr "Labai judru"
+
+msgid "Pace"
+msgstr "Tempas"
+
+msgid "Speed"
+msgstr "Greitis"
+
+msgid "How often the world takes a step. 1 to 3 is relaxing, above 6 is lively."
+msgstr "Kaip dažnai pasaulis žengia žingsnį. Nuo 1 iki 3 atpalaiduoja, daugiau nei 6 yra judru."
+
+msgctxt "simulation steps per second"
+msgid "%1 per second"
+msgstr "%1 per sekundę"
+
+msgctxt "speed"
+msgid "Slow"
+msgstr "Lėtai"
+
+msgctxt "speed"
+msgid "Fast"
+msgstr "Greitai"
+
+msgid "Keeping the world alive"
+msgstr "Pasaulio gyvybės palaikymas"
+
+msgid "Add new life"
+msgstr "Pridėti naujos gyvybės"
+
+msgid "Left alone, every world calms down in the end. Konway can add new cells to keep it going."
+msgstr "Paliktas vienas, kiekvienas pasaulis galiausiai nurimsta. „Konway“ gali pridėti naujų ląstelių, kad jis tęstųsi."
+
+msgid "How much"
+msgstr "Kiek"
+
+msgid "Higher values refill quiet areas sooner."
+msgstr "Didesnės reikšmės greičiau užpildo ramias sritis."
+
+msgctxt "amount of new life"
+msgid "Quiet"
+msgstr "Ramu"
+
+msgctxt "amount of new life"
+msgid "Busy"
+msgstr "Judru"
+
+msgid "Where"
+msgstr "Kur"
+
+msgid "Konway looks for areas that have gone quiet and adds life there."
+msgstr "„Konway“ ieško nurimusių sričių ir ten prideda gyvybės."
+
+msgid "New cells arrive at random places on a timer, as in older versions of Konway."
+msgstr "Naujos ląstelės kartkartėmis atsiranda atsitiktinėse vietose, kaip senesnėse „Konway“ versijose."
+
+msgid "Quiet Areas"
+msgstr "Ramios sritys"
+
+msgid "Anywhere"
+msgstr "Bet kur"
+
+msgid "Check every"
+msgstr "Tikrinti kas"
+
+msgctxt "seconds"
+msgid "%1 s"
+msgstr "%1 s"
+
+msgid "Refill below"
+msgstr "Papildyti, kai mažiau nei"
+
+msgid "New life arrives when fewer parts of the screen than this have living cells."
+msgstr "Nauja gyvybė atsiranda, kai gyvų ląstelių yra mažesnėje ekrano dalyje nei ši."
+
+msgid "Surprise chance"
+msgstr "Netikėtumo tikimybė"
+
+msgid "Chance that a check adds something even when the screen is full enough."
+msgstr "Tikimybė, kad patikra ką nors pridės, net kai ekranas pakankamai pilnas."
+
+msgid "What may appear"
+msgstr "Kas gali atsirasti"
+
+msgid "Small random groups. Gliders and other ready-made patterns need the Classic Life rule, which you can choose on the Rules tab."
+msgstr "Mažos atsitiktinės grupės. Sklandytuvams ir kitiems paruoštiems raštams reikia taisyklės „Klasikinė gyvybė“, kurią galite pasirinkti kortelėje „Taisyklės“."
+
+msgid "Pattern choice"
+msgstr "Raštų pasirinkimas"
+
+msgid "Mixed"
+msgstr "Mišrūs"
+
+msgid "Famous patterns"
+msgstr "Garsūs raštai"
+
+msgid "Small patterns"
+msgstr "Maži raštai"
+
+msgid "Extra growth seeds"
+msgstr "Daugiau augimo sėklų"
+
+msgid "Chance that a growth seed is chosen instead of another pattern."
+msgstr "Tikimybė, kad vietoj kito rašto bus parinkta augimo sėkla."
+
+msgid "Largest pattern"
+msgstr "Didžiausias raštas"
+
+msgid "Patterns wider or taller than this are left out."
+msgstr "Platesni ar aukštesni raštai praleidžiami."
+
+msgid "cells"
+msgstr "ląstelių"
+
+msgid "No size limit"
+msgstr "Dydis neribojamas"
+
+msgid "Mouse"
+msgstr "Pelė"
+
+msgid "Draw on the desktop"
+msgstr "Piešti darbalaukyje"
+
+msgid "Click to release a glider, or hold and drag to paint living cells."
+msgstr "Spustelėkite, kad paleistumėte sklandytuvą, arba laikykite ir vilkite, kad pieštumėte gyvas ląsteles."
+
+msgid "Brush size"
+msgstr "Teptuko dydis"
+
+msgid "World"
+msgstr "Pasaulis"
+
+msgid "Endless edges"
+msgstr "Begaliniai kraštai"
+
+msgid "What leaves the screen on one side comes back on the other."
+msgstr "Kas palieka ekraną vienoje pusėje, sugrįžta kitoje."
+
+msgid "Shapes break up when they reach the edge of the screen."
+msgstr "Figūros subyra, kai pasiekia ekrano kraštą."
+
+msgid "Cells at the start"
+msgstr "Ląstelės pradžioje"
+
+msgid "This is very crowded. Most cells will die in the first few steps."
+msgstr "Čia labai ankšta. Dauguma ląstelių žus per kelis pirmus žingsnius."
+
+msgid "How much of the screen is filled when a new world begins."
+msgstr "Kokia ekrano dalis užpildyta, kai prasideda naujas pasaulis."
+
+msgid "Pattern library"
+msgstr "Raštų biblioteka"
+
+msgid "%1 patterns collected by Game of Life fans. Release one on the desktop to see it at work."
+msgstr "Gyvybės žaidimo gerbėjų surinkti raštai: %1. Paleiskite kurį nors darbalaukyje ir pažiūrėkite, kaip jis veikia."
+
+msgid "Kind of pattern"
+msgstr "Rašto rūšis"
+
+msgid "All kinds"
+msgstr "Visos rūšys"
+
+msgctxt "pattern kind, width and height"
+msgid "%1, %2 × %3 cells"
+msgstr "%1, %2 × %3 ląstelių"
+
+msgid "Release"
+msgstr "Paleisti"
+
+msgid "No patterns match"
+msgstr "Nėra tinkamų raštų"
+
+msgid "Classic"
+msgstr "Klasikinė"
+
+msgid "Crisp cells in the colors you choose."
+msgstr "Ryškios ląstelės jūsų pasirinktomis spalvomis."
+
+msgid "Flow"
+msgstr "Srovė"
+
+msgid "Soft shapes with colors that drift slowly across the screen."
+msgstr "Švelnios formos, kurių spalvos lėtai plaukia per ekraną."
+
+msgid "Every cell is a woven knot, colored by its family."
+msgstr "Kiekviena ląstelė – austas mazgas savo šeimos spalva."
+
+msgid "Kilim"
+msgstr "Kilimas"
+
+msgctxt "dark red natural dye"
+msgid "Madder"
+msgstr "Raudė"
+
+msgctxt "dark blue natural dye"
+msgid "Indigo"
+msgstr "Indigas"
+
+msgctxt "undyed light wool"
+msgid "Wool"
+msgstr "Vilna"
+
+msgctxt "woven pattern"
+msgid "Diamonds"
+msgstr "Rombai"
+
+msgctxt "woven pattern"
+msgid "Combs"
+msgstr "Šukos"
+
+msgctxt "woven pattern"
+msgid "Hooks"
+msgstr "Kabliukai"
+
+msgctxt "woven pattern"
+msgid "Branches"
+msgstr "Šakos"
+
+msgctxt "woven pattern"
+msgid "Hexagons"
+msgstr "Šešiakampiai"
+
+msgctxt "woven pattern"
+msgid "Crosses"
+msgstr "Kryžiai"
+
+msgctxt "woven pattern"
+msgid "Dancers"
+msgstr "Šokėjai"
+
+msgctxt "woven pattern"
+msgid "Stars"
+msgstr "Žvaigždės"
+
+msgctxt "woven pattern"
+msgid "Plain"
+msgstr "Be rašto"
+
+msgid "Look"
+msgstr "Išvaizda"
+
+msgid "Color comes from"
+msgstr "Spalva priklauso nuo"
+
+msgid "Each cell inherits the color of the cells it was born from, so groups stay recognizable."
+msgstr "Kiekviena ląstelė paveldi spalvą iš ląstelių, iš kurių gimė, todėl grupės lieka atpažįstamos."
+
+msgid "Colors lie across the screen like light, and cells take the color of the place they are in."
+msgstr "Spalvos guli ekrane kaip šviesa, o ląstelės įgauna vietos, kurioje yra, spalvą."
+
+msgctxt "color comes from"
+msgid "Place"
+msgstr "Vietos"
+
+msgctxt "color comes from"
+msgid "Family"
+msgstr "Šeimos"
+
+msgid "Dye"
+msgstr "Dažai"
+
+msgid "The natural dye that sets the ground and yarn colors."
+msgstr "Natūralūs dažai, nustatantys pagrindo ir siūlų spalvas."
+
+msgid "Pattern"
+msgstr "Raštas"
+
+msgid "The motif woven into the ground. It stays still while the cells live on top of it."
+msgstr "Į pagrindą įaustas motyvas. Jis nejuda, o ląstelės gyvena ant jo."
+
+msgid "Smooth changes"
+msgstr "Tolygūs pokyčiai"
+
+msgid "Cells grow and fade instead of switching at once. Turn it off to save power."
+msgstr "Ląstelės auga ir blunka, užuot pasikeitusios iš karto. Išjunkite, kad taupytumėte energiją."
+
+msgid "Colors"
+msgstr "Spalvos"
+
+msgid "Show All %1 Palettes"
+msgstr "Rodyti visas paletes (%1)"
+
+msgid "Show Fewer"
+msgstr "Rodyti mažiau"
+
+msgid "Your own colors"
+msgstr "Jūsų spalvos"
+
+msgid "Change any of the three to make your own palette."
+msgstr "Pakeiskite bet kurią iš trijų ir sukurkite savo paletę."
+
+msgid "You are using your own palette."
+msgstr "Naudojate savo paletę."
+
+msgid "Color of living cells"
+msgstr "Gyvų ląstelių spalva"
+
+msgid "Living"
+msgstr "Gyvos"
+
+msgid "Color of empty cells"
+msgstr "Tuščių ląstelių spalva"
+
+msgid "Empty"
+msgstr "Tuščios"
+
+msgid "Color behind the cells"
+msgstr "Spalva už ląstelių"
+
+msgid "Ground"
+msgstr "Pagrindas"
+
+msgid "Cells"
+msgstr "Ląstelės"
+
+msgid "Cell size"
+msgstr "Ląstelių dydis"
+
+msgid "Large cells look bold and calm. Small ones leave room for bigger patterns but need more power."
+msgstr "Didelės ląstelės atrodo raiškiai ir ramiai. Mažos palieka vietos didesniems raštams, bet reikalauja daugiau energijos."
+
+msgctxt "size in pixels"
+msgid "%1 px"
+msgstr "%1 px"
+
+msgctxt "cell size"
+msgid "Tiny"
+msgstr "Mažytės"
+
+msgctxt "cell size"
+msgid "Large"
+msgstr "Didelės"
+
+msgid "Shape"
+msgstr "Forma"
+
+msgid "Squares"
+msgstr "Kvadratai"
+
+msgid "Dots"
+msgstr "Taškai"
+
+msgid "Dots on a Grid"
+msgstr "Taškai tinklelyje"
+
+msgid "Leave a trail"
+msgstr "Palikti pėdsaką"
+
+msgid "Cells fade away when they die instead of vanishing."
+msgstr "Žūvančios ląstelės išblunka, užuot išnykusios."
+
+msgid "Trail length"
+msgstr "Pėdsako ilgis"
+
+msgid "%1 step"
+msgid_plural "%1 steps"
+msgstr[0] "%1 žingsnis"
+msgstr[1] "%1 žingsniai"
+msgstr[2] "%1 žingsnių"
+
+msgid "Off"
+msgstr "Išjungta"
+
+msgid "Slight"
+msgstr "Nežymiai"
+
+msgid "Deep"
+msgstr "Giliai"
+
+msgid "Gentle"
+msgstr "Švelniai"
+
+msgid "Zen mode"
+msgstr "Zen veiksena"
+
+msgid "Make the world calmer"
+msgstr "Nuraminti pasaulį"
+
+msgid "Softer movement, longer trails and gentler new life. The Zen profile turns this on too."
+msgstr "Švelnesnis judėjimas, ilgesni pėdsakai ir švelnesnė nauja gyvybė. Tai įjungia ir profilis „Zen“."
+
+msgid "Breathing"
+msgstr "Kvėpavimas"
+
+msgid "The speed rises and falls slowly, like breath."
+msgstr "Greitis lėtai kyla ir krinta, kaip kvėpuojant."
+
+msgid "Long, soft trails"
+msgstr "Ilgi, švelnūs pėdsakai"
+
+msgid "Gentle new life"
+msgstr "Švelni nauja gyvybė"
+
+msgid "Mostly drifting gliders instead of sudden crowds."
+msgstr "Dažniausiai sklendžiantys sklandytuvai vietoj staigių minių."
+
+msgid "Dim in the evening"
+msgstr "Vakare pritemdyti"
+
+msgid "Darkens the wallpaper during the hours you choose."
+msgstr "Pritemdo darbalaukio foną jūsų pasirinktomis valandomis."
+
+msgid "How dark"
+msgstr "Kiek tamsiai"
+
+msgid "The preview above shows it now, whatever the time."
+msgstr "Peržiūra viršuje tai rodo dabar, nesvarbu, kiek valandų."
+
+msgid "Hours"
+msgstr "Valandos"
+
+msgid "Both times are the same, so the wallpaper never dims."
+msgstr "Abu laikai vienodi, todėl fonas niekada nepritemdomas."
+
+msgid "Dimming starts at"
+msgstr "Pritemdymo pradžia"
+
+msgid "Dimming ends at"
+msgstr "Pritemdymo pabaiga"
+
+msgid "Easy on the eyes"
+msgstr "Tausoja akis"
+
+msgid "Reduce contrast and flicker"
+msgstr "Sumažinti kontrastą ir mirgėjimą"
+
+msgid "Softens the colors, keeps the speed at 12 steps per second or less, and adds new life more slowly. This lowers the strain of flashing cells but is not a medical safeguard."
+msgstr "Sušvelnina spalvas, riboja greitį iki 12 žingsnių per sekundę ir lėčiau prideda naujos gyvybės. Tai mažina mirksinčių ląstelių keliamą nuovargį, bet nėra medicininė apsauga."
+
+msgid "Contrast"
+msgstr "Kontrastas"
+
+msgid "Color strength"
+msgstr "Spalvų stiprumas"
+
+msgid "Slow it down further"
+msgstr "Dar labiau sulėtinti"
+
+msgid "Share of normal speed"
+msgstr "Įprasto greičio dalis"
+
+msgid "Slow and soft, with large cells. For a calm background."
+msgstr "Lėta ir švelnu, su didelėmis ląstelėmis. Ramiam fonui."
+
+msgid "Zen"
+msgstr "Zen"
+
+msgid "Always something going on, never in the way. A good start."
+msgstr "Visada kas nors vyksta, bet niekada netrukdo. Gera pradžia."
+
+msgid "Balanced"
+msgstr "Subalansuotas"
+
+msgid "Lively"
+msgstr "Gyvas"
+
+msgid "Small, quick cells and a busy screen."
+msgstr "Mažos, greitos ląstelės ir judrus ekranas."
+
+msgid "Choose a profile"
+msgstr "Pasirinkite profilį"
+
+msgid "A profile sets speed, cell size and activity in one go. You can fine-tune everything on the other tabs."
+msgstr "Profilis iš karto nustato greitį, ląstelių dydį ir judrumą. Viską galite tiksliai suderinti kitose kortelėse."
+
+msgid "%1 step per second"
+msgid_plural "%1 steps per second"
+msgstr[0] "%1 žingsnis per sekundę"
+msgstr[1] "%1 žingsniai per sekundę"
+msgstr[2] "%1 žingsnių per sekundę"
+
+msgid "You are using your own mix. Choosing a profile replaces its speed, cell size and activity."
+msgstr "Naudojate savo derinį. Pasirinkus profilį pakeičiamas greitis, ląstelių dydis ir judrumas."
+
+msgid "Start a new world"
+msgstr "Pradėti naują pasaulį"
+
+msgid "Clears the desktop and scatters new cells, right away."
+msgstr "Išvalo darbalaukį ir iš karto išbarsto naujas ląsteles."
+
+msgid "New World"
+msgstr "Naujas pasaulis"
+
+msgid "Clock"
+msgstr "Laikrodis"
+
+msgid "Show a clock in the middle of the world"
+msgstr "Rodyti laikrodį pasaulio viduryje"
+
+msgid "Drawn from cells. Life flows around it and never covers it."
+msgstr "Nupieštas iš ląstelių. Gyvybė teka aplink jį ir niekada jo neuždengia."
+
+msgid "Size"
+msgstr "Dydis"
+
+msgctxt "clock size, e.g. 4 of 7"
+msgid "%1 of %2"
+msgstr "%1 iš %2"
+
+msgid "Hour format"
+msgstr "Valandų formatas"
+
+msgid "24-hour"
+msgstr "24 valandų"
+
+msgid "12-hour"
+msgstr "12 valandų"
+
+msgid "Show AM or PM"
+msgstr "Rodyti AM arba PM"
+
+msgid "Two digits for the hour, as in 09:05"
+msgstr "Du skaitmenys valandai, kaip 09:05"
+
+msgid "Keep time while Konway is paused"
+msgstr "Rodyti laiką, kol „Konway“ pristabdyta"
+
+msgid "Language"
+msgstr "Kalba"
+
+msgid "Language of Konway"
+msgstr "„Konway“ kalba"
+
+msgid "Changes only Konway's texts. The rest of your system stays as it is."
+msgstr "Keičia tik „Konway“ tekstus. Likusi sistema lieka tokia, kokia yra."
+
+msgid "System language (%1)"
+msgstr "Sistemos kalba (%1)"
+
+msgid "Pause to save power"
+msgstr "Pristabdymas energijai taupyti"
+
+msgid "Pause when windows cover the desktop"
+msgstr "Pristabdyti, kai langai uždengia darbalaukį"
+
+msgid "There is no point in drawing what you cannot see. Konway stops and keeps its last picture until the desktop is visible again."
+msgstr "Nėra prasmės piešti to, ko nematote. „Konway“ sustoja ir laiko paskutinį vaizdą, kol darbalaukis vėl matomas."
+
+msgid "Pause once this much is covered"
+msgstr "Pristabdyti, kai uždengta tiek"
+
+msgid "Konway pauses only when windows cover the whole screen."
+msgstr "„Konway“ pristabdoma tik tada, kai langai uždengia visą ekraną."
+
+msgid "Konway keeps running until windows cover %1% of the screen, like the one in the picture. Smaller windows never stop it."
+msgstr "„Konway“ veikia, kol langai uždengia %1% ekrano, kaip langas paveikslėlyje. Mažesni langai jos niekada nesustabdo."
+
+msgid "All windows open on the same screen count together, and a maximized window counts as the whole screen. Minimized windows and panels do not count. While you are on the desktop or a panel, Konway keeps running."
+msgstr "Visi tame pačiame ekrane atverti langai skaičiuojami kartu, o išskleistas langas laikomas visu ekranu. Suskleisti langai ir skydeliai neskaičiuojami. Kol esate darbalaukyje ar skydelyje, „Konway“ veikia."
+
+msgid "Also pause whenever you use another app"
+msgstr "Pristabdyti ir naudojant kitą programą"
+
+msgid "Stops as soon as any window has the focus, however small it is. Konway then runs only while you are on the desktop or a panel."
+msgstr "Sustoja vos tik kuris nors langas tampa aktyvus, kad ir koks mažas. Tada „Konway“ veikia tik kol esate darbalaukyje ar skydelyje."
+
+msgid "Fine-tuning"
+msgstr "Tikslusis derinimas"
+
+msgid "Coarser world"
+msgstr "Stambesnis pasaulis"
+
+msgid "Makes every cell this many times larger, so there is less to compute. The Cell size setting stays as it is."
+msgstr "Tiek kartų padidina kiekvieną ląstelę, todėl reikia mažiau skaičiuoti. Nuostata „Ląstelių dydis“ nesikeičia."
+
+msgctxt "multiplier"
+msgid "%1×"
+msgstr "%1×"
+
+msgid "Wake up only as often as needed"
+msgstr "Pabusti tik tada, kai reikia"
+
+msgid "Matches Konway's internal timer to the speed you chose. Best left on."
+msgstr "Suderina vidinį „Konway“ laikmatį su pasirinktu greičiu. Geriausia palikti įjungtą."
+
+msgid "Timer rate"
+msgstr "Laikmačio dažnis"
+
+msgid "How many times per second Konway checks whether a step is due."
+msgstr "Kiek kartų per sekundę „Konway“ tikrina, ar laikas žengti žingsnį."
+
+msgid "Show technical details on the desktop"
+msgstr "Rodyti technines detales darbalaukyje"
+
+msgid "Adds an overlay and writes to the system log. Useful when you report a problem."
+msgstr "Prideda informacinį sluoksnį ir rašo į sistemos žurnalą. Pravartu pranešant apie problemą."
+
+msgid "Classic Life"
+msgstr "Klasikinė gyvybė"
+
+msgid "Conway's original. Gliders travel, small groups blink, crowds rise and calm down again."
+msgstr "Conway originalas. Sklandytuvai keliauja, mažos grupės mirksi, minios auga ir vėl nurimsta."
+
+msgid "Konway is made for this one"
+msgstr "„Konway“ sukurta būtent šiai taisyklei"
+
+msgid "High Life"
+msgstr "High Life"
+
+msgid "Like Classic Life, but a little more fertile. Some shapes copy themselves."
+msgstr "Kaip klasikinė gyvybė, tik truputį vaisingesnė. Kai kurios figūros pačios save kopijuoja."
+
+msgid "Day & Night"
+msgstr "Diena ir naktis"
+
+msgid "Cells gather into large islands with restless shores."
+msgstr "Ląstelės telkiasi į dideles salas neramiais krantais."
+
+msgid "Maze"
+msgstr "Labirintas"
+
+msgid "Corridors grow until they fill the screen, then almost everything stands still."
+msgstr "Koridoriai auga, kol užpildo ekraną, tada beveik viskas sustoja."
+
+msgid "Lace"
+msgstr "Nėriniai"
+
+msgid "Cells never die. A lace pattern spreads until there is no room left."
+msgstr "Ląstelės niekada nemiršta. Nėrinių raštas plečiasi, kol nebelieka vietos."
+
+msgid "Sparks"
+msgstr "Kibirkštys"
+
+msgid "Every cell lives for a single step, so the screen keeps bursting."
+msgstr "Kiekviena ląstelė gyvena tik vieną žingsnį, todėl ekranas nuolat kibirkščiuoja."
+
+msgid "Flickers strongly"
+msgstr "Stipriai mirga"
+
+msgid "Everything dies out. Only the new cells Konway adds will show up briefly."
+msgstr "Viskas išmiršta. Trumpam pasirodys tik naujos „Konway“ pridėtos ląstelės."
+
+msgid "The screen flickers strongly. This is tiring to look at and can be risky for people sensitive to flashing light."
+msgstr "Ekranas stipriai mirga. Į tai žiūrėti vargina, ir tai gali būti pavojinga žmonėms, jautriems mirksinčiai šviesai."
+
+msgid "Cells fill almost the whole screen and stay."
+msgstr "Ląstelės užpildo beveik visą ekraną ir lieka."
+
+msgid "After a while almost everything stands still."
+msgstr "Po kurio laiko beveik viskas sustoja."
+
+msgid "Life settles down, with a little movement here and there."
+msgstr "Gyvybė nurimsta, šen bei ten lieka šiek tiek judesio."
+
+msgid "The world stays in motion."
+msgstr "Pasaulis nenustoja judėti."
+
+msgctxt "list of numbers, %1 is '2, 3' and %2 is the last one"
+msgid "%1 or %2"
+msgstr "%1 arba %2"
+
+msgid "An empty spot always stays empty."
+msgstr "Tuščia vieta visada lieka tuščia."
+
+msgid "A new cell is born on an empty spot when exactly %1 of the 8 neighbors are alive."
+msgstr "Tuščioje vietoje gimsta nauja ląstelė, kai iš 8 kaimynių gyvų yra lygiai %1."
+
+msgid "Every living cell dies in the next step."
+msgstr "Kiekviena gyva ląstelė miršta kitame žingsnyje."
+
+msgid "A living cell never dies."
+msgstr "Gyva ląstelė niekada nemiršta."
+
+msgid "A living cell stays alive with %1 living neighbors. Otherwise it dies."
+msgstr "Gyva ląstelė lieka gyva, kai gyvų kaimynių yra %1. Kitaip ji miršta."
+
+msgid "How the world works"
+msgstr "Kaip veikia pasaulis"
+
+msgid "Birth"
+msgstr "Gimimas"
+
+msgid "The right number of neighbors brings an empty spot to life."
+msgstr "Tinkamas kaimynių skaičius atgaivina tuščią vietą."
+
+msgid "Staying alive"
+msgstr "Išlikimas"
+
+msgid "With enough company, a cell lives on."
+msgstr "Turėdama pakankamai draugijos, ląstelė gyvena toliau."
+
+msgid "Dying"
+msgstr "Mirtis"
+
+msgid "Too lonely or too crowded, and it dies."
+msgstr "Per vieniša ar per ankštai – ir ji miršta."
+
+msgid "In every step, each cell counts how many of the 8 cells around it are alive. A rule is simply a list of which numbers mean birth and which mean staying alive. The pictures show Classic Life."
+msgstr "Kiekviename žingsnyje kiekviena ląstelė skaičiuoja, kiek iš 8 aplink ją esančių ląstelių yra gyvos. Taisyklė – tai tiesiog sąrašas, kurie skaičiai reiškia gimimą, o kurie išlikimą. Paveikslėliuose parodyta klasikinė gyvybė."
+
+msgid "Choose a rule"
+msgstr "Pasirinkite taisyklę"
+
+msgctxt "%1 is the name of a rule"
+msgid "%1 in words"
+msgstr "%1 žodžiais"
+
+msgid "Your own rule in words"
+msgstr "Jūsų taisyklė žodžiais"
+
+msgctxt "%1 is a sentence about how a rule behaves"
+msgid "What to expect: %1"
+msgstr "Ko tikėtis: %1"
+
+msgid "Make your own rule"
+msgstr "Sukurkite savo taisyklę"
+
+msgid "Switch the numbers on and off and watch the preview above. In each picture the middle square is the cell itself, and the filled dots are its living neighbors."
+msgstr "Įjunkite ir išjunkite skaičius ir stebėkite peržiūrą viršuje. Kiekviename paveikslėlyje vidurinis kvadratas yra pati ląstelė, o užpildyti taškai – jos gyvos kaimynės."
+
+msgid "A new cell is born when it has this many living neighbors:"
+msgstr "Nauja ląstelė gimsta, kai turi tiek gyvų kaimynių:"
+
+msgid "Born with %1 living neighbor"
+msgid_plural "Born with %1 living neighbors"
+msgstr[0] "Gimsta esant %1 gyvai kaimynei"
+msgstr[1] "Gimsta esant %1 gyvoms kaimynėms"
+msgstr[2] "Gimsta esant %1 gyvų kaimynių"
+
+msgid "A living cell stays alive when it has this many living neighbors:"
+msgstr "Gyva ląstelė lieka gyva, kai turi tiek gyvų kaimynių:"
+
+msgid "Stays alive with %1 living neighbor"
+msgid_plural "Stays alive with %1 living neighbors"
+msgstr[0] "Išlieka esant %1 gyvai kaimynei"
+msgstr[1] "Išlieka esant %1 gyvoms kaimynėms"
+msgstr[2] "Išlieka esant %1 gyvų kaimynių"
+
+msgid "Good to know"
+msgstr "Verta žinoti"
+
+msgid "Gliders, guns and the other ready-made patterns are built for Classic Life. With another rule, Konway adds small random groups instead."
+msgstr "Sklandytuvai, patrankos ir kiti paruošti raštai sukurti klasikinei gyvybei. Su kita taisykle „Konway“ vietoj jų prideda mažas atsitiktines grupes."
+
+msgid "Back to Classic Life"
+msgstr "Grįžti prie klasikinės gyvybės"
+
+msgid "Rule code"
+msgstr "Taisyklės kodas"
+
+msgid "The usual short form, for rules you find online: birth numbers after B, staying-alive numbers after S."
+msgstr "Įprasta trumpa forma internete randamoms taisyklėms: gimimo skaičiai po B, išlikimo skaičiai po S."
+
+msgid "Not a valid code, so the rule stays as it is. It should look like B3/S23."
+msgstr "Kodas netinkamas, todėl taisyklė lieka tokia pati. Jis turėtų atrodyti kaip B3/S23."
+
+msgctxt "description of the wallpaper"
+msgid "Conway's Game of Life as a live wallpaper, simulated on the GPU."
+msgstr "Conway gyvybės žaidimas kaip gyvas darbalaukio fonas, modeliuojamas vaizdo plokštėje."

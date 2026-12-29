@@ -27,7 +27,10 @@ const rules = load("contents/ui/lib/rules.js", ["parseRule", "LIFE"]);
 const startup = load("contents/ui/lib/startup.js", ["coverageFromIntensity"]);
 const coverage = load("contents/ui/lib/coverage.js", ["coveredFraction"]);
 const activity = load("contents/ui/lib/activityMap.js", ["createState", "ingest", "decide"]);
+const miniLife = load("contents/ui/lib/miniLife.js", ["createWorld", "sprinkle", "stamp", "step", "judgeRule"]);
+const ruleBook = load("contents/ui/lib/ruleBook.js", ["presets", "presetFor"]);
 const presets = load("contents/ui/lib/presets.js", ["defaults", "practicalPresets", "practicalPresetOrder"]);
+const languages = load("contents/ui/lib/languages.js", ["list", "rightToLeft", "codeFor", "systemLanguage"]);
 const patterns = load("contents/patterns/patternData.js", ["patternIndex", "patternCellsById"]);
 
 test("rules: common forms mean the same", () => {
@@ -55,6 +58,121 @@ test("startup coverage rises from 0.5% to 100%", () => {
     for (let v = 0.1; v <= 1; v += 0.05) {
         assert.ok(startup.coverageFromIntensity(v) > startup.coverageFromIntensity(v - 0.05));
     }
+});
+
+test("thumbnail world follows the rule cell by cell", () => {
+    for (const code of ["B3/S23", "B36/S23", "B3678/S34678", "B2/S", "B3/S012345678"]) {
+        const { born, survive } = rules.parseRule(code);
+        const world = miniLife.createWorld(19, 13);
+        miniLife.sprinkle(world, 0.35, 5);
+        for (let generation = 0; generation < 20; ++generation) {
+            const before = world.cells;
+            const expected = Array.from(before, (now, i) => {
+                let n = 0;
+                for (const dy of [-1, 0, 1]) {
+                    for (const dx of [-1, 0, 1]) {
+                        const x = (i % 19 + dx + 19) % 19;
+                        const y = (Math.floor(i / 19) + dy + 13) % 13;
+                        n += (dx || dy) ? before[y * 19 + x] : 0;
+                    }
+                }
+                return ((now ? survive : born) >> n) & 1;
+            });
+            const result = miniLife.step(world, born, survive);
+            assert.deepStrictEqual(Array.from(world.cells), expected, code);
+            assert.strictEqual(result.alive, expected.reduce((a, b) => a + b, 0));
+            assert.strictEqual(result.changed, expected.filter((cell, i) => cell !== before[i]).length);
+        }
+    }
+});
+
+test("rules: every card is a valid rule and behaves as its text says", () => {
+    const expected = { life: "busy", highlife: "busy", daynight: "still", maze: "still", lace: "still", seeds: "flicker" };
+    for (const preset of ruleBook.presets) {
+        const rule = rules.parseRule(preset.rule);
+        assert.strictEqual(rule.normalized, preset.rule);
+        assert.strictEqual(ruleBook.presetFor(rule.normalized), preset.id);
+        assert.strictEqual(miniLife.judgeRule(rule.born, rule.survive), expected[preset.id], preset.id);
+    }
+    assert.strictEqual(ruleBook.presetFor("B1/S1"), "");
+    assert.strictEqual(miniLife.judgeRule(0, 0), "empty");
+    assert.strictEqual(miniLife.judgeRule(1, 0), "flicker");
+});
+
+test("settings window knows every setting", () => {
+    const window = read("contents/ui/config.qml");
+    const saved = Array.from(read("contents/config/main.xml").matchAll(/<entry name="(\w+)"/g), (m) => m[1]);
+    const declared = Array.from(window.matchAll(/property \w+ cfg_(\w+)/g), (m) => m[1]);
+    const unused = ["stepsPerFrame"];
+    assert.deepStrictEqual(saved.filter((key) => !declared.includes(key)), unused);
+    assert.deepStrictEqual(declared.filter((key) => !saved.includes(key)), []);
+    // "Reset" has to reach everything except the profile name and the one-off requests.
+    const reset = Array.from(window.matchAll(/keys: \[([^\]]*)\]/g), (m) => JSON.parse("[" + m[1] + "]")).flat();
+    assert.deepStrictEqual(saved.filter((key) => !reset.includes(key)).sort(), ["preset", "previewSeedRequest", ...unused].sort());
+});
+
+// The catalogs are QML; their texts are plain JSON between the parentheses.
+function readCatalog(code) {
+    const source = read("contents/ui/l10n/" + code.replace("@", "_") + ".qml");
+    return {
+        texts: JSON.parse(source.slice(source.indexOf("texts: (") + 8, source.lastIndexOf(")"))),
+        plural: new Function("n", source.match(/function plural\(n\) \{(.*)\}/)[1])
+    };
+}
+
+test("every language covers every text, with its numbers", () => {
+    const quoted = '("(?:[^"\\\\]|\\\\.)*")';
+    const used = new Map();
+    for (const folder of ["contents/ui", "contents/ui/components"]) {
+        for (const file of fs.readdirSync(path.join(root, folder)).filter((name) => name.endsWith(".qml"))) {
+            const source = read(path.join(folder, file));
+            assert.ok(!/\bi18n[dcp]*\([^)]/.test(source), file + " uses KDE's i18n()");
+            for (const [, kind, first, second] of source.matchAll(new RegExp("L10n\\.tr(c?|p|In)\\((?:root\\.cfgString\\([^)]*\\), )?" + quoted + "(?:, " + quoted + ")?", "g"))) {
+                const text = JSON.parse(first);
+                used.set(kind === "c" ? text + "\u0004" + JSON.parse(second) : text, kind === "p");
+            }
+        }
+    }
+    assert.ok(used.size > 240, String(used.size));
+
+    const numbers = (text) => (text.split("\u0004").pop().match(/%[1-9]/g) || []).sort().join();
+    const codes = languages.list.map((entry) => entry.code).filter((code) => code !== "en");
+    assert.deepStrictEqual(fs.readdirSync(path.join(root, "contents/ui/l10n")).sort(), codes.map((code) => code.replace("@", "_") + ".qml").sort());
+    for (const code of codes) {
+        const catalog = readCatalog(code);
+        assert.strictEqual(Object.keys(catalog.texts).length, used.size, code);
+        for (const [key, counted] of used) {
+            const text = catalog.texts[key];
+            assert.ok(text && text.length > 0, code + ": " + key);
+            for (const form of counted ? text : [text]) {
+                assert.strictEqual(numbers(form), numbers(key), code + ": " + key);
+            }
+            for (let n = 0; counted && n < 130; ++n) {
+                assert.ok(text[catalog.plural(n)], code + ": form for " + n);
+            }
+        }
+    }
+});
+
+test("Konway follows the system language", () => {
+    const cases = [
+        ["tr-TR", "tr"], ["de-AT", "de"], ["pt-Latn-BR", "pt_BR"], ["pt-PT", "pt"], ["pt-AO", "pt"], ["en-GB", "en_GB"], ["en-US", "en"],
+        ["zh-Hant-TW", "zh_TW"], ["zh-HK", "zh_TW"], ["zh-CN", "zh_CN"], ["zh", "zh_CN"], ["ca-valencia", "ca@valencia"], ["ca-ES", "ca"],
+        ["sr-latin", "sr@latin"], ["sr-Latn-RS", "sr@latin"], ["sr-Cyrl-RS", "sr"], ["sr-ijekavian", "sr@ijekavian"],
+        ["sr-ijekavianlatin", "sr@ijekavianlatin"], ["tok-Latn-001", "tok"], ["ar-Arab-EG", "ar"], ["no", "nb"], ["C", ""], ["xx-YY", ""]
+    ];
+    for (const [tag, code] of cases) {
+        assert.strictEqual(languages.codeFor(tag), code, tag);
+    }
+    assert.strictEqual(languages.systemLanguage(["cy-GB", "fr-FR", "en-US"]), "fr");
+    assert.strictEqual(languages.systemLanguage(["C"]), "en");
+    assert.strictEqual(new Set(languages.list.map((entry) => entry.code)).size, languages.list.length);
+});
+
+test("the description for translators is the one in metadata.json", () => {
+    const plugin = JSON.parse(read("metadata.json")).KPlugin;
+    assert.ok(read("po/metadata.js").includes(JSON.stringify(plugin.Description)));
+    assert.ok(plugin["Description[tr]"]);
 });
 
 test("window coverage matches a pixel count", () => {

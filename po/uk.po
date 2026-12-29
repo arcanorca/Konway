@@ -1,0 +1,862 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Konway\n"
+"Report-Msgid-Bugs-To: \n"
+"Language: uk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+msgid "Konway needs hardware-accelerated graphics (OpenGL or Vulkan), but Plasma is using software rendering on this system."
+msgstr "Для Konway потрібна графіка з апаратним прискоренням (OpenGL або Vulkan), але Плазма у цій системі використовує програмний показ."
+
+msgctxt "percentage"
+msgid "%1%"
+msgstr "%1%"
+
+msgctxt "@title:tab"
+msgid "Start"
+msgstr "Початок"
+
+msgctxt "@title:tab"
+msgid "Look"
+msgstr "Вигляд"
+
+msgctxt "@title:tab"
+msgid "Life"
+msgstr "Життя"
+
+msgctxt "@title:tab"
+msgid "Rules"
+msgstr "Правила"
+
+msgctxt "@title:tab"
+msgid "Comfort"
+msgstr "Зручність"
+
+msgctxt "@title:tab"
+msgid "Power"
+msgstr "Енергія"
+
+msgid "Live preview at real size"
+msgstr "Живий перегляд у справжньому розмірі"
+
+msgid "Show advanced settings"
+msgstr "Показати додаткові параметри"
+
+msgid "Reset This Tab"
+msgstr "Скинути цю вкладку"
+
+msgid "Reset All…"
+msgstr "Скинути все…"
+
+msgid "Reset all settings?"
+msgstr "Скинути всі параметри?"
+
+msgid "Every Konway setting returns to its original value. Nothing changes on the desktop until you press Apply."
+msgstr "Усі параметри Konway повернуться до початкових значень. На стільниці нічого не зміниться, доки ви не натиснете «Застосувати»."
+
+msgid "Gliders"
+msgstr "Планери"
+
+msgid "Spaceships"
+msgstr "Космічні кораблі"
+
+msgid "Growth seeds"
+msgstr "Насіння росту"
+
+msgid "Blinkers"
+msgstr "Блимавки"
+
+msgid "Glider guns"
+msgstr "Планерні рушниці"
+
+msgid "Still shapes"
+msgstr "Нерухомі фігури"
+
+msgid "Small shapes that cross the screen."
+msgstr "Невеликі фігури, які перетинають екран."
+
+msgid "Travelers"
+msgstr "Мандрівники"
+
+msgid "A few cells that grow into a crowd."
+msgstr "Кілька клітинок, з яких виростає натовп."
+
+msgid "One may appear when a world starts, firing gliders."
+msgstr "Одна може з'явитися на початку світу й випускати планери."
+
+msgid "Larger travelers."
+msgstr "Більші мандрівники."
+
+msgid "Stay in place and pulse."
+msgstr "Залишаються на місці й пульсують."
+
+msgid "Fire gliders without end."
+msgstr "Без кінця випускають планери."
+
+msgid "Quiet shapes that never change."
+msgstr "Тихі фігури, які ніколи не змінюються."
+
+msgid "Very quiet"
+msgstr "Дуже спокійно"
+
+msgid "Calm"
+msgstr "Спокійно"
+
+msgid "Moderate"
+msgstr "Помірно"
+
+msgid "Busy"
+msgstr "Жваво"
+
+msgid "Very busy"
+msgstr "Дуже жваво"
+
+msgid "Pace"
+msgstr "Темп"
+
+msgid "Speed"
+msgstr "Швидкість"
+
+msgid "How often the world takes a step. 1 to 3 is relaxing, above 6 is lively."
+msgstr "Як часто світ робить крок. Від 1 до 3 — розслаблює, понад 6 — жваво."
+
+msgctxt "simulation steps per second"
+msgid "%1 per second"
+msgstr "%1 за секунду"
+
+msgctxt "speed"
+msgid "Slow"
+msgstr "Повільно"
+
+msgctxt "speed"
+msgid "Fast"
+msgstr "Швидко"
+
+msgid "Keeping the world alive"
+msgstr "Підтримання життя світу"
+
+msgid "Add new life"
+msgstr "Додавати нове життя"
+
+msgid "Left alone, every world calms down in the end. Konway can add new cells to keep it going."
+msgstr "Полишений сам на себе, будь-який світ зрештою затихає. Konway може додавати нові клітинки, щоб він тривав."
+
+msgid "How much"
+msgstr "Скільки"
+
+msgid "Higher values refill quiet areas sooner."
+msgstr "За більших значень тихі ділянки заповнюються швидше."
+
+msgctxt "amount of new life"
+msgid "Quiet"
+msgstr "Спокійно"
+
+msgctxt "amount of new life"
+msgid "Busy"
+msgstr "Жваво"
+
+msgid "Where"
+msgstr "Де"
+
+msgid "Konway looks for areas that have gone quiet and adds life there."
+msgstr "Konway знаходить затихлі ділянки й додає життя туди."
+
+msgid "New cells arrive at random places on a timer, as in older versions of Konway."
+msgstr "Нові клітинки час від часу з'являються у випадкових місцях, як у старих версіях Konway."
+
+msgid "Quiet Areas"
+msgstr "Тихі ділянки"
+
+msgid "Anywhere"
+msgstr "Будь-де"
+
+msgid "Check every"
+msgstr "Перевіряти кожні"
+
+msgctxt "seconds"
+msgid "%1 s"
+msgstr "%1 с"
+
+msgid "Refill below"
+msgstr "Поповнювати, якщо менше"
+
+msgid "New life arrives when fewer parts of the screen than this have living cells."
+msgstr "Нове життя з'являється, коли живі клітинки є на меншій частці екрана."
+
+msgid "Surprise chance"
+msgstr "Ймовірність несподіванки"
+
+msgid "Chance that a check adds something even when the screen is full enough."
+msgstr "Ймовірність того, що перевірка щось додасть, навіть якщо екран достатньо заповнений."
+
+msgid "What may appear"
+msgstr "Що може з'являтися"
+
+msgid "Small random groups. Gliders and other ready-made patterns need the Classic Life rule, which you can choose on the Rules tab."
+msgstr "Невеликі випадкові групи. Планерам та іншим готовим візерункам потрібне правило «Класичне життя», яке можна вибрати на вкладці «Правила»."
+
+msgid "Pattern choice"
+msgstr "Вибір візерунків"
+
+msgid "Mixed"
+msgstr "Упереміш"
+
+msgid "Famous patterns"
+msgstr "Славетні візерунки"
+
+msgid "Small patterns"
+msgstr "Невеликі візерунки"
+
+msgid "Extra growth seeds"
+msgstr "Більше насіння росту"
+
+msgid "Chance that a growth seed is chosen instead of another pattern."
+msgstr "Ймовірність того, що замість іншого візерунка буде вибрано насіння росту."
+
+msgid "Largest pattern"
+msgstr "Найбільший візерунок"
+
+msgid "Patterns wider or taller than this are left out."
+msgstr "Ширші або вищі візерунки пропускаються."
+
+msgid "cells"
+msgstr "клітинок"
+
+msgid "No size limit"
+msgstr "Без обмеження розміру"
+
+msgid "Mouse"
+msgstr "Миша"
+
+msgid "Draw on the desktop"
+msgstr "Малювати на стільниці"
+
+msgid "Click to release a glider, or hold and drag to paint living cells."
+msgstr "Клацніть, щоб випустити планер, або утримуйте кнопку й ведіть, щоб малювати живі клітинки."
+
+msgid "Brush size"
+msgstr "Розмір пензля"
+
+msgid "World"
+msgstr "Світ"
+
+msgid "Endless edges"
+msgstr "Нескінченні краї"
+
+msgid "What leaves the screen on one side comes back on the other."
+msgstr "Те, що полишає екран з одного боку, повертається з іншого."
+
+msgid "Shapes break up when they reach the edge of the screen."
+msgstr "Фігури розпадаються, коли досягають краю екрана."
+
+msgid "Cells at the start"
+msgstr "Клітинки на початку"
+
+msgid "This is very crowded. Most cells will die in the first few steps."
+msgstr "Тут дуже тісно. Більшість клітинок загине за перші кілька кроків."
+
+msgid "How much of the screen is filled when a new world begins."
+msgstr "Яка частина екрана заповнена на початку нового світу."
+
+msgid "Pattern library"
+msgstr "Бібліотека візерунків"
+
+msgid "%1 patterns collected by Game of Life fans. Release one on the desktop to see it at work."
+msgstr "Візерунки, зібрані прихильниками гри «Життя»: %1. Випустіть якийсь на стільницю й погляньте на нього в дії."
+
+msgid "Kind of pattern"
+msgstr "Тип візерунка"
+
+msgid "All kinds"
+msgstr "Усі типи"
+
+msgctxt "pattern kind, width and height"
+msgid "%1, %2 × %3 cells"
+msgstr "%1, %2 × %3 клітинок"
+
+msgid "Release"
+msgstr "Випустити"
+
+msgid "No patterns match"
+msgstr "Відповідних візерунків немає"
+
+msgid "Classic"
+msgstr "Класика"
+
+msgid "Crisp cells in the colors you choose."
+msgstr "Чіткі клітинки вибраних вами кольорів."
+
+msgid "Flow"
+msgstr "Течія"
+
+msgid "Soft shapes with colors that drift slowly across the screen."
+msgstr "М'які фігури, кольори яких повільно пливуть екраном."
+
+msgid "Every cell is a woven knot, colored by its family."
+msgstr "Кожна клітинка — тканий вузлик кольору своєї родини."
+
+msgid "Kilim"
+msgstr "Килим"
+
+msgctxt "dark red natural dye"
+msgid "Madder"
+msgstr "Марена"
+
+msgctxt "dark blue natural dye"
+msgid "Indigo"
+msgstr "Індиго"
+
+msgctxt "undyed light wool"
+msgid "Wool"
+msgstr "Вовна"
+
+msgctxt "woven pattern"
+msgid "Diamonds"
+msgstr "Ромби"
+
+msgctxt "woven pattern"
+msgid "Combs"
+msgstr "Гребені"
+
+msgctxt "woven pattern"
+msgid "Hooks"
+msgstr "Гачки"
+
+msgctxt "woven pattern"
+msgid "Branches"
+msgstr "Гілки"
+
+msgctxt "woven pattern"
+msgid "Hexagons"
+msgstr "Шестикутники"
+
+msgctxt "woven pattern"
+msgid "Crosses"
+msgstr "Хрести"
+
+msgctxt "woven pattern"
+msgid "Dancers"
+msgstr "Танцюристи"
+
+msgctxt "woven pattern"
+msgid "Stars"
+msgstr "Зірки"
+
+msgctxt "woven pattern"
+msgid "Plain"
+msgstr "Без візерунка"
+
+msgid "Look"
+msgstr "Вигляд"
+
+msgid "Color comes from"
+msgstr "Колір визначається"
+
+msgid "Each cell inherits the color of the cells it was born from, so groups stay recognizable."
+msgstr "Кожна клітинка успадковує колір клітинок, від яких народилася, тож групи лишаються впізнаваними."
+
+msgid "Colors lie across the screen like light, and cells take the color of the place they are in."
+msgstr "Кольори лежать на екрані, наче світло, і клітинки набувають кольору місця, де перебувають."
+
+msgctxt "color comes from"
+msgid "Place"
+msgstr "Місцем"
+
+msgctxt "color comes from"
+msgid "Family"
+msgstr "Родиною"
+
+msgid "Dye"
+msgstr "Барвник"
+
+msgid "The natural dye that sets the ground and yarn colors."
+msgstr "Природний барвник, який визначає кольори основи й пряжі."
+
+msgid "Pattern"
+msgstr "Візерунок"
+
+msgid "The motif woven into the ground. It stays still while the cells live on top of it."
+msgstr "Мотив, витканий на тлі. Він нерухомий, а клітини живуть поверх нього."
+
+msgid "Smooth changes"
+msgstr "Плавні зміни"
+
+msgid "Cells grow and fade instead of switching at once. Turn it off to save power."
+msgstr "Клітинки ростуть і згасають, а не перемикаються відразу. Вимкніть, щоб заощадити енергію."
+
+msgid "Colors"
+msgstr "Кольори"
+
+msgid "Show All %1 Palettes"
+msgstr "Показати всі палітри (%1)"
+
+msgid "Show Fewer"
+msgstr "Показати менше"
+
+msgid "Your own colors"
+msgstr "Ваші власні кольори"
+
+msgid "Change any of the three to make your own palette."
+msgstr "Змініть будь-який із трьох, щоб створити власну палітру."
+
+msgid "You are using your own palette."
+msgstr "Ви користуєтеся власною палітрою."
+
+msgid "Color of living cells"
+msgstr "Колір живих клітинок"
+
+msgid "Living"
+msgstr "Живі"
+
+msgid "Color of empty cells"
+msgstr "Колір порожніх клітинок"
+
+msgid "Empty"
+msgstr "Порожні"
+
+msgid "Color behind the cells"
+msgstr "Колір позаду клітинок"
+
+msgid "Ground"
+msgstr "Основа"
+
+msgid "Cells"
+msgstr "Клітинки"
+
+msgid "Cell size"
+msgstr "Розмір клітинок"
+
+msgid "Large cells look bold and calm. Small ones leave room for bigger patterns but need more power."
+msgstr "Великі клітинки виглядають чітко й спокійно. Малі лишають місце більшим візерункам, але потребують більше енергії."
+
+msgctxt "size in pixels"
+msgid "%1 px"
+msgstr "%1 пкс"
+
+msgctxt "cell size"
+msgid "Tiny"
+msgstr "Крихітні"
+
+msgctxt "cell size"
+msgid "Large"
+msgstr "Великі"
+
+msgid "Shape"
+msgstr "Форма"
+
+msgid "Squares"
+msgstr "Квадрати"
+
+msgid "Dots"
+msgstr "Крапки"
+
+msgid "Dots on a Grid"
+msgstr "Крапки на ґратці"
+
+msgid "Leave a trail"
+msgstr "Лишати слід"
+
+msgid "Cells fade away when they die instead of vanishing."
+msgstr "Клітинки, помираючи, згасають, а не зникають відразу."
+
+msgid "Trail length"
+msgstr "Довжина сліду"
+
+msgid "%1 step"
+msgid_plural "%1 steps"
+msgstr[0] "%1 крок"
+msgstr[1] "%1 кроки"
+msgstr[2] "%1 кроків"
+
+msgid "Off"
+msgstr "Вимкнено"
+
+msgid "Slight"
+msgstr "Злегка"
+
+msgid "Deep"
+msgstr "Глибоко"
+
+msgid "Gentle"
+msgstr "М'яко"
+
+msgid "Zen mode"
+msgstr "Режим дзен"
+
+msgid "Make the world calmer"
+msgstr "Зробити світ спокійнішим"
+
+msgid "Softer movement, longer trails and gentler new life. The Zen profile turns this on too."
+msgstr "М'якші рухи, довші сліди й лагідніше нове життя. Профіль «Дзен» також вмикає цей режим."
+
+msgid "Breathing"
+msgstr "Дихання"
+
+msgid "The speed rises and falls slowly, like breath."
+msgstr "Швидкість повільно зростає і спадає, наче дихання."
+
+msgid "Long, soft trails"
+msgstr "Довгі м'які сліди"
+
+msgid "Gentle new life"
+msgstr "Лагідне нове життя"
+
+msgid "Mostly drifting gliders instead of sudden crowds."
+msgstr "Здебільшого планери, що пливуть, замість раптових натовпів."
+
+msgid "Dim in the evening"
+msgstr "Затемнювати ввечері"
+
+msgid "Darkens the wallpaper during the hours you choose."
+msgstr "Затемнює шпалери у вибрані години."
+
+msgid "How dark"
+msgstr "Наскільки темно"
+
+msgid "The preview above shows it now, whatever the time."
+msgstr "Перегляд угорі показує це зараз, незалежно від часу."
+
+msgid "Hours"
+msgstr "Години"
+
+msgid "Both times are the same, so the wallpaper never dims."
+msgstr "Обидва часи однакові, тому шпалери ніколи не затемнюються."
+
+msgid "Dimming starts at"
+msgstr "Початок затемнення"
+
+msgid "Dimming ends at"
+msgstr "Кінець затемнення"
+
+msgid "Easy on the eyes"
+msgstr "Лагідно для очей"
+
+msgid "Reduce contrast and flicker"
+msgstr "Зменшити контраст і блимання"
+
+msgid "Softens the colors, keeps the speed at 12 steps per second or less, and adds new life more slowly. This lowers the strain of flashing cells but is not a medical safeguard."
+msgstr "Пом'якшує кольори, тримає швидкість не вище 12 кроків за секунду й повільніше додає нове життя. Це зменшує втому від блимання клітинок, але не є медичним захистом."
+
+msgid "Contrast"
+msgstr "Контраст"
+
+msgid "Color strength"
+msgstr "Насиченість кольорів"
+
+msgid "Slow it down further"
+msgstr "Сповільнити ще більше"
+
+msgid "Share of normal speed"
+msgstr "Частка звичайної швидкості"
+
+msgid "Slow and soft, with large cells. For a calm background."
+msgstr "Повільно й м'яко, з великими клітинками. Для спокійного тла."
+
+msgid "Zen"
+msgstr "Дзен"
+
+msgid "Always something going on, never in the way. A good start."
+msgstr "Завжди щось відбувається, але ніколи не заважає. Гарний початок."
+
+msgid "Balanced"
+msgstr "Збалансований"
+
+msgid "Lively"
+msgstr "Жвавий"
+
+msgid "Small, quick cells and a busy screen."
+msgstr "Малі швидкі клітинки й жвавий екран."
+
+msgid "Choose a profile"
+msgstr "Виберіть профіль"
+
+msgid "A profile sets speed, cell size and activity in one go. You can fine-tune everything on the other tabs."
+msgstr "Профіль разом встановлює швидкість, розмір клітинок і жвавість. Усе можна точно налаштувати на інших вкладках."
+
+msgid "%1 step per second"
+msgid_plural "%1 steps per second"
+msgstr[0] "%1 крок за секунду"
+msgstr[1] "%1 кроки за секунду"
+msgstr[2] "%1 кроків за секунду"
+
+msgid "You are using your own mix. Choosing a profile replaces its speed, cell size and activity."
+msgstr "Ви користуєтеся власним поєднанням. Вибір профілю замінить швидкість, розмір клітинок і жвавість."
+
+msgid "Start a new world"
+msgstr "Почати новий світ"
+
+msgid "Clears the desktop and scatters new cells, right away."
+msgstr "Очищає стільницю й одразу розсипає нові клітинки."
+
+msgid "New World"
+msgstr "Новий світ"
+
+msgid "Clock"
+msgstr "Годинник"
+
+msgid "Show a clock in the middle of the world"
+msgstr "Показувати годинник посеред світу"
+
+msgid "Drawn from cells. Life flows around it and never covers it."
+msgstr "Намальований із клітинок. Життя обтікає його й ніколи не закриває."
+
+msgid "Size"
+msgstr "Розмір"
+
+msgctxt "clock size, e.g. 4 of 7"
+msgid "%1 of %2"
+msgstr "%1 з %2"
+
+msgid "Hour format"
+msgstr "Формат годин"
+
+msgid "24-hour"
+msgstr "24-годинний"
+
+msgid "12-hour"
+msgstr "12-годинний"
+
+msgid "Show AM or PM"
+msgstr "Показувати AM або PM"
+
+msgid "Two digits for the hour, as in 09:05"
+msgstr "Дві цифри для години, як у 09:05"
+
+msgid "Keep time while Konway is paused"
+msgstr "Показувати час, поки Konway призупинено"
+
+msgid "Language"
+msgstr "Мова"
+
+msgid "Language of Konway"
+msgstr "Мова Konway"
+
+msgid "Changes only Konway's texts. The rest of your system stays as it is."
+msgstr "Змінює лише тексти Konway. Решта системи лишається, як є."
+
+msgid "System language (%1)"
+msgstr "Мова системи (%1)"
+
+msgid "Pause to save power"
+msgstr "Пауза для заощадження енергії"
+
+msgid "Pause when windows cover the desktop"
+msgstr "Призупиняти, коли вікна закривають стільницю"
+
+msgid "There is no point in drawing what you cannot see. Konway stops and keeps its last picture until the desktop is visible again."
+msgstr "Немає сенсу малювати те, чого не видно. Konway зупиняється й зберігає останнє зображення, доки стільницю знову не буде видно."
+
+msgid "Pause once this much is covered"
+msgstr "Призупиняти, коли закрито стільки"
+
+msgid "Konway pauses only when windows cover the whole screen."
+msgstr "Konway призупиняється, лише коли вікна закривають увесь екран."
+
+msgid "Konway keeps running until windows cover %1% of the screen, like the one in the picture. Smaller windows never stop it."
+msgstr "Konway працює, доки вікна не закриють %1% екрана, як вікно на малюнку. Менші вікна ніколи його не зупинять."
+
+msgid "All windows open on the same screen count together, and a maximized window counts as the whole screen. Minimized windows and panels do not count. While you are on the desktop or a panel, Konway keeps running."
+msgstr "Усі вікна, відкриті на одному екрані, рахуються разом, а максимізоване вікно вважається цілим екраном. Мінімізовані вікна й панелі не враховуються. Поки ви на стільниці або панелі, Konway працює."
+
+msgid "Also pause whenever you use another app"
+msgstr "Призупиняти й під час роботи з іншою програмою"
+
+msgid "Stops as soon as any window has the focus, however small it is. Konway then runs only while you are on the desktop or a panel."
+msgstr "Зупиняється, щойно активним стає будь-яке вікно, навіть найменше. Тоді Konway працює, лише поки ви на стільниці або панелі."
+
+msgid "Fine-tuning"
+msgstr "Точне налаштування"
+
+msgid "Coarser world"
+msgstr "Грубіший світ"
+
+msgid "Makes every cell this many times larger, so there is less to compute. The Cell size setting stays as it is."
+msgstr "Збільшує кожну клітинку в стільки разів, тож обчислень менше. Параметр «Розмір клітинок» не змінюється."
+
+msgctxt "multiplier"
+msgid "%1×"
+msgstr "%1×"
+
+msgid "Wake up only as often as needed"
+msgstr "Прокидатися лише за потреби"
+
+msgid "Matches Konway's internal timer to the speed you chose. Best left on."
+msgstr "Узгоджує внутрішній таймер Konway з вибраною швидкістю. Краще лишити увімкненим."
+
+msgid "Timer rate"
+msgstr "Частота таймера"
+
+msgid "How many times per second Konway checks whether a step is due."
+msgstr "Скільки разів за секунду Konway перевіряє, чи час зробити крок."
+
+msgid "Show technical details on the desktop"
+msgstr "Показувати технічні подробиці на стільниці"
+
+msgid "Adds an overlay and writes to the system log. Useful when you report a problem."
+msgstr "Додає інформаційну накладку й пише до журналу системи. Корисно, коли ви повідомляєте про проблему."
+
+msgid "Classic Life"
+msgstr "Класичне життя"
+
+msgid "Conway's original. Gliders travel, small groups blink, crowds rise and calm down again."
+msgstr "Оригінал Конвея. Планери мандрують, невеликі групи блимають, натовпи ростуть і знову затихають."
+
+msgid "Konway is made for this one"
+msgstr "Konway створено саме для цього правила"
+
+msgid "High Life"
+msgstr "High Life"
+
+msgid "Like Classic Life, but a little more fertile. Some shapes copy themselves."
+msgstr "Як класичне життя, але трохи плідніше. Деякі фігури копіюють самі себе."
+
+msgid "Day & Night"
+msgstr "День і ніч"
+
+msgid "Cells gather into large islands with restless shores."
+msgstr "Клітинки збираються у великі острови з неспокійними берегами."
+
+msgid "Maze"
+msgstr "Лабіринт"
+
+msgid "Corridors grow until they fill the screen, then almost everything stands still."
+msgstr "Коридори ростуть, доки не заповнять екран, а тоді майже все завмирає."
+
+msgid "Lace"
+msgstr "Мереживо"
+
+msgid "Cells never die. A lace pattern spreads until there is no room left."
+msgstr "Клітинки ніколи не вмирають. Мереживо розростається, доки не скінчиться місце."
+
+msgid "Sparks"
+msgstr "Іскри"
+
+msgid "Every cell lives for a single step, so the screen keeps bursting."
+msgstr "Кожна клітинка живе лише один крок, тож екран увесь час іскрить."
+
+msgid "Flickers strongly"
+msgstr "Сильно блимає"
+
+msgid "Everything dies out. Only the new cells Konway adds will show up briefly."
+msgstr "Усе вимирає. Ненадовго з'являтимуться лише нові клітинки, які додасть Konway."
+
+msgid "The screen flickers strongly. This is tiring to look at and can be risky for people sensitive to flashing light."
+msgstr "Екран сильно блимає. Дивитися на це втомливо, а людям, чутливим до миготливого світла, може бути небезпечно."
+
+msgid "Cells fill almost the whole screen and stay."
+msgstr "Клітинки заповнюють майже весь екран і лишаються."
+
+msgid "After a while almost everything stands still."
+msgstr "За якийсь час майже все завмирає."
+
+msgid "Life settles down, with a little movement here and there."
+msgstr "Життя затихає, лише подекуди лишається трохи руху."
+
+msgid "The world stays in motion."
+msgstr "Світ лишається в русі."
+
+msgctxt "list of numbers, %1 is '2, 3' and %2 is the last one"
+msgid "%1 or %2"
+msgstr "%1 або %2"
+
+msgid "An empty spot always stays empty."
+msgstr "Порожнє місце завжди лишається порожнім."
+
+msgid "A new cell is born on an empty spot when exactly %1 of the 8 neighbors are alive."
+msgstr "На порожньому місці народжується нова клітинка, коли з 8 сусідів живі рівно %1."
+
+msgid "Every living cell dies in the next step."
+msgstr "Кожна жива клітинка помирає на наступному кроці."
+
+msgid "A living cell never dies."
+msgstr "Жива клітинка ніколи не помирає."
+
+msgid "A living cell stays alive with %1 living neighbors. Otherwise it dies."
+msgstr "Жива клітинка лишається живою, якщо живих сусідів %1. Інакше вона помирає."
+
+msgid "How the world works"
+msgstr "Як влаштований світ"
+
+msgid "Birth"
+msgstr "Народження"
+
+msgid "The right number of neighbors brings an empty spot to life."
+msgstr "Потрібна кількість сусідів оживляє порожнє місце."
+
+msgid "Staying alive"
+msgstr "Виживання"
+
+msgid "With enough company, a cell lives on."
+msgstr "У достатньому товаристві клітинка живе далі."
+
+msgid "Dying"
+msgstr "Смерть"
+
+msgid "Too lonely or too crowded, and it dies."
+msgstr "Надто самотньо або надто тісно — і клітинка помирає."
+
+msgid "In every step, each cell counts how many of the 8 cells around it are alive. A rule is simply a list of which numbers mean birth and which mean staying alive. The pictures show Classic Life."
+msgstr "На кожному кроці кожна клітинка рахує, скільки з 8 клітинок навколо неї живі. Правило — це просто список чисел, що означають народження, і чисел, що означають виживання. На малюнках показано класичне життя."
+
+msgid "Choose a rule"
+msgstr "Виберіть правило"
+
+msgctxt "%1 is the name of a rule"
+msgid "%1 in words"
+msgstr "%1 словами"
+
+msgid "Your own rule in words"
+msgstr "Ваше правило словами"
+
+msgctxt "%1 is a sentence about how a rule behaves"
+msgid "What to expect: %1"
+msgstr "Чого чекати: %1"
+
+msgid "Make your own rule"
+msgstr "Створіть власне правило"
+
+msgid "Switch the numbers on and off and watch the preview above. In each picture the middle square is the cell itself, and the filled dots are its living neighbors."
+msgstr "Вмикайте й вимикайте числа та стежте за переглядом угорі. На кожному малюнку середній квадрат — це сама клітинка, а зафарбовані крапки — її живі сусіди."
+
+msgid "A new cell is born when it has this many living neighbors:"
+msgstr "Нова клітинка народжується, коли має стільки живих сусідів:"
+
+msgid "Born with %1 living neighbor"
+msgid_plural "Born with %1 living neighbors"
+msgstr[0] "Народжується при %1 живому сусіді"
+msgstr[1] "Народжується при %1 живих сусідах"
+msgstr[2] "Народжується при %1 живих сусідах"
+
+msgid "A living cell stays alive when it has this many living neighbors:"
+msgstr "Жива клітинка лишається живою, коли має стільки живих сусідів:"
+
+msgid "Stays alive with %1 living neighbor"
+msgid_plural "Stays alive with %1 living neighbors"
+msgstr[0] "Виживає при %1 живому сусіді"
+msgstr[1] "Виживає при %1 живих сусідах"
+msgstr[2] "Виживає при %1 живих сусідах"
+
+msgid "Good to know"
+msgstr "Варто знати"
+
+msgid "Gliders, guns and the other ready-made patterns are built for Classic Life. With another rule, Konway adds small random groups instead."
+msgstr "Планери, рушниці та інші готові візерунки створено для класичного життя. За іншого правила Konway додає замість них невеликі випадкові групи."
+
+msgid "Back to Classic Life"
+msgstr "Повернутися до класичного життя"
+
+msgid "Rule code"
+msgstr "Код правила"
+
+msgid "The usual short form, for rules you find online: birth numbers after B, staying-alive numbers after S."
+msgstr "Звичайний короткий запис правил, які трапляються в інтернеті: числа народження після B, числа виживання після S."
+
+msgid "Not a valid code, so the rule stays as it is. It should look like B3/S23."
+msgstr "Код неправильний, тож правило лишається, як є. Він має виглядати як B3/S23."
+
+msgctxt "description of the wallpaper"
+msgid "Conway's Game of Life as a live wallpaper, simulated on the GPU."
+msgstr "Гра «Життя» Конвея у вигляді живих шпалер, обчислена на відеокартці."

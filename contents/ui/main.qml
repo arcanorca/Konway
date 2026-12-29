@@ -2109,7 +2109,7 @@ WallpaperItem {
         width: Math.min(parent.width * 0.7, 640)
         wrapMode: Text.WordWrap
         horizontalAlignment: Text.AlignHCenter
-        text: "Konway needs hardware-accelerated graphics (OpenGL or Vulkan), but Plasma is using software rendering on this system."
+        text: visible ? L10n.trIn(root.cfgString("language", ""), "Konway needs hardware-accelerated graphics (OpenGL or Vulkan), but Plasma is using software rendering on this system.") : ""
         color: cfgAliveColor
         font.pixelSize: 18
     }

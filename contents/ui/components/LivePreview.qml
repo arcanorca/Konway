@@ -1,110 +1,237 @@
 import QtQuick
 import QtQuick.Controls as QQC2
-import QtQuick.Layouts
 import org.kde.kirigami as Kirigami
+import "../lib/looks.js" as Looks
 
-// Miniature wallpaper that reflects the current palette, cell style and fade.
+// A small running world drawn with the wallpaper's own shaders, so colors, cell size,
+// speed and rule look exactly as they will on the desktop.
 Rectangle {
     id: preview
 
-    property color bgColor: "#1A1A1A"
-    property color deadColor: "#1A1A1A"
+    property string look: "Classic"
+    property bool colorFromKin: false
+    property string dye: "Madder"
+    property string pattern: "Diamond"
+    property bool smoothMotion: true
     property color aliveColor: "#50C878"
-    property string shape: "Go Board"
-    property bool fade: true
+    property color deadColor: "#1A1A1A"
+    property color groundColor: "#1A1A1A"
+    property string cellShape: "Go Board"
+    property int fadeTicks: 1
+    property bool fading: true
+    property bool safe: false
+    property real contrast: 1.0
+    property real saturation: 1.0
+    property int cellSize: 10
+    property real stepsPerSecond: 3
+    property int bornMask: 8
+    property int surviveMask: 12
+    property bool wrap: true
+    // 0 .. 1, or negative to add nothing after the start.
+    property real liveliness: 0.5
+    property real dim: 0.0
 
-    readonly property int cols: 30
-    readonly property int rows: 9
-    // Hand-placed scene: glider, blinker, block, a toad and two fading cells.
-    readonly property var aliveCells: [
-        [3, 1], [4, 2], [2, 3], [3, 3], [4, 3],
-        [10, 5], [11, 5], [12, 5],
-        [17, 2], [18, 2], [17, 3], [18, 3],
-        [23, 5], [24, 5], [25, 5], [22, 6], [23, 6], [24, 6],
-        [27, 1], [27, 2], [27, 3]
-    ]
-    readonly property var dyingCells: [[3, 2], [2, 1], [11, 4], [11, 6], [26, 2]]
+    readonly property bool living: look !== "Classic"
+    readonly property var lookColors: Looks.overlayColors(look, dye)
+    readonly property bool windowOpen: Window.visibility !== Window.Hidden
+    readonly property bool canDraw: GraphicsInfo.api !== GraphicsInfo.Software
+    // Tall cells would leave only a few rows, too few for anything to live in, so the
+    // world may be larger than the visible part.
+    readonly property int gridW: Math.max(24, Math.ceil(width / cellSize))
+    readonly property int gridH: Math.max(24, Math.ceil(height / cellSize))
 
-    implicitWidth: Kirigami.Units.gridUnit * 24
-    implicitHeight: Kirigami.Units.gridUnit * 4.5
-    Layout.fillWidth: true
-    Layout.preferredHeight: Kirigami.Units.gridUnit * 4.5
-    Layout.maximumWidth: Kirigami.Units.gridUnit * 30
-    radius: 6
-    color: bgColor
+    property int generation: 0
+    property int quietSteps: 0
+    property bool seeding: true
+    property real randomSeed: Math.random() * 1000
+
+    color: living ? lookColors.ground : groundColor
+    radius: 5
     clip: true
-    border.width: 1
-    border.color: Qt.alpha(Kirigami.Theme.textColor, 0.2)
 
-    onBgColorChanged: canvas.requestPaint()
-    onDeadColorChanged: canvas.requestPaint()
-    onAliveColorChanged: canvas.requestPaint()
-    onShapeChanged: canvas.requestPaint()
-    onFadeChanged: canvas.requestPaint()
+    function restart() {
+        seeding = true;
+        randomSeed = Math.random() * 1000;
+        generation = 0;
+        quietSteps = 0;
+        stampCells.model = [];
+        world.scheduleUpdate();
+    }
 
-    Component.onCompleted: canvas.requestPaint()
+    // A handful of random cells somewhere, as the wallpaper's own injections do.
+    function plant() {
+        const left = Math.floor(Math.random() * Math.max(1, gridW - 6));
+        const top = Math.floor(Math.random() * Math.max(1, gridH - 6));
+        const cells = [];
+        for (let y = 0; y < 5; ++y) {
+            for (let x = 0; x < 5; ++x) {
+                if (Math.random() < 0.45) {
+                    cells.push({ px: left + x, py: top + y });
+                }
+            }
+        }
+        stampCells.model = cells;
+    }
 
-    Canvas {
+    function step() {
+        if (generation >= 400) {
+            restart();
+            return;
+        }
+        seeding = false;
+        stampCells.model = [];
+        quietSteps += 1;
+        if (liveliness >= 0 && quietSteps > 26 - 20 * liveliness) {
+            quietSteps = 0;
+            plant();
+        }
+        generation += 1;
+        world.scheduleUpdate();
+        surface.worldStepped();
+    }
+
+    onGridWChanged: Qt.callLater(restart)
+    onGridHChanged: Qt.callLater(restart)
+    onLivingChanged: Qt.callLater(restart)
+    onBornMaskChanged: Qt.callLater(restart)
+    onSurviveMaskChanged: Qt.callLater(restart)
+    Component.onCompleted: restart()
+
+    Timer {
+        interval: 1000 / Math.max(0.2, preview.stepsPerSecond)
+        repeat: true
+        running: preview.canDraw && preview.windowOpen && preview.visible && preview.width > 8 && preview.height > 8
+        onTriggered: preview.step()
+    }
+
+    ShaderEffect {
+        id: stepPass
+        visible: false
+        width: preview.gridW
+        height: preview.gridH
+
+        // The world feeds itself, and that loop would keep these items attached to a window
+        // that is being destroyed, which crashes Plasma. So it is cut when the window closes.
+        property var prevState: preview.windowOpen ? world : null
+        property var stampTexture: stampSource
+        property vector2d texSize: Qt.vector2d(preview.gridW, preview.gridH)
+        property real density: 0.12
+        property real randomSeed: preview.randomSeed
+        property real wrapEdges: preview.wrap ? 1.0 : 0.0
+        property real seedMode: preview.seeding ? 1.0 : 0.0
+        property real applyStamp: stampCells.count > 0 ? 1.0 : 0.0
+        property real bornMask: preview.bornMask
+        property real surviveMask: preview.surviveMask
+        property vector4d clockRect: Qt.vector4d(0, 0, 0, 0)
+        property real clockEnabled: 0.0
+        property real clockPad: 0.0
+        property real dyingDecayStep: 1.0 / Math.max(1, preview.fadeTicks)
+        property real lineage: preview.living ? 1.0 : 0.0
+        property real lineageEpoch: (preview.generation * 0.0137) % 1.0
+
+        fragmentShader: Qt.resolvedUrl("../../shaders/life_step.frag.qsb")
+    }
+
+    ShaderEffectSource {
+        id: world
+        visible: false
+        sourceItem: stepPass
+        live: false
+        recursive: true
+        smooth: false
+        textureSize: Qt.size(preview.gridW, preview.gridH)
+    }
+
+    Rectangle {
+        id: stampBoard
+        visible: false
+        width: preview.gridW
+        height: preview.gridH
+        color: "black"
+
+        Repeater {
+            id: stampCells
+            model: []
+            delegate: Rectangle {
+                required property var modelData
+                x: modelData.px
+                y: modelData.py
+                width: 1
+                height: 1
+                color: "white"
+                antialiasing: false
+            }
+        }
+    }
+
+    ShaderEffectSource {
+        id: stampSource
+        visible: false
+        sourceItem: stampBoard
+        smooth: false
+        textureSize: Qt.size(preview.gridW, preview.gridH)
+    }
+
+    Item {
         id: canvas
+        anchors.centerIn: parent
+        width: preview.gridW * preview.cellSize
+        height: preview.gridH * preview.cellSize
+        visible: preview.canDraw
+
+        ShaderEffect {
+            anchors.fill: parent
+            visible: !preview.living
+
+            property var stateTexture: world
+            property var prevStateTexture: world
+            property color aliveColor: preview.aliveColor
+            property color deadColor: preview.deadColor
+            property color backgroundColor: preview.groundColor
+            property real contrast: preview.safe ? preview.contrast : 1.0
+            property real safeMode: preview.safe ? 1.0 : 0.0
+            property real safeSaturation: preview.saturation
+            property real dyingPower: preview.fading ? 0.5 : 0.0
+            property vector2d texSize: Qt.vector2d(preview.gridW, preview.gridH)
+            property real cellShapeMode: preview.cellShape === "Go Board" ? 2.0 : (preview.cellShape === "Circle" ? 1.0 : 0.0)
+            property real goBoardGrid: preview.cellShape === "Go Board" ? 1.0 : 0.0
+
+            fragmentShader: Qt.resolvedUrl("../../shaders/visualize.frag.qsb")
+        }
+
+        LivingSurface {
+            id: surface
+            anchors.fill: parent
+            visible: preview.living
+            style: preview.look
+            stateTexture: world
+            gridSize: Qt.vector2d(preview.gridW, preview.gridH)
+            colorFromKin: preview.colorFromKin
+            dye: preview.dye
+            pattern: preview.pattern
+            smoothMotion: preview.smoothMotion
+            stepsPerSecond: preview.stepsPerSecond
+            contrast: preview.safe ? preview.contrast : 1.0
+            saturation: preview.safe ? preview.saturation : 1.0
+        }
+    }
+
+    Rectangle {
         anchors.fill: parent
-        onWidthChanged: requestPaint()
-        onHeightChanged: requestPaint()
+        color: Qt.darker(preview.color, 3.0)
+        opacity: preview.dim
+        visible: preview.dim > 0
+    }
 
-        function mix(a, b, t) {
-            return Qt.rgba(a.r + (b.r - a.r) * t, a.g + (b.g - a.g) * t, a.b + (b.b - a.b) * t, 1.0);
-        }
-
-        onPaint: {
-            const ctx = getContext("2d");
-            ctx.clearRect(0, 0, width, height);
-            const cell = Math.min(width / preview.cols, height / preview.rows);
-            const ox = (width - cell * preview.cols) / 2;
-            const oy = (height - cell * preview.rows) / 2;
-            const round = preview.shape !== "Square";
-            const dyingColor = mix(preview.deadColor, preview.aliveColor, 0.5);
-
-            function drawCell(x, y, color) {
-                ctx.fillStyle = color;
-                const px = ox + x * cell;
-                const py = oy + y * cell;
-                if (round) {
-                    ctx.beginPath();
-                    ctx.arc(px + cell / 2, py + cell / 2, cell * 0.42, 0, Math.PI * 2);
-                    ctx.fill();
-                } else {
-                    ctx.fillRect(px + 0.5, py + 0.5, cell - 1, cell - 1);
-                }
-            }
-
-            for (let y = 0; y < preview.rows; ++y) {
-                for (let x = 0; x < preview.cols; ++x) {
-                    drawCell(x, y, preview.deadColor);
-                }
-            }
-
-            if (preview.shape === "Go Board") {
-                ctx.strokeStyle = Qt.rgba(1, 1, 1, 0.07);
-                ctx.lineWidth = 1;
-                ctx.beginPath();
-                for (let gx = 0; gx <= preview.cols; ++gx) {
-                    ctx.moveTo(ox + gx * cell, oy);
-                    ctx.lineTo(ox + gx * cell, oy + preview.rows * cell);
-                }
-                for (let gy = 0; gy <= preview.rows; ++gy) {
-                    ctx.moveTo(ox, oy + gy * cell);
-                    ctx.lineTo(ox + preview.cols * cell, oy + gy * cell);
-                }
-                ctx.stroke();
-            }
-
-            if (preview.fade) {
-                for (let d = 0; d < preview.dyingCells.length; ++d) {
-                    drawCell(preview.dyingCells[d][0], preview.dyingCells[d][1], dyingColor);
-                }
-            }
-            for (let a = 0; a < preview.aliveCells.length; ++a) {
-                drawCell(preview.aliveCells[a][0], preview.aliveCells[a][1], preview.aliveColor);
-            }
-        }
+    QQC2.Label {
+        anchors.centerIn: parent
+        width: parent.width - Kirigami.Units.gridUnit * 2
+        visible: !preview.canDraw
+        horizontalAlignment: Text.AlignHCenter
+        wrapMode: Text.WordWrap
+        color: "white"
+        style: Text.Outline
+        styleColor: "black"
+        text: L10n.tr("Konway needs hardware-accelerated graphics (OpenGL or Vulkan), but Plasma is using software rendering on this system.")
     }
 }

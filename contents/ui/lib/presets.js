@@ -1,6 +1,7 @@
 .pragma library
 
 var defaults = {
+    language: "",
     preset: "Balanced",
     debugLogging: false,
     reseedRequest: "",

@@ -1,173 +1,207 @@
 import QtQuick
 import QtQuick.Controls as QQC2
 import QtQuick.Layouts
+import QtQuick.Window
 import org.kde.kirigami as Kirigami
 import "components"
 import "lib/clockFormat.js" as ClockFormat
+import "lib/languages.js" as Languages
 
-Kirigami.ScrollablePage {
+PageScroll {
     id: page
-    property var cfg
 
-    title: i18n("General")
-
-    readonly property var clockSizeOptions: [
-        { "label": i18n("Pocket"), "scale": 0.35 },
-        { "label": i18n("Wristwatch"), "scale": 0.55 },
-        { "label": i18n("Desk Clock"), "scale": 0.75 },
-        { "label": i18n("Wall Clock"), "scale": 1.00 },
-        { "label": i18n("Tower Clock"), "scale": 1.35 },
-        { "label": i18n("Monument"), "scale": 1.75 },
-        { "label": i18n("Monument+"), "scale": 2.00 }
-    ]
-
+    readonly property var clockSizes: [0.35, 0.55, 0.75, 1.00, 1.35, 1.75, 2.00]
     readonly property bool clockOn: cfg.cfg_clockMode === "Hybrid Local Time"
     readonly property bool twelveHour: cfg.cfg_clockHourFormat === "12h"
-    readonly property string clockPreview: {
-        // 21:05 shows the difference between both formats at a glance.
-        const f = ClockFormat.formatClock(new Date(2026, 0, 1, 21, 5), {
-            hour12: twelveHour,
-            showAmPm: cfg.cfg_clockShowAmPm,
-            leadingZero: cfg.cfg_clockLeadingZero
-        });
-        return f.suffix.length > 0 ? f.text + " " + f.suffix : f.text;
-    }
 
-    function applyPresetAndReseed(presetId) {
-        cfg.applyPracticalPreset(presetId);
-        cfg.triggerReseed();
-    }
+    readonly property var profileText: ({
+        "Zen": { title: L10n.tr("Zen"), description: L10n.tr("Slow and soft, with large cells. For a calm background.") },
+        "Balanced": { title: L10n.tr("Balanced"), description: L10n.tr("Always something going on, never in the way. A good start.") },
+        "Lively": { title: L10n.tr("Lively"), description: L10n.tr("Small, quick cells and a busy screen.") }
+    })
 
-    function nearestClockSizeIndexFor(scaleValue) {
+    function clockSizeIndex(scale) {
         let nearest = 0;
-        let bestDistance = 999.0;
-        const current = Number(scaleValue);
-        for (let i = 0; i < clockSizeOptions.length; ++i) {
-            const d = Math.abs(current - Number(clockSizeOptions[i].scale));
-            if (d < bestDistance) {
-                bestDistance = d;
+        for (let i = 1; i < clockSizes.length; ++i) {
+            if (Math.abs(scale - clockSizes[i]) < Math.abs(scale - clockSizes[nearest])) {
                 nearest = i;
             }
         }
         return nearest;
     }
 
-    Kirigami.FormLayout {
-        width: parent.width
-
-        Kirigami.Separator {
-            Kirigami.FormData.isSection: true
-            Kirigami.FormData.label: i18n("Profile")
-        }
+    SettingGroup {
+        title: L10n.tr("Choose a profile")
+        description: L10n.tr("A profile sets speed, cell size and activity in one go. You can fine-tune everything on the other tabs.")
 
         GridLayout {
             Layout.fillWidth: true
-            columnSpacing: Kirigami.Units.smallSpacing
-            rowSpacing: Kirigami.Units.smallSpacing
-            uniformCellWidths: true
-            columns: page.width < Kirigami.Units.gridUnit * 26 ? 2
-                     : (page.width < Kirigami.Units.gridUnit * 40 ? 3 : 5)
+            columns: page.narrow ? 1 : 3
+            columnSpacing: Kirigami.Units.largeSpacing
+            rowSpacing: Kirigami.Units.largeSpacing
 
             Repeater {
-                model: cfg.practicalPresetOrder
-                delegate: PresetCard {
+                model: page.cfg.practicalPresetOrder
+                delegate: ChoiceCard {
+                    id: profileCard
                     required property string modelData
-                    Layout.fillWidth: true
-                    title: modelData
-                    tagline: cfg.presetTagline(modelData)
-                    iconName: cfg.presetIcon(modelData)
-                    selected: cfg.cfg_preset === modelData
-                    onClicked: page.applyPresetAndReseed(modelData)
+                    readonly property var profile: page.cfg.practicalPresets[modelData]
+
+                    title: page.profileText[modelData].title
+                    description: page.profileText[modelData].description
+                    note: L10n.trp("%1 step per second", "%1 steps per second", profile.tps)
+                    selected: page.cfg.cfg_preset === modelData
+                    onClicked: page.cfg.applyPracticalPreset(modelData)
+
+                    LifeThumb {
+                        anchors.fill: parent
+                        columns: Math.max(10, Math.round(width / profileCard.profile.cellSize * 1.6))
+                        stepsPerSecond: profileCard.profile.tps
+                        density: 0.12 + profileCard.profile.liveliness * 0.3
+                        color: page.cfg.groundColor
+                        aliveColor: page.cfg.inkColor
+                    }
                 }
             }
         }
 
-        Hint {
-            text: cfg.presetDescription(cfg.cfg_preset)
+        QQC2.Label {
+            Layout.fillWidth: true
+            visible: page.cfg.cfg_preset === "Custom"
+            text: L10n.tr("You are using your own mix. Choosing a profile replaces its speed, cell size and activity.")
+            wrapMode: Text.WordWrap
+            font: Kirigami.Theme.smallFont
+            opacity: 0.8
         }
 
+        SettingRow {
+            title: L10n.tr("Start a new world")
+            description: L10n.tr("Clears the desktop and scatters new cells, right away.")
 
-        QQC2.Button {
-            text: i18n("Reseed Simulation")
-            icon.name: "view-refresh"
-            onClicked: cfg.triggerReseed()
+            QQC2.Button {
+                text: L10n.tr("New World")
+                icon.name: "view-refresh"
+                onClicked: page.cfg.triggerReseed()
+            }
         }
+    }
 
+    SettingGroup {
+        title: L10n.tr("Clock")
 
-        Kirigami.Separator {
-            Kirigami.FormData.isSection: true
-            Kirigami.FormData.label: i18n("Clock")
-        }
-
-        QQC2.Switch {
-            Kirigami.FormData.label: i18n("Show clock:")
-            text: checked ? i18n("On") : i18n("Off")
+        SwitchRow {
+            title: L10n.tr("Show a clock in the middle of the world")
+            description: L10n.tr("Drawn from cells. Life flows around it and never covers it.")
             checked: page.clockOn
-            onToggled: cfg.cfg_clockMode = checked ? "Hybrid Local Time" : "Off"
+            onToggled: on => page.cfg.cfg_clockMode = on ? "Hybrid Local Time" : "Off"
         }
 
+        GridLayout {
+            Layout.fillWidth: true
+            visible: page.clockOn
+            columns: page.narrow ? 1 : 2
+            columnSpacing: Kirigami.Units.largeSpacing * 2
+            rowSpacing: Kirigami.Units.largeSpacing
 
-        RowLayout {
-            Kirigami.FormData.label: i18n("Time format:")
-            enabled: page.clockOn
-            spacing: Kirigami.Units.largeSpacing
-
-            Segmented {
-                Layout.fillWidth: false
-                options: [
-                    { "id": "24h", "label": i18n("24-hour") },
-                    { "id": "12h", "label": i18n("12-hour") }
-                ]
-                current: cfg.cfg_clockHourFormat
-                onPicked: function (id) { cfg.cfg_clockHourFormat = id; }
+            ClockPicture {
+                Layout.alignment: Qt.AlignHCenter | Qt.AlignTop
+                screenColor: page.cfg.groundColor
+                inkColor: page.cfg.inkColor
+                clockScale: page.clockSizes[page.clockSizeIndex(page.cfg.cfg_clockScale)]
+                cellSize: page.cfg.cfg_cellSize * page.cfg.cfg_simDownscale
+                time: ClockFormat.formatClock(new Date(2026, 0, 1, 21, 5), {
+                    hour12: page.twelveHour,
+                    showAmPm: page.cfg.cfg_clockShowAmPm,
+                    leadingZero: page.cfg.cfg_clockLeadingZero
+                })
             }
 
-            QQC2.CheckBox {
-                enabled: page.twelveHour
-                text: i18n("AM/PM")
-                checked: cfg.cfg_clockShowAmPm
-                onToggled: cfg.cfg_clockShowAmPm = checked
-            }
+            ColumnLayout {
+                Layout.fillWidth: true
+                spacing: Kirigami.Units.largeSpacing
 
-            QQC2.CheckBox {
-                enabled: page.twelveHour
-                text: i18n("Leading zero")
-                checked: cfg.cfg_clockLeadingZero
-                onToggled: cfg.cfg_clockLeadingZero = checked
-            }
+                SliderRow {
+                    title: L10n.tr("Size")
+                    from: 0
+                    to: page.clockSizes.length - 1
+                    stepSize: 1
+                    value: page.clockSizeIndex(page.cfg.cfg_clockScale)
+                    formatter: v => L10n.trc("clock size, e.g. 4 of 7", "%1 of %2", Math.round(v) + 1, page.clockSizes.length)
+                    onValueEdited: v => page.cfg.cfg_clockScale = page.clockSizes[Math.round(v)]
+                }
 
-            QQC2.Label {
-                text: page.clockPreview
-                font.family: "monospace"
-                font.bold: true
+                SettingRow {
+                    title: L10n.tr("Hour format")
+
+                    Segmented {
+                        options: [
+                            { id: "24h", label: L10n.tr("24-hour") },
+                            { id: "12h", label: L10n.tr("12-hour") }
+                        ]
+                        current: page.twelveHour ? "12h" : "24h"
+                        onPicked: id => page.cfg.cfg_clockHourFormat = id
+                    }
+                }
+
+                SwitchRow {
+                    visible: page.twelveHour
+                    title: L10n.tr("Show AM or PM")
+                    checked: page.cfg.cfg_clockShowAmPm
+                    onToggled: on => page.cfg.cfg_clockShowAmPm = on
+                }
+
+                SwitchRow {
+                    visible: page.twelveHour
+                    title: L10n.tr("Two digits for the hour, as in 09:05")
+                    checked: page.cfg.cfg_clockLeadingZero
+                    onToggled: on => page.cfg.cfg_clockLeadingZero = on
+                }
+
+                SwitchRow {
+                    title: L10n.tr("Keep time while Konway is paused")
+                    checked: page.cfg.cfg_clockWhilePaused
+                    onToggled: on => page.cfg.cfg_clockWhilePaused = on
+                }
             }
         }
+    }
 
-        QQC2.CheckBox {
-            Kirigami.FormData.label: i18n("When paused:")
-            enabled: page.clockOn
-            text: i18n("Keep the clock visible and ticking")
-            checked: cfg.cfg_clockWhilePaused
-            onToggled: cfg.cfg_clockWhilePaused = checked
-        }
+    SettingGroup {
+        title: L10n.tr("Language")
 
-        SliderRow {
-            id: clockSizeRow
-            Kirigami.FormData.label: i18n("Clock size:")
-            enabled: page.clockOn
-            from: 0
-            to: Math.max(0, page.clockSizeOptions.length - 1)
-            stepSize: 1
-            snap: true
-            value: page.nearestClockSizeIndexFor(cfg.cfg_clockScale)
-            formatter: function (v) {
-                const i = Math.max(0, Math.min(page.clockSizeOptions.length - 1, Math.round(v)));
-                return page.clockSizeOptions[i].label;
+        SettingRow {
+            title: L10n.tr("Language of Konway")
+            description: L10n.tr("Changes only Konway's texts. The rest of your system stays as it is.")
+
+            Kirigami.Icon {
+                Layout.preferredWidth: Kirigami.Units.iconSizes.smallMedium
+                Layout.preferredHeight: Kirigami.Units.iconSizes.smallMedium
+                source: "preferences-desktop-locale"
             }
-            onValueEdited: function (v) {
-                const i = Math.max(0, Math.min(page.clockSizeOptions.length - 1, Math.round(v)));
-                cfg.cfg_clockScale = Number(page.clockSizeOptions[i].scale);
+
+            QQC2.ComboBox {
+                Layout.preferredWidth: Kirigami.Units.gridUnit * 13
+                wheelEnabled: false
+                model: [{ code: "", name: L10n.tr("System language (%1)", Languages.nameOf(L10n.systemLanguage)) }].concat(Languages.list)
+                textRole: "name"
+                currentIndex: Math.max(0, model.findIndex(entry => entry.code === page.cfg.cfg_language))
+                Accessible.name: L10n.tr("Language of Konway")
+                onActivated: index => {
+                    page.cfg.cfg_language = model[index].code;
+                    currentIndex = Qt.binding(() => Math.max(0, model.findIndex(entry => entry.code === page.cfg.cfg_language)));
+                }
             }
         }
+    }
+
+    QQC2.Label {
+        Layout.fillWidth: true
+        visible: page.cfg.currentConwayQuote.length > 0
+        text: "“" + page.cfg.currentConwayQuote + "”\n— John Horton Conway"
+        horizontalAlignment: Text.AlignHCenter
+        wrapMode: Text.WordWrap
+        font.pointSize: Kirigami.Theme.smallFont.pointSize
+        font.italic: true
+        opacity: 0.7
     }
 }

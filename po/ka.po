@@ -1,0 +1,858 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Konway\n"
+"Report-Msgid-Bugs-To: \n"
+"Language: ka\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Konway needs hardware-accelerated graphics (OpenGL or Vulkan), but Plasma is using software rendering on this system."
+msgstr "Konway-ს სჭირდება აპარატურულად აჩქარებული გრაფიკა (OpenGL ან Vulkan), მაგრამ Plasma ამ სისტემაზე პროგრამულ რენდერს იყენებს."
+
+msgctxt "percentage"
+msgid "%1%"
+msgstr "%1%"
+
+msgctxt "@title:tab"
+msgid "Start"
+msgstr "დასაწყისი"
+
+msgctxt "@title:tab"
+msgid "Look"
+msgstr "იერსახე"
+
+msgctxt "@title:tab"
+msgid "Life"
+msgstr "სიცოცხლე"
+
+msgctxt "@title:tab"
+msgid "Rules"
+msgstr "წესები"
+
+msgctxt "@title:tab"
+msgid "Comfort"
+msgstr "სიმშვიდე"
+
+msgctxt "@title:tab"
+msgid "Power"
+msgstr "კვება"
+
+msgid "Live preview at real size"
+msgstr "ცოცხალი ესკიზი ნამდვილ ზომაში"
+
+msgid "Show advanced settings"
+msgstr "დამატებითი პარამეტრების ჩვენება"
+
+msgid "Reset This Tab"
+msgstr "ამ ჩანართის დაბრუნება"
+
+msgid "Reset All…"
+msgstr "ყველაფრის დაბრუნება…"
+
+msgid "Reset all settings?"
+msgstr "დავაბრუნო ყველა პარამეტრი?"
+
+msgid "Every Konway setting returns to its original value. Nothing changes on the desktop until you press Apply."
+msgstr "Konway-ის ყველა პარამეტრი საწყის მნიშვნელობას დაუბრუნდება. სამუშაო მაგიდაზე არაფერი შეიცვლება, სანამ „გადატარებას“ არ დააჭერთ."
+
+msgid "Gliders"
+msgstr "პლანერები"
+
+msgid "Spaceships"
+msgstr "კოსმოსური ხომალდები"
+
+msgid "Growth seeds"
+msgstr "ზრდის თესლები"
+
+msgid "Blinkers"
+msgstr "მოციმციმეები"
+
+msgid "Glider guns"
+msgstr "პლანერების ქვემეხები"
+
+msgid "Still shapes"
+msgstr "უძრავი ფორმები"
+
+msgid "Small shapes that cross the screen."
+msgstr "პატარა ფორმები, რომლებიც ეკრანს კვეთენ."
+
+msgid "Travelers"
+msgstr "მოგზაურები"
+
+msgid "A few cells that grow into a crowd."
+msgstr "რამდენიმე უჯრედი, რომელიც ბრბოდ იზრდება."
+
+msgid "One may appear when a world starts, firing gliders."
+msgstr "სამყაროს დასაწყისში შეიძლება ერთი გამოჩნდეს და პლანერები ისროლოს."
+
+msgid "Larger travelers."
+msgstr "უფრო დიდი მოგზაურები."
+
+msgid "Stay in place and pulse."
+msgstr "ადგილზე რჩებიან და პულსირებენ."
+
+msgid "Fire gliders without end."
+msgstr "უსასრულოდ ისვრიან პლანერებს."
+
+msgid "Quiet shapes that never change."
+msgstr "მშვიდი ფორმები, რომლებიც არასდროს იცვლება."
+
+msgid "Very quiet"
+msgstr "ძალიან მშვიდი"
+
+msgid "Calm"
+msgstr "მშვიდი"
+
+msgid "Moderate"
+msgstr "ზომიერი"
+
+msgid "Busy"
+msgstr "ხალისიანი"
+
+msgid "Very busy"
+msgstr "ძალიან ხალისიანი"
+
+msgid "Pace"
+msgstr "ტემპი"
+
+msgid "Speed"
+msgstr "სიჩქარე"
+
+msgid "How often the world takes a step. 1 to 3 is relaxing, above 6 is lively."
+msgstr "რამდენად ხშირად დგამს სამყარო ნაბიჯს. 1-დან 3-მდე დამამშვიდებელია, 6-ზე მეტი ხალისიანი."
+
+msgctxt "simulation steps per second"
+msgid "%1 per second"
+msgstr "%1 წამში"
+
+msgctxt "speed"
+msgid "Slow"
+msgstr "ნელა"
+
+msgctxt "speed"
+msgid "Fast"
+msgstr "სწრაფად"
+
+msgid "Keeping the world alive"
+msgstr "სამყაროს სიცოცხლის შენარჩუნება"
+
+msgid "Add new life"
+msgstr "ახალი სიცოცხლის დამატება"
+
+msgid "Left alone, every world calms down in the end. Konway can add new cells to keep it going."
+msgstr "თავის ნებაზე მიშვებული ყველა სამყარო ბოლოს წყნარდება. Konway-ს შეუძლია ახალი უჯრედების დამატება, რომ გაგრძელდეს."
+
+msgid "How much"
+msgstr "რამდენი"
+
+msgid "Higher values refill quiet areas sooner."
+msgstr "მაღალი მნიშვნელობები წყნარ ადგილებს უფრო მალე ავსებს."
+
+msgctxt "amount of new life"
+msgid "Quiet"
+msgstr "მშვიდი"
+
+msgctxt "amount of new life"
+msgid "Busy"
+msgstr "ხალისიანი"
+
+msgid "Where"
+msgstr "სად"
+
+msgid "Konway looks for areas that have gone quiet and adds life there."
+msgstr "Konway ეძებს მიწყნარებულ ადგილებს და სიცოცხლეს იქ ამატებს."
+
+msgid "New cells arrive at random places on a timer, as in older versions of Konway."
+msgstr "ახალი უჯრედები დროდადრო შემთხვევით ადგილებში ჩნდება, როგორც Konway-ის ძველ ვერსიებში."
+
+msgid "Quiet Areas"
+msgstr "წყნარი ადგილები"
+
+msgid "Anywhere"
+msgstr "ყველგან"
+
+msgid "Check every"
+msgstr "შემოწმება ყოველ"
+
+msgctxt "seconds"
+msgid "%1 s"
+msgstr "%1 წმ"
+
+msgid "Refill below"
+msgstr "შევსება, თუ ნაკლებია"
+
+msgid "New life arrives when fewer parts of the screen than this have living cells."
+msgstr "ახალი სიცოცხლე მოდის, როცა ეკრანის ცოცხალუჯრედებიანი ნაწილი ამაზე ნაკლებია."
+
+msgid "Surprise chance"
+msgstr "მოულოდნელობის ალბათობა"
+
+msgid "Chance that a check adds something even when the screen is full enough."
+msgstr "ალბათობა, რომ შემოწმება რამეს დაამატებს, თუნდაც ეკრანი საკმარისად სავსე იყოს."
+
+msgid "What may appear"
+msgstr "რა შეიძლება გამოჩნდეს"
+
+msgid "Small random groups. Gliders and other ready-made patterns need the Classic Life rule, which you can choose on the Rules tab."
+msgstr "პატარა შემთხვევითი ჯგუფები. პლანერებსა და სხვა მზა ნიმუშებს სჭირდება წესი „კლასიკური სიცოცხლე“, რომელსაც ჩანართში „წესები“ აირჩევთ."
+
+msgid "Pattern choice"
+msgstr "ნიმუშების არჩევა"
+
+msgid "Mixed"
+msgstr "შერეული"
+
+msgid "Famous patterns"
+msgstr "ცნობილი ნიმუშები"
+
+msgid "Small patterns"
+msgstr "პატარა ნიმუშები"
+
+msgid "Extra growth seeds"
+msgstr "მეტი ზრდის თესლი"
+
+msgid "Chance that a growth seed is chosen instead of another pattern."
+msgstr "ალბათობა, რომ სხვა ნიმუშის ნაცვლად ზრდის თესლი აირჩევა."
+
+msgid "Largest pattern"
+msgstr "ყველაზე დიდი ნიმუში"
+
+msgid "Patterns wider or taller than this are left out."
+msgstr "ამაზე განიერი ან მაღალი ნიმუშები გამოიტოვება."
+
+msgid "cells"
+msgstr "უჯრედი"
+
+msgid "No size limit"
+msgstr "ზომის შეზღუდვის გარეშე"
+
+msgid "Mouse"
+msgstr "თაგუნა"
+
+msgid "Draw on the desktop"
+msgstr "სამუშაო მაგიდაზე ხატვა"
+
+msgid "Click to release a glider, or hold and drag to paint living cells."
+msgstr "დააწკაპუნეთ პლანერის გასაშვებად, ან დააჭირეთ და გადაათრიეთ ცოცხალი უჯრედების დასახატად."
+
+msgid "Brush size"
+msgstr "ფუნჯის ზომა"
+
+msgid "World"
+msgstr "სამყარო"
+
+msgid "Endless edges"
+msgstr "უსასრულო კიდეები"
+
+msgid "What leaves the screen on one side comes back on the other."
+msgstr "რაც ეკრანს ერთი მხრიდან ტოვებს, მეორე მხრიდან ბრუნდება."
+
+msgid "Shapes break up when they reach the edge of the screen."
+msgstr "ფორმები იშლება, როცა ეკრანის კიდეს აღწევს."
+
+msgid "Cells at the start"
+msgstr "უჯრედები დასაწყისში"
+
+msgid "This is very crowded. Most cells will die in the first few steps."
+msgstr "აქ ძალიან ვიწროა. უჯრედების უმეტესობა პირველივე ნაბიჯებზე მოკვდება."
+
+msgid "How much of the screen is filled when a new world begins."
+msgstr "ეკრანის რა ნაწილია სავსე ახალი სამყაროს დასაწყისში."
+
+msgid "Pattern library"
+msgstr "ნიმუშების ბიბლიოთეკა"
+
+msgid "%1 patterns collected by Game of Life fans. Release one on the desktop to see it at work."
+msgstr "%1 ნიმუში, რომელიც სიცოცხლის თამაშის მოყვარულებმა შეაგროვეს. გაუშვით რომელიმე სამუშაო მაგიდაზე და ნახეთ, როგორ მუშაობს."
+
+msgid "Kind of pattern"
+msgstr "ნიმუშის სახეობა"
+
+msgid "All kinds"
+msgstr "ყველა სახეობა"
+
+msgctxt "pattern kind, width and height"
+msgid "%1, %2 × %3 cells"
+msgstr "%1, %2 × %3 უჯრედი"
+
+msgid "Release"
+msgstr "გაშვება"
+
+msgid "No patterns match"
+msgstr "შესაბამისი ნიმუში არ არის"
+
+msgid "Classic"
+msgstr "კლასიკური"
+
+msgid "Crisp cells in the colors you choose."
+msgstr "მკაფიო უჯრედები თქვენს მიერ არჩეულ ფერებში."
+
+msgid "Flow"
+msgstr "დინება"
+
+msgid "Soft shapes with colors that drift slowly across the screen."
+msgstr "რბილი ფორმები ფერებით, რომლებიც ეკრანზე ნელა მიცურავს."
+
+msgid "Every cell is a woven knot, colored by its family."
+msgstr "ყველა უჯრედი თავისი ოჯახის ფერის ნაქსოვი კვანძია."
+
+msgid "Kilim"
+msgstr "ფარდაგი"
+
+msgctxt "dark red natural dye"
+msgid "Madder"
+msgstr "ენდრო"
+
+msgctxt "dark blue natural dye"
+msgid "Indigo"
+msgstr "ინდიგო"
+
+msgctxt "undyed light wool"
+msgid "Wool"
+msgstr "მატყლი"
+
+msgctxt "woven pattern"
+msgid "Diamonds"
+msgstr "რომბები"
+
+msgctxt "woven pattern"
+msgid "Combs"
+msgstr "სავარცხლები"
+
+msgctxt "woven pattern"
+msgid "Hooks"
+msgstr "კაუჭები"
+
+msgctxt "woven pattern"
+msgid "Branches"
+msgstr "ტოტები"
+
+msgctxt "woven pattern"
+msgid "Hexagons"
+msgstr "ექვსკუთხედები"
+
+msgctxt "woven pattern"
+msgid "Crosses"
+msgstr "ჯვრები"
+
+msgctxt "woven pattern"
+msgid "Dancers"
+msgstr "მოცეკვავეები"
+
+msgctxt "woven pattern"
+msgid "Stars"
+msgstr "ვარსკვლავები"
+
+msgctxt "woven pattern"
+msgid "Plain"
+msgstr "უბრალო"
+
+msgid "Look"
+msgstr "იერსახე"
+
+msgid "Color comes from"
+msgstr "ფერის წყარო"
+
+msgid "Each cell inherits the color of the cells it was born from, so groups stay recognizable."
+msgstr "ყველა უჯრედი იმ უჯრედების ფერს იღებს, რომლებისგანაც დაიბადა, ამიტომ ჯგუფები გამოსაცნობი რჩება."
+
+msgid "Colors lie across the screen like light, and cells take the color of the place they are in."
+msgstr "ფერები ეკრანს სინათლესავით ედება და უჯრედები იმ ადგილის ფერს იღებენ, სადაც არიან."
+
+msgctxt "color comes from"
+msgid "Place"
+msgstr "ადგილი"
+
+msgctxt "color comes from"
+msgid "Family"
+msgstr "ოჯახი"
+
+msgid "Dye"
+msgstr "საღებავი"
+
+msgid "The natural dye that sets the ground and yarn colors."
+msgstr "ბუნებრივი საღებავი, რომელიც ფონისა და ძაფების ფერებს განსაზღვრავს."
+
+msgid "Pattern"
+msgstr "ორნამენტი"
+
+msgid "The motif woven into the ground. It stays still while the cells live on top of it."
+msgstr "ფონში ჩაქსოვილი მოტივი. ის უძრავია, უჯრედები კი მის ზემოდან ცხოვრობენ."
+
+msgid "Smooth changes"
+msgstr "რბილი ცვლილებები"
+
+msgid "Cells grow and fade instead of switching at once. Turn it off to save power."
+msgstr "უჯრედები იზრდება და ხუნდება, ნაცვლად ერთბაშად შეცვლისა. ენერგიის დასაზოგად გამორთეთ."
+
+msgid "Colors"
+msgstr "ფერები"
+
+msgid "Show All %1 Palettes"
+msgstr "ყველა პალიტრის ჩვენება (%1)"
+
+msgid "Show Fewer"
+msgstr "ნაკლების ჩვენება"
+
+msgid "Your own colors"
+msgstr "თქვენი საკუთარი ფერები"
+
+msgid "Change any of the three to make your own palette."
+msgstr "შეცვალეთ სამიდან ნებისმიერი და შექმენით საკუთარი პალიტრა."
+
+msgid "You are using your own palette."
+msgstr "საკუთარ პალიტრას იყენებთ."
+
+msgid "Color of living cells"
+msgstr "ცოცხალი უჯრედების ფერი"
+
+msgid "Living"
+msgstr "ცოცხალი"
+
+msgid "Color of empty cells"
+msgstr "ცარიელი უჯრედების ფერი"
+
+msgid "Empty"
+msgstr "ცარიელი"
+
+msgid "Color behind the cells"
+msgstr "ფერი უჯრედების უკან"
+
+msgid "Ground"
+msgstr "ფონი"
+
+msgid "Cells"
+msgstr "უჯრედები"
+
+msgid "Cell size"
+msgstr "უჯრედის ზომა"
+
+msgid "Large cells look bold and calm. Small ones leave room for bigger patterns but need more power."
+msgstr "დიდი უჯრედები მკაფიოდ და მშვიდად გამოიყურება. პატარები უფრო დიდ ნიმუშებს უტოვებს ადგილს, მაგრამ მეტი ენერგია სჭირდება."
+
+msgctxt "size in pixels"
+msgid "%1 px"
+msgstr "%1 პქს"
+
+msgctxt "cell size"
+msgid "Tiny"
+msgstr "პაწაწინა"
+
+msgctxt "cell size"
+msgid "Large"
+msgstr "დიდი"
+
+msgid "Shape"
+msgstr "ფორმა"
+
+msgid "Squares"
+msgstr "კვადრატები"
+
+msgid "Dots"
+msgstr "წერტილები"
+
+msgid "Dots on a Grid"
+msgstr "წერტილები ბადეზე"
+
+msgid "Leave a trail"
+msgstr "კვალის დატოვება"
+
+msgid "Cells fade away when they die instead of vanishing."
+msgstr "უჯრედები სიკვდილისას ხუნდება, ნაცვლად გაქრობისა."
+
+msgid "Trail length"
+msgstr "კვალის სიგრძე"
+
+msgid "%1 step"
+msgid_plural "%1 steps"
+msgstr[0] "%1 ნაბიჯი"
+msgstr[1] "%1 ნაბიჯი"
+
+msgid "Off"
+msgstr "გამორთული"
+
+msgid "Slight"
+msgstr "მსუბუქი"
+
+msgid "Deep"
+msgstr "ღრმა"
+
+msgid "Gentle"
+msgstr "ნაზი"
+
+msgid "Zen mode"
+msgstr "ზენის რეჟიმი"
+
+msgid "Make the world calmer"
+msgstr "სამყაროს დამშვიდება"
+
+msgid "Softer movement, longer trails and gentler new life. The Zen profile turns this on too."
+msgstr "უფრო რბილი მოძრაობა, გრძელი კვალი და ნაზი ახალი სიცოცხლე. მას პროფილი „ზენიც“ რთავს."
+
+msgid "Breathing"
+msgstr "სუნთქვა"
+
+msgid "The speed rises and falls slowly, like breath."
+msgstr "სიჩქარე სუნთქვასავით ნელა მატულობს და კლებულობს."
+
+msgid "Long, soft trails"
+msgstr "გრძელი, რბილი კვალი"
+
+msgid "Gentle new life"
+msgstr "ნაზი ახალი სიცოცხლე"
+
+msgid "Mostly drifting gliders instead of sudden crowds."
+msgstr "ძირითადად მოლივლივე პლანერები უეცარი ბრბოების ნაცვლად."
+
+msgid "Dim in the evening"
+msgstr "საღამოობით ჩაბნელება"
+
+msgid "Darkens the wallpaper during the hours you choose."
+msgstr "აბნელებს ფონის სურათს თქვენს მიერ არჩეულ საათებში."
+
+msgid "How dark"
+msgstr "რამდენად ბნელი"
+
+msgid "The preview above shows it now, whatever the time."
+msgstr "ზედა ესკიზი ამას ახლავე აჩვენებს, რა დროც არ უნდა იყოს."
+
+msgid "Hours"
+msgstr "საათები"
+
+msgid "Both times are the same, so the wallpaper never dims."
+msgstr "ორივე დრო ერთნაირია, ამიტომ ფონი არასდროს ბნელდება."
+
+msgid "Dimming starts at"
+msgstr "ჩაბნელების დასაწყისი"
+
+msgid "Dimming ends at"
+msgstr "ჩაბნელების დასასრული"
+
+msgid "Easy on the eyes"
+msgstr "თვალისთვის სასიამოვნო"
+
+msgid "Reduce contrast and flicker"
+msgstr "კონტრასტისა და ციმციმის შემცირება"
+
+msgid "Softens the colors, keeps the speed at 12 steps per second or less, and adds new life more slowly. This lowers the strain of flashing cells but is not a medical safeguard."
+msgstr "არბილებს ფერებს, ინარჩუნებს სიჩქარეს წამში არაუმეტეს 12 ნაბიჯისა და ახალ სიცოცხლეს უფრო ნელა ამატებს. ეს ამცირებს მოციმციმე უჯრედებით დაღლას, მაგრამ სამედიცინო დაცვა არ არის."
+
+msgid "Contrast"
+msgstr "კონტრასტი"
+
+msgid "Color strength"
+msgstr "ფერის სიმძლავრე"
+
+msgid "Slow it down further"
+msgstr "კიდევ უფრო შენელება"
+
+msgid "Share of normal speed"
+msgstr "ჩვეულებრივი სიჩქარის წილი"
+
+msgid "Slow and soft, with large cells. For a calm background."
+msgstr "ნელი და რბილი, დიდი უჯრედებით. მშვიდი ფონისთვის."
+
+msgid "Zen"
+msgstr "ზენი"
+
+msgid "Always something going on, never in the way. A good start."
+msgstr "ყოველთვის რაღაც ხდება, მაგრამ არასდროს გიშლით ხელს. კარგი დასაწყისია."
+
+msgid "Balanced"
+msgstr "დაბალანსებული"
+
+msgid "Lively"
+msgstr "ცოცხალი"
+
+msgid "Small, quick cells and a busy screen."
+msgstr "პატარა, სწრაფი უჯრედები და ხალისიანი ეკრანი."
+
+msgid "Choose a profile"
+msgstr "აირჩიეთ პროფილი"
+
+msgid "A profile sets speed, cell size and activity in one go. You can fine-tune everything on the other tabs."
+msgstr "პროფილი ერთბაშად აყენებს სიჩქარეს, უჯრედის ზომასა და აქტიურობას. ყველაფრის ზუსტად მორგება სხვა ჩანართებში შეგიძლიათ."
+
+msgid "%1 step per second"
+msgid_plural "%1 steps per second"
+msgstr[0] "%1 ნაბიჯი წამში"
+msgstr[1] "%1 ნაბიჯი წამში"
+
+msgid "You are using your own mix. Choosing a profile replaces its speed, cell size and activity."
+msgstr "საკუთარ ნაზავს იყენებთ. პროფილის არჩევა შეცვლის სიჩქარეს, უჯრედის ზომასა და აქტიურობას."
+
+msgid "Start a new world"
+msgstr "ახალი სამყაროს დაწყება"
+
+msgid "Clears the desktop and scatters new cells, right away."
+msgstr "ასუფთავებს სამუშაო მაგიდას და მაშინვე ყრის ახალ უჯრედებს."
+
+msgid "New World"
+msgstr "ახალი სამყარო"
+
+msgid "Clock"
+msgstr "საათი"
+
+msgid "Show a clock in the middle of the world"
+msgstr "საათის ჩვენება სამყაროს შუაში"
+
+msgid "Drawn from cells. Life flows around it and never covers it."
+msgstr "უჯრედებით დახატული. სიცოცხლე მის გარშემო მიედინება და არასდროს ფარავს."
+
+msgid "Size"
+msgstr "ზომა"
+
+msgctxt "clock size, e.g. 4 of 7"
+msgid "%1 of %2"
+msgstr "%1 / %2"
+
+msgid "Hour format"
+msgstr "საათის ფორმატი"
+
+msgid "24-hour"
+msgstr "24-საათიანი"
+
+msgid "12-hour"
+msgstr "12-საათიანი"
+
+msgid "Show AM or PM"
+msgstr "AM-ის ან PM-ის ჩვენება"
+
+msgid "Two digits for the hour, as in 09:05"
+msgstr "ორი ციფრი საათისთვის, როგორც 09:05"
+
+msgid "Keep time while Konway is paused"
+msgstr "დროის ჩვენება Konway-ის შეჩერებისასაც"
+
+msgid "Language"
+msgstr "ენა"
+
+msgid "Language of Konway"
+msgstr "Konway-ის ენა"
+
+msgid "Changes only Konway's texts. The rest of your system stays as it is."
+msgstr "ცვლის მხოლოდ Konway-ის ტექსტებს. დანარჩენი სისტემა უცვლელი რჩება."
+
+msgid "System language (%1)"
+msgstr "სისტემის ენა (%1)"
+
+msgid "Pause to save power"
+msgstr "შეჩერება ენერგიის დასაზოგად"
+
+msgid "Pause when windows cover the desktop"
+msgstr "შეჩერება, როცა ფანჯრები სამუშაო მაგიდას ფარავს"
+
+msgid "There is no point in drawing what you cannot see. Konway stops and keeps its last picture until the desktop is visible again."
+msgstr "აზრი არ აქვს იმის ხატვას, რასაც ვერ ხედავთ. Konway ჩერდება და ბოლო სურათს ინახავს, სანამ სამუშაო მაგიდა ისევ არ გამოჩნდება."
+
+msgid "Pause once this much is covered"
+msgstr "შეჩერება, როცა ამდენია დაფარული"
+
+msgid "Konway pauses only when windows cover the whole screen."
+msgstr "Konway მხოლოდ მაშინ ჩერდება, როცა ფანჯრები მთელ ეკრანს ფარავს."
+
+msgid "Konway keeps running until windows cover %1% of the screen, like the one in the picture. Smaller windows never stop it."
+msgstr "Konway აგრძელებს მუშაობას, სანამ ფანჯრები ეკრანის %1%-ს არ დაფარავს, როგორც სურათზეა. უფრო პატარა ფანჯრები მას არასდროს აჩერებს."
+
+msgid "All windows open on the same screen count together, and a maximized window counts as the whole screen. Minimized windows and panels do not count. While you are on the desktop or a panel, Konway keeps running."
+msgstr "ერთსა და იმავე ეკრანზე გახსნილი ყველა ფანჯარა ერთად ითვლება, გაშლილი ფანჯარა კი მთელ ეკრანად ითვლება. ჩაკეცილი ფანჯრები და პანელები არ ითვლება. სანამ სამუშაო მაგიდაზე ან პანელზე ხართ, Konway მუშაობს."
+
+msgid "Also pause whenever you use another app"
+msgstr "შეჩერება სხვა აპლიკაციის გამოყენებისასაც"
+
+msgid "Stops as soon as any window has the focus, however small it is. Konway then runs only while you are on the desktop or a panel."
+msgstr "ჩერდება, როგორც კი რომელიმე ფანჯარა ფოკუსს მიიღებს, რაც არ უნდა პატარა იყოს. მაშინ Konway მუშაობს მხოლოდ მაშინ, როცა სამუშაო მაგიდაზე ან პანელზე ხართ."
+
+msgid "Fine-tuning"
+msgstr "ზუსტი მორგება"
+
+msgid "Coarser world"
+msgstr "უფრო უხეში სამყარო"
+
+msgid "Makes every cell this many times larger, so there is less to compute. The Cell size setting stays as it is."
+msgstr "ყველა უჯრედს ამდენჯერ ადიდებს, ამიტომ გამოსათვლელი ნაკლებია. პარამეტრი „უჯრედის ზომა“ უცვლელი რჩება."
+
+msgctxt "multiplier"
+msgid "%1×"
+msgstr "%1×"
+
+msgid "Wake up only as often as needed"
+msgstr "გაღვიძება მხოლოდ საჭიროებისას"
+
+msgid "Matches Konway's internal timer to the speed you chose. Best left on."
+msgstr "Konway-ის შიდა ტაიმერს არჩეულ სიჩქარეს უსადაგებს. სჯობს ჩართული დარჩეს."
+
+msgid "Timer rate"
+msgstr "ტაიმერის სიხშირე"
+
+msgid "How many times per second Konway checks whether a step is due."
+msgstr "წამში რამდენჯერ ამოწმებს Konway, დადგა თუ არა ნაბიჯის დრო."
+
+msgid "Show technical details on the desktop"
+msgstr "ტექნიკური დეტალების ჩვენება სამუშაო მაგიდაზე"
+
+msgid "Adds an overlay and writes to the system log. Useful when you report a problem."
+msgstr "ამატებს ინფორმაციის ფენას და წერს სისტემურ ჟურნალში. სასარგებლოა პრობლემის შეტყობინებისას."
+
+msgid "Classic Life"
+msgstr "კლასიკური სიცოცხლე"
+
+msgid "Conway's original. Gliders travel, small groups blink, crowds rise and calm down again."
+msgstr "კონვეის ორიგინალი. პლანერები მოგზაურობენ, პატარა ჯგუფები ციმციმებენ, ბრბოები იზრდება და ისევ წყნარდება."
+
+msgid "Konway is made for this one"
+msgstr "Konway სწორედ ამისთვისაა შექმნილი"
+
+msgid "High Life"
+msgstr "High Life"
+
+msgid "Like Classic Life, but a little more fertile. Some shapes copy themselves."
+msgstr "კლასიკური სიცოცხლის მსგავსი, ოღონდ ცოტა უფრო ნაყოფიერი. ზოგი ფორმა საკუთარ თავს აკოპირებს."
+
+msgid "Day & Night"
+msgstr "დღე და ღამე"
+
+msgid "Cells gather into large islands with restless shores."
+msgstr "უჯრედები იკრიბება დიდ კუნძულებად, მოუსვენარი ნაპირებით."
+
+msgid "Maze"
+msgstr "ლაბირინთი"
+
+msgid "Corridors grow until they fill the screen, then almost everything stands still."
+msgstr "დერეფნები იზრდება, სანამ ეკრანს არ აავსებს, მერე კი თითქმის ყველაფერი ჩერდება."
+
+msgid "Lace"
+msgstr "მაქმანი"
+
+msgid "Cells never die. A lace pattern spreads until there is no room left."
+msgstr "უჯრედები არასდროს კვდება. მაქმანის ნახატი ვრცელდება, სანამ ადგილი არ ამოიწურება."
+
+msgid "Sparks"
+msgstr "ნაპერწკლები"
+
+msgid "Every cell lives for a single step, so the screen keeps bursting."
+msgstr "ყველა უჯრედი მხოლოდ ერთ ნაბიჯს ცოცხლობს, ამიტომ ეკრანი განუწყვეტლივ ნაპერწკლავს."
+
+msgid "Flickers strongly"
+msgstr "ძლიერ ციმციმებს"
+
+msgid "Everything dies out. Only the new cells Konway adds will show up briefly."
+msgstr "ყველაფერი კვდება. მხოლოდ Konway-ის დამატებული ახალი უჯრედები გამოჩნდება ცოტა ხნით."
+
+msgid "The screen flickers strongly. This is tiring to look at and can be risky for people sensitive to flashing light."
+msgstr "ეკრანი ძლიერ ციმციმებს. ამის ყურება დამღლელია და შეიძლება სახიფათო იყოს მოციმციმე სინათლისადმი მგრძნობიარე ადამიანებისთვის."
+
+msgid "Cells fill almost the whole screen and stay."
+msgstr "უჯრედები თითქმის მთელ ეკრანს ავსებს და რჩება."
+
+msgid "After a while almost everything stands still."
+msgstr "ცოტა ხნის შემდეგ თითქმის ყველაფერი ჩერდება."
+
+msgid "Life settles down, with a little movement here and there."
+msgstr "სიცოცხლე წყნარდება, აქა-იქ მცირე მოძრაობით."
+
+msgid "The world stays in motion."
+msgstr "სამყარო მოძრაობაში რჩება."
+
+msgctxt "list of numbers, %1 is '2, 3' and %2 is the last one"
+msgid "%1 or %2"
+msgstr "%1 ან %2"
+
+msgid "An empty spot always stays empty."
+msgstr "ცარიელი ადგილი ყოველთვის ცარიელი რჩება."
+
+msgid "A new cell is born on an empty spot when exactly %1 of the 8 neighbors are alive."
+msgstr "ახალი უჯრედი იბადება ცარიელ ადგილზე, როცა 8 მეზობლიდან ზუსტად %1 ცოცხალია."
+
+msgid "Every living cell dies in the next step."
+msgstr "ყველა ცოცხალი უჯრედი შემდეგ ნაბიჯზე კვდება."
+
+msgid "A living cell never dies."
+msgstr "ცოცხალი უჯრედი არასდროს კვდება."
+
+msgid "A living cell stays alive with %1 living neighbors. Otherwise it dies."
+msgstr "ცოცხალი უჯრედი ცოცხალი რჩება, თუ %1 ცოცხალი მეზობელი ჰყავს. სხვა შემთხვევაში კვდება."
+
+msgid "How the world works"
+msgstr "როგორ მუშაობს სამყარო"
+
+msgid "Birth"
+msgstr "დაბადება"
+
+msgid "The right number of neighbors brings an empty spot to life."
+msgstr "მეზობლების სწორი რაოდენობა ცარიელ ადგილს აცოცხლებს."
+
+msgid "Staying alive"
+msgstr "გადარჩენა"
+
+msgid "With enough company, a cell lives on."
+msgstr "საკმარის კომპანიაში უჯრედი სიცოცხლეს აგრძელებს."
+
+msgid "Dying"
+msgstr "სიკვდილი"
+
+msgid "Too lonely or too crowded, and it dies."
+msgstr "ძალიან მარტო ან ძალიან შევიწროებული უჯრედი კვდება."
+
+msgid "In every step, each cell counts how many of the 8 cells around it are alive. A rule is simply a list of which numbers mean birth and which mean staying alive. The pictures show Classic Life."
+msgstr "ყოველ ნაბიჯზე ყველა უჯრედი ითვლის, მის გარშემო მყოფი 8 უჯრედიდან რამდენია ცოცხალი. წესი უბრალოდ სიაა: რომელი რიცხვები ნიშნავს დაბადებას და რომელი გადარჩენას. სურათებზე კლასიკური სიცოცხლეა."
+
+msgid "Choose a rule"
+msgstr "აირჩიეთ წესი"
+
+msgctxt "%1 is the name of a rule"
+msgid "%1 in words"
+msgstr "%1 სიტყვებით"
+
+msgid "Your own rule in words"
+msgstr "თქვენი წესი სიტყვებით"
+
+msgctxt "%1 is a sentence about how a rule behaves"
+msgid "What to expect: %1"
+msgstr "რას უნდა ელოდოთ: %1"
+
+msgid "Make your own rule"
+msgstr "შექმენით საკუთარი წესი"
+
+msgid "Switch the numbers on and off and watch the preview above. In each picture the middle square is the cell itself, and the filled dots are its living neighbors."
+msgstr "ჩართეთ და გამორთეთ რიცხვები და უყურეთ ზედა ესკიზს. ყოველ სურათზე შუა კვადრატი თავად უჯრედია, შევსებული წერტილები კი მისი ცოცხალი მეზობლები."
+
+msgid "A new cell is born when it has this many living neighbors:"
+msgstr "ახალი უჯრედი იბადება, როცა ამდენი ცოცხალი მეზობელი ჰყავს:"
+
+msgid "Born with %1 living neighbor"
+msgid_plural "Born with %1 living neighbors"
+msgstr[0] "იბადება %1 ცოცხალი მეზობლით"
+msgstr[1] "იბადება %1 ცოცხალი მეზობლით"
+
+msgid "A living cell stays alive when it has this many living neighbors:"
+msgstr "ცოცხალი უჯრედი ცოცხალი რჩება, როცა ამდენი ცოცხალი მეზობელი ჰყავს:"
+
+msgid "Stays alive with %1 living neighbor"
+msgid_plural "Stays alive with %1 living neighbors"
+msgstr[0] "რჩება %1 ცოცხალი მეზობლით"
+msgstr[1] "რჩება %1 ცოცხალი მეზობლით"
+
+msgid "Good to know"
+msgstr "კარგია, იცოდეთ"
+
+msgid "Gliders, guns and the other ready-made patterns are built for Classic Life. With another rule, Konway adds small random groups instead."
+msgstr "პლანერები, ქვემეხები და სხვა მზა ნიმუშები კლასიკური სიცოცხლისთვისაა შექმნილი. სხვა წესით Konway მათ ნაცვლად პატარა შემთხვევით ჯგუფებს ამატებს."
+
+msgid "Back to Classic Life"
+msgstr "კლასიკურ სიცოცხლეზე დაბრუნება"
+
+msgid "Rule code"
+msgstr "წესის კოდი"
+
+msgid "The usual short form, for rules you find online: birth numbers after B, staying-alive numbers after S."
+msgstr "ინტერნეტში ნაპოვნი წესების ჩვეულებრივი მოკლე ფორმა: დაბადების რიცხვები B-ს შემდეგ, გადარჩენის რიცხვები S-ის შემდეგ."
+
+msgid "Not a valid code, so the rule stays as it is. It should look like B3/S23."
+msgstr "კოდი არასწორია, ამიტომ წესი უცვლელი რჩება. უნდა გამოიყურებოდეს ასე: B3/S23."
+
+msgctxt "description of the wallpaper"
+msgid "Conway's Game of Life as a live wallpaper, simulated on the GPU."
+msgstr "კონვეის სიცოცხლის თამაში ცოცხალ ფონად, გრაფიკულ ბარათზე გამოთვლილი."

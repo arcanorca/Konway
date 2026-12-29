@@ -1,0 +1,854 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Konway\n"
+"Report-Msgid-Bugs-To: \n"
+"Language: tok\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;;\n"
+
+msgid "Konway needs hardware-accelerated graphics (OpenGL or Vulkan), but Plasma is using software rendering on this system."
+msgstr "ilo Konway li wile e ilo sitelen pi wawa mute (OpenGL anu Vulkan). taso ilo Plasma li sitelen kepeken ilo sona taso."
+
+msgctxt "percentage"
+msgid "%1%"
+msgstr "%1%"
+
+msgctxt "@title:tab"
+msgid "Start"
+msgstr "open"
+
+msgctxt "@title:tab"
+msgid "Look"
+msgstr "lukin"
+
+msgctxt "@title:tab"
+msgid "Life"
+msgstr "ali"
+
+msgctxt "@title:tab"
+msgid "Rules"
+msgstr "nasin"
+
+msgctxt "@title:tab"
+msgid "Comfort"
+msgstr "pona sijelo"
+
+msgctxt "@title:tab"
+msgid "Power"
+msgstr "wawa"
+
+msgid "Live preview at real size"
+msgstr "sitelen tawa lon suli lon"
+
+msgid "Show advanced settings"
+msgstr "o lukin e ante sewi"
+
+msgid "Reset This Tab"
+msgstr "o weka e ante pi lipu ni"
+
+msgid "Reset All…"
+msgstr "o weka e ante ali…"
+
+msgid "Reset all settings?"
+msgstr "mi weka ala weka e ante ali?"
+
+msgid "Every Konway setting returns to its original value. Nothing changes on the desktop until you press Apply."
+msgstr "ante ali pi ilo Konway li kama sama open. sina luka ala e “pana” la supa li ante ala."
+
+msgid "Gliders"
+msgstr "waso lili"
+
+msgid "Spaceships"
+msgstr "tomo tawa sewi"
+
+msgid "Growth seeds"
+msgstr "mama pi kulupu suli"
+
+msgid "Blinkers"
+msgstr "suno lili"
+
+msgid "Glider guns"
+msgstr "ilo pi pana waso"
+
+msgid "Still shapes"
+msgstr "sijelo awen"
+
+msgid "Small shapes that cross the screen."
+msgstr "sijelo lili li tawa poka ante lipu."
+
+msgid "Travelers"
+msgstr "jan tawa"
+
+msgid "A few cells that grow into a crowd."
+msgstr "leko lili li kama kulupu suli."
+
+msgid "One may appear when a world starts, firing gliders."
+msgstr "ma sin li open la ilo wan li ken kama li ken pana e waso."
+
+msgid "Larger travelers."
+msgstr "jan tawa suli."
+
+msgid "Stay in place and pulse."
+msgstr "ona li awen lon ma ona li tawa lili."
+
+msgid "Fire gliders without end."
+msgstr "ona li pana e waso lon tenpo ali."
+
+msgid "Quiet shapes that never change."
+msgstr "sijelo pona li ante ala."
+
+msgid "Very quiet"
+msgstr "awen mute"
+
+msgid "Calm"
+msgstr "awen"
+
+msgid "Moderate"
+msgstr "meso"
+
+msgid "Busy"
+msgstr "tawa"
+
+msgid "Very busy"
+msgstr "tawa mute"
+
+msgid "Pace"
+msgstr "tenpo"
+
+msgid "Speed"
+msgstr "wawa tawa"
+
+msgid "How often the world takes a step. 1 to 3 is relaxing, above 6 is lively."
+msgstr "ma li tawa mute seme. nanpa 1 tawa 3 li pona tawa lawa. nanpa li suli tawa 6 la tawa li mute."
+
+msgctxt "simulation steps per second"
+msgid "%1 per second"
+msgstr "%1 lon tenpo lili"
+
+msgctxt "speed"
+msgid "Slow"
+msgstr "lili"
+
+msgctxt "speed"
+msgid "Fast"
+msgstr "mute"
+
+msgid "Keeping the world alive"
+msgstr "o awen e ali ma"
+
+msgid "Add new life"
+msgstr "o pana e ali sin"
+
+msgid "Left alone, every world calms down in the end. Konway can add new cells to keep it going."
+msgstr "ma li awen taso la ona li kama awen ale. ilo Konway li ken pana e leko sin tawa ni: ona li awen tawa."
+
+msgid "How much"
+msgstr "mute seme"
+
+msgid "Higher values refill quiet areas sooner."
+msgstr "nanpa li suli la ma awen li kama jo leko lon tenpo lili."
+
+msgctxt "amount of new life"
+msgid "Quiet"
+msgstr "awen"
+
+msgctxt "amount of new life"
+msgid "Busy"
+msgstr "tawa"
+
+msgid "Where"
+msgstr "lon seme"
+
+msgid "Konway looks for areas that have gone quiet and adds life there."
+msgstr "ilo Konway li alasa e ma awen li pana e ali lon ona."
+
+msgid "New cells arrive at random places on a timer, as in older versions of Konway."
+msgstr "tenpo la leko sin li kama lon ma ante. ilo Konway pi tenpo pini li sama."
+
+msgid "Quiet Areas"
+msgstr "ma awen"
+
+msgid "Anywhere"
+msgstr "ma ali"
+
+msgid "Check every"
+msgstr "tenpo alasa"
+
+msgctxt "seconds"
+msgid "%1 s"
+msgstr "%1 s"
+
+msgid "Refill below"
+msgstr "o pana lon anpa"
+
+msgid "New life arrives when fewer parts of the screen than this have living cells."
+msgstr "leko ali li lili tawa nanpa ni lon sitelen la ali sin li kama."
+
+msgid "Surprise chance"
+msgstr "ken pi kama sin"
+
+msgid "Chance that a check adds something even when the screen is full enough."
+msgstr "sitelen li jo e leko mute la ken ni li awen: ilo li pana e ijo."
+
+msgid "What may appear"
+msgstr "seme li ken kama"
+
+msgid "Small random groups. Gliders and other ready-made patterns need the Classic Life rule, which you can choose on the Rules tab."
+msgstr "kulupu lili nasa. waso lili en sijelo ante li wile e nasin “ali majuna”. o anu e ona lon lipu “nasin”."
+
+msgid "Pattern choice"
+msgstr "anu sijelo"
+
+msgid "Mixed"
+msgstr "ante mute"
+
+msgid "Famous patterns"
+msgstr "sijelo sona"
+
+msgid "Small patterns"
+msgstr "sijelo lili"
+
+msgid "Extra growth seeds"
+msgstr "mama mute"
+
+msgid "Chance that a growth seed is chosen instead of another pattern."
+msgstr "ken ni: mama pi kulupu suli li kama. sijelo ante li kama ala."
+
+msgid "Largest pattern"
+msgstr "sijelo suli nanpa wan"
+
+msgid "Patterns wider or taller than this are left out."
+msgstr "sijelo li suli tawa ni la ilo li pana ala e ona."
+
+msgid "cells"
+msgstr "leko"
+
+msgid "No size limit"
+msgstr "suli ali li ken"
+
+msgid "Mouse"
+msgstr "soweli ilo"
+
+msgid "Draw on the desktop"
+msgstr "o sitelen lon supa"
+
+msgid "Click to release a glider, or hold and drag to paint living cells."
+msgstr "o luka lili tawa pana waso. o luka awen o tawa tawa sitelen leko."
+
+msgid "Brush size"
+msgstr "suli ilo sitelen"
+
+msgid "World"
+msgstr "ma"
+
+msgid "Endless edges"
+msgstr "selo li pini ala"
+
+msgid "What leaves the screen on one side comes back on the other."
+msgstr "ijo li weka lon poka wan sitelen la ona li kama lon poka ante."
+
+msgid "Shapes break up when they reach the edge of the screen."
+msgstr "sijelo li kama lon selo sitelen la ona li pakala."
+
+msgid "Cells at the start"
+msgstr "leko lon open"
+
+msgid "This is very crowded. Most cells will die in the first few steps."
+msgstr "leko li mute ike lon ni. leko mute li moli lon tenpo open."
+
+msgid "How much of the screen is filled when a new world begins."
+msgstr "ma sin li open la sitelen li jo e leko pi mute seme."
+
+msgid "Pattern library"
+msgstr "kulupu sijelo"
+
+msgid "%1 patterns collected by Game of Life fans. Release one on the desktop to see it at work."
+msgstr "jan pi musi ali li kulupu e sijelo %1. o pana e wan lon supa o lukin e pali ona."
+
+msgid "Kind of pattern"
+msgstr "nasin sijelo"
+
+msgid "All kinds"
+msgstr "nasin ali"
+
+msgctxt "pattern kind, width and height"
+msgid "%1, %2 × %3 cells"
+msgstr "%1, leko %2 × %3"
+
+msgid "Release"
+msgstr "o pana"
+
+msgid "No patterns match"
+msgstr "sijelo sama li lon ala"
+
+msgid "Classic"
+msgstr "majuna"
+
+msgid "Crisp cells in the colors you choose."
+msgstr "leko pona. sina anu e kule."
+
+msgid "Flow"
+msgstr "telo"
+
+msgid "Soft shapes with colors that drift slowly across the screen."
+msgstr "sijelo li supa. kule li tawa lili lon sitelen."
+
+msgid "Every cell is a woven knot, colored by its family."
+msgstr "leko ali li linja pi len Kilim. kule ona li sama kule mama ona."
+
+msgid "Kilim"
+msgstr "len Kilim"
+
+msgctxt "dark red natural dye"
+msgid "Madder"
+msgstr "kule loje"
+
+msgctxt "dark blue natural dye"
+msgid "Indigo"
+msgstr "kule laso"
+
+msgctxt "undyed light wool"
+msgid "Wool"
+msgstr "len soweli"
+
+msgctxt "woven pattern"
+msgid "Diamonds"
+msgstr "leko sike"
+
+msgctxt "woven pattern"
+msgid "Combs"
+msgstr "ilo linja"
+
+msgctxt "woven pattern"
+msgid "Hooks"
+msgstr "palisa pi nena lili"
+
+msgctxt "woven pattern"
+msgid "Branches"
+msgstr "palisa kasi"
+
+msgctxt "woven pattern"
+msgid "Hexagons"
+msgstr "sike leko"
+
+msgctxt "woven pattern"
+msgid "Crosses"
+msgstr "palisa tu"
+
+msgctxt "woven pattern"
+msgid "Dancers"
+msgstr "jan tawa"
+
+msgctxt "woven pattern"
+msgid "Stars"
+msgstr "suno"
+
+msgctxt "woven pattern"
+msgid "Plain"
+msgstr "ala"
+
+msgid "Look"
+msgstr "nasin"
+
+msgid "Color comes from"
+msgstr "kule li tan seme"
+
+msgid "Each cell inherits the color of the cells it was born from, so groups stay recognizable."
+msgstr "leko ali li jo e kule pi leko mama ona. ni la sina ken sona e kulupu."
+
+msgid "Colors lie across the screen like light, and cells take the color of the place they are in."
+msgstr "kule li lon sitelen sama suno. leko li jo e kule pi ma ona."
+
+msgctxt "color comes from"
+msgid "Place"
+msgstr "ma"
+
+msgctxt "color comes from"
+msgid "Family"
+msgstr "mama"
+
+msgid "Dye"
+msgstr "telo kule"
+
+msgid "The natural dye that sets the ground and yarn colors."
+msgstr "telo kule kasi li lawa e kule anpa e kule linja."
+
+msgid "Pattern"
+msgstr "sitelen len"
+
+msgid "The motif woven into the ground. It stays still while the cells live on top of it."
+msgstr "sitelen ni li lon len anpa. ona li tawa ala. leko li ali lon sewi ona."
+
+msgid "Smooth changes"
+msgstr "ante pona"
+
+msgid "Cells grow and fade instead of switching at once. Turn it off to save power."
+msgstr "leko li suli lili li weka lili. ona li ante ala lon tenpo wan. o pini e ni tawa awen wawa."
+
+msgid "Colors"
+msgstr "kule"
+
+msgid "Show All %1 Palettes"
+msgstr "o lukin e kulupu kule ali %1"
+
+msgid "Show Fewer"
+msgstr "o lukin e lili"
+
+msgid "Your own colors"
+msgstr "kule sina"
+
+msgid "Change any of the three to make your own palette."
+msgstr "o ante e kule wan tan tu wan tawa pali pi kulupu kule sina."
+
+msgid "You are using your own palette."
+msgstr "sina kepeken kulupu kule sina."
+
+msgid "Color of living cells"
+msgstr "kule pi leko ali"
+
+msgid "Living"
+msgstr "ali"
+
+msgid "Color of empty cells"
+msgstr "kule pi leko ala"
+
+msgid "Empty"
+msgstr "ala"
+
+msgid "Color behind the cells"
+msgstr "kule monsi leko"
+
+msgid "Ground"
+msgstr "anpa"
+
+msgid "Cells"
+msgstr "leko"
+
+msgid "Cell size"
+msgstr "suli leko"
+
+msgid "Large cells look bold and calm. Small ones leave room for bigger patterns but need more power."
+msgstr "leko suli li pona tawa lukin li awen. leko lili la sijelo suli li ken lon. taso ona li wile e wawa mute."
+
+msgctxt "size in pixels"
+msgid "%1 px"
+msgstr "%1 px"
+
+msgctxt "cell size"
+msgid "Tiny"
+msgstr "lili mute"
+
+msgctxt "cell size"
+msgid "Large"
+msgstr "suli"
+
+msgid "Shape"
+msgstr "selo"
+
+msgid "Squares"
+msgstr "leko pona"
+
+msgid "Dots"
+msgstr "sike lili"
+
+msgid "Dots on a Grid"
+msgstr "sike lili lon leko"
+
+msgid "Leave a trail"
+msgstr "o awen e sitelen pini"
+
+msgid "Cells fade away when they die instead of vanishing."
+msgstr "leko li moli la ona li weka lili. ona li weka ala lon tenpo wan."
+
+msgid "Trail length"
+msgstr "suli pi sitelen pini"
+
+msgid "%1 step"
+msgid_plural "%1 steps"
+msgstr[0] "tawa %1"
+
+msgid "Off"
+msgstr "ala"
+
+msgid "Slight"
+msgstr "lili"
+
+msgid "Deep"
+msgstr "mute"
+
+msgid "Gentle"
+msgstr "suwi"
+
+msgid "Zen mode"
+msgstr "nasin pi awen lawa"
+
+msgid "Make the world calmer"
+msgstr "o awen e ma"
+
+msgid "Softer movement, longer trails and gentler new life. The Zen profile turns this on too."
+msgstr "tawa pona, sitelen pini suli, ali sin suwi. nasin “awen” kin li open e ni."
+
+msgid "Breathing"
+msgstr "kon"
+
+msgid "The speed rises and falls slowly, like breath."
+msgstr "wawa tawa li kama mute li kama lili, sama kon uta."
+
+msgid "Long, soft trails"
+msgstr "sitelen pini suli"
+
+msgid "Gentle new life"
+msgstr "ali sin suwi"
+
+msgid "Mostly drifting gliders instead of sudden crowds."
+msgstr "waso lili li kama mute. kulupu suli li kama ala lon tenpo wan."
+
+msgid "Dim in the evening"
+msgstr "o pimeja lon tenpo pimeja"
+
+msgid "Darkens the wallpaper during the hours you choose."
+msgstr "sina anu e tenpo la sitelen supa li kama pimeja."
+
+msgid "How dark"
+msgstr "pimeja seme"
+
+msgid "The preview above shows it now, whatever the time."
+msgstr "sitelen sewi li pana e ni lon tenpo ni. tenpo ale li pona."
+
+msgid "Hours"
+msgstr "tenpo"
+
+msgid "Both times are the same, so the wallpaper never dims."
+msgstr "tenpo tu li sama. ni la sitelen supa li kama pimeja ala."
+
+msgid "Dimming starts at"
+msgstr "open pimeja"
+
+msgid "Dimming ends at"
+msgstr "pini pimeja"
+
+msgid "Easy on the eyes"
+msgstr "pona tawa oko"
+
+msgid "Reduce contrast and flicker"
+msgstr "o lili e ante kule e suno tawa"
+
+msgid "Softens the colors, keeps the speed at 12 steps per second or less, and adds new life more slowly. This lowers the strain of flashing cells but is not a medical safeguard."
+msgstr "ni li suwi e kule. tawa li lili tawa 12 lon tenpo lili. ali sin li kama lili. ni la oko li pilin ike lili. taso ni li misikeke ala."
+
+msgid "Contrast"
+msgstr "ante kule"
+
+msgid "Color strength"
+msgstr "wawa kule"
+
+msgid "Slow it down further"
+msgstr "o lili mute e tawa"
+
+msgid "Share of normal speed"
+msgstr "kipisi pi tawa pona"
+
+msgid "Slow and soft, with large cells. For a calm background."
+msgstr "tawa lili. leko suli. pona tawa supa awen."
+
+msgid "Zen"
+msgstr "awen"
+
+msgid "Always something going on, never in the way. A good start."
+msgstr "ijo li kama lon tenpo ali. taso ona li ike ala tawa pali sina. open pona."
+
+msgid "Balanced"
+msgstr "meso"
+
+msgid "Lively"
+msgstr "wawa"
+
+msgid "Small, quick cells and a busy screen."
+msgstr "leko lili pi tawa mute. sitelen li tawa mute."
+
+msgid "Choose a profile"
+msgstr "o anu e nasin"
+
+msgid "A profile sets speed, cell size and activity in one go. You can fine-tune everything on the other tabs."
+msgstr "nasin li ante e tawa e suli leko e mute ali lon tenpo wan. sina ken ante e ijo ali lon lipu ante."
+
+msgid "%1 step per second"
+msgid_plural "%1 steps per second"
+msgstr[0] "tawa %1 lon tenpo lili"
+
+msgid "You are using your own mix. Choosing a profile replaces its speed, cell size and activity."
+msgstr "sina kepeken nasin sina. sina anu e nasin la tawa en suli leko en mute ali li ante."
+
+msgid "Start a new world"
+msgstr "o open e ma sin"
+
+msgid "Clears the desktop and scatters new cells, right away."
+msgstr "ni li weka e ali lon supa li pana e leko sin lon tenpo ni."
+
+msgid "New World"
+msgstr "ma sin"
+
+msgid "Clock"
+msgstr "ilo tenpo"
+
+msgid "Show a clock in the middle of the world"
+msgstr "o lukin e ilo tenpo lon insa ma"
+
+msgid "Drawn from cells. Life flows around it and never covers it."
+msgstr "ona li kama tan leko. ali li tawa poka ona li tawa ala lon sewi ona."
+
+msgid "Size"
+msgstr "suli"
+
+msgctxt "clock size, e.g. 4 of 7"
+msgid "%1 of %2"
+msgstr "%1 tan %2"
+
+msgid "Hour format"
+msgstr "nasin tenpo"
+
+msgid "24-hour"
+msgstr "tenpo 24"
+
+msgid "12-hour"
+msgstr "tenpo 12"
+
+msgid "Show AM or PM"
+msgstr "o lukin e AM anu PM"
+
+msgid "Two digits for the hour, as in 09:05"
+msgstr "nanpa tu tawa tenpo, sama 09:05"
+
+msgid "Keep time while Konway is paused"
+msgstr "ilo Konway li awen la o pana kin e tenpo"
+
+msgid "Language"
+msgstr "toki"
+
+msgid "Language of Konway"
+msgstr "toki pi ilo Konway"
+
+msgid "Changes only Konway's texts. The rest of your system stays as it is."
+msgstr "ni li ante e toki pi ilo Konway taso. ilo ante li awen sama."
+
+msgid "System language (%1)"
+msgstr "toki ilo (%1)"
+
+msgid "Pause to save power"
+msgstr "o awen tawa wawa"
+
+msgid "Pause when windows cover the desktop"
+msgstr "lipu li len e supa la o awen"
+
+msgid "There is no point in drawing what you cannot see. Konway stops and keeps its last picture until the desktop is visible again."
+msgstr "sina ken ala lukin la sitelen li suli ala. ilo Konway li awen li pana e sitelen pini. supa li kama lukin la ona li tawa sin."
+
+msgid "Pause once this much is covered"
+msgstr "mute len li ni la o awen"
+
+msgid "Konway pauses only when windows cover the whole screen."
+msgstr "lipu li len e sitelen ali la ilo Konway li awen. ante la ona li tawa."
+
+msgid "Konway keeps running until windows cover %1% of the screen, like the one in the picture. Smaller windows never stop it."
+msgstr "lipu li len ala e %1% pi sitelen la ilo Konway li tawa. o lukin e sitelen. lipu lili li pini ala e ona."
+
+msgid "All windows open on the same screen count together, and a maximized window counts as the whole screen. Minimized windows and panels do not count. While you are on the desktop or a panel, Konway keeps running."
+msgstr "mi nanpa e lipu ali lon sitelen wan. lipu pi suli ali li sama sitelen ali. mi nanpa ala e lipu weka e poki ilo. sina lon supa anu poki ilo la ilo Konway li tawa."
+
+msgid "Also pause whenever you use another app"
+msgstr "sina kepeken ilo ante la o awen kin"
+
+msgid "Stops as soon as any window has the focus, however small it is. Konway then runs only while you are on the desktop or a panel."
+msgstr "sina kepeken lipu la ilo Konway li awen. lipu lili kin li ni. sina lon supa anu poki ilo taso la ilo Konway li tawa."
+
+msgid "Fine-tuning"
+msgstr "ante lili"
+
+msgid "Coarser world"
+msgstr "ma pi leko suli"
+
+msgid "Makes every cell this many times larger, so there is less to compute. The Cell size setting stays as it is."
+msgstr "ni li suli e leko ali. ni la nanpa li lili. ante “suli leko” li awen sama."
+
+msgctxt "multiplier"
+msgid "%1×"
+msgstr "%1×"
+
+msgid "Wake up only as often as needed"
+msgstr "wile la taso o pali"
+
+msgid "Matches Konway's internal timer to the speed you chose. Best left on."
+msgstr "ni li sama e ilo tenpo insa tawa wawa tawa sina. o awen e ni."
+
+msgid "Timer rate"
+msgstr "wawa pi ilo tenpo"
+
+msgid "How many times per second Konway checks whether a step is due."
+msgstr "tenpo lili la ilo Konway li lukin mute seme e ni: tenpo tawa li kama anu seme."
+
+msgid "Show technical details on the desktop"
+msgstr "o lukin e sona ilo lon supa"
+
+msgid "Adds an overlay and writes to the system log. Useful when you report a problem."
+msgstr "ni li pana e sona lon sitelen lon lipu ilo. sina toki e pakala la ni li pona."
+
+msgid "Classic Life"
+msgstr "ali majuna"
+
+msgid "Conway's original. Gliders travel, small groups blink, crowds rise and calm down again."
+msgstr "nasin pi jan Conway. waso lili li tawa. kulupu lili li suno. kulupu li kama suli li kama awen."
+
+msgid "Konway is made for this one"
+msgstr "ilo Konway li kama tan ni"
+
+msgid "High Life"
+msgstr "High Life"
+
+msgid "Like Classic Life, but a little more fertile. Some shapes copy themselves."
+msgstr "sama ali majuna. taso ona li mama lili. sijelo li ken pali e sama ona."
+
+msgid "Day & Night"
+msgstr "suno en pimeja"
+
+msgid "Cells gather into large islands with restless shores."
+msgstr "leko li kama ma suli pi selo tawa."
+
+msgid "Maze"
+msgstr "nasin nasa"
+
+msgid "Corridors grow until they fill the screen, then almost everything stands still."
+msgstr "nasin li kama suli li lon sitelen ali. pini la ijo ali li awen."
+
+msgid "Lace"
+msgstr "len lupa"
+
+msgid "Cells never die. A lace pattern spreads until there is no room left."
+msgstr "leko li moli ala. len lupa li suli li pini lon tenpo ni: ma ala li awen."
+
+msgid "Sparks"
+msgstr "seli lili"
+
+msgid "Every cell lives for a single step, so the screen keeps bursting."
+msgstr "leko ali li ali lon tenpo wan taso. ni la sitelen li suno lon tenpo ali."
+
+msgid "Flickers strongly"
+msgstr "suno tawa li mute ike"
+
+msgid "Everything dies out. Only the new cells Konway adds will show up briefly."
+msgstr "ali li moli. leko sin pi ilo Konway taso li kama lon tenpo lili."
+
+msgid "The screen flickers strongly. This is tiring to look at and can be risky for people sensitive to flashing light."
+msgstr "sitelen li suno tawa mute. ni li ike tawa oko li ken pakala e jan ni: suno tawa li ike tawa ona."
+
+msgid "Cells fill almost the whole screen and stay."
+msgstr "leko li lon sitelen ali li awen."
+
+msgid "After a while almost everything stands still."
+msgstr "tenpo lili la ijo ali li awen."
+
+msgid "Life settles down, with a little movement here and there."
+msgstr "ali li kama awen. tawa lili li lon."
+
+msgid "The world stays in motion."
+msgstr "ma li awen tawa."
+
+msgctxt "list of numbers, %1 is '2, 3' and %2 is the last one"
+msgid "%1 or %2"
+msgstr "%1 anu %2"
+
+msgid "An empty spot always stays empty."
+msgstr "ma ala li awen ala."
+
+msgid "A new cell is born on an empty spot when exactly %1 of the 8 neighbors are alive."
+msgstr "poka 8 la %1 taso li ali la leko sin li kama lon ma ala."
+
+msgid "Every living cell dies in the next step."
+msgstr "leko ali li moli lon tawa kama."
+
+msgid "A living cell never dies."
+msgstr "leko ali li moli ala."
+
+msgid "A living cell stays alive with %1 living neighbors. Otherwise it dies."
+msgstr "leko li jo e poka ali %1 la ona li awen ali. ante la ona li moli."
+
+msgid "How the world works"
+msgstr "ma li pali seme"
+
+msgid "Birth"
+msgstr "kama"
+
+msgid "The right number of neighbors brings an empty spot to life."
+msgstr "nanpa poka li pona la ma ala li kama ali."
+
+msgid "Staying alive"
+msgstr "awen"
+
+msgid "With enough company, a cell lives on."
+msgstr "jan poka li mute pona la leko li awen ali."
+
+msgid "Dying"
+msgstr "moli"
+
+msgid "Too lonely or too crowded, and it dies."
+msgstr "leko li wan taso anu poka mute ike la ona li moli."
+
+msgid "In every step, each cell counts how many of the 8 cells around it are alive. A rule is simply a list of which numbers mean birth and which mean staying alive. The pictures show Classic Life."
+msgstr "tawa ali la leko ali li nanpa e ni: leko poka 8 la ali li mute seme. nasin li lipu nanpa taso: nanpa seme li kama, nanpa seme li awen. sitelen li pana e ali majuna."
+
+msgid "Choose a rule"
+msgstr "o anu e nasin"
+
+msgctxt "%1 is the name of a rule"
+msgid "%1 in words"
+msgstr "%1 lon toki"
+
+msgid "Your own rule in words"
+msgstr "nasin sina lon toki"
+
+msgctxt "%1 is a sentence about how a rule behaves"
+msgid "What to expect: %1"
+msgstr "ni li kama: %1"
+
+msgid "Make your own rule"
+msgstr "o pali e nasin sina"
+
+msgid "Switch the numbers on and off and watch the preview above. In each picture the middle square is the cell itself, and the filled dots are its living neighbors."
+msgstr "o open o pini e nanpa. o lukin e sitelen sewi. leko insa li leko ni. sike pimeja li poka ali ona."
+
+msgid "A new cell is born when it has this many living neighbors:"
+msgstr "leko sin li kama la poka ali li ni:"
+
+msgid "Born with %1 living neighbor"
+msgid_plural "Born with %1 living neighbors"
+msgstr[0] "poka ali %1 la ona li kama"
+
+msgid "A living cell stays alive when it has this many living neighbors:"
+msgstr "leko li awen ali la poka ali li ni:"
+
+msgid "Stays alive with %1 living neighbor"
+msgid_plural "Stays alive with %1 living neighbors"
+msgstr[0] "poka ali %1 la ona li awen"
+
+msgid "Good to know"
+msgstr "sona pona"
+
+msgid "Gliders, guns and the other ready-made patterns are built for Classic Life. With another rule, Konway adds small random groups instead."
+msgstr "waso lili en ilo pana en sijelo ante li tawa ali majuna. nasin ante la ilo Konway li pana e kulupu lili nasa."
+
+msgid "Back to Classic Life"
+msgstr "o tawa ali majuna"
+
+msgid "Rule code"
+msgstr "nimi nasin"
+
+msgid "The usual short form, for rules you find online: birth numbers after B, staying-alive numbers after S."
+msgstr "nimi lili ni li lon kulupu ilo: nanpa kama li lon monsi B. nanpa awen li lon monsi S."
+
+msgid "Not a valid code, so the rule stays as it is. It should look like B3/S23."
+msgstr "nimi ni li pona ala. ni la nasin li awen sama. o sama B3/S23."
+
+msgctxt "description of the wallpaper"
+msgid "Conway's Game of Life as a live wallpaper, simulated on the GPU."
+msgstr "musi ali pi jan Conway li sitelen supa tawa. ilo sitelen li pali e ona."

@@ -1,0 +1,858 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Konway\n"
+"Report-Msgid-Bugs-To: \n"
+"Language: hu\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Konway needs hardware-accelerated graphics (OpenGL or Vulkan), but Plasma is using software rendering on this system."
+msgstr "A Konway hardveresen gyorsított grafikát igényel (OpenGL vagy Vulkan), de a Plasma szoftveres megjelenítést használ ezen a rendszeren."
+
+msgctxt "percentage"
+msgid "%1%"
+msgstr "%1%"
+
+msgctxt "@title:tab"
+msgid "Start"
+msgstr "Kezdés"
+
+msgctxt "@title:tab"
+msgid "Look"
+msgstr "Megjelenés"
+
+msgctxt "@title:tab"
+msgid "Life"
+msgstr "Élet"
+
+msgctxt "@title:tab"
+msgid "Rules"
+msgstr "Szabályok"
+
+msgctxt "@title:tab"
+msgid "Comfort"
+msgstr "Kényelem"
+
+msgctxt "@title:tab"
+msgid "Power"
+msgstr "Energia"
+
+msgid "Live preview at real size"
+msgstr "Élő előnézet valódi méretben"
+
+msgid "Show advanced settings"
+msgstr "Speciális beállítások megjelenítése"
+
+msgid "Reset This Tab"
+msgstr "A lap visszaállítása"
+
+msgid "Reset All…"
+msgstr "Összes visszaállítása…"
+
+msgid "Reset all settings?"
+msgstr "Visszaállítja az összes beállítást?"
+
+msgid "Every Konway setting returns to its original value. Nothing changes on the desktop until you press Apply."
+msgstr "A Konway minden beállítása visszaáll az eredeti értékre. Az asztalon semmi sem változik, amíg meg nem nyomja az „Alkalmaz” gombot."
+
+msgid "Gliders"
+msgstr "Siklók"
+
+msgid "Spaceships"
+msgstr "Űrhajók"
+
+msgid "Growth seeds"
+msgstr "Növekedési magok"
+
+msgid "Blinkers"
+msgstr "Villogók"
+
+msgid "Glider guns"
+msgstr "Siklóágyúk"
+
+msgid "Still shapes"
+msgstr "Mozdulatlan alakzatok"
+
+msgid "Small shapes that cross the screen."
+msgstr "Kis alakzatok, amelyek átszelik a képernyőt."
+
+msgid "Travelers"
+msgstr "Utazók"
+
+msgid "A few cells that grow into a crowd."
+msgstr "Néhány sejt, amelyből tömeg lesz."
+
+msgid "One may appear when a world starts, firing gliders."
+msgstr "Egy új világ kezdetén megjelenhet egy, amely siklókat lő ki."
+
+msgid "Larger travelers."
+msgstr "Nagyobb utazók."
+
+msgid "Stay in place and pulse."
+msgstr "Helyben maradnak és lüktetnek."
+
+msgid "Fire gliders without end."
+msgstr "Vég nélkül lövik a siklókat."
+
+msgid "Quiet shapes that never change."
+msgstr "Csendes alakzatok, amelyek sosem változnak."
+
+msgid "Very quiet"
+msgstr "Nagyon nyugodt"
+
+msgid "Calm"
+msgstr "Nyugodt"
+
+msgid "Moderate"
+msgstr "Mérsékelt"
+
+msgid "Busy"
+msgstr "Mozgalmas"
+
+msgid "Very busy"
+msgstr "Nagyon mozgalmas"
+
+msgid "Pace"
+msgstr "Tempó"
+
+msgid "Speed"
+msgstr "Sebesség"
+
+msgid "How often the world takes a step. 1 to 3 is relaxing, above 6 is lively."
+msgstr "Milyen gyakran lép egyet a világ. 1 és 3 között pihentető, 6 felett élénk."
+
+msgctxt "simulation steps per second"
+msgid "%1 per second"
+msgstr "%1 / mp"
+
+msgctxt "speed"
+msgid "Slow"
+msgstr "Lassú"
+
+msgctxt "speed"
+msgid "Fast"
+msgstr "Gyors"
+
+msgid "Keeping the world alive"
+msgstr "A világ életben tartása"
+
+msgid "Add new life"
+msgstr "Új élet hozzáadása"
+
+msgid "Left alone, every world calms down in the end. Konway can add new cells to keep it going."
+msgstr "Magára hagyva végül minden világ megnyugszik. A Konway új sejteket adhat hozzá, hogy folytatódjon."
+
+msgid "How much"
+msgstr "Mennyi"
+
+msgid "Higher values refill quiet areas sooner."
+msgstr "Nagyobb értéknél a csendes területek hamarabb újranépesülnek."
+
+msgctxt "amount of new life"
+msgid "Quiet"
+msgstr "Nyugodt"
+
+msgctxt "amount of new life"
+msgid "Busy"
+msgstr "Mozgalmas"
+
+msgid "Where"
+msgstr "Hol"
+
+msgid "Konway looks for areas that have gone quiet and adds life there."
+msgstr "A Konway megkeresi az elcsendesedett területeket, és oda ad új életet."
+
+msgid "New cells arrive at random places on a timer, as in older versions of Konway."
+msgstr "Az új sejtek időnként véletlenszerű helyeken jelennek meg, mint a Konway régebbi verzióiban."
+
+msgid "Quiet Areas"
+msgstr "Csendes területek"
+
+msgid "Anywhere"
+msgstr "Bárhol"
+
+msgid "Check every"
+msgstr "Ellenőrzés gyakorisága"
+
+msgctxt "seconds"
+msgid "%1 s"
+msgstr "%1 mp"
+
+msgid "Refill below"
+msgstr "Feltöltés ez alatt"
+
+msgid "New life arrives when fewer parts of the screen than this have living cells."
+msgstr "Új élet érkezik, ha a képernyőnek ennél kisebb részén vannak élő sejtek."
+
+msgid "Surprise chance"
+msgstr "Meglepetés esélye"
+
+msgid "Chance that a check adds something even when the screen is full enough."
+msgstr "Annak esélye, hogy egy ellenőrzés akkor is hozzáad valamit, ha a képernyő elég teli van."
+
+msgid "What may appear"
+msgstr "Mi jelenhet meg"
+
+msgid "Small random groups. Gliders and other ready-made patterns need the Classic Life rule, which you can choose on the Rules tab."
+msgstr "Kis véletlenszerű csoportok. A siklókhoz és más kész mintákhoz a „Klasszikus élet” szabály szükséges, amelyet a „Szabályok” lapon választhat ki."
+
+msgid "Pattern choice"
+msgstr "Minták kiválasztása"
+
+msgid "Mixed"
+msgstr "Vegyes"
+
+msgid "Famous patterns"
+msgstr "Híres minták"
+
+msgid "Small patterns"
+msgstr "Kis minták"
+
+msgid "Extra growth seeds"
+msgstr "Több növekedési mag"
+
+msgid "Chance that a growth seed is chosen instead of another pattern."
+msgstr "Annak esélye, hogy más minta helyett növekedési mag kerül kiválasztásra."
+
+msgid "Largest pattern"
+msgstr "Legnagyobb minta"
+
+msgid "Patterns wider or taller than this are left out."
+msgstr "Az ennél szélesebb vagy magasabb minták kimaradnak."
+
+msgid "cells"
+msgstr "sejt"
+
+msgid "No size limit"
+msgstr "Nincs mérethatár"
+
+msgid "Mouse"
+msgstr "Egér"
+
+msgid "Draw on the desktop"
+msgstr "Rajzolás az asztalra"
+
+msgid "Click to release a glider, or hold and drag to paint living cells."
+msgstr "Kattintson egy sikló elengedéséhez, vagy tartsa lenyomva és húzza élő sejtek festéséhez."
+
+msgid "Brush size"
+msgstr "Ecset mérete"
+
+msgid "World"
+msgstr "Világ"
+
+msgid "Endless edges"
+msgstr "Végtelen szélek"
+
+msgid "What leaves the screen on one side comes back on the other."
+msgstr "Ami az egyik oldalon elhagyja a képernyőt, a másikon visszatér."
+
+msgid "Shapes break up when they reach the edge of the screen."
+msgstr "Az alakzatok szétesnek, amikor elérik a képernyő szélét."
+
+msgid "Cells at the start"
+msgstr "Sejtek kezdetben"
+
+msgid "This is very crowded. Most cells will die in the first few steps."
+msgstr "Ez nagyon zsúfolt. A legtöbb sejt az első néhány lépésben elpusztul."
+
+msgid "How much of the screen is filled when a new world begins."
+msgstr "A képernyő mekkora része legyen teli egy új világ kezdetén."
+
+msgid "Pattern library"
+msgstr "Mintatár"
+
+msgid "%1 patterns collected by Game of Life fans. Release one on the desktop to see it at work."
+msgstr "%1 minta a Game of Life rajongóinak gyűjtéséből. Engedjen el egyet az asztalon, és nézze meg működés közben."
+
+msgid "Kind of pattern"
+msgstr "Minta fajtája"
+
+msgid "All kinds"
+msgstr "Minden fajta"
+
+msgctxt "pattern kind, width and height"
+msgid "%1, %2 × %3 cells"
+msgstr "%1, %2 × %3 sejt"
+
+msgid "Release"
+msgstr "Elengedés"
+
+msgid "No patterns match"
+msgstr "Nincs megfelelő minta"
+
+msgid "Classic"
+msgstr "Klasszikus"
+
+msgid "Crisp cells in the colors you choose."
+msgstr "Éles sejtek az Ön által választott színekben."
+
+msgid "Flow"
+msgstr "Áramlat"
+
+msgid "Soft shapes with colors that drift slowly across the screen."
+msgstr "Lágy alakzatok színekkel, amelyek lassan sodródnak a képernyőn."
+
+msgid "Every cell is a woven knot, colored by its family."
+msgstr "Minden sejt egy szőtt csomó, családja színében."
+
+msgid "Kilim"
+msgstr "Kilim"
+
+msgctxt "dark red natural dye"
+msgid "Madder"
+msgstr "Buzér"
+
+msgctxt "dark blue natural dye"
+msgid "Indigo"
+msgstr "Indigó"
+
+msgctxt "undyed light wool"
+msgid "Wool"
+msgstr "Gyapjú"
+
+msgctxt "woven pattern"
+msgid "Diamonds"
+msgstr "Rombuszok"
+
+msgctxt "woven pattern"
+msgid "Combs"
+msgstr "Fésűk"
+
+msgctxt "woven pattern"
+msgid "Hooks"
+msgstr "Kampók"
+
+msgctxt "woven pattern"
+msgid "Branches"
+msgstr "Ágak"
+
+msgctxt "woven pattern"
+msgid "Hexagons"
+msgstr "Hatszögek"
+
+msgctxt "woven pattern"
+msgid "Crosses"
+msgstr "Keresztek"
+
+msgctxt "woven pattern"
+msgid "Dancers"
+msgstr "Táncosok"
+
+msgctxt "woven pattern"
+msgid "Stars"
+msgstr "Csillagok"
+
+msgctxt "woven pattern"
+msgid "Plain"
+msgstr "Sima"
+
+msgid "Look"
+msgstr "Megjelenés"
+
+msgid "Color comes from"
+msgstr "A szín forrása"
+
+msgid "Each cell inherits the color of the cells it was born from, so groups stay recognizable."
+msgstr "Minden sejt azoknak a sejteknek a színét örökli, amelyekből született, így a csoportok felismerhetők maradnak."
+
+msgid "Colors lie across the screen like light, and cells take the color of the place they are in."
+msgstr "A színek fényként terülnek szét a képernyőn, és a sejtek annak a helynek a színét veszik fel, ahol vannak."
+
+msgctxt "color comes from"
+msgid "Place"
+msgstr "Hely"
+
+msgctxt "color comes from"
+msgid "Family"
+msgstr "Család"
+
+msgid "Dye"
+msgstr "Festék"
+
+msgid "The natural dye that sets the ground and yarn colors."
+msgstr "A természetes festék, amely az alap és a fonalak színét megadja."
+
+msgid "Pattern"
+msgstr "Minta"
+
+msgid "The motif woven into the ground. It stays still while the cells live on top of it."
+msgstr "Az alapba szőtt motívum. Mozdulatlan marad, miközben a sejtek rajta élnek."
+
+msgid "Smooth changes"
+msgstr "Lágy változások"
+
+msgid "Cells grow and fade instead of switching at once. Turn it off to save power."
+msgstr "A sejtek nőnek és elhalványulnak, nem egyszerre váltanak. Energiatakarékossághoz kapcsolja ki."
+
+msgid "Colors"
+msgstr "Színek"
+
+msgid "Show All %1 Palettes"
+msgstr "Mind a(z) %1 paletta megjelenítése"
+
+msgid "Show Fewer"
+msgstr "Kevesebb megjelenítése"
+
+msgid "Your own colors"
+msgstr "Saját színek"
+
+msgid "Change any of the three to make your own palette."
+msgstr "Módosítsa a három szín bármelyikét, és készítsen saját palettát."
+
+msgid "You are using your own palette."
+msgstr "Saját palettát használ."
+
+msgid "Color of living cells"
+msgstr "Az élő sejtek színe"
+
+msgid "Living"
+msgstr "Élő"
+
+msgid "Color of empty cells"
+msgstr "Az üres sejtek színe"
+
+msgid "Empty"
+msgstr "Üres"
+
+msgid "Color behind the cells"
+msgstr "A sejtek mögötti szín"
+
+msgid "Ground"
+msgstr "Alap"
+
+msgid "Cells"
+msgstr "Sejtek"
+
+msgid "Cell size"
+msgstr "Sejtméret"
+
+msgid "Large cells look bold and calm. Small ones leave room for bigger patterns but need more power."
+msgstr "A nagy sejtek határozottnak és nyugodtnak hatnak. A kicsik helyet hagynak nagyobb mintáknak, de több energiát igényelnek."
+
+msgctxt "size in pixels"
+msgid "%1 px"
+msgstr "%1 képpont"
+
+msgctxt "cell size"
+msgid "Tiny"
+msgstr "Apró"
+
+msgctxt "cell size"
+msgid "Large"
+msgstr "Nagy"
+
+msgid "Shape"
+msgstr "Forma"
+
+msgid "Squares"
+msgstr "Négyzetek"
+
+msgid "Dots"
+msgstr "Pontok"
+
+msgid "Dots on a Grid"
+msgstr "Pontok rácson"
+
+msgid "Leave a trail"
+msgstr "Nyom hagyása"
+
+msgid "Cells fade away when they die instead of vanishing."
+msgstr "A sejtek pusztuláskor elhalványulnak, nem egyszerűen eltűnnek."
+
+msgid "Trail length"
+msgstr "Nyom hossza"
+
+msgid "%1 step"
+msgid_plural "%1 steps"
+msgstr[0] "%1 lépés"
+msgstr[1] "%1 lépés"
+
+msgid "Off"
+msgstr "Ki"
+
+msgid "Slight"
+msgstr "Enyhe"
+
+msgid "Deep"
+msgstr "Mély"
+
+msgid "Gentle"
+msgstr "Gyengéd"
+
+msgid "Zen mode"
+msgstr "Zen mód"
+
+msgid "Make the world calmer"
+msgstr "A világ megnyugtatása"
+
+msgid "Softer movement, longer trails and gentler new life. The Zen profile turns this on too."
+msgstr "Lágyabb mozgás, hosszabb nyomok és gyengédebb új élet. A „Zen” profil is bekapcsolja."
+
+msgid "Breathing"
+msgstr "Légzés"
+
+msgid "The speed rises and falls slowly, like breath."
+msgstr "A sebesség lassan nő és csökken, mint a légzés."
+
+msgid "Long, soft trails"
+msgstr "Hosszú, lágy nyomok"
+
+msgid "Gentle new life"
+msgstr "Gyengéd új élet"
+
+msgid "Mostly drifting gliders instead of sudden crowds."
+msgstr "Főleg sodródó siklók a hirtelen tömegek helyett."
+
+msgid "Dim in the evening"
+msgstr "Halványítás este"
+
+msgid "Darkens the wallpaper during the hours you choose."
+msgstr "Sötétebbé teszi a háttérképet a kiválasztott órákban."
+
+msgid "How dark"
+msgstr "Mennyire sötét"
+
+msgid "The preview above shows it now, whatever the time."
+msgstr "A fenti előnézet most mutatja, bármennyi is az idő."
+
+msgid "Hours"
+msgstr "Órák"
+
+msgid "Both times are the same, so the wallpaper never dims."
+msgstr "A két időpont azonos, ezért a háttérkép sosem sötétedik el."
+
+msgid "Dimming starts at"
+msgstr "A sötétítés kezdete"
+
+msgid "Dimming ends at"
+msgstr "A sötétítés vége"
+
+msgid "Easy on the eyes"
+msgstr "Kíméli a szemet"
+
+msgid "Reduce contrast and flicker"
+msgstr "Kontraszt és vibrálás csökkentése"
+
+msgid "Softens the colors, keeps the speed at 12 steps per second or less, and adds new life more slowly. This lowers the strain of flashing cells but is not a medical safeguard."
+msgstr "Lágyítja a színeket, a sebességet legfeljebb másodpercenként 12 lépésen tartja, és lassabban ad hozzá új életet. Ez csökkenti a villogó sejtek okozta megterhelést, de nem orvosi védelem."
+
+msgid "Contrast"
+msgstr "Kontraszt"
+
+msgid "Color strength"
+msgstr "Színerősség"
+
+msgid "Slow it down further"
+msgstr "További lassítás"
+
+msgid "Share of normal speed"
+msgstr "A normál sebesség hányada"
+
+msgid "Slow and soft, with large cells. For a calm background."
+msgstr "Lassú és lágy, nagy sejtekkel. Nyugodt háttérnek."
+
+msgid "Zen"
+msgstr "Zen"
+
+msgid "Always something going on, never in the way. A good start."
+msgstr "Mindig történik valami, de sosem zavar. Jó kezdet."
+
+msgid "Balanced"
+msgstr "Kiegyensúlyozott"
+
+msgid "Lively"
+msgstr "Élénk"
+
+msgid "Small, quick cells and a busy screen."
+msgstr "Kis, gyors sejtek és mozgalmas képernyő."
+
+msgid "Choose a profile"
+msgstr "Válasszon profilt"
+
+msgid "A profile sets speed, cell size and activity in one go. You can fine-tune everything on the other tabs."
+msgstr "A profil egyszerre állítja be a sebességet, a sejtméretet és az élénkséget. A többi lapon mindent finomhangolhat."
+
+msgid "%1 step per second"
+msgid_plural "%1 steps per second"
+msgstr[0] "%1 lépés másodpercenként"
+msgstr[1] "%1 lépés másodpercenként"
+
+msgid "You are using your own mix. Choosing a profile replaces its speed, cell size and activity."
+msgstr "Saját összeállítást használ. Egy profil kiválasztása lecseréli a sebességet, a sejtméretet és az élénkséget."
+
+msgid "Start a new world"
+msgstr "Új világ indítása"
+
+msgid "Clears the desktop and scatters new cells, right away."
+msgstr "Kiüríti az asztalt, és azonnal új sejteket szór szét."
+
+msgid "New World"
+msgstr "Új világ"
+
+msgid "Clock"
+msgstr "Óra"
+
+msgid "Show a clock in the middle of the world"
+msgstr "Óra megjelenítése a világ közepén"
+
+msgid "Drawn from cells. Life flows around it and never covers it."
+msgstr "Sejtekből rajzolva. Az élet körülötte áramlik, és sosem takarja el."
+
+msgid "Size"
+msgstr "Méret"
+
+msgctxt "clock size, e.g. 4 of 7"
+msgid "%1 of %2"
+msgstr "%1 / %2"
+
+msgid "Hour format"
+msgstr "Óraformátum"
+
+msgid "24-hour"
+msgstr "24 órás"
+
+msgid "12-hour"
+msgstr "12 órás"
+
+msgid "Show AM or PM"
+msgstr "AM vagy PM megjelenítése"
+
+msgid "Two digits for the hour, as in 09:05"
+msgstr "Kétjegyű óra, például 09:05"
+
+msgid "Keep time while Konway is paused"
+msgstr "Az idő mutatása a Konway szünete alatt is"
+
+msgid "Language"
+msgstr "Nyelv"
+
+msgid "Language of Konway"
+msgstr "A Konway nyelve"
+
+msgid "Changes only Konway's texts. The rest of your system stays as it is."
+msgstr "Csak a Konway szövegeit változtatja meg. A rendszer többi része marad, ahogy van."
+
+msgid "System language (%1)"
+msgstr "A rendszer nyelve (%1)"
+
+msgid "Pause to save power"
+msgstr "Szünet energiatakarékosságból"
+
+msgid "Pause when windows cover the desktop"
+msgstr "Szünet, ha ablakok takarják az asztalt"
+
+msgid "There is no point in drawing what you cannot see. Konway stops and keeps its last picture until the desktop is visible again."
+msgstr "Nincs értelme kirajzolni, amit nem lát. A Konway megáll, és megtartja az utolsó képét, amíg az asztal újra látható nem lesz."
+
+msgid "Pause once this much is covered"
+msgstr "Szünet, ha ennyi takarásban van"
+
+msgid "Konway pauses only when windows cover the whole screen."
+msgstr "A Konway csak akkor tart szünetet, ha az ablakok a teljes képernyőt eltakarják."
+
+msgid "Konway keeps running until windows cover %1% of the screen, like the one in the picture. Smaller windows never stop it."
+msgstr "A Konway addig fut, amíg az ablakok el nem takarják a képernyő %1%-át, mint a képen láthatóé. Kisebb ablakok sosem állítják meg."
+
+msgid "All windows open on the same screen count together, and a maximized window counts as the whole screen. Minimized windows and panels do not count. While you are on the desktop or a panel, Konway keeps running."
+msgstr "Az ugyanazon a képernyőn nyitott összes ablak együtt számít, a teljes méretű ablak pedig a teljes képernyőnek számít. A minimalizált ablakok és a panelek nem számítanak. Amíg az asztalon vagy egy panelen van, a Konway tovább fut."
+
+msgid "Also pause whenever you use another app"
+msgstr "Szünet akkor is, ha más alkalmazást használ"
+
+msgid "Stops as soon as any window has the focus, however small it is. Konway then runs only while you are on the desktop or a panel."
+msgstr "Megáll, amint bármelyik ablak aktív, legyen az bármilyen kicsi. A Konway ekkor csak addig fut, amíg Ön az asztalon vagy egy panelen van."
+
+msgid "Fine-tuning"
+msgstr "Finomhangolás"
+
+msgid "Coarser world"
+msgstr "Durvább világ"
+
+msgid "Makes every cell this many times larger, so there is less to compute. The Cell size setting stays as it is."
+msgstr "Minden sejtet ennyiszer nagyobbra vesz, így kevesebb a számolnivaló. A „Sejtméret” beállítás nem változik."
+
+msgctxt "multiplier"
+msgid "%1×"
+msgstr "%1×"
+
+msgid "Wake up only as often as needed"
+msgstr "Ébredés csak szükség szerint"
+
+msgid "Matches Konway's internal timer to the speed you chose. Best left on."
+msgstr "A Konway belső időzítőjét a választott sebességhez igazítja. Érdemes bekapcsolva hagyni."
+
+msgid "Timer rate"
+msgstr "Időzítő gyakorisága"
+
+msgid "How many times per second Konway checks whether a step is due."
+msgstr "Másodpercenként hányszor ellenőrzi a Konway, hogy ideje-e lépni."
+
+msgid "Show technical details on the desktop"
+msgstr "Műszaki részletek megjelenítése az asztalon"
+
+msgid "Adds an overlay and writes to the system log. Useful when you report a problem."
+msgstr "Információs réteget jelenít meg, és a rendszernaplóba ír. Hasznos hibabejelentéskor."
+
+msgid "Classic Life"
+msgstr "Klasszikus élet"
+
+msgid "Conway's original. Gliders travel, small groups blink, crowds rise and calm down again."
+msgstr "Conway eredetije. Siklók utaznak, kis csoportok villognak, tömegek nőnek, majd újra megnyugszanak."
+
+msgid "Konway is made for this one"
+msgstr "A Konway ehhez készült"
+
+msgid "High Life"
+msgstr "High Life"
+
+msgid "Like Classic Life, but a little more fertile. Some shapes copy themselves."
+msgstr "Olyan, mint a klasszikus élet, csak kicsit termékenyebb. Egyes alakzatok lemásolják önmagukat."
+
+msgid "Day & Night"
+msgstr "Nappal és éjszaka"
+
+msgid "Cells gather into large islands with restless shores."
+msgstr "A sejtek nagy, nyugtalan partú szigetekbe gyűlnek."
+
+msgid "Maze"
+msgstr "Útvesztő"
+
+msgid "Corridors grow until they fill the screen, then almost everything stands still."
+msgstr "Folyosók nőnek, amíg be nem töltik a képernyőt, aztán szinte minden megáll."
+
+msgid "Lace"
+msgstr "Csipke"
+
+msgid "Cells never die. A lace pattern spreads until there is no room left."
+msgstr "A sejtek sosem pusztulnak el. A csipkeminta addig terjed, amíg van hely."
+
+msgid "Sparks"
+msgstr "Szikrák"
+
+msgid "Every cell lives for a single step, so the screen keeps bursting."
+msgstr "Minden sejt csak egyetlen lépésig él, így a képernyő folyton szikrázik."
+
+msgid "Flickers strongly"
+msgstr "Erősen vibrál"
+
+msgid "Everything dies out. Only the new cells Konway adds will show up briefly."
+msgstr "Minden kihal. Csak a Konway által hozzáadott új sejtek látszanak rövid ideig."
+
+msgid "The screen flickers strongly. This is tiring to look at and can be risky for people sensitive to flashing light."
+msgstr "A képernyő erősen vibrál. Fárasztó nézni, és kockázatos lehet a villogó fényre érzékenyeknek."
+
+msgid "Cells fill almost the whole screen and stay."
+msgstr "A sejtek szinte az egész képernyőt betöltik, és ott maradnak."
+
+msgid "After a while almost everything stands still."
+msgstr "Egy idő után szinte minden megáll."
+
+msgid "Life settles down, with a little movement here and there."
+msgstr "Az élet megnyugszik, itt-ott egy kis mozgással."
+
+msgid "The world stays in motion."
+msgstr "A világ mozgásban marad."
+
+msgctxt "list of numbers, %1 is '2, 3' and %2 is the last one"
+msgid "%1 or %2"
+msgstr "%1 vagy %2"
+
+msgid "An empty spot always stays empty."
+msgstr "Az üres hely mindig üres marad."
+
+msgid "A new cell is born on an empty spot when exactly %1 of the 8 neighbors are alive."
+msgstr "Üres helyen új sejt születik, ha a 8 szomszédból pontosan %1 él."
+
+msgid "Every living cell dies in the next step."
+msgstr "Minden élő sejt elpusztul a következő lépésben."
+
+msgid "A living cell never dies."
+msgstr "Az élő sejt sosem pusztul el."
+
+msgid "A living cell stays alive with %1 living neighbors. Otherwise it dies."
+msgstr "Az élő sejt %1 élő szomszéddal életben marad. Különben elpusztul."
+
+msgid "How the world works"
+msgstr "Hogyan működik a világ"
+
+msgid "Birth"
+msgstr "Születés"
+
+msgid "The right number of neighbors brings an empty spot to life."
+msgstr "A megfelelő számú szomszéd életre kelti az üres helyet."
+
+msgid "Staying alive"
+msgstr "Életben maradás"
+
+msgid "With enough company, a cell lives on."
+msgstr "Elég társasággal a sejt tovább él."
+
+msgid "Dying"
+msgstr "Pusztulás"
+
+msgid "Too lonely or too crowded, and it dies."
+msgstr "Ha túl magányos vagy túl szorosan van, elpusztul."
+
+msgid "In every step, each cell counts how many of the 8 cells around it are alive. A rule is simply a list of which numbers mean birth and which mean staying alive. The pictures show Classic Life."
+msgstr "Minden lépésben minden sejt megszámolja, hogy a körülötte lévő 8 sejtből hány él. A szabály egyszerűen egy lista arról, mely számok jelentenek születést, és melyek életben maradást. A képek a klasszikus életet mutatják."
+
+msgid "Choose a rule"
+msgstr "Válasszon szabályt"
+
+msgctxt "%1 is the name of a rule"
+msgid "%1 in words"
+msgstr "%1 szavakban"
+
+msgid "Your own rule in words"
+msgstr "Saját szabálya szavakban"
+
+msgctxt "%1 is a sentence about how a rule behaves"
+msgid "What to expect: %1"
+msgstr "Mire számíthat: %1"
+
+msgid "Make your own rule"
+msgstr "Készítsen saját szabályt"
+
+msgid "Switch the numbers on and off and watch the preview above. In each picture the middle square is the cell itself, and the filled dots are its living neighbors."
+msgstr "Kapcsolja be és ki a számokat, és figyelje a fenti előnézetet. Minden képen a középső négyzet maga a sejt, a teli pontok pedig az élő szomszédai."
+
+msgid "A new cell is born when it has this many living neighbors:"
+msgstr "Új sejt születik, ha ennyi élő szomszédja van:"
+
+msgid "Born with %1 living neighbor"
+msgid_plural "Born with %1 living neighbors"
+msgstr[0] "%1 élő szomszéddal születik"
+msgstr[1] "%1 élő szomszéddal születik"
+
+msgid "A living cell stays alive when it has this many living neighbors:"
+msgstr "Az élő sejt életben marad, ha ennyi élő szomszédja van:"
+
+msgid "Stays alive with %1 living neighbor"
+msgid_plural "Stays alive with %1 living neighbors"
+msgstr[0] "%1 élő szomszéddal életben marad"
+msgstr[1] "%1 élő szomszéddal életben marad"
+
+msgid "Good to know"
+msgstr "Jó tudni"
+
+msgid "Gliders, guns and the other ready-made patterns are built for Classic Life. With another rule, Konway adds small random groups instead."
+msgstr "A siklók, az ágyúk és a többi kész minta a klasszikus élethez készült. Más szabálynál a Konway helyettük kis véletlenszerű csoportokat ad hozzá."
+
+msgid "Back to Classic Life"
+msgstr "Vissza a klasszikus élethez"
+
+msgid "Rule code"
+msgstr "Szabálykód"
+
+msgid "The usual short form, for rules you find online: birth numbers after B, staying-alive numbers after S."
+msgstr "A szokásos rövid forma az interneten talált szabályokhoz: születési számok a B után, életben maradási számok az S után."
+
+msgid "Not a valid code, so the rule stays as it is. It should look like B3/S23."
+msgstr "Nem érvényes kód, ezért a szabály marad, ahogy van. Így kellene kinéznie: B3/S23."
+
+msgctxt "description of the wallpaper"
+msgid "Conway's Game of Life as a live wallpaper, simulated on the GPU."
+msgstr "Conway Game of Life játéka élő háttérképként, a grafikus kártyán szimulálva."

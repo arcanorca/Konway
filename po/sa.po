@@ -1,0 +1,858 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Konway\n"
+"Report-Msgid-Bugs-To: \n"
+"Language: sa\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Konway needs hardware-accelerated graphics (OpenGL or Vulkan), but Plasma is using software rendering on this system."
+msgstr "Konway इत्यस्मै यन्त्रांशत्वरितं चित्रणम् (OpenGL वा Vulkan) आवश्यकं, किन्तु अस्मिन् तन्त्रे प्लाज्मा तन्त्रांशचित्रणं प्रयुङ्क्ते।"
+
+msgctxt "percentage"
+msgid "%1%"
+msgstr "%1%"
+
+msgctxt "@title:tab"
+msgid "Start"
+msgstr "आरम्भः"
+
+msgctxt "@title:tab"
+msgid "Look"
+msgstr "रूपम्"
+
+msgctxt "@title:tab"
+msgid "Life"
+msgstr "जीवनम्"
+
+msgctxt "@title:tab"
+msgid "Rules"
+msgstr "नियमाः"
+
+msgctxt "@title:tab"
+msgid "Comfort"
+msgstr "सौख्यम्"
+
+msgctxt "@title:tab"
+msgid "Power"
+msgstr "ऊर्जा"
+
+msgid "Live preview at real size"
+msgstr "यथार्थपरिमाणे सजीवं पूर्वदर्शनम्"
+
+msgid "Show advanced settings"
+msgstr "उन्नतविन्यासान् दर्शयतु"
+
+msgid "Reset This Tab"
+msgstr "इदं पत्रकं पुनःस्थापयतु"
+
+msgid "Reset All…"
+msgstr "सर्वं पुनःस्थापयतु…"
+
+msgid "Reset all settings?"
+msgstr "सर्वे विन्यासाः पुनःस्थापनीयाः किम्?"
+
+msgid "Every Konway setting returns to its original value. Nothing changes on the desktop until you press Apply."
+msgstr "Konway इत्यस्य सर्वे विन्यासाः स्वमूलमूल्यं प्रत्यागच्छन्ति। यावत् भवान् “अनुप्रयोजयतु” न नुदति तावत् कार्यतले किमपि न परिवर्तते।"
+
+msgid "Gliders"
+msgstr "विसर्पिणः"
+
+msgid "Spaceships"
+msgstr "अन्तरिक्षयानानि"
+
+msgid "Growth seeds"
+msgstr "वृद्धिबीजानि"
+
+msgid "Blinkers"
+msgstr "निमेषिणः"
+
+msgid "Glider guns"
+msgstr "विसर्पिशतघ्न्यः"
+
+msgid "Still shapes"
+msgstr "स्थिराकृतयः"
+
+msgid "Small shapes that cross the screen."
+msgstr "लघ्व्यः आकृतयः याः पटलं तरन्ति।"
+
+msgid "Travelers"
+msgstr "यात्रिणः"
+
+msgid "A few cells that grow into a crowd."
+msgstr "कतिपयाः कोशिकाः याः समूहरूपेण वर्धन्ते।"
+
+msgid "One may appear when a world starts, firing gliders."
+msgstr "नवे लोके आरब्धे एका दृश्येत, या विसर्पिणः क्षिपति।"
+
+msgid "Larger travelers."
+msgstr "बृहत्तराः यात्रिणः।"
+
+msgid "Stay in place and pulse."
+msgstr "स्वस्थाने स्थित्वा स्पन्दन्ते।"
+
+msgid "Fire gliders without end."
+msgstr "अविरतं विसर्पिणः क्षिपन्ति।"
+
+msgid "Quiet shapes that never change."
+msgstr "शान्ताः आकृतयः याः कदापि न परिवर्तन्ते।"
+
+msgid "Very quiet"
+msgstr "अतिशान्तम्"
+
+msgid "Calm"
+msgstr "शान्तम्"
+
+msgid "Moderate"
+msgstr "मध्यमम्"
+
+msgid "Busy"
+msgstr "सोत्साहम्"
+
+msgid "Very busy"
+msgstr "अतिसोत्साहम्"
+
+msgid "Pace"
+msgstr "गतिः"
+
+msgid "Speed"
+msgstr "वेगः"
+
+msgid "How often the world takes a step. 1 to 3 is relaxing, above 6 is lively."
+msgstr "लोकः कियत् वारं पदं गच्छति। 1 तः 3 पर्यन्तं शान्तिकरं, 6 इत्यस्मात् अधिकं सोत्साहम्।"
+
+msgctxt "simulation steps per second"
+msgid "%1 per second"
+msgstr "प्रतिक्षणं %1"
+
+msgctxt "speed"
+msgid "Slow"
+msgstr "मन्दम्"
+
+msgctxt "speed"
+msgid "Fast"
+msgstr "शीघ्रम्"
+
+msgid "Keeping the world alive"
+msgstr "लोकस्य जीवितरक्षणम्"
+
+msgid "Add new life"
+msgstr "नवजीवनं योजयतु"
+
+msgid "Left alone, every world calms down in the end. Konway can add new cells to keep it going."
+msgstr "एकाकी त्यक्तः प्रत्येकं लोकः अन्ते शाम्यति। तस्य अनुवर्तनाय Konway नवाः कोशिकाः योजयितुं शक्नोति।"
+
+msgid "How much"
+msgstr "कियत्"
+
+msgid "Higher values refill quiet areas sooner."
+msgstr "अधिकमूल्यैः शान्तस्थानानि शीघ्रतरं पूर्यन्ते।"
+
+msgctxt "amount of new life"
+msgid "Quiet"
+msgstr "शान्तम्"
+
+msgctxt "amount of new life"
+msgid "Busy"
+msgstr "सोत्साहम्"
+
+msgid "Where"
+msgstr "कुत्र"
+
+msgid "Konway looks for areas that have gone quiet and adds life there."
+msgstr "Konway शान्तानि स्थानानि अन्विष्य तत्र जीवनं योजयति।"
+
+msgid "New cells arrive at random places on a timer, as in older versions of Konway."
+msgstr "नवाः कोशिकाः काले काले यत्रकुत्रापि आगच्छन्ति, यथा Konway इत्यस्य पुरातनसंस्करणेषु।"
+
+msgid "Quiet Areas"
+msgstr "शान्तस्थानानि"
+
+msgid "Anywhere"
+msgstr "यत्रकुत्रापि"
+
+msgid "Check every"
+msgstr "परीक्षणान्तरालः"
+
+msgctxt "seconds"
+msgid "%1 s"
+msgstr "%1 क्ष"
+
+msgid "Refill below"
+msgstr "अस्मात् न्यूने पूरयतु"
+
+msgid "New life arrives when fewer parts of the screen than this have living cells."
+msgstr "यदा पटलस्य सजीवकोशिकायुक्तः भागः अस्मात् न्यूनः भवति तदा नवजीवनम् आगच्छति।"
+
+msgid "Surprise chance"
+msgstr "विस्मयसम्भावना"
+
+msgid "Chance that a check adds something even when the screen is full enough."
+msgstr "पटले पर्याप्तं पूर्णे अपि परीक्षणं किञ्चित् योजयेत् इति सम्भावना।"
+
+msgid "What may appear"
+msgstr "किं दृश्येत"
+
+msgid "Small random groups. Gliders and other ready-made patterns need the Classic Life rule, which you can choose on the Rules tab."
+msgstr "लघवः यादृच्छिकसमूहाः। विसर्पिणाम् अन्यसिद्धप्रतिमानानां च कृते “पारम्परिकजीवनम्” इति नियमः आवश्यकः, यः “नियमाः” पत्रके चेतुं शक्यते।"
+
+msgid "Pattern choice"
+msgstr "प्रतिमानचयनम्"
+
+msgid "Mixed"
+msgstr "मिश्रम्"
+
+msgid "Famous patterns"
+msgstr "प्रसिद्धप्रतिमानानि"
+
+msgid "Small patterns"
+msgstr "लघुप्रतिमानानि"
+
+msgid "Extra growth seeds"
+msgstr "अधिकानि वृद्धिबीजानि"
+
+msgid "Chance that a growth seed is chosen instead of another pattern."
+msgstr "अन्यप्रतिमानस्य स्थाने वृद्धिबीजं चीयेत इति सम्भावना।"
+
+msgid "Largest pattern"
+msgstr "बृहत्तमं प्रतिमानम्"
+
+msgid "Patterns wider or taller than this are left out."
+msgstr "अस्मात् विशालतराणि उच्चतराणि वा प्रतिमानानि त्यज्यन्ते।"
+
+msgid "cells"
+msgstr "कोशिकाः"
+
+msgid "No size limit"
+msgstr "परिमाणसीमा नास्ति"
+
+msgid "Mouse"
+msgstr "मूषकः"
+
+msgid "Draw on the desktop"
+msgstr "कार्यतले आलिखतु"
+
+msgid "Click to release a glider, or hold and drag to paint living cells."
+msgstr "विसर्पिणं मोक्तुं नुदतु, अथवा नुत्वा कर्षतु सजीवकोशिकाः आलेखितुम्।"
+
+msgid "Brush size"
+msgstr "कूर्चिकापरिमाणम्"
+
+msgid "World"
+msgstr "लोकः"
+
+msgid "Endless edges"
+msgstr "अनन्ताः प्रान्ताः"
+
+msgid "What leaves the screen on one side comes back on the other."
+msgstr "यत् पटलस्य एकतः निर्गच्छति तत् अन्यतः प्रत्यागच्छति।"
+
+msgid "Shapes break up when they reach the edge of the screen."
+msgstr "पटलस्य प्रान्तं प्राप्य आकृतयः विशीर्यन्ते।"
+
+msgid "Cells at the start"
+msgstr "आरम्भे कोशिकाः"
+
+msgid "This is very crowded. Most cells will die in the first few steps."
+msgstr "अत्र अतिसम्मर्दः अस्ति। अधिकांशाः कोशिकाः प्रथमेषु पदेषु मरिष्यन्ति।"
+
+msgid "How much of the screen is filled when a new world begins."
+msgstr "नवे लोके आरब्धे पटलं कियत् पूर्णम्।"
+
+msgid "Pattern library"
+msgstr "प्रतिमानसङ्ग्रहः"
+
+msgid "%1 patterns collected by Game of Life fans. Release one on the desktop to see it at work."
+msgstr "जीवनक्रीडायाः अनुरागिभिः सङ्गृहीतानि %1 प्रतिमानानि। एकं कार्यतले मुक्त्वा तस्य कार्यं पश्यतु।"
+
+msgid "Kind of pattern"
+msgstr "प्रतिमानप्रकारः"
+
+msgid "All kinds"
+msgstr "सर्वे प्रकाराः"
+
+msgctxt "pattern kind, width and height"
+msgid "%1, %2 × %3 cells"
+msgstr "%1, %2 × %3 कोशिकाः"
+
+msgid "Release"
+msgstr "मुञ्चतु"
+
+msgid "No patterns match"
+msgstr "अनुरूपं प्रतिमानं नास्ति"
+
+msgid "Classic"
+msgstr "पारम्परिकम्"
+
+msgid "Crisp cells in the colors you choose."
+msgstr "भवता चितेषु वर्णेषु स्पष्टाः कोशिकाः।"
+
+msgid "Flow"
+msgstr "प्रवाहः"
+
+msgid "Soft shapes with colors that drift slowly across the screen."
+msgstr "मृद्व्यः आकृतयः, यासां वर्णाः पटले मन्दं प्रवहन्ति।"
+
+msgid "Every cell is a woven knot, colored by its family."
+msgstr "प्रत्येकं कोशिका स्वकुलस्य वर्णे ऊतः ग्रन्थिः अस्ति।"
+
+msgid "Kilim"
+msgstr "किलिमम्"
+
+msgctxt "dark red natural dye"
+msgid "Madder"
+msgstr "मञ्जिष्ठा"
+
+msgctxt "dark blue natural dye"
+msgid "Indigo"
+msgstr "नीली"
+
+msgctxt "undyed light wool"
+msgid "Wool"
+msgstr "ऊर्णा"
+
+msgctxt "woven pattern"
+msgid "Diamonds"
+msgstr "समचतुर्भुजाः"
+
+msgctxt "woven pattern"
+msgid "Combs"
+msgstr "कङ्कताः"
+
+msgctxt "woven pattern"
+msgid "Hooks"
+msgstr "अङ्कुशाः"
+
+msgctxt "woven pattern"
+msgid "Branches"
+msgstr "शाखाः"
+
+msgctxt "woven pattern"
+msgid "Hexagons"
+msgstr "षड्भुजाः"
+
+msgctxt "woven pattern"
+msgid "Crosses"
+msgstr "योगचिह्नानि"
+
+msgctxt "woven pattern"
+msgid "Dancers"
+msgstr "नर्तकाः"
+
+msgctxt "woven pattern"
+msgid "Stars"
+msgstr "ताराः"
+
+msgctxt "woven pattern"
+msgid "Plain"
+msgstr "सरलम्"
+
+msgid "Look"
+msgstr "शैली"
+
+msgid "Color comes from"
+msgstr "वर्णः कुतः"
+
+msgid "Each cell inherits the color of the cells it was born from, so groups stay recognizable."
+msgstr "प्रत्येकं कोशिका याभ्यः जाता तासां वर्णं प्राप्नोति, अतः समूहाः अभिज्ञायन्ते।"
+
+msgid "Colors lie across the screen like light, and cells take the color of the place they are in."
+msgstr "वर्णाः प्रकाशवत् पटले तिष्ठन्ति, कोशिकाः च स्वस्थानस्य वर्णं गृह्णन्ति।"
+
+msgctxt "color comes from"
+msgid "Place"
+msgstr "स्थानम्"
+
+msgctxt "color comes from"
+msgid "Family"
+msgstr "कुलम्"
+
+msgid "Dye"
+msgstr "रञ्जकम्"
+
+msgid "The natural dye that sets the ground and yarn colors."
+msgstr "प्राकृतिकं रञ्जकं यत् भूमेः सूत्राणां च वर्णान् निश्चिनोति।"
+
+msgid "Pattern"
+msgstr "अलङ्करणम्"
+
+msgid "The motif woven into the ground. It stays still while the cells live on top of it."
+msgstr "भूमौ ऊतम् अलङ्करणम्। तत् स्थिरं तिष्ठति, कोशिकाः तस्य उपरि जीवन्ति।"
+
+msgid "Smooth changes"
+msgstr "मृदुपरिवर्तनानि"
+
+msgid "Cells grow and fade instead of switching at once. Turn it off to save power."
+msgstr "कोशिकाः सहसा न परिवर्त्य वर्धन्ते म्लायन्ति च। ऊर्जारक्षणाय इदं निष्क्रियं करोतु।"
+
+msgid "Colors"
+msgstr "वर्णाः"
+
+msgid "Show All %1 Palettes"
+msgstr "सर्वाः %1 वर्णमालाः दर्शयतु"
+
+msgid "Show Fewer"
+msgstr "न्यूनं दर्शयतु"
+
+msgid "Your own colors"
+msgstr "भवतः स्वकीयाः वर्णाः"
+
+msgid "Change any of the three to make your own palette."
+msgstr "स्वकीयां वर्णमालां रचयितुं त्रिषु कमपि परिवर्तयतु।"
+
+msgid "You are using your own palette."
+msgstr "भवान् स्वकीयां वर्णमालां प्रयुङ्क्ते।"
+
+msgid "Color of living cells"
+msgstr "सजीवकोशिकानां वर्णः"
+
+msgid "Living"
+msgstr "सजीवाः"
+
+msgid "Color of empty cells"
+msgstr "रिक्तकोशिकानां वर्णः"
+
+msgid "Empty"
+msgstr "रिक्ताः"
+
+msgid "Color behind the cells"
+msgstr "कोशिकानां पृष्ठतः वर्णः"
+
+msgid "Ground"
+msgstr "भूमिः"
+
+msgid "Cells"
+msgstr "कोशिकाः"
+
+msgid "Cell size"
+msgstr "कोशिकापरिमाणम्"
+
+msgid "Large cells look bold and calm. Small ones leave room for bigger patterns but need more power."
+msgstr "बृहत्यः कोशिकाः स्पष्टाः शान्ताः च दृश्यन्ते। लघ्व्यः बृहत्तरेभ्यः प्रतिमानेभ्यः अवकाशं ददति, किन्तु अधिकाम् ऊर्जाम् अपेक्षन्ते।"
+
+msgctxt "size in pixels"
+msgid "%1 px"
+msgstr "%1 px"
+
+msgctxt "cell size"
+msgid "Tiny"
+msgstr "अतिलघु"
+
+msgctxt "cell size"
+msgid "Large"
+msgstr "बृहत्"
+
+msgid "Shape"
+msgstr "आकारः"
+
+msgid "Squares"
+msgstr "चतुरश्राणि"
+
+msgid "Dots"
+msgstr "बिन्दवः"
+
+msgid "Dots on a Grid"
+msgstr "जाले बिन्दवः"
+
+msgid "Leave a trail"
+msgstr "चिह्नं त्यजतु"
+
+msgid "Cells fade away when they die instead of vanishing."
+msgstr "म्रियमाणाः कोशिकाः सहसा न लुप्त्वा शनैः म्लायन्ति।"
+
+msgid "Trail length"
+msgstr "चिह्नस्य दैर्घ्यम्"
+
+msgid "%1 step"
+msgid_plural "%1 steps"
+msgstr[0] "%1 पदम्"
+msgstr[1] "%1 पदानि"
+
+msgid "Off"
+msgstr "निष्क्रियम्"
+
+msgid "Slight"
+msgstr "लघु"
+
+msgid "Deep"
+msgstr "गभीरम्"
+
+msgid "Gentle"
+msgstr "कोमलम्"
+
+msgid "Zen mode"
+msgstr "ध्यानविधा"
+
+msgid "Make the world calmer"
+msgstr "लोकं शमयतु"
+
+msgid "Softer movement, longer trails and gentler new life. The Zen profile turns this on too."
+msgstr "मृदुतरा गतिः, दीर्घतराणि चिह्नानि, कोमलतरं नवजीवनं च। “ध्यानम्” इति रूपरेखा अपि इदं सक्रियं करोति।"
+
+msgid "Breathing"
+msgstr "श्वासः"
+
+msgid "The speed rises and falls slowly, like breath."
+msgstr "वेगः श्वासवत् मन्दं वर्धते क्षीयते च।"
+
+msgid "Long, soft trails"
+msgstr "दीर्घाणि मृदूनि चिह्नानि"
+
+msgid "Gentle new life"
+msgstr "कोमलं नवजीवनम्"
+
+msgid "Mostly drifting gliders instead of sudden crowds."
+msgstr "सहसा समूहानां स्थाने प्रायः प्लवमानाः विसर्पिणः।"
+
+msgid "Dim in the evening"
+msgstr "सायङ्काले मन्दयतु"
+
+msgid "Darkens the wallpaper during the hours you choose."
+msgstr "भवता चितासु होरासु भित्तिचित्रं श्यामं करोति।"
+
+msgid "How dark"
+msgstr "कियत् अन्धकारः"
+
+msgid "The preview above shows it now, whatever the time."
+msgstr "उपरितनं पूर्वदर्शनम् इदम् अधुना एव दर्शयति, कालः यः कोऽपि भवतु।"
+
+msgid "Hours"
+msgstr "होराः"
+
+msgid "Both times are the same, so the wallpaper never dims."
+msgstr "उभौ कालौ समानौ, अतः भित्तिचित्रं कदापि मन्दं न भवति।"
+
+msgid "Dimming starts at"
+msgstr "मन्दनस्य आरम्भः"
+
+msgid "Dimming ends at"
+msgstr "मन्दनस्य अन्तः"
+
+msgid "Easy on the eyes"
+msgstr "नेत्रसुखम्"
+
+msgid "Reduce contrast and flicker"
+msgstr "वैषम्यं स्फुरणं च न्यूनीकरोतु"
+
+msgid "Softens the colors, keeps the speed at 12 steps per second or less, and adds new life more slowly. This lowers the strain of flashing cells but is not a medical safeguard."
+msgstr "वर्णान् मृदूकरोति, वेगं प्रतिक्षणं 12 पदानि ततः न्यूनं वा धारयति, नवजीवनं च मन्दतरं योजयति। स्फुरन्तीभिः कोशिकाभिः जातं श्रमं न्यूनीकरोति, किन्तु इयं वैद्यकीयरक्षा नास्ति।"
+
+msgid "Contrast"
+msgstr "वैषम्यम्"
+
+msgid "Color strength"
+msgstr "वर्णतीव्रता"
+
+msgid "Slow it down further"
+msgstr "इतोऽपि मन्दयतु"
+
+msgid "Share of normal speed"
+msgstr "सामान्यवेगस्य भागः"
+
+msgid "Slow and soft, with large cells. For a calm background."
+msgstr "मन्दं मृदु च, बृहतीभिः कोशिकाभिः सह। शान्तपृष्ठभूमये।"
+
+msgid "Zen"
+msgstr "ध्यानम्"
+
+msgid "Always something going on, never in the way. A good start."
+msgstr "सर्वदा किञ्चित् भवति, किन्तु कदापि न बाधते। आरम्भाय उत्तमम्।"
+
+msgid "Balanced"
+msgstr "सन्तुलितम्"
+
+msgid "Lively"
+msgstr "प्राणवत्"
+
+msgid "Small, quick cells and a busy screen."
+msgstr "लघ्व्यः शीघ्राः कोशिकाः सोत्साहं पटलं च।"
+
+msgid "Choose a profile"
+msgstr "रूपरेखां चिनोतु"
+
+msgid "A profile sets speed, cell size and activity in one go. You can fine-tune everything on the other tabs."
+msgstr "रूपरेखा वेगं कोशिकापरिमाणं सक्रियतां च एकदा एव स्थापयति। अन्येषु पत्रकेषु सर्वं सूक्ष्मतया परिवर्तयितुं शक्यते।"
+
+msgid "%1 step per second"
+msgid_plural "%1 steps per second"
+msgstr[0] "प्रतिक्षणं %1 पदम्"
+msgstr[1] "प्रतिक्षणं %1 पदानि"
+
+msgid "You are using your own mix. Choosing a profile replaces its speed, cell size and activity."
+msgstr "भवान् स्वकीयं मिश्रणं प्रयुङ्क्ते। रूपरेखाचयनेन वेगः कोशिकापरिमाणं सक्रियता च परिवर्तन्ते।"
+
+msgid "Start a new world"
+msgstr "नवं लोकम् आरभताम्"
+
+msgid "Clears the desktop and scatters new cells, right away."
+msgstr "कार्यतलं रिक्तीकृत्य सद्यः नवाः कोशिकाः विकिरति।"
+
+msgid "New World"
+msgstr "नवः लोकः"
+
+msgid "Clock"
+msgstr "घटिका"
+
+msgid "Show a clock in the middle of the world"
+msgstr "लोकस्य मध्ये घटिकां दर्शयतु"
+
+msgid "Drawn from cells. Life flows around it and never covers it."
+msgstr "कोशिकाभिः रचिता। जीवनं तां परितः प्रवहति, कदापि न आच्छादयति।"
+
+msgid "Size"
+msgstr "परिमाणम्"
+
+msgctxt "clock size, e.g. 4 of 7"
+msgid "%1 of %2"
+msgstr "%2 मध्ये %1"
+
+msgid "Hour format"
+msgstr "होराप्रारूपम्"
+
+msgid "24-hour"
+msgstr "24 होराः"
+
+msgid "12-hour"
+msgstr "12 होराः"
+
+msgid "Show AM or PM"
+msgstr "AM अथवा PM दर्शयतु"
+
+msgid "Two digits for the hour, as in 09:05"
+msgstr "होरायाः कृते अङ्कद्वयम्, यथा 09:05"
+
+msgid "Keep time while Konway is paused"
+msgstr "Konway विरते अपि समयं दर्शयतु"
+
+msgid "Language"
+msgstr "भाषा"
+
+msgid "Language of Konway"
+msgstr "Konway इत्यस्य भाषा"
+
+msgid "Changes only Konway's texts. The rest of your system stays as it is."
+msgstr "केवलं Konway इत्यस्य पाठान् परिवर्तयति। शेषं तन्त्रं यथावत् तिष्ठति।"
+
+msgid "System language (%1)"
+msgstr "तन्त्रभाषा (%1)"
+
+msgid "Pause to save power"
+msgstr "ऊर्जारक्षणाय विरामः"
+
+msgid "Pause when windows cover the desktop"
+msgstr "गवाक्षैः कार्यतले आच्छादिते विरमतु"
+
+msgid "There is no point in drawing what you cannot see. Konway stops and keeps its last picture until the desktop is visible again."
+msgstr "यत् भवान् द्रष्टुं न शक्नोति तस्य आलेखनं व्यर्थम्। Konway विरमति, कार्यतलं पुनः दृश्यं यावत् अन्तिमं चित्रं धारयति च।"
+
+msgid "Pause once this much is covered"
+msgstr "एतावति आच्छादिते विरमतु"
+
+msgid "Konway pauses only when windows cover the whole screen."
+msgstr "गवाक्षैः सम्पूर्णे पटले आच्छादिते एव Konway विरमति।"
+
+msgid "Konway keeps running until windows cover %1% of the screen, like the one in the picture. Smaller windows never stop it."
+msgstr "यावत् गवाक्षाः पटलस्य %1% न आच्छादयन्ति तावत् Konway चलति, यथा चित्रे। ततः लघुतराः गवाक्षाः तत् कदापि न स्थगयन्ति।"
+
+msgid "All windows open on the same screen count together, and a maximized window counts as the whole screen. Minimized windows and panels do not count. While you are on the desktop or a panel, Konway keeps running."
+msgstr "एकस्मिन् पटले उद्घाटिताः सर्वे गवाक्षाः मिलित्वा गण्यन्ते, विस्तारितः गवाक्षः च सम्पूर्णं पटलं गण्यते। लघूकृताः गवाक्षाः फलकानि च न गण्यन्ते। यावत् भवान् कार्यतले फलके वा अस्ति तावत् Konway चलति।"
+
+msgid "Also pause whenever you use another app"
+msgstr "अन्यस्य अनुप्रयोगस्य प्रयोगे अपि विरमतु"
+
+msgid "Stops as soon as any window has the focus, however small it is. Konway then runs only while you are on the desktop or a panel."
+msgstr "यदा कोऽपि गवाक्षः सक्रियः भवति तदा विरमति, सः कियान् अपि लघुः भवतु। तदा Konway केवलं भवति कार्यतले फलके वा स्थिते चलति।"
+
+msgid "Fine-tuning"
+msgstr "सूक्ष्मसमायोजनम्"
+
+msgid "Coarser world"
+msgstr "स्थूलतरः लोकः"
+
+msgid "Makes every cell this many times larger, so there is less to compute. The Cell size setting stays as it is."
+msgstr "प्रत्येकं कोशिकाम् एतावद्गुणं बृहत्तरां करोति, येन गणना न्यूना भवति। “कोशिकापरिमाणम्” इति विन्यासः यथावत् तिष्ठति।"
+
+msgctxt "multiplier"
+msgid "%1×"
+msgstr "%1×"
+
+msgid "Wake up only as often as needed"
+msgstr "केवलम् आवश्यके जागर्तु"
+
+msgid "Matches Konway's internal timer to the speed you chose. Best left on."
+msgstr "Konway इत्यस्य आन्तरिकं कालमापकं भवता चितेन वेगेन सह योजयति। सक्रियम् एव वरम्।"
+
+msgid "Timer rate"
+msgstr "कालमापकस्य आवृत्तिः"
+
+msgid "How many times per second Konway checks whether a step is due."
+msgstr "पदस्य समयः आगतः न वा इति Konway प्रतिक्षणं कतिवारं परीक्षते।"
+
+msgid "Show technical details on the desktop"
+msgstr "कार्यतले तान्त्रिकविवरणं दर्शयतु"
+
+msgid "Adds an overlay and writes to the system log. Useful when you report a problem."
+msgstr "पटले सूचनास्तरं योजयति तन्त्राभिलेखे च लिखति। समस्यानिवेदने उपयोगि।"
+
+msgid "Classic Life"
+msgstr "पारम्परिकजीवनम्"
+
+msgid "Conway's original. Gliders travel, small groups blink, crowds rise and calm down again."
+msgstr "कॉन्वे इत्यस्य मूलनियमः। विसर्पिणः यान्ति, लघुसमूहाः निमिषन्ति, समूहाः वर्धन्ते पुनः शाम्यन्ति च।"
+
+msgid "Konway is made for this one"
+msgstr "Konway एतदर्थम् एव निर्मितम्"
+
+msgid "High Life"
+msgstr "High Life"
+
+msgid "Like Classic Life, but a little more fertile. Some shapes copy themselves."
+msgstr "पारम्परिकजीवनवत्, किन्तु किञ्चित् उर्वरतरम्। काश्चन आकृतयः स्वप्रतिकृतिं कुर्वन्ति।"
+
+msgid "Day & Night"
+msgstr "दिवारात्रम्"
+
+msgid "Cells gather into large islands with restless shores."
+msgstr "कोशिकाः चञ्चलतटयुक्तेषु बृहद्द्वीपेषु सङ्गच्छन्ते।"
+
+msgid "Maze"
+msgstr "व्यूहः"
+
+msgid "Corridors grow until they fill the screen, then almost everything stands still."
+msgstr "मार्गाः पटलपूरणपर्यन्तं वर्धन्ते, ततः प्रायः सर्वं तिष्ठति।"
+
+msgid "Lace"
+msgstr "जालिका"
+
+msgid "Cells never die. A lace pattern spreads until there is no room left."
+msgstr "कोशिकाः कदापि न म्रियन्ते। जालिकाप्रतिमानम् अवकाशक्षयं यावत् प्रसरति।"
+
+msgid "Sparks"
+msgstr "स्फुलिङ्गाः"
+
+msgid "Every cell lives for a single step, so the screen keeps bursting."
+msgstr "प्रत्येकं कोशिका एकम् एव पदं जीवति, अतः पटलम् अविरतं स्फुरति।"
+
+msgid "Flickers strongly"
+msgstr "तीव्रं स्फुरति"
+
+msgid "Everything dies out. Only the new cells Konway adds will show up briefly."
+msgstr "सर्वं म्रियते। केवलं Konway इत्यनेन योजिताः नवाः कोशिकाः अल्पकालं दृश्यन्ते।"
+
+msgid "The screen flickers strongly. This is tiring to look at and can be risky for people sensitive to flashing light."
+msgstr "पटलं तीव्रं स्फुरति। तस्य दर्शनं श्रमकरं, स्फुरत्प्रकाशात् संवेदनशीलानां जनानां कृते भयावहं च भवेत्।"
+
+msgid "Cells fill almost the whole screen and stay."
+msgstr "कोशिकाः प्रायः सम्पूर्णं पटलं पूरयित्वा तिष्ठन्ति।"
+
+msgid "After a while almost everything stands still."
+msgstr "किञ्चित्कालानन्तरं प्रायः सर्वं तिष्ठति।"
+
+msgid "Life settles down, with a little movement here and there."
+msgstr "जीवनं शाम्यति, तत्र तत्र अल्पा गतिः अवशिष्यते।"
+
+msgid "The world stays in motion."
+msgstr "लोकः चलन् एव तिष्ठति।"
+
+msgctxt "list of numbers, %1 is '2, 3' and %2 is the last one"
+msgid "%1 or %2"
+msgstr "%1 अथवा %2"
+
+msgid "An empty spot always stays empty."
+msgstr "रिक्तस्थानं सर्वदा रिक्तं तिष्ठति।"
+
+msgid "A new cell is born on an empty spot when exactly %1 of the 8 neighbors are alive."
+msgstr "यदा 8 प्रतिवेशिषु यथार्थं %1 सजीवाः भवन्ति तदा रिक्तस्थाने नवा कोशिका जायते।"
+
+msgid "Every living cell dies in the next step."
+msgstr "प्रत्येकं सजीवकोशिका अग्रिमे पदे म्रियते।"
+
+msgid "A living cell never dies."
+msgstr "सजीवकोशिका कदापि न म्रियते।"
+
+msgid "A living cell stays alive with %1 living neighbors. Otherwise it dies."
+msgstr "सजीवकोशिका %1 सजीवैः प्रतिवेशिभिः सह जीवति। अन्यथा म्रियते।"
+
+msgid "How the world works"
+msgstr "लोकः कथं चलति"
+
+msgid "Birth"
+msgstr "जन्म"
+
+msgid "The right number of neighbors brings an empty spot to life."
+msgstr "प्रतिवेशिनां समुचिता सङ्ख्या रिक्तस्थानाय जीवनं ददाति।"
+
+msgid "Staying alive"
+msgstr "अतिजीवनम्"
+
+msgid "With enough company, a cell lives on."
+msgstr "पर्याप्तसङ्गत्या कोशिका जीवनम् अनुवर्तयति।"
+
+msgid "Dying"
+msgstr "मृत्युः"
+
+msgid "Too lonely or too crowded, and it dies."
+msgstr "अत्येकाकिनी अतिसम्मर्दे वा सा म्रियते।"
+
+msgid "In every step, each cell counts how many of the 8 cells around it are alive. A rule is simply a list of which numbers mean birth and which mean staying alive. The pictures show Classic Life."
+msgstr "प्रतिपदं प्रत्येकं कोशिका गणयति यत् तां परितः 8 कोशिकासु कति सजीवाः सन्ति। काः सङ्ख्याः जन्म काः च अतिजीवनं सूचयन्ति इति सूचिः एव नियमः। चित्राणि पारम्परिकजीवनं दर्शयन्ति।"
+
+msgid "Choose a rule"
+msgstr "नियमं चिनोतु"
+
+msgctxt "%1 is the name of a rule"
+msgid "%1 in words"
+msgstr "%1 शब्दैः"
+
+msgid "Your own rule in words"
+msgstr "भवतः स्वकीयः नियमः शब्दैः"
+
+msgctxt "%1 is a sentence about how a rule behaves"
+msgid "What to expect: %1"
+msgstr "किम् अपेक्षणीयम्: %1"
+
+msgid "Make your own rule"
+msgstr "स्वकीयं नियमं रचयतु"
+
+msgid "Switch the numbers on and off and watch the preview above. In each picture the middle square is the cell itself, and the filled dots are its living neighbors."
+msgstr "सङ्ख्याः सक्रियाः निष्क्रियाः च कृत्वा उपरितनं पूर्वदर्शनं पश्यतु। प्रत्येकं चित्रे मध्यचतुरश्रं कोशिका एव, पूर्णबिन्दवः तस्याः सजीवाः प्रतिवेशिनः।"
+
+msgid "A new cell is born when it has this many living neighbors:"
+msgstr "नवा कोशिका जायते यदा एतावन्तः सजीवाः प्रतिवेशिनः भवन्ति:"
+
+msgid "Born with %1 living neighbor"
+msgid_plural "Born with %1 living neighbors"
+msgstr[0] "%1 सजीवेन प्रतिवेशिना जायते"
+msgstr[1] "%1 सजीवैः प्रतिवेशिभिः जायते"
+
+msgid "A living cell stays alive when it has this many living neighbors:"
+msgstr "सजीवकोशिका जीवति यदा एतावन्तः सजीवाः प्रतिवेशिनः भवन्ति:"
+
+msgid "Stays alive with %1 living neighbor"
+msgid_plural "Stays alive with %1 living neighbors"
+msgstr[0] "%1 सजीवेन प्रतिवेशिना जीवति"
+msgstr[1] "%1 सजीवैः प्रतिवेशिभिः जीवति"
+
+msgid "Good to know"
+msgstr "ज्ञातव्यम्"
+
+msgid "Gliders, guns and the other ready-made patterns are built for Classic Life. With another rule, Konway adds small random groups instead."
+msgstr "विसर्पिणः शतघ्न्यः अन्यानि सिद्धप्रतिमानानि च पारम्परिकजीवनाय निर्मितानि। अन्यनियमेन सह Konway तेषां स्थाने लघून् यादृच्छिकसमूहान् योजयति।"
+
+msgid "Back to Classic Life"
+msgstr "पारम्परिकजीवनं प्रत्यागच्छतु"
+
+msgid "Rule code"
+msgstr "नियमसङ्केतः"
+
+msgid "The usual short form, for rules you find online: birth numbers after B, staying-alive numbers after S."
+msgstr "अन्तर्जाले लभ्यानां नियमानां सामान्यं लघुरूपम्: B इत्यस्मात् परं जन्मसङ्ख्याः, S इत्यस्मात् परम् अतिजीवनसङ्ख्याः।"
+
+msgid "Not a valid code, so the rule stays as it is. It should look like B3/S23."
+msgstr "अयं सङ्केतः मान्यः नास्ति, अतः नियमः यथावत् तिष्ठति। B3/S23 इव भवेत्।"
+
+msgctxt "description of the wallpaper"
+msgid "Conway's Game of Life as a live wallpaper, simulated on the GPU."
+msgstr "कॉन्वे इत्यस्य जीवनक्रीडा सजीवभित्तिचित्ररूपेण, चित्रणपत्रे चलन्ती।"

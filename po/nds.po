@@ -1,0 +1,858 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Konway\n"
+"Report-Msgid-Bugs-To: \n"
+"Language: nds\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Konway needs hardware-accelerated graphics (OpenGL or Vulkan), but Plasma is using software rendering on this system."
+msgstr "Konway bruukt Grafik mit Hardware-Bistand (OpenGL oder Vulkan), man Plasma maalt op dit Systeem mit Software."
+
+msgctxt "percentage"
+msgid "%1%"
+msgstr "%1%"
+
+msgctxt "@title:tab"
+msgid "Start"
+msgstr "Anfang"
+
+msgctxt "@title:tab"
+msgid "Look"
+msgstr "Utsehn"
+
+msgctxt "@title:tab"
+msgid "Life"
+msgstr "Leven"
+
+msgctxt "@title:tab"
+msgid "Rules"
+msgstr "Regeln"
+
+msgctxt "@title:tab"
+msgid "Comfort"
+msgstr "Komfort"
+
+msgctxt "@title:tab"
+msgid "Power"
+msgstr "Stroom"
+
+msgid "Live preview at real size"
+msgstr "Vöransicht in echte Grött"
+
+msgid "Show advanced settings"
+msgstr "Mehr Instellen wiesen"
+
+msgid "Reset This Tab"
+msgstr "Dissen Koortrieter torüchsetten"
+
+msgid "Reset All…"
+msgstr "All torüchsetten…"
+
+msgid "Reset all settings?"
+msgstr "All Instellen torüchsetten?"
+
+msgid "Every Konway setting returns to its original value. Nothing changes on the desktop until you press Apply."
+msgstr "All Instellen vun Konway gaht op ehr eersten Weert torüch. Op den Schriefdisch ännert sik nix, ehr Du nich op „Anwennen“ drückst."
+
+msgid "Gliders"
+msgstr "Seilers"
+
+msgid "Spaceships"
+msgstr "Ruumscheep"
+
+msgid "Growth seeds"
+msgstr "Wassaat"
+
+msgid "Blinkers"
+msgstr "Blinkers"
+
+msgid "Glider guns"
+msgstr "Seiler-Kanonen"
+
+msgid "Still shapes"
+msgstr "Still Formen"
+
+msgid "Small shapes that cross the screen."
+msgstr "Lütt Formen, de över den Schirm trecken doot."
+
+msgid "Travelers"
+msgstr "Reisenslüüd"
+
+msgid "A few cells that grow into a crowd."
+msgstr "En poor Zellen, de to en Swarm anwasst."
+
+msgid "One may appear when a world starts, firing gliders."
+msgstr "Wenn en nee Welt anfangt, kann een opduken un Seilers scheten."
+
+msgid "Larger travelers."
+msgstr "Grötter Reisenslüüd."
+
+msgid "Stay in place and pulse."
+msgstr "Blievt op ehr Steed un kloppt as en Hart."
+
+msgid "Fire gliders without end."
+msgstr "Scheet jümmers wieder Seilers."
+
+msgid "Quiet shapes that never change."
+msgstr "Sinnige Formen, de sik nie ännert."
+
+msgid "Very quiet"
+msgstr "Bannig sinnig"
+
+msgid "Calm"
+msgstr "Sinnig"
+
+msgid "Moderate"
+msgstr "Middel"
+
+msgid "Busy"
+msgstr "Levig"
+
+msgid "Very busy"
+msgstr "Bannig levig"
+
+msgid "Pace"
+msgstr "Tempo"
+
+msgid "Speed"
+msgstr "Gauheit"
+
+msgid "How often the world takes a step. 1 to 3 is relaxing, above 6 is lively."
+msgstr "Wo faken de Welt en Schritt geiht. 1 bet 3 is sinnig, över 6 is levig."
+
+msgctxt "simulation steps per second"
+msgid "%1 per second"
+msgstr "%1 de Sekunn"
+
+msgctxt "speed"
+msgid "Slow"
+msgstr "Langsam"
+
+msgctxt "speed"
+msgid "Fast"
+msgstr "Gau"
+
+msgid "Keeping the world alive"
+msgstr "De Welt an’t Leven holen"
+
+msgid "Add new life"
+msgstr "Nee Leven tofögen"
+
+msgid "Left alone, every world calms down in the end. Konway can add new cells to keep it going."
+msgstr "Jede Welt, de alleen laten warrt, kummt opletzt to Roh. Konway kann nee Zellen tofögen, dat dat wiedergeiht."
+
+msgid "How much"
+msgstr "Woveel"
+
+msgid "Higher values refill quiet areas sooner."
+msgstr "Höger Weerten maakt stille Steden gauer vull."
+
+msgctxt "amount of new life"
+msgid "Quiet"
+msgstr "Sinnig"
+
+msgctxt "amount of new life"
+msgid "Busy"
+msgstr "Levig"
+
+msgid "Where"
+msgstr "Woneem"
+
+msgid "Konway looks for areas that have gone quiet and adds life there."
+msgstr "Konway söcht Steden, de to Roh kamen sünd, un föögt dor Leven to."
+
+msgid "New cells arrive at random places on a timer, as in older versions of Konway."
+msgstr "Nee Zellen kaamt af un an op en tofällige Steed, as in öller Versionen vun Konway."
+
+msgid "Quiet Areas"
+msgstr "Stille Steden"
+
+msgid "Anywhere"
+msgstr "Överall"
+
+msgid "Check every"
+msgstr "Nakieken all"
+
+msgctxt "seconds"
+msgid "%1 s"
+msgstr "%1 s"
+
+msgid "Refill below"
+msgstr "Opfüllen ünner"
+
+msgid "New life arrives when fewer parts of the screen than this have living cells."
+msgstr "Nee Leven kummt, wenn de Deel vun den Schirm mit levennige Zellen lütter is as dit."
+
+msgid "Surprise chance"
+msgstr "Överraschen"
+
+msgid "Chance that a check adds something even when the screen is full enough."
+msgstr "Wo wohrschienlich bi’t Nakieken wat tokummt, ok wenn de Schirm vull noog is."
+
+msgid "What may appear"
+msgstr "Wat opduken kann"
+
+msgid "Small random groups. Gliders and other ready-made patterns need the Classic Life rule, which you can choose on the Rules tab."
+msgstr "Lütte tofällige Koppels. Seilers un anner prate Munstern bruukt de Regel „Klass’sch Leven“, de Du op den Koortrieter „Regeln“ utsöken kannst."
+
+msgid "Pattern choice"
+msgstr "Munsterutwahl"
+
+msgid "Mixed"
+msgstr "Mengeleert"
+
+msgid "Famous patterns"
+msgstr "Bekannte Munstern"
+
+msgid "Small patterns"
+msgstr "Lütte Munstern"
+
+msgid "Extra growth seeds"
+msgstr "Mehr Wassaat"
+
+msgid "Chance that a growth seed is chosen instead of another pattern."
+msgstr "Wo wohrschienlich Wassaat ansteed vun en anner Munster nahmen warrt."
+
+msgid "Largest pattern"
+msgstr "Gröttst Munster"
+
+msgid "Patterns wider or taller than this are left out."
+msgstr "Munstern, de breder oder höger sünd as dit, warrt utlaten."
+
+msgid "cells"
+msgstr "Zellen"
+
+msgid "No size limit"
+msgstr "Keen Gröttgrenz"
+
+msgid "Mouse"
+msgstr "Muus"
+
+msgid "Draw on the desktop"
+msgstr "Op den Schriefdisch malen"
+
+msgid "Click to release a glider, or hold and drag to paint living cells."
+msgstr "Klick för en Seiler, oder drück un treck, wenn Du levennige Zellen malen wullt."
+
+msgid "Brush size"
+msgstr "Pinselgrött"
+
+msgid "World"
+msgstr "Welt"
+
+msgid "Endless edges"
+msgstr "Kanten ahn Enn"
+
+msgid "What leaves the screen on one side comes back on the other."
+msgstr "Wat op een Siet vun den Schirm rutgeiht, kummt op de anner Siet wedder rin."
+
+msgid "Shapes break up when they reach the edge of the screen."
+msgstr "Formen breekt uteneen, wenn se an de Schirmkant kaamt."
+
+msgid "Cells at the start"
+msgstr "Zellen an’n Anfang"
+
+msgid "This is very crowded. Most cells will die in the first few steps."
+msgstr "Dat is hier bannig vull. De mehrsten Zellen starvt in de eersten Schreed."
+
+msgid "How much of the screen is filled when a new world begins."
+msgstr "Wo vull de Schirm is, wenn en nee Welt anfangt."
+
+msgid "Pattern library"
+msgstr "Munsterbökerie"
+
+msgid "%1 patterns collected by Game of Life fans. Release one on the desktop to see it at work."
+msgstr "%1 Munstern, de Frünnen vun dat Speel vun’t Leven tosamendragen hebbt. Laat een op Dien Schriefdisch los un kiek to."
+
+msgid "Kind of pattern"
+msgstr "Oort Munster"
+
+msgid "All kinds"
+msgstr "All Oorten"
+
+msgctxt "pattern kind, width and height"
+msgid "%1, %2 × %3 cells"
+msgstr "%1, %2 × %3 Zellen"
+
+msgid "Release"
+msgstr "Loslaten"
+
+msgid "No patterns match"
+msgstr "Keen Munster passt"
+
+msgid "Classic"
+msgstr "Klass’sch"
+
+msgid "Crisp cells in the colors you choose."
+msgstr "Klore Zellen in de Klören, de Du utsöchst."
+
+msgid "Flow"
+msgstr "Stroom"
+
+msgid "Soft shapes with colors that drift slowly across the screen."
+msgstr "Weke Formen mit Klören, de langsam över den Schirm drieven doot."
+
+msgid "Every cell is a woven knot, colored by its family."
+msgstr "Jede Zell is en weevte Knütt in de Klöör vun ehr Familie."
+
+msgid "Kilim"
+msgstr "Kelim"
+
+msgctxt "dark red natural dye"
+msgid "Madder"
+msgstr "Krapp"
+
+msgctxt "dark blue natural dye"
+msgid "Indigo"
+msgstr "Indigo"
+
+msgctxt "undyed light wool"
+msgid "Wool"
+msgstr "Wull"
+
+msgctxt "woven pattern"
+msgid "Diamonds"
+msgstr "Ruten"
+
+msgctxt "woven pattern"
+msgid "Combs"
+msgstr "Kämm"
+
+msgctxt "woven pattern"
+msgid "Hooks"
+msgstr "Hakens"
+
+msgctxt "woven pattern"
+msgid "Branches"
+msgstr "Twiegen"
+
+msgctxt "woven pattern"
+msgid "Hexagons"
+msgstr "Sössecken"
+
+msgctxt "woven pattern"
+msgid "Crosses"
+msgstr "Krüzen"
+
+msgctxt "woven pattern"
+msgid "Dancers"
+msgstr "Dansers"
+
+msgctxt "woven pattern"
+msgid "Stars"
+msgstr "Steerns"
+
+msgctxt "woven pattern"
+msgid "Plain"
+msgstr "Slicht"
+
+msgid "Look"
+msgstr "Stil"
+
+msgid "Color comes from"
+msgstr "Woneem de Klöör herkummt"
+
+msgid "Each cell inherits the color of the cells it was born from, so groups stay recognizable."
+msgstr "Jede Zell kriggt de Klöör vun de Zellen, vun de se boren is, un so blievt Koppels to kennen."
+
+msgid "Colors lie across the screen like light, and cells take the color of the place they are in."
+msgstr "Klören liggt as Licht över den Schirm, un Zellen nehmt de Klöör vun ehr Steed an."
+
+msgctxt "color comes from"
+msgid "Place"
+msgstr "Steed"
+
+msgctxt "color comes from"
+msgid "Family"
+msgstr "Familie"
+
+msgid "Dye"
+msgstr "Farvstoff"
+
+msgid "The natural dye that sets the ground and yarn colors."
+msgstr "De natürliche Farvstoff, de de Klören vun Grund un Fadens vörgifft."
+
+msgid "Pattern"
+msgstr "Munster"
+
+msgid "The motif woven into the ground. It stays still while the cells live on top of it."
+msgstr "Dat Motiv, dat in den Grund inweevt is. Dat blifft still, un de Zellen leevt dorop."
+
+msgid "Smooth changes"
+msgstr "Week Övergäng"
+
+msgid "Cells grow and fade instead of switching at once. Turn it off to save power."
+msgstr "Zellen wasst un bleekt ut, un wesselt nich mit’n Mal. Maak dat ut, wenn Du Stroom sporen wullt."
+
+msgid "Colors"
+msgstr "Klören"
+
+msgid "Show All %1 Palettes"
+msgstr "All %1 Paletten wiesen"
+
+msgid "Show Fewer"
+msgstr "Weniger wiesen"
+
+msgid "Your own colors"
+msgstr "Dien egen Klören"
+
+msgid "Change any of the three to make your own palette."
+msgstr "Änner een vun de dree, denn hest Du Dien egen Palett."
+
+msgid "You are using your own palette."
+msgstr "Du bruukst Dien egen Palett."
+
+msgid "Color of living cells"
+msgstr "Klöör vun de levennigen Zellen"
+
+msgid "Living"
+msgstr "Levennig"
+
+msgid "Color of empty cells"
+msgstr "Klöör vun de leddigen Zellen"
+
+msgid "Empty"
+msgstr "Leddig"
+
+msgid "Color behind the cells"
+msgstr "Klöör achter de Zellen"
+
+msgid "Ground"
+msgstr "Grund"
+
+msgid "Cells"
+msgstr "Zellen"
+
+msgid "Cell size"
+msgstr "Zellgrött"
+
+msgid "Large cells look bold and calm. Small ones leave room for bigger patterns but need more power."
+msgstr "Grote Zellen seht kloor un sinnig ut. Lütte laat Platz för grötter Munstern, man se bruukt mehr Stroom."
+
+msgctxt "size in pixels"
+msgid "%1 px"
+msgstr "%1 px"
+
+msgctxt "cell size"
+msgid "Tiny"
+msgstr "Lütt"
+
+msgctxt "cell size"
+msgid "Large"
+msgstr "Groot"
+
+msgid "Shape"
+msgstr "Form"
+
+msgid "Squares"
+msgstr "Karrees"
+
+msgid "Dots"
+msgstr "Pünkt"
+
+msgid "Dots on a Grid"
+msgstr "Pünkt op en Gadder"
+
+msgid "Leave a trail"
+msgstr "En Spoor laten"
+
+msgid "Cells fade away when they die instead of vanishing."
+msgstr "Zellen bleekt bi’t Starven langsam ut un sünd nich mit’n Mal weg."
+
+msgid "Trail length"
+msgstr "Spoorlängde"
+
+msgid "%1 step"
+msgid_plural "%1 steps"
+msgstr[0] "%1 Schritt"
+msgstr[1] "%1 Schreed"
+
+msgid "Off"
+msgstr "Ut"
+
+msgid "Slight"
+msgstr "Licht"
+
+msgid "Deep"
+msgstr "Deep"
+
+msgid "Gentle"
+msgstr "Sacht"
+
+msgid "Zen mode"
+msgstr "Zen-Bedrief"
+
+msgid "Make the world calmer"
+msgstr "De Welt to Roh bringen"
+
+msgid "Softer movement, longer trails and gentler new life. The Zen profile turns this on too."
+msgstr "Weker Bewegen, länger Sporen un sachter nee Leven. Dat Profil „Zen“ maakt dat ok an."
+
+msgid "Breathing"
+msgstr "Aten"
+
+msgid "The speed rises and falls slowly, like breath."
+msgstr "De Gauheit warrt langsam mehr un minner, as en Atentog."
+
+msgid "Long, soft trails"
+msgstr "Lange, weke Sporen"
+
+msgid "Gentle new life"
+msgstr "Sacht nee Leven"
+
+msgid "Mostly drifting gliders instead of sudden crowds."
+msgstr "Tomehrst drieven Seilers un keen gaue Swarms."
+
+msgid "Dim in the evening"
+msgstr "Avends düüsterer maken"
+
+msgid "Darkens the wallpaper during the hours you choose."
+msgstr "Maakt dat Achtergrundbild in de Stünnen düüsterer, de Du utsöchst."
+
+msgid "How dark"
+msgstr "Wo düüster"
+
+msgid "The preview above shows it now, whatever the time."
+msgstr "De Vöransicht baven wiest dat nu, liekers wo laat dat is."
+
+msgid "Hours"
+msgstr "Stünnen"
+
+msgid "Both times are the same, so the wallpaper never dims."
+msgstr "Beed Tieden sünd liek, un so warrt dat Achtergrundbild nie düüsterer."
+
+msgid "Dimming starts at"
+msgstr "Düüster af"
+
+msgid "Dimming ends at"
+msgstr "Düüster bet"
+
+msgid "Easy on the eyes"
+msgstr "Goot för de Ogen"
+
+msgid "Reduce contrast and flicker"
+msgstr "Kontrast un Flackern minnern"
+
+msgid "Softens the colors, keeps the speed at 12 steps per second or less, and adds new life more slowly. This lowers the strain of flashing cells but is not a medical safeguard."
+msgstr "Maakt de Klören weker, höllt de Gauheit op 12 Schreed de Sekunn oder minner un föögt nee Leven langsamer to. Flackern Zellen maakt so weniger mööd, man dat is keen medizinsch Schuul."
+
+msgid "Contrast"
+msgstr "Kontrast"
+
+msgid "Color strength"
+msgstr "Klöörkraft"
+
+msgid "Slow it down further"
+msgstr "Noch langsamer maken"
+
+msgid "Share of normal speed"
+msgstr "Deel vun de normale Gauheit"
+
+msgid "Slow and soft, with large cells. For a calm background."
+msgstr "Langsam un week, mit grote Zellen. För en sinnigen Achtergrund."
+
+msgid "Zen"
+msgstr "Zen"
+
+msgid "Always something going on, never in the way. A good start."
+msgstr "Dor is jümmers wat los, man dat stöört nie. En goden Anfang."
+
+msgid "Balanced"
+msgstr "Utwagen"
+
+msgid "Lively"
+msgstr "Kregel"
+
+msgid "Small, quick cells and a busy screen."
+msgstr "Lütte, gaue Zellen un en levigen Schirm."
+
+msgid "Choose a profile"
+msgstr "Söök en Profil ut"
+
+msgid "A profile sets speed, cell size and activity in one go. You can fine-tune everything on the other tabs."
+msgstr "En Profil sett Gauheit, Zellgrött un Bedrief op een Mal. Op de annern Koortrieders kannst Du allens fien instellen."
+
+msgid "%1 step per second"
+msgid_plural "%1 steps per second"
+msgstr[0] "%1 Schritt de Sekunn"
+msgstr[1] "%1 Schreed de Sekunn"
+
+msgid "You are using your own mix. Choosing a profile replaces its speed, cell size and activity."
+msgstr "Du bruukst Dien egen Mengsel. En Profil sett Gauheit, Zellgrött un Bedrief nee."
+
+msgid "Start a new world"
+msgstr "En nee Welt anfangen"
+
+msgid "Clears the desktop and scatters new cells, right away."
+msgstr "Maakt den Schriefdisch leddig un streit foorts nee Zellen ut."
+
+msgid "New World"
+msgstr "Nee Welt"
+
+msgid "Clock"
+msgstr "Klock"
+
+msgid "Show a clock in the middle of the world"
+msgstr "En Klock merrn in de Welt wiesen"
+
+msgid "Drawn from cells. Life flows around it and never covers it."
+msgstr "Ut Zellen maalt. Dat Leven geiht dor rümto un deckt ehr nie to."
+
+msgid "Size"
+msgstr "Grött"
+
+msgctxt "clock size, e.g. 4 of 7"
+msgid "%1 of %2"
+msgstr "%1 vun %2"
+
+msgid "Hour format"
+msgstr "Stünnenformaat"
+
+msgid "24-hour"
+msgstr "24 Stünnen"
+
+msgid "12-hour"
+msgstr "12 Stünnen"
+
+msgid "Show AM or PM"
+msgstr "AM oder PM wiesen"
+
+msgid "Two digits for the hour, as in 09:05"
+msgstr "Twee Tallen för de Stünn, as 09:05"
+
+msgid "Keep time while Konway is paused"
+msgstr "De Tiet ok wiesen, wenn Konway Paus maakt"
+
+msgid "Language"
+msgstr "Spraak"
+
+msgid "Language of Konway"
+msgstr "Spraak vun Konway"
+
+msgid "Changes only Konway's texts. The rest of your system stays as it is."
+msgstr "Ännert bloots de Texten vun Konway. De Rest vun’t Systeem blifft, as he is."
+
+msgid "System language (%1)"
+msgstr "Systeemspraak (%1)"
+
+msgid "Pause to save power"
+msgstr "Paus för’t Stroomsporen"
+
+msgid "Pause when windows cover the desktop"
+msgstr "Paus maken, wenn Finstern den Schriefdisch todeckt"
+
+msgid "There is no point in drawing what you cannot see. Konway stops and keeps its last picture until the desktop is visible again."
+msgstr "Dat bringt nix, wat to malen, wat Du nich sehn kannst. Konway höllt an un wiest sien letzt Bild, bet de Schriefdisch wedder to sehn is."
+
+msgid "Pause once this much is covered"
+msgstr "Paus, wenn so veel todeckt is"
+
+msgid "Konway pauses only when windows cover the whole screen."
+msgstr "Konway maakt bloots Paus, wenn Finstern den helen Schirm todeckt."
+
+msgid "Konway keeps running until windows cover %1% of the screen, like the one in the picture. Smaller windows never stop it."
+msgstr "Konway löppt, bet Finstern %1% vun den Schirm todeckt, as op dat Bild. Lüttere Finstern hoolt em nie an."
+
+msgid "All windows open on the same screen count together, and a maximized window counts as the whole screen. Minimized windows and panels do not count. While you are on the desktop or a panel, Konway keeps running."
+msgstr "All apen Finstern op densülven Schirm warrt tosamentellt, un en grootmaakt Finster tellt as de hele Schirm. Lüttmaakte Finstern un Paneels tellt nich mit. Solang Du op den Schriefdisch oder op en Paneel büst, löppt Konway wieder."
+
+msgid "Also pause whenever you use another app"
+msgstr "Ok Paus maken, wenn Du en anner Programm bruukst"
+
+msgid "Stops as soon as any window has the focus, however small it is. Konway then runs only while you are on the desktop or a panel."
+msgstr "Höllt an, wenn jichtenseen Finster den Fokus hett, un wenn dat noch so lütt is. Denn löppt Konway bloots, wenn Du op den Schriefdisch oder op en Paneel büst."
+
+msgid "Fine-tuning"
+msgstr "Fien instellen"
+
+msgid "Coarser world"
+msgstr "Grover Welt"
+
+msgid "Makes every cell this many times larger, so there is less to compute. The Cell size setting stays as it is."
+msgstr "Maakt jede Zell so veel Mal grötter, un so gifft dat minner to reken. De Instellen „Zellgrött“ blifft, as se is."
+
+msgctxt "multiplier"
+msgid "%1×"
+msgstr "%1×"
+
+msgid "Wake up only as often as needed"
+msgstr "Bloots opwaken, wenn’t nödig is"
+
+msgid "Matches Konway's internal timer to the speed you chose. Best left on."
+msgstr "Passt den Tietgever vun Konway an de Gauheit an, de Du utsöcht hest. Laat dat an’n besten an."
+
+msgid "Timer rate"
+msgstr "Takt vun den Tietgever"
+
+msgid "How many times per second Konway checks whether a step is due."
+msgstr "Wo faken Konway in de Sekunn nakickt, wat en Schritt an de Reeg is."
+
+msgid "Show technical details on the desktop"
+msgstr "Technische Enkelheiten op den Schriefdisch wiesen"
+
+msgid "Adds an overlay and writes to the system log. Useful when you report a problem."
+msgstr "Wiest Informatschonen op den Schirm un schrifft in’t Systeemlogbook. Goot, wenn Du en Problem mellen wullt."
+
+msgid "Classic Life"
+msgstr "Klass’sch Leven"
+
+msgid "Conway's original. Gliders travel, small groups blink, crowds rise and calm down again."
+msgstr "Dat Original vun Conway. Seilers treckt rüm, lütte Koppels blinkt, Swarms wasst un kaamt wedder to Roh."
+
+msgid "Konway is made for this one"
+msgstr "Dorför is Konway maakt"
+
+msgid "High Life"
+msgstr "High Life"
+
+msgid "Like Classic Life, but a little more fertile. Some shapes copy themselves."
+msgstr "As klass’sch Leven, man en beten fruchtborer. Welk Formen maakt Koppien vun sik sülven."
+
+msgid "Day & Night"
+msgstr "Dag un Nacht"
+
+msgid "Cells gather into large islands with restless shores."
+msgstr "Zellen sammelt sik to grote Eilannen mit unrohige Küsten."
+
+msgid "Maze"
+msgstr "Irrgoorn"
+
+msgid "Corridors grow until they fill the screen, then almost everything stands still."
+msgstr "Gäng wasst, bet se den Schirm vull maakt hebbt, un denn steiht meist allens still."
+
+msgid "Lace"
+msgstr "Spitzen"
+
+msgid "Cells never die. A lace pattern spreads until there is no room left."
+msgstr "Zellen starvt nie. En Munster as Spitzen geiht uteneen, bet keen Platz mehr dor is."
+
+msgid "Sparks"
+msgstr "Funken"
+
+msgid "Every cell lives for a single step, so the screen keeps bursting."
+msgstr "Jede Zell leevt bloots een Schritt, un so sprütt de Schirm ahn Paus Funken."
+
+msgid "Flickers strongly"
+msgstr "Flackert dull"
+
+msgid "Everything dies out. Only the new cells Konway adds will show up briefly."
+msgstr "Allens starvt ut. Bloots de neen Zellen, de Konway toföögt, wiest sik en korte Tiet."
+
+msgid "The screen flickers strongly. This is tiring to look at and can be risky for people sensitive to flashing light."
+msgstr "De Schirm flackert dull. Dat maakt mööd bi’t Tokieken un kann för Lüüd gefährlich wesen, de Flackerlicht nich goot af köönt."
+
+msgid "Cells fill almost the whole screen and stay."
+msgstr "Zellen maakt meist den helen Schirm vull un blievt."
+
+msgid "After a while almost everything stands still."
+msgstr "Na en Tiet steiht meist allens still."
+
+msgid "Life settles down, with a little movement here and there."
+msgstr "Dat Leven kummt to Roh, hier un dor röögt sik noch en beten wat."
+
+msgid "The world stays in motion."
+msgstr "De Welt blifft in Gang."
+
+msgctxt "list of numbers, %1 is '2, 3' and %2 is the last one"
+msgid "%1 or %2"
+msgstr "%1 oder %2"
+
+msgid "An empty spot always stays empty."
+msgstr "En leddige Steed blifft jümmers leddig."
+
+msgid "A new cell is born on an empty spot when exactly %1 of the 8 neighbors are alive."
+msgstr "En nee Zell warrt op en leddige Steed boren, wenn akraat %1 vun ehr 8 Navers levennig sünd."
+
+msgid "Every living cell dies in the next step."
+msgstr "Jede levennige Zell starvt in’n nakamen Schritt."
+
+msgid "A living cell never dies."
+msgstr "En levennige Zell starvt nie."
+
+msgid "A living cell stays alive with %1 living neighbors. Otherwise it dies."
+msgstr "En levennige Zell blifft mit %1 levennige Navers an’t Leven. Sünst starvt se."
+
+msgid "How the world works"
+msgstr "Wo de Welt löppt"
+
+msgid "Birth"
+msgstr "Boren"
+
+msgid "The right number of neighbors brings an empty spot to life."
+msgstr "De richtige Tall Navers bringt Leven op en leddige Steed."
+
+msgid "Staying alive"
+msgstr "Överleven"
+
+msgid "With enough company, a cell lives on."
+msgstr "Mit noog Sellschop leevt en Zell wieder."
+
+msgid "Dying"
+msgstr "Doot"
+
+msgid "Too lonely or too crowded, and it dies."
+msgstr "To alleen oder to eng, un se starvt."
+
+msgid "In every step, each cell counts how many of the 8 cells around it are alive. A rule is simply a list of which numbers mean birth and which mean staying alive. The pictures show Classic Life."
+msgstr "Bi jeden Schritt tellt jede Zell, wo veel vun de 8 Zellen üm ehr rüm levennig sünd. En Regel is bloots de List, welk Tallen Boren un welk Överleven bedüüdt. De Biller wiest klass’sch Leven."
+
+msgid "Choose a rule"
+msgstr "Söök en Regel ut"
+
+msgctxt "%1 is the name of a rule"
+msgid "%1 in words"
+msgstr "%1 in Wöör"
+
+msgid "Your own rule in words"
+msgstr "Dien egen Regel in Wöör"
+
+msgctxt "%1 is a sentence about how a rule behaves"
+msgid "What to expect: %1"
+msgstr "Wat to verwachten is: %1"
+
+msgid "Make your own rule"
+msgstr "Buu Dien egen Regel"
+
+msgid "Switch the numbers on and off and watch the preview above. In each picture the middle square is the cell itself, and the filled dots are its living neighbors."
+msgstr "Maak Tallen an un ut un kiek op de Vöransicht baven. Op jeed Bild is dat Karree in de Merrn de Zell sülven, un de vullen Pünkt sünd ehr levennigen Navers."
+
+msgid "A new cell is born when it has this many living neighbors:"
+msgstr "En nee Zell warrt boren, wenn se so veel levennige Navers hett:"
+
+msgid "Born with %1 living neighbor"
+msgid_plural "Born with %1 living neighbors"
+msgstr[0] "Warrt boren mit %1 levennigen Naver"
+msgstr[1] "Warrt boren mit %1 levennige Navers"
+
+msgid "A living cell stays alive when it has this many living neighbors:"
+msgstr "En levennige Zell överleevt, wenn se so veel levennige Navers hett:"
+
+msgid "Stays alive with %1 living neighbor"
+msgid_plural "Stays alive with %1 living neighbors"
+msgstr[0] "Överleevt mit %1 levennigen Naver"
+msgstr[1] "Överleevt mit %1 levennige Navers"
+
+msgid "Good to know"
+msgstr "Goot to weten"
+
+msgid "Gliders, guns and the other ready-made patterns are built for Classic Life. With another rule, Konway adds small random groups instead."
+msgstr "Seilers, Kanonen un anner prate Munstern sünd för klass’sch Leven maakt. Mit en anner Regel föögt Konway ansteed dorvun lütte tofällige Koppels to."
+
+msgid "Back to Classic Life"
+msgstr "Torüch na klass’sch Leven"
+
+msgid "Rule code"
+msgstr "Regelkood"
+
+msgid "The usual short form, for rules you find online: birth numbers after B, staying-alive numbers after S."
+msgstr "De begäng Kortform för Regeln, de Du in’t Nett finnst: Tallen för’t Boren achter B, Tallen för’t Överleven achter S."
+
+msgid "Not a valid code, so the rule stays as it is. It should look like B3/S23."
+msgstr "Dit is keen gellen Kood, un so blifft de Regel, as se is. He schull utsehn as B3/S23."
+
+msgctxt "description of the wallpaper"
+msgid "Conway's Game of Life as a live wallpaper, simulated on the GPU."
+msgstr "Conway sien Speel vun’t Leven as levennig Achtergrundbild, op de Grafikkoort utrekent."

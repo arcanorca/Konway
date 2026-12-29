@@ -1,0 +1,854 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Konway\n"
+"Report-Msgid-Bugs-To: \n"
+"Language: ko\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Konway needs hardware-accelerated graphics (OpenGL or Vulkan), but Plasma is using software rendering on this system."
+msgstr "Konway에는 하드웨어 가속 그래픽(OpenGL 또는 Vulkan)이 필요하지만, 이 시스템의 Plasma는 소프트웨어 렌더링을 사용하고 있습니다."
+
+msgctxt "percentage"
+msgid "%1%"
+msgstr "%1%"
+
+msgctxt "@title:tab"
+msgid "Start"
+msgstr "시작"
+
+msgctxt "@title:tab"
+msgid "Look"
+msgstr "모양"
+
+msgctxt "@title:tab"
+msgid "Life"
+msgstr "생명"
+
+msgctxt "@title:tab"
+msgid "Rules"
+msgstr "규칙"
+
+msgctxt "@title:tab"
+msgid "Comfort"
+msgstr "편안함"
+
+msgctxt "@title:tab"
+msgid "Power"
+msgstr "전원"
+
+msgid "Live preview at real size"
+msgstr "실제 크기 실시간 미리 보기"
+
+msgid "Show advanced settings"
+msgstr "고급 설정 표시"
+
+msgid "Reset This Tab"
+msgstr "이 탭 초기화"
+
+msgid "Reset All…"
+msgstr "모두 초기화…"
+
+msgid "Reset all settings?"
+msgstr "모든 설정을 초기화하시겠습니까?"
+
+msgid "Every Konway setting returns to its original value. Nothing changes on the desktop until you press Apply."
+msgstr "Konway의 모든 설정이 원래 값으로 돌아갑니다. \"적용\"을 누를 때까지 바탕 화면은 바뀌지 않습니다."
+
+msgid "Gliders"
+msgstr "글라이더"
+
+msgid "Spaceships"
+msgstr "우주선"
+
+msgid "Growth seeds"
+msgstr "성장 씨앗"
+
+msgid "Blinkers"
+msgstr "깜빡이"
+
+msgid "Glider guns"
+msgstr "글라이더 총"
+
+msgid "Still shapes"
+msgstr "정지한 모양"
+
+msgid "Small shapes that cross the screen."
+msgstr "화면을 가로지르는 작은 모양입니다."
+
+msgid "Travelers"
+msgstr "여행자"
+
+msgid "A few cells that grow into a crowd."
+msgstr "몇 개의 세포가 큰 무리로 자랍니다."
+
+msgid "One may appear when a world starts, firing gliders."
+msgstr "새 세계가 시작될 때 나타나 글라이더를 쏠 수 있습니다."
+
+msgid "Larger travelers."
+msgstr "더 큰 여행자입니다."
+
+msgid "Stay in place and pulse."
+msgstr "제자리에 머물며 맥박처럼 뜁니다."
+
+msgid "Fire gliders without end."
+msgstr "글라이더를 끝없이 쏩니다."
+
+msgid "Quiet shapes that never change."
+msgstr "절대 변하지 않는 조용한 모양입니다."
+
+msgid "Very quiet"
+msgstr "매우 고요함"
+
+msgid "Calm"
+msgstr "고요함"
+
+msgid "Moderate"
+msgstr "보통"
+
+msgid "Busy"
+msgstr "분주함"
+
+msgid "Very busy"
+msgstr "매우 분주함"
+
+msgid "Pace"
+msgstr "흐름"
+
+msgid "Speed"
+msgstr "속도"
+
+msgid "How often the world takes a step. 1 to 3 is relaxing, above 6 is lively."
+msgstr "세계가 한 단계 나아가는 빈도입니다. 1~3은 편안하고, 6을 넘으면 활기찹니다."
+
+msgctxt "simulation steps per second"
+msgid "%1 per second"
+msgstr "초당 %1"
+
+msgctxt "speed"
+msgid "Slow"
+msgstr "느림"
+
+msgctxt "speed"
+msgid "Fast"
+msgstr "빠름"
+
+msgid "Keeping the world alive"
+msgstr "세계를 살아 있게 하기"
+
+msgid "Add new life"
+msgstr "새 생명 추가"
+
+msgid "Left alone, every world calms down in the end. Konway can add new cells to keep it going."
+msgstr "그대로 두면 모든 세계는 결국 잠잠해집니다. Konway가 새 세포를 추가하여 이어지게 할 수 있습니다."
+
+msgid "How much"
+msgstr "양"
+
+msgid "Higher values refill quiet areas sooner."
+msgstr "값이 클수록 조용한 곳이 더 빨리 채워집니다."
+
+msgctxt "amount of new life"
+msgid "Quiet"
+msgstr "고요함"
+
+msgctxt "amount of new life"
+msgid "Busy"
+msgstr "분주함"
+
+msgid "Where"
+msgstr "위치"
+
+msgid "Konway looks for areas that have gone quiet and adds life there."
+msgstr "Konway가 조용해진 곳을 찾아 생명을 추가합니다."
+
+msgid "New cells arrive at random places on a timer, as in older versions of Konway."
+msgstr "이전 버전의 Konway처럼 새 세포가 일정한 간격으로 임의의 위치에 나타납니다."
+
+msgid "Quiet Areas"
+msgstr "조용한 곳"
+
+msgid "Anywhere"
+msgstr "아무 곳이나"
+
+msgid "Check every"
+msgstr "확인 간격"
+
+msgctxt "seconds"
+msgid "%1 s"
+msgstr "%1초"
+
+msgid "Refill below"
+msgstr "다음보다 적으면 채우기"
+
+msgid "New life arrives when fewer parts of the screen than this have living cells."
+msgstr "화면에서 살아 있는 세포가 있는 부분이 이보다 적으면 새 생명이 나타납니다."
+
+msgid "Surprise chance"
+msgstr "깜짝 등장 확률"
+
+msgid "Chance that a check adds something even when the screen is full enough."
+msgstr "화면이 충분히 차 있어도 확인할 때 무언가를 추가할 확률입니다."
+
+msgid "What may appear"
+msgstr "나타날 수 있는 것"
+
+msgid "Small random groups. Gliders and other ready-made patterns need the Classic Life rule, which you can choose on the Rules tab."
+msgstr "임의의 작은 무리입니다. 글라이더와 다른 기성 패턴에는 \"클래식 라이프\" 규칙이 필요하며, \"규칙\" 탭에서 선택할 수 있습니다."
+
+msgid "Pattern choice"
+msgstr "패턴 선택"
+
+msgid "Mixed"
+msgstr "섞어서"
+
+msgid "Famous patterns"
+msgstr "유명한 패턴"
+
+msgid "Small patterns"
+msgstr "작은 패턴"
+
+msgid "Extra growth seeds"
+msgstr "성장 씨앗 더 많이"
+
+msgid "Chance that a growth seed is chosen instead of another pattern."
+msgstr "다른 패턴 대신 성장 씨앗이 선택될 확률입니다."
+
+msgid "Largest pattern"
+msgstr "가장 큰 패턴"
+
+msgid "Patterns wider or taller than this are left out."
+msgstr "이보다 넓거나 높은 패턴은 제외됩니다."
+
+msgid "cells"
+msgstr "칸"
+
+msgid "No size limit"
+msgstr "크기 제한 없음"
+
+msgid "Mouse"
+msgstr "마우스"
+
+msgid "Draw on the desktop"
+msgstr "바탕 화면에 그리기"
+
+msgid "Click to release a glider, or hold and drag to paint living cells."
+msgstr "클릭하면 글라이더를 놓아 주고, 누른 채 끌면 살아 있는 세포를 그립니다."
+
+msgid "Brush size"
+msgstr "붓 크기"
+
+msgid "World"
+msgstr "세계"
+
+msgid "Endless edges"
+msgstr "끝없는 가장자리"
+
+msgid "What leaves the screen on one side comes back on the other."
+msgstr "화면 한쪽으로 나간 것은 반대쪽에서 돌아옵니다."
+
+msgid "Shapes break up when they reach the edge of the screen."
+msgstr "모양이 화면 가장자리에 닿으면 흩어집니다."
+
+msgid "Cells at the start"
+msgstr "처음 세포"
+
+msgid "This is very crowded. Most cells will die in the first few steps."
+msgstr "너무 빽빽합니다. 대부분의 세포가 처음 몇 단계 안에 죽습니다."
+
+msgid "How much of the screen is filled when a new world begins."
+msgstr "새 세계가 시작될 때 화면이 얼마나 차 있는지 정합니다."
+
+msgid "Pattern library"
+msgstr "패턴 모음"
+
+msgid "%1 patterns collected by Game of Life fans. Release one on the desktop to see it at work."
+msgstr "생명 게임 애호가들이 모은 패턴 %1개입니다. 바탕 화면에 하나 놓아 어떻게 움직이는지 보세요."
+
+msgid "Kind of pattern"
+msgstr "패턴 종류"
+
+msgid "All kinds"
+msgstr "모든 종류"
+
+msgctxt "pattern kind, width and height"
+msgid "%1, %2 × %3 cells"
+msgstr "%1, %2 × %3칸"
+
+msgid "Release"
+msgstr "놓아 주기"
+
+msgid "No patterns match"
+msgstr "일치하는 패턴 없음"
+
+msgid "Classic"
+msgstr "클래식"
+
+msgid "Crisp cells in the colors you choose."
+msgstr "원하는 색의 또렷한 세포입니다."
+
+msgid "Flow"
+msgstr "흐름"
+
+msgid "Soft shapes with colors that drift slowly across the screen."
+msgstr "화면을 천천히 떠다니는 색을 입은 부드러운 모양입니다."
+
+msgid "Every cell is a woven knot, colored by its family."
+msgstr "세포 하나하나가 가족의 색으로 짜인 매듭입니다."
+
+msgid "Kilim"
+msgstr "킬림"
+
+msgctxt "dark red natural dye"
+msgid "Madder"
+msgstr "꼭두서니"
+
+msgctxt "dark blue natural dye"
+msgid "Indigo"
+msgstr "쪽빛"
+
+msgctxt "undyed light wool"
+msgid "Wool"
+msgstr "양털"
+
+msgctxt "woven pattern"
+msgid "Diamonds"
+msgstr "마름모"
+
+msgctxt "woven pattern"
+msgid "Combs"
+msgstr "빗"
+
+msgctxt "woven pattern"
+msgid "Hooks"
+msgstr "갈고리"
+
+msgctxt "woven pattern"
+msgid "Branches"
+msgstr "가지"
+
+msgctxt "woven pattern"
+msgid "Hexagons"
+msgstr "육각형"
+
+msgctxt "woven pattern"
+msgid "Crosses"
+msgstr "십자"
+
+msgctxt "woven pattern"
+msgid "Dancers"
+msgstr "춤추는 사람들"
+
+msgctxt "woven pattern"
+msgid "Stars"
+msgstr "별"
+
+msgctxt "woven pattern"
+msgid "Plain"
+msgstr "민무늬"
+
+msgid "Look"
+msgstr "모양"
+
+msgid "Color comes from"
+msgstr "색의 출처"
+
+msgid "Each cell inherits the color of the cells it was born from, so groups stay recognizable."
+msgstr "세포마다 자신을 낳은 세포의 색을 물려받아 무리를 알아볼 수 있습니다."
+
+msgid "Colors lie across the screen like light, and cells take the color of the place they are in."
+msgstr "색이 빛처럼 화면에 펼쳐지고, 세포는 있는 곳의 색을 띱니다."
+
+msgctxt "color comes from"
+msgid "Place"
+msgstr "위치"
+
+msgctxt "color comes from"
+msgid "Family"
+msgstr "가족"
+
+msgid "Dye"
+msgstr "염료"
+
+msgid "The natural dye that sets the ground and yarn colors."
+msgstr "바탕과 실의 색을 정하는 천연 염료입니다."
+
+msgid "Pattern"
+msgstr "무늬"
+
+msgid "The motif woven into the ground. It stays still while the cells live on top of it."
+msgstr "바탕에 짜 넣은 무늬입니다. 무늬는 움직이지 않고 세포가 그 위에서 살아갑니다."
+
+msgid "Smooth changes"
+msgstr "부드러운 변화"
+
+msgid "Cells grow and fade instead of switching at once. Turn it off to save power."
+msgstr "세포가 한순간에 바뀌지 않고 자라나고 희미해집니다. 전력을 아끼려면 끄세요."
+
+msgid "Colors"
+msgstr "색"
+
+msgid "Show All %1 Palettes"
+msgstr "팔레트 %1개 모두 표시"
+
+msgid "Show Fewer"
+msgstr "간단히 표시"
+
+msgid "Your own colors"
+msgstr "나만의 색"
+
+msgid "Change any of the three to make your own palette."
+msgstr "세 가지 중 하나를 바꾸면 나만의 팔레트가 됩니다."
+
+msgid "You are using your own palette."
+msgstr "나만의 팔레트를 사용하고 있습니다."
+
+msgid "Color of living cells"
+msgstr "살아 있는 세포의 색"
+
+msgid "Living"
+msgstr "생존"
+
+msgid "Color of empty cells"
+msgstr "빈 세포의 색"
+
+msgid "Empty"
+msgstr "빈칸"
+
+msgid "Color behind the cells"
+msgstr "세포 뒤의 색"
+
+msgid "Ground"
+msgstr "바탕"
+
+msgid "Cells"
+msgstr "세포"
+
+msgid "Cell size"
+msgstr "세포 크기"
+
+msgid "Large cells look bold and calm. Small ones leave room for bigger patterns but need more power."
+msgstr "큰 세포는 또렷하고 차분해 보입니다. 작은 세포는 더 큰 패턴이 들어갈 자리를 주지만 전력을 더 씁니다."
+
+msgctxt "size in pixels"
+msgid "%1 px"
+msgstr "%1픽셀"
+
+msgctxt "cell size"
+msgid "Tiny"
+msgstr "아주 작게"
+
+msgctxt "cell size"
+msgid "Large"
+msgstr "크게"
+
+msgid "Shape"
+msgstr "모양"
+
+msgid "Squares"
+msgstr "사각형"
+
+msgid "Dots"
+msgstr "점"
+
+msgid "Dots on a Grid"
+msgstr "격자 위의 점"
+
+msgid "Leave a trail"
+msgstr "흔적 남기기"
+
+msgid "Cells fade away when they die instead of vanishing."
+msgstr "세포가 죽을 때 갑자기 사라지지 않고 희미해집니다."
+
+msgid "Trail length"
+msgstr "흔적 길이"
+
+msgid "%1 step"
+msgid_plural "%1 steps"
+msgstr[0] "%1단계"
+
+msgid "Off"
+msgstr "끔"
+
+msgid "Slight"
+msgstr "약하게"
+
+msgid "Deep"
+msgstr "깊게"
+
+msgid "Gentle"
+msgstr "부드럽게"
+
+msgid "Zen mode"
+msgstr "젠 모드"
+
+msgid "Make the world calmer"
+msgstr "세계를 더 고요하게"
+
+msgid "Softer movement, longer trails and gentler new life. The Zen profile turns this on too."
+msgstr "움직임은 부드럽게, 흔적은 길게, 새 생명은 잔잔하게 합니다. \"젠\" 프로필도 이 기능을 켭니다."
+
+msgid "Breathing"
+msgstr "호흡"
+
+msgid "The speed rises and falls slowly, like breath."
+msgstr "속도가 숨 쉬듯 천천히 오르내립니다."
+
+msgid "Long, soft trails"
+msgstr "길고 부드러운 흔적"
+
+msgid "Gentle new life"
+msgstr "잔잔한 새 생명"
+
+msgid "Mostly drifting gliders instead of sudden crowds."
+msgstr "갑작스러운 무리 대신 주로 떠다니는 글라이더가 나타납니다."
+
+msgid "Dim in the evening"
+msgstr "저녁에 어둡게"
+
+msgid "Darkens the wallpaper during the hours you choose."
+msgstr "선택한 시간 동안 배경 화면을 어둡게 합니다."
+
+msgid "How dark"
+msgstr "어두운 정도"
+
+msgid "The preview above shows it now, whatever the time."
+msgstr "지금 시각과 상관없이 위의 미리 보기에 바로 나타납니다."
+
+msgid "Hours"
+msgstr "시간"
+
+msgid "Both times are the same, so the wallpaper never dims."
+msgstr "두 시각이 같아서 배경 화면이 어두워지지 않습니다."
+
+msgid "Dimming starts at"
+msgstr "어두워지기 시작"
+
+msgid "Dimming ends at"
+msgstr "어두워지기 끝"
+
+msgid "Easy on the eyes"
+msgstr "눈이 편하게"
+
+msgid "Reduce contrast and flicker"
+msgstr "대비와 깜빡임 줄이기"
+
+msgid "Softens the colors, keeps the speed at 12 steps per second or less, and adds new life more slowly. This lowers the strain of flashing cells but is not a medical safeguard."
+msgstr "색을 부드럽게 하고, 속도를 초당 12단계 이하로 유지하며, 새 생명을 더 천천히 추가합니다. 깜빡이는 세포로 인한 피로를 줄이지만 의학적 보호 장치는 아닙니다."
+
+msgid "Contrast"
+msgstr "대비"
+
+msgid "Color strength"
+msgstr "색 강도"
+
+msgid "Slow it down further"
+msgstr "더 느리게"
+
+msgid "Share of normal speed"
+msgstr "보통 속도에 대한 비율"
+
+msgid "Slow and soft, with large cells. For a calm background."
+msgstr "큰 세포로 느리고 부드럽게. 차분한 배경에 좋습니다."
+
+msgid "Zen"
+msgstr "젠"
+
+msgid "Always something going on, never in the way. A good start."
+msgstr "늘 무언가 일어나지만 방해되지 않습니다. 처음 쓰기에 좋습니다."
+
+msgid "Balanced"
+msgstr "균형"
+
+msgid "Lively"
+msgstr "활기"
+
+msgid "Small, quick cells and a busy screen."
+msgstr "작고 빠른 세포와 분주한 화면입니다."
+
+msgid "Choose a profile"
+msgstr "프로필 선택"
+
+msgid "A profile sets speed, cell size and activity in one go. You can fine-tune everything on the other tabs."
+msgstr "프로필은 속도, 세포 크기, 활동량을 한 번에 정합니다. 다른 탭에서 모두 세밀하게 조정할 수 있습니다."
+
+msgid "%1 step per second"
+msgid_plural "%1 steps per second"
+msgstr[0] "초당 %1단계"
+
+msgid "You are using your own mix. Choosing a profile replaces its speed, cell size and activity."
+msgstr "직접 조합한 설정을 사용하고 있습니다. 프로필을 선택하면 속도, 세포 크기, 활동량이 바뀝니다."
+
+msgid "Start a new world"
+msgstr "새 세계 시작"
+
+msgid "Clears the desktop and scatters new cells, right away."
+msgstr "바탕 화면을 비우고 바로 새 세포를 흩뿌립니다."
+
+msgid "New World"
+msgstr "새 세계"
+
+msgid "Clock"
+msgstr "시계"
+
+msgid "Show a clock in the middle of the world"
+msgstr "세계 한가운데에 시계 표시"
+
+msgid "Drawn from cells. Life flows around it and never covers it."
+msgstr "세포로 그립니다. 생명은 시계 주위를 흐르며 절대 가리지 않습니다."
+
+msgid "Size"
+msgstr "크기"
+
+msgctxt "clock size, e.g. 4 of 7"
+msgid "%1 of %2"
+msgstr "%1/%2"
+
+msgid "Hour format"
+msgstr "시간 형식"
+
+msgid "24-hour"
+msgstr "24시간"
+
+msgid "12-hour"
+msgstr "12시간"
+
+msgid "Show AM or PM"
+msgstr "AM 또는 PM 표시"
+
+msgid "Two digits for the hour, as in 09:05"
+msgstr "시를 두 자리로 표시(예: 09:05)"
+
+msgid "Keep time while Konway is paused"
+msgstr "Konway가 일시 정지되어도 시계 유지"
+
+msgid "Language"
+msgstr "언어"
+
+msgid "Language of Konway"
+msgstr "Konway의 언어"
+
+msgid "Changes only Konway's texts. The rest of your system stays as it is."
+msgstr "Konway의 글만 바뀝니다. 시스템의 나머지는 그대로입니다."
+
+msgid "System language (%1)"
+msgstr "시스템 언어(%1)"
+
+msgid "Pause to save power"
+msgstr "일시 정지하여 전력 절약"
+
+msgid "Pause when windows cover the desktop"
+msgstr "창이 바탕 화면을 가리면 일시 정지"
+
+msgid "There is no point in drawing what you cannot see. Konway stops and keeps its last picture until the desktop is visible again."
+msgstr "보이지 않는 것을 그릴 이유는 없습니다. Konway는 멈추고, 바탕 화면이 다시 보일 때까지 마지막 그림을 유지합니다."
+
+msgid "Pause once this much is covered"
+msgstr "이만큼 가려지면 일시 정지"
+
+msgid "Konway pauses only when windows cover the whole screen."
+msgstr "창이 화면 전체를 가릴 때만 Konway가 일시 정지됩니다."
+
+msgid "Konway keeps running until windows cover %1% of the screen, like the one in the picture. Smaller windows never stop it."
+msgstr "창이 화면의 %1%를 가릴 때까지 Konway는 계속 실행됩니다. 그림의 창이 그 크기입니다. 더 작은 창 때문에 멈추는 일은 없습니다."
+
+msgid "All windows open on the same screen count together, and a maximized window counts as the whole screen. Minimized windows and panels do not count. While you are on the desktop or a panel, Konway keeps running."
+msgstr "같은 화면에 열린 모든 창을 합쳐서 계산하며, 최대화된 창은 화면 전체로 봅니다. 최소화된 창과 패널은 계산하지 않습니다. 바탕 화면이나 패널을 사용하는 동안 Konway는 계속 실행됩니다."
+
+msgid "Also pause whenever you use another app"
+msgstr "다른 앱을 사용할 때도 일시 정지"
+
+msgid "Stops as soon as any window has the focus, however small it is. Konway then runs only while you are on the desktop or a panel."
+msgstr "아무리 작은 창이라도 포커스를 얻으면 바로 멈춥니다. 이때 Konway는 바탕 화면이나 패널을 사용하는 동안에만 실행됩니다."
+
+msgid "Fine-tuning"
+msgstr "세부 조정"
+
+msgid "Coarser world"
+msgstr "더 거친 세계"
+
+msgid "Makes every cell this many times larger, so there is less to compute. The Cell size setting stays as it is."
+msgstr "모든 세포를 이 배수만큼 키워 계산을 줄입니다. \"세포 크기\" 설정은 그대로입니다."
+
+msgctxt "multiplier"
+msgid "%1×"
+msgstr "%1×"
+
+msgid "Wake up only as often as needed"
+msgstr "필요할 때만 깨어나기"
+
+msgid "Matches Konway's internal timer to the speed you chose. Best left on."
+msgstr "Konway의 내부 타이머를 선택한 속도에 맞춥니다. 켜 두는 것이 가장 좋습니다."
+
+msgid "Timer rate"
+msgstr "타이머 빈도"
+
+msgid "How many times per second Konway checks whether a step is due."
+msgstr "다음 단계로 갈 때인지 Konway가 초당 몇 번 확인하는지 정합니다."
+
+msgid "Show technical details on the desktop"
+msgstr "바탕 화면에 기술 정보 표시"
+
+msgid "Adds an overlay and writes to the system log. Useful when you report a problem."
+msgstr "화면 위에 정보를 표시하고 시스템 로그에 기록합니다. 문제를 보고할 때 유용합니다."
+
+msgid "Classic Life"
+msgstr "클래식 라이프"
+
+msgid "Conway's original. Gliders travel, small groups blink, crowds rise and calm down again."
+msgstr "콘웨이의 원조 규칙입니다. 글라이더가 여행하고, 작은 무리가 깜빡이며, 큰 무리가 생겼다가 다시 잠잠해집니다."
+
+msgid "Konway is made for this one"
+msgstr "Konway는 이 규칙에 맞춰 만들어졌습니다"
+
+msgid "High Life"
+msgstr "하이 라이프"
+
+msgid "Like Classic Life, but a little more fertile. Some shapes copy themselves."
+msgstr "클래식 라이프와 비슷하지만 조금 더 잘 번식합니다. 스스로를 복제하는 모양도 있습니다."
+
+msgid "Day & Night"
+msgstr "낮과 밤"
+
+msgid "Cells gather into large islands with restless shores."
+msgstr "세포가 모여 해안이 술렁이는 큰 섬이 됩니다."
+
+msgid "Maze"
+msgstr "미로"
+
+msgid "Corridors grow until they fill the screen, then almost everything stands still."
+msgstr "통로가 화면을 채울 때까지 자란 뒤 거의 모든 것이 멈춥니다."
+
+msgid "Lace"
+msgstr "레이스"
+
+msgid "Cells never die. A lace pattern spreads until there is no room left."
+msgstr "세포가 절대 죽지 않습니다. 레이스 무늬가 자리가 없어질 때까지 퍼집니다."
+
+msgid "Sparks"
+msgstr "불꽃"
+
+msgid "Every cell lives for a single step, so the screen keeps bursting."
+msgstr "모든 세포가 한 단계만 살기 때문에 화면이 계속 터집니다."
+
+msgid "Flickers strongly"
+msgstr "심하게 깜빡임"
+
+msgid "Everything dies out. Only the new cells Konway adds will show up briefly."
+msgstr "모든 것이 사라집니다. Konway가 추가하는 새 세포만 잠깐 나타납니다."
+
+msgid "The screen flickers strongly. This is tiring to look at and can be risky for people sensitive to flashing light."
+msgstr "화면이 심하게 깜빡입니다. 보기에 피로하며, 깜빡이는 빛에 민감한 사람에게는 위험할 수 있습니다."
+
+msgid "Cells fill almost the whole screen and stay."
+msgstr "세포가 거의 화면 전체를 채우고 그대로 남습니다."
+
+msgid "After a while almost everything stands still."
+msgstr "얼마 뒤 거의 모든 것이 멈춥니다."
+
+msgid "Life settles down, with a little movement here and there."
+msgstr "생명이 잠잠해지고 여기저기 작은 움직임만 남습니다."
+
+msgid "The world stays in motion."
+msgstr "세계가 계속 움직입니다."
+
+msgctxt "list of numbers, %1 is '2, 3' and %2 is the last one"
+msgid "%1 or %2"
+msgstr "%1 또는 %2"
+
+msgid "An empty spot always stays empty."
+msgstr "빈자리는 언제나 비어 있습니다."
+
+msgid "A new cell is born on an empty spot when exactly %1 of the 8 neighbors are alive."
+msgstr "이웃 8개 중 정확히 %1개가 살아 있으면 빈자리에 새 세포가 태어납니다."
+
+msgid "Every living cell dies in the next step."
+msgstr "살아 있는 모든 세포는 다음 단계에 죽습니다."
+
+msgid "A living cell never dies."
+msgstr "살아 있는 세포는 절대 죽지 않습니다."
+
+msgid "A living cell stays alive with %1 living neighbors. Otherwise it dies."
+msgstr "살아 있는 세포는 살아 있는 이웃이 %1개이면 계속 삽니다. 그렇지 않으면 죽습니다."
+
+msgid "How the world works"
+msgstr "세계의 원리"
+
+msgid "Birth"
+msgstr "탄생"
+
+msgid "The right number of neighbors brings an empty spot to life."
+msgstr "이웃 수가 알맞으면 빈자리에 생명이 깃듭니다."
+
+msgid "Staying alive"
+msgstr "생존"
+
+msgid "With enough company, a cell lives on."
+msgstr "곁에 친구가 충분하면 세포는 계속 살아갑니다."
+
+msgid "Dying"
+msgstr "죽음"
+
+msgid "Too lonely or too crowded, and it dies."
+msgstr "너무 외롭거나 너무 붐비면 세포는 죽습니다."
+
+msgid "In every step, each cell counts how many of the 8 cells around it are alive. A rule is simply a list of which numbers mean birth and which mean staying alive. The pictures show Classic Life."
+msgstr "단계마다 각 세포는 주위 8개 세포 중 몇 개가 살아 있는지 셉니다. 규칙은 어떤 수가 탄생을, 어떤 수가 생존을 뜻하는지 적은 목록일 뿐입니다. 그림은 클래식 라이프를 보여 줍니다."
+
+msgid "Choose a rule"
+msgstr "규칙 선택"
+
+msgctxt "%1 is the name of a rule"
+msgid "%1 in words"
+msgstr "말로 풀어 보기: %1"
+
+msgid "Your own rule in words"
+msgstr "나만의 규칙을 말로 풀어 보기"
+
+msgctxt "%1 is a sentence about how a rule behaves"
+msgid "What to expect: %1"
+msgstr "예상되는 모습: %1"
+
+msgid "Make your own rule"
+msgstr "나만의 규칙 만들기"
+
+msgid "Switch the numbers on and off and watch the preview above. In each picture the middle square is the cell itself, and the filled dots are its living neighbors."
+msgstr "숫자를 켜고 끄면서 위의 미리 보기를 살펴보세요. 각 그림에서 가운데 사각형이 세포 자신이고, 채워진 점이 살아 있는 이웃입니다."
+
+msgid "A new cell is born when it has this many living neighbors:"
+msgstr "살아 있는 이웃이 이만큼이면 새 세포가 태어납니다:"
+
+msgid "Born with %1 living neighbor"
+msgid_plural "Born with %1 living neighbors"
+msgstr[0] "살아 있는 이웃 %1개일 때 탄생"
+
+msgid "A living cell stays alive when it has this many living neighbors:"
+msgstr "살아 있는 이웃이 이만큼이면 살아 있는 세포가 계속 삽니다:"
+
+msgid "Stays alive with %1 living neighbor"
+msgid_plural "Stays alive with %1 living neighbors"
+msgstr[0] "살아 있는 이웃 %1개일 때 생존"
+
+msgid "Good to know"
+msgstr "알아 두면 좋은 점"
+
+msgid "Gliders, guns and the other ready-made patterns are built for Classic Life. With another rule, Konway adds small random groups instead."
+msgstr "글라이더, 총과 다른 기성 패턴은 클래식 라이프에 맞춰 만들어졌습니다. 다른 규칙에서는 Konway가 대신 임의의 작은 무리를 추가합니다."
+
+msgid "Back to Classic Life"
+msgstr "클래식 라이프로 돌아가기"
+
+msgid "Rule code"
+msgstr "규칙 코드"
+
+msgid "The usual short form, for rules you find online: birth numbers after B, staying-alive numbers after S."
+msgstr "인터넷에서 찾은 규칙에 흔히 쓰는 짧은 표기입니다. B 뒤는 탄생 수, S 뒤는 생존 수입니다."
+
+msgid "Not a valid code, so the rule stays as it is. It should look like B3/S23."
+msgstr "올바른 코드가 아니므로 규칙이 그대로 유지됩니다. B3/S23과 같은 형태여야 합니다."
+
+msgctxt "description of the wallpaper"
+msgid "Conway's Game of Life as a live wallpaper, simulated on the GPU."
+msgstr "콘웨이의 생명 게임을 그래픽 카드로 시뮬레이션하는 라이브 배경 화면입니다."

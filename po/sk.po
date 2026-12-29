@@ -1,0 +1,862 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Konway\n"
+"Report-Msgid-Bugs-To: \n"
+"Language: sk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=((n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2);\n"
+
+msgid "Konway needs hardware-accelerated graphics (OpenGL or Vulkan), but Plasma is using software rendering on this system."
+msgstr "Konway potrebuje hardvérovo akcelerovanú grafiku (OpenGL alebo Vulkan), ale Plasma na tomto systéme používa softvérové vykresľovanie."
+
+msgctxt "percentage"
+msgid "%1%"
+msgstr "%1 %"
+
+msgctxt "@title:tab"
+msgid "Start"
+msgstr "Začiatok"
+
+msgctxt "@title:tab"
+msgid "Look"
+msgstr "Vzhľad"
+
+msgctxt "@title:tab"
+msgid "Life"
+msgstr "Život"
+
+msgctxt "@title:tab"
+msgid "Rules"
+msgstr "Pravidlá"
+
+msgctxt "@title:tab"
+msgid "Comfort"
+msgstr "Pohodlie"
+
+msgctxt "@title:tab"
+msgid "Power"
+msgstr "Energia"
+
+msgid "Live preview at real size"
+msgstr "Živý náhľad v skutočnej veľkosti"
+
+msgid "Show advanced settings"
+msgstr "Zobraziť pokročilé nastavenia"
+
+msgid "Reset This Tab"
+msgstr "Obnoviť túto kartu"
+
+msgid "Reset All…"
+msgstr "Obnoviť všetko…"
+
+msgid "Reset all settings?"
+msgstr "Obnoviť všetky nastavenia?"
+
+msgid "Every Konway setting returns to its original value. Nothing changes on the desktop until you press Apply."
+msgstr "Všetky nastavenia Konwaya sa vrátia na pôvodné hodnoty. Na ploche sa nič nezmení, kým nestlačíte „Použiť“."
+
+msgid "Gliders"
+msgstr "Klzáky"
+
+msgid "Spaceships"
+msgstr "Vesmírne lode"
+
+msgid "Growth seeds"
+msgstr "Semienka rastu"
+
+msgid "Blinkers"
+msgstr "Blikače"
+
+msgid "Glider guns"
+msgstr "Delá na klzáky"
+
+msgid "Still shapes"
+msgstr "Nehybné tvary"
+
+msgid "Small shapes that cross the screen."
+msgstr "Malé tvary, ktoré putujú cez obrazovku."
+
+msgid "Travelers"
+msgstr "Pútnici"
+
+msgid "A few cells that grow into a crowd."
+msgstr "Niekoľko buniek, z ktorých vyrastie dav."
+
+msgid "One may appear when a world starts, firing gliders."
+msgstr "Na začiatku sveta sa môže jedno objaviť a vystreľovať klzáky."
+
+msgid "Larger travelers."
+msgstr "Väčší pútnici."
+
+msgid "Stay in place and pulse."
+msgstr "Zostávajú na mieste a pulzujú."
+
+msgid "Fire gliders without end."
+msgstr "Bez konca vystreľujú klzáky."
+
+msgid "Quiet shapes that never change."
+msgstr "Pokojné tvary, ktoré sa nikdy nemenia."
+
+msgid "Very quiet"
+msgstr "Veľmi pokojné"
+
+msgid "Calm"
+msgstr "Pokojné"
+
+msgid "Moderate"
+msgstr "Stredné"
+
+msgid "Busy"
+msgstr "Rušné"
+
+msgid "Very busy"
+msgstr "Veľmi rušné"
+
+msgid "Pace"
+msgstr "Tempo"
+
+msgid "Speed"
+msgstr "Rýchlosť"
+
+msgid "How often the world takes a step. 1 to 3 is relaxing, above 6 is lively."
+msgstr "Ako často svet urobí krok. 1 až 3 upokojuje, nad 6 je živo."
+
+msgctxt "simulation steps per second"
+msgid "%1 per second"
+msgstr "%1 za sekundu"
+
+msgctxt "speed"
+msgid "Slow"
+msgstr "Pomaly"
+
+msgctxt "speed"
+msgid "Fast"
+msgstr "Rýchlo"
+
+msgid "Keeping the world alive"
+msgstr "Udržiavanie sveta pri živote"
+
+msgid "Add new life"
+msgstr "Pridávať nový život"
+
+msgid "Left alone, every world calms down in the end. Konway can add new cells to keep it going."
+msgstr "Ponechaný sám na seba sa každý svet nakoniec upokojí. Konway môže pridávať nové bunky, aby pokračoval."
+
+msgid "How much"
+msgstr "Koľko"
+
+msgid "Higher values refill quiet areas sooner."
+msgstr "Vyššie hodnoty skôr zaplnia pokojné oblasti."
+
+msgctxt "amount of new life"
+msgid "Quiet"
+msgstr "Pokojné"
+
+msgctxt "amount of new life"
+msgid "Busy"
+msgstr "Rušné"
+
+msgid "Where"
+msgstr "Kde"
+
+msgid "Konway looks for areas that have gone quiet and adds life there."
+msgstr "Konway hľadá oblasti, ktoré stíchli, a pridáva život tam."
+
+msgid "New cells arrive at random places on a timer, as in older versions of Konway."
+msgstr "Nové bunky sa v pravidelných intervaloch objavujú na náhodných miestach, ako v starších verziách Konwaya."
+
+msgid "Quiet Areas"
+msgstr "Pokojné oblasti"
+
+msgid "Anywhere"
+msgstr "Kdekoľvek"
+
+msgid "Check every"
+msgstr "Kontrolovať každých"
+
+msgctxt "seconds"
+msgid "%1 s"
+msgstr "%1 s"
+
+msgid "Refill below"
+msgstr "Doplniť pri menej ako"
+
+msgid "New life arrives when fewer parts of the screen than this have living cells."
+msgstr "Nový život pribudne, keď je častí obrazovky so živými bunkami menej ako toľko."
+
+msgid "Surprise chance"
+msgstr "Šanca na prekvapenie"
+
+msgid "Chance that a check adds something even when the screen is full enough."
+msgstr "Pravdepodobnosť, že kontrola niečo pridá, aj keď je obrazovka dosť plná."
+
+msgid "What may appear"
+msgstr "Čo sa môže objaviť"
+
+msgid "Small random groups. Gliders and other ready-made patterns need the Classic Life rule, which you can choose on the Rules tab."
+msgstr "Malé náhodné skupiny. Klzáky a ďalšie hotové vzory potrebujú pravidlo „Klasický život“, ktoré môžete zvoliť na karte „Pravidlá“."
+
+msgid "Pattern choice"
+msgstr "Výber vzorov"
+
+msgid "Mixed"
+msgstr "Zmiešané"
+
+msgid "Famous patterns"
+msgstr "Slávne vzory"
+
+msgid "Small patterns"
+msgstr "Malé vzory"
+
+msgid "Extra growth seeds"
+msgstr "Viac semienok rastu"
+
+msgid "Chance that a growth seed is chosen instead of another pattern."
+msgstr "Pravdepodobnosť, že sa namiesto iného vzoru vyberie semienko rastu."
+
+msgid "Largest pattern"
+msgstr "Najväčší vzor"
+
+msgid "Patterns wider or taller than this are left out."
+msgstr "Širšie alebo vyššie vzory sa vynechajú."
+
+msgid "cells"
+msgstr "buniek"
+
+msgid "No size limit"
+msgstr "Bez obmedzenia veľkosti"
+
+msgid "Mouse"
+msgstr "Myš"
+
+msgid "Draw on the desktop"
+msgstr "Kresliť na plochu"
+
+msgid "Click to release a glider, or hold and drag to paint living cells."
+msgstr "Kliknutím vypustíte klzák, podržaním a ťahaním maľujete živé bunky."
+
+msgid "Brush size"
+msgstr "Veľkosť štetca"
+
+msgid "World"
+msgstr "Svet"
+
+msgid "Endless edges"
+msgstr "Nekonečné okraje"
+
+msgid "What leaves the screen on one side comes back on the other."
+msgstr "Čo opustí obrazovku na jednej strane, vráti sa na druhej."
+
+msgid "Shapes break up when they reach the edge of the screen."
+msgstr "Tvary sa rozpadnú, keď dorazia k okraju obrazovky."
+
+msgid "Cells at the start"
+msgstr "Bunky na začiatku"
+
+msgid "This is very crowded. Most cells will die in the first few steps."
+msgstr "Je tu veľmi tesno. Väčšina buniek zomrie počas prvých krokov."
+
+msgid "How much of the screen is filled when a new world begins."
+msgstr "Aká časť obrazovky je zaplnená, keď sa začína nový svet."
+
+msgid "Pattern library"
+msgstr "Knižnica vzorov"
+
+msgid "%1 patterns collected by Game of Life fans. Release one on the desktop to see it at work."
+msgstr "Vzory, ktoré zozbierali priaznivci Hry života: %1. Vypustite niektorý na plochu a sledujte ho pri práci."
+
+msgid "Kind of pattern"
+msgstr "Druh vzoru"
+
+msgid "All kinds"
+msgstr "Všetky druhy"
+
+msgctxt "pattern kind, width and height"
+msgid "%1, %2 × %3 cells"
+msgstr "%1, %2 × %3 buniek"
+
+msgid "Release"
+msgstr "Vypustiť"
+
+msgid "No patterns match"
+msgstr "Žiadne zodpovedajúce vzory"
+
+msgid "Classic"
+msgstr "Klasický"
+
+msgid "Crisp cells in the colors you choose."
+msgstr "Ostré bunky vo farbách, ktoré si zvolíte."
+
+msgid "Flow"
+msgstr "Prúd"
+
+msgid "Soft shapes with colors that drift slowly across the screen."
+msgstr "Mäkké tvary s farbami, ktoré pomaly plynú po obrazovke."
+
+msgid "Every cell is a woven knot, colored by its family."
+msgstr "Každá bunka je utkaný uzol vo farbe svojej rodiny."
+
+msgid "Kilim"
+msgstr "Kelim"
+
+msgctxt "dark red natural dye"
+msgid "Madder"
+msgstr "Marena"
+
+msgctxt "dark blue natural dye"
+msgid "Indigo"
+msgstr "Indigo"
+
+msgctxt "undyed light wool"
+msgid "Wool"
+msgstr "Vlna"
+
+msgctxt "woven pattern"
+msgid "Diamonds"
+msgstr "Kosoštvorce"
+
+msgctxt "woven pattern"
+msgid "Combs"
+msgstr "Hrebene"
+
+msgctxt "woven pattern"
+msgid "Hooks"
+msgstr "Háčiky"
+
+msgctxt "woven pattern"
+msgid "Branches"
+msgstr "Vetvy"
+
+msgctxt "woven pattern"
+msgid "Hexagons"
+msgstr "Šesťuholníky"
+
+msgctxt "woven pattern"
+msgid "Crosses"
+msgstr "Krížiky"
+
+msgctxt "woven pattern"
+msgid "Dancers"
+msgstr "Tanečníci"
+
+msgctxt "woven pattern"
+msgid "Stars"
+msgstr "Hviezdy"
+
+msgctxt "woven pattern"
+msgid "Plain"
+msgstr "Bez vzoru"
+
+msgid "Look"
+msgstr "Vzhľad"
+
+msgid "Color comes from"
+msgstr "Farba pochádza z"
+
+msgid "Each cell inherits the color of the cells it was born from, so groups stay recognizable."
+msgstr "Každá bunka zdedí farbu buniek, z ktorých sa narodila, takže skupiny zostávajú rozpoznateľné."
+
+msgid "Colors lie across the screen like light, and cells take the color of the place they are in."
+msgstr "Farby ležia na obrazovke ako svetlo a bunky preberajú farbu miesta, kde sú."
+
+msgctxt "color comes from"
+msgid "Place"
+msgstr "Miesta"
+
+msgctxt "color comes from"
+msgid "Family"
+msgstr "Rodiny"
+
+msgid "Dye"
+msgstr "Farbivo"
+
+msgid "The natural dye that sets the ground and yarn colors."
+msgstr "Prírodné farbivo, ktoré určuje farby podkladu a priadze."
+
+msgid "Pattern"
+msgstr "Vzor"
+
+msgid "The motif woven into the ground. It stays still while the cells live on top of it."
+msgstr "Motív votkaný do podkladu. Zostáva v pokoji a bunky žijú na ňom."
+
+msgid "Smooth changes"
+msgstr "Plynulé zmeny"
+
+msgid "Cells grow and fade instead of switching at once. Turn it off to save power."
+msgstr "Bunky rastú a blednú, namiesto toho, aby sa prepli naraz. Vypnutím ušetríte energiu."
+
+msgid "Colors"
+msgstr "Farby"
+
+msgid "Show All %1 Palettes"
+msgstr "Zobraziť všetky palety (%1)"
+
+msgid "Show Fewer"
+msgstr "Zobraziť menej"
+
+msgid "Your own colors"
+msgstr "Vlastné farby"
+
+msgid "Change any of the three to make your own palette."
+msgstr "Zmeňte ktorúkoľvek z troch a vytvorte si vlastnú paletu."
+
+msgid "You are using your own palette."
+msgstr "Používate vlastnú paletu."
+
+msgid "Color of living cells"
+msgstr "Farba živých buniek"
+
+msgid "Living"
+msgstr "Živé"
+
+msgid "Color of empty cells"
+msgstr "Farba prázdnych buniek"
+
+msgid "Empty"
+msgstr "Prázdne"
+
+msgid "Color behind the cells"
+msgstr "Farba za bunkami"
+
+msgid "Ground"
+msgstr "Podklad"
+
+msgid "Cells"
+msgstr "Bunky"
+
+msgid "Cell size"
+msgstr "Veľkosť buniek"
+
+msgid "Large cells look bold and calm. Small ones leave room for bigger patterns but need more power."
+msgstr "Veľké bunky pôsobia výrazne a pokojne. Malé nechávajú priestor väčším vzorom, ale potrebujú viac energie."
+
+msgctxt "size in pixels"
+msgid "%1 px"
+msgstr "%1 px"
+
+msgctxt "cell size"
+msgid "Tiny"
+msgstr "Drobné"
+
+msgctxt "cell size"
+msgid "Large"
+msgstr "Veľké"
+
+msgid "Shape"
+msgstr "Tvar"
+
+msgid "Squares"
+msgstr "Štvorce"
+
+msgid "Dots"
+msgstr "Bodky"
+
+msgid "Dots on a Grid"
+msgstr "Bodky na mriežke"
+
+msgid "Leave a trail"
+msgstr "Zanechávať stopu"
+
+msgid "Cells fade away when they die instead of vanishing."
+msgstr "Umierajúce bunky blednú, namiesto toho, aby zmizli."
+
+msgid "Trail length"
+msgstr "Dĺžka stopy"
+
+msgid "%1 step"
+msgid_plural "%1 steps"
+msgstr[0] "%1 krok"
+msgstr[1] "%1 kroky"
+msgstr[2] "%1 krokov"
+
+msgid "Off"
+msgstr "Vypnuté"
+
+msgid "Slight"
+msgstr "Mierne"
+
+msgid "Deep"
+msgstr "Hlboké"
+
+msgid "Gentle"
+msgstr "Jemné"
+
+msgid "Zen mode"
+msgstr "Režim zen"
+
+msgid "Make the world calmer"
+msgstr "Upokojiť svet"
+
+msgid "Softer movement, longer trails and gentler new life. The Zen profile turns this on too."
+msgstr "Mäkší pohyb, dlhšie stopy a jemnejší nový život. Zapína ho aj profil „Zen“."
+
+msgid "Breathing"
+msgstr "Dýchanie"
+
+msgid "The speed rises and falls slowly, like breath."
+msgstr "Rýchlosť pomaly stúpa a klesá, ako dych."
+
+msgid "Long, soft trails"
+msgstr "Dlhé, mäkké stopy"
+
+msgid "Gentle new life"
+msgstr "Jemný nový život"
+
+msgid "Mostly drifting gliders instead of sudden crowds."
+msgstr "Väčšinou plávajúce klzáky namiesto náhlych davov."
+
+msgid "Dim in the evening"
+msgstr "Večer stlmiť"
+
+msgid "Darkens the wallpaper during the hours you choose."
+msgstr "V zvolených hodinách stmaví tapetu."
+
+msgid "How dark"
+msgstr "Ako tmavé"
+
+msgid "The preview above shows it now, whatever the time."
+msgstr "Náhľad hore to ukazuje hneď, bez ohľadu na čas."
+
+msgid "Hours"
+msgstr "Hodiny"
+
+msgid "Both times are the same, so the wallpaper never dims."
+msgstr "Oba časy sú rovnaké, takže sa tapeta nikdy nestlmí."
+
+msgid "Dimming starts at"
+msgstr "Začiatok stlmenia"
+
+msgid "Dimming ends at"
+msgstr "Koniec stlmenia"
+
+msgid "Easy on the eyes"
+msgstr "Šetrné k očiam"
+
+msgid "Reduce contrast and flicker"
+msgstr "Obmedziť kontrast a blikanie"
+
+msgid "Softens the colors, keeps the speed at 12 steps per second or less, and adds new life more slowly. This lowers the strain of flashing cells but is not a medical safeguard."
+msgstr "Zmäkčí farby, udrží rýchlosť najviac na 12 krokoch za sekundu a pridáva nový život pomalšie. Znižuje tým námahu z blikajúcich buniek, ale nie je to zdravotná ochrana."
+
+msgid "Contrast"
+msgstr "Kontrast"
+
+msgid "Color strength"
+msgstr "Sýtosť farieb"
+
+msgid "Slow it down further"
+msgstr "Ešte viac spomaliť"
+
+msgid "Share of normal speed"
+msgstr "Podiel bežnej rýchlosti"
+
+msgid "Slow and soft, with large cells. For a calm background."
+msgstr "Pomalý a mäkký, s veľkými bunkami. Pre pokojné pozadie."
+
+msgid "Zen"
+msgstr "Zen"
+
+msgid "Always something going on, never in the way. A good start."
+msgstr "Stále sa niečo deje, ale nikdy to neprekáža. Dobrý začiatok."
+
+msgid "Balanced"
+msgstr "Vyvážený"
+
+msgid "Lively"
+msgstr "Živý"
+
+msgid "Small, quick cells and a busy screen."
+msgstr "Malé, rýchle bunky a rušná obrazovka."
+
+msgid "Choose a profile"
+msgstr "Zvoľte profil"
+
+msgid "A profile sets speed, cell size and activity in one go. You can fine-tune everything on the other tabs."
+msgstr "Profil nastaví naraz rýchlosť, veľkosť buniek a rušnosť. Všetko môžete doladiť na ostatných kartách."
+
+msgid "%1 step per second"
+msgid_plural "%1 steps per second"
+msgstr[0] "%1 krok za sekundu"
+msgstr[1] "%1 kroky za sekundu"
+msgstr[2] "%1 krokov za sekundu"
+
+msgid "You are using your own mix. Choosing a profile replaces its speed, cell size and activity."
+msgstr "Používate vlastnú kombináciu. Voľba profilu nahradí rýchlosť, veľkosť buniek a rušnosť."
+
+msgid "Start a new world"
+msgstr "Začať nový svet"
+
+msgid "Clears the desktop and scatters new cells, right away."
+msgstr "Vyčistí plochu a hneď rozhodí nové bunky."
+
+msgid "New World"
+msgstr "Nový svet"
+
+msgid "Clock"
+msgstr "Hodiny"
+
+msgid "Show a clock in the middle of the world"
+msgstr "Zobraziť hodiny uprostred sveta"
+
+msgid "Drawn from cells. Life flows around it and never covers it."
+msgstr "Nakreslené z buniek. Život okolo nich prúdi a nikdy ich nezakryje."
+
+msgid "Size"
+msgstr "Veľkosť"
+
+msgctxt "clock size, e.g. 4 of 7"
+msgid "%1 of %2"
+msgstr "%1 z %2"
+
+msgid "Hour format"
+msgstr "Formát hodín"
+
+msgid "24-hour"
+msgstr "24-hodinový"
+
+msgid "12-hour"
+msgstr "12-hodinový"
+
+msgid "Show AM or PM"
+msgstr "Zobraziť AM alebo PM"
+
+msgid "Two digits for the hour, as in 09:05"
+msgstr "Dve číslice pre hodinu, ako 09:05"
+
+msgid "Keep time while Konway is paused"
+msgstr "Ukazovať čas, aj keď je Konway pozastavený"
+
+msgid "Language"
+msgstr "Jazyk"
+
+msgid "Language of Konway"
+msgstr "Jazyk Konwaya"
+
+msgid "Changes only Konway's texts. The rest of your system stays as it is."
+msgstr "Zmení len texty Konwaya. Zvyšok systému zostane, ako je."
+
+msgid "System language (%1)"
+msgstr "Jazyk systému (%1)"
+
+msgid "Pause to save power"
+msgstr "Pozastavenie kvôli úspore energie"
+
+msgid "Pause when windows cover the desktop"
+msgstr "Pozastaviť, keď okná zakryjú plochu"
+
+msgid "There is no point in drawing what you cannot see. Konway stops and keeps its last picture until the desktop is visible again."
+msgstr "Nemá zmysel kresliť, čo nevidíte. Konway sa zastaví a ponechá svoj posledný obraz, kým nebude plocha opäť viditeľná."
+
+msgid "Pause once this much is covered"
+msgstr "Pozastaviť pri tomto zakrytí"
+
+msgid "Konway pauses only when windows cover the whole screen."
+msgstr "Konway sa pozastaví, len keď okná zakryjú celú obrazovku."
+
+msgid "Konway keeps running until windows cover %1% of the screen, like the one in the picture. Smaller windows never stop it."
+msgstr "Konway beží ďalej, kým okná nezakryjú %1 % obrazovky, ako to na obrázku. Menšie okná ho nikdy nezastavia."
+
+msgid "All windows open on the same screen count together, and a maximized window counts as the whole screen. Minimized windows and panels do not count. While you are on the desktop or a panel, Konway keeps running."
+msgstr "Všetky okná otvorené na tej istej obrazovke sa počítajú spolu a maximalizované okno sa počíta ako celá obrazovka. Minimalizované okná a panely sa nepočítajú. Kým ste na ploche alebo na paneli, Konway beží."
+
+msgid "Also pause whenever you use another app"
+msgstr "Pozastaviť aj pri používaní inej aplikácie"
+
+msgid "Stops as soon as any window has the focus, however small it is. Konway then runs only while you are on the desktop or a panel."
+msgstr "Zastaví sa, len čo je aktívne akékoľvek okno, nech je akokoľvek malé. Konway potom beží, len keď ste na ploche alebo na paneli."
+
+msgid "Fine-tuning"
+msgstr "Jemné doladenie"
+
+msgid "Coarser world"
+msgstr "Hrubší svet"
+
+msgid "Makes every cell this many times larger, so there is less to compute. The Cell size setting stays as it is."
+msgstr "Každú bunku toľkokrát zväčší, takže je menej počítania. Nastavenie „Veľkosť buniek“ sa nemení."
+
+msgctxt "multiplier"
+msgid "%1×"
+msgstr "%1×"
+
+msgid "Wake up only as often as needed"
+msgstr "Prebúdzať sa len tak často, ako treba"
+
+msgid "Matches Konway's internal timer to the speed you chose. Best left on."
+msgstr "Prispôsobí vnútorný časovač Konwaya zvolenej rýchlosti. Najlepšie je nechať zapnuté."
+
+msgid "Timer rate"
+msgstr "Frekvencia časovača"
+
+msgid "How many times per second Konway checks whether a step is due."
+msgstr "Koľkokrát za sekundu Konway overuje, či je čas na krok."
+
+msgid "Show technical details on the desktop"
+msgstr "Zobraziť na ploche technické podrobnosti"
+
+msgid "Adds an overlay and writes to the system log. Useful when you report a problem."
+msgstr "Pridá informačnú vrstvu a zapisuje do systémového záznamu. Užitočné pri hlásení problému."
+
+msgid "Classic Life"
+msgstr "Klasický život"
+
+msgid "Conway's original. Gliders travel, small groups blink, crowds rise and calm down again."
+msgstr "Conwayov originál. Klzáky putujú, malé skupiny blikajú, davy rastú a zase sa upokoja."
+
+msgid "Konway is made for this one"
+msgstr "Konway je vytvorený pre toto pravidlo"
+
+msgid "High Life"
+msgstr "High Life"
+
+msgid "Like Classic Life, but a little more fertile. Some shapes copy themselves."
+msgstr "Ako klasický život, ale o niečo plodnejší. Niektoré tvary sa samy kopírujú."
+
+msgid "Day & Night"
+msgstr "Deň a noc"
+
+msgid "Cells gather into large islands with restless shores."
+msgstr "Bunky sa zhlukujú do veľkých ostrovov s nepokojnými brehmi."
+
+msgid "Maze"
+msgstr "Bludisko"
+
+msgid "Corridors grow until they fill the screen, then almost everything stands still."
+msgstr "Chodby rastú, kým nezaplnia obrazovku, potom sa takmer všetko zastaví."
+
+msgid "Lace"
+msgstr "Čipka"
+
+msgid "Cells never die. A lace pattern spreads until there is no room left."
+msgstr "Bunky nikdy neumierajú. Čipka sa šíri, kým nedôjde miesto."
+
+msgid "Sparks"
+msgstr "Iskry"
+
+msgid "Every cell lives for a single step, so the screen keeps bursting."
+msgstr "Každá bunka žije len jeden krok, takže obrazovka stále iskrí."
+
+msgid "Flickers strongly"
+msgstr "Silno bliká"
+
+msgid "Everything dies out. Only the new cells Konway adds will show up briefly."
+msgstr "Všetko vymrie. Nakrátko sa objavia len nové bunky, ktoré pridá Konway."
+
+msgid "The screen flickers strongly. This is tiring to look at and can be risky for people sensitive to flashing light."
+msgstr "Obrazovka silno bliká. Pohľad na ňu unavuje a môže byť rizikový pre ľudí citlivých na blikajúce svetlo."
+
+msgid "Cells fill almost the whole screen and stay."
+msgstr "Bunky zaplnia takmer celú obrazovku a zostanú."
+
+msgid "After a while almost everything stands still."
+msgstr "Po chvíli sa takmer všetko zastaví."
+
+msgid "Life settles down, with a little movement here and there."
+msgstr "Život sa upokojí, s trochou pohybu tu a tam."
+
+msgid "The world stays in motion."
+msgstr "Svet zostáva v pohybe."
+
+msgctxt "list of numbers, %1 is '2, 3' and %2 is the last one"
+msgid "%1 or %2"
+msgstr "%1 alebo %2"
+
+msgid "An empty spot always stays empty."
+msgstr "Prázdne miesto zostáva vždy prázdne."
+
+msgid "A new cell is born on an empty spot when exactly %1 of the 8 neighbors are alive."
+msgstr "Na prázdnom mieste sa narodí nová bunka, keď je z 8 susedov nažive práve %1."
+
+msgid "Every living cell dies in the next step."
+msgstr "Každá živá bunka v ďalšom kroku zomrie."
+
+msgid "A living cell never dies."
+msgstr "Živá bunka nikdy nezomrie."
+
+msgid "A living cell stays alive with %1 living neighbors. Otherwise it dies."
+msgstr "Živá bunka zostáva nažive, keď počet živých susedov je %1. Inak zomrie."
+
+msgid "How the world works"
+msgstr "Ako svet funguje"
+
+msgid "Birth"
+msgstr "Narodenie"
+
+msgid "The right number of neighbors brings an empty spot to life."
+msgstr "Správny počet susedov oživí prázdne miesto."
+
+msgid "Staying alive"
+msgstr "Prežitie"
+
+msgid "With enough company, a cell lives on."
+msgstr "S dostatkom spoločnosti bunka žije ďalej."
+
+msgid "Dying"
+msgstr "Smrť"
+
+msgid "Too lonely or too crowded, and it dies."
+msgstr "Príliš osamelá alebo príliš stiesnená bunka zomrie."
+
+msgid "In every step, each cell counts how many of the 8 cells around it are alive. A rule is simply a list of which numbers mean birth and which mean staying alive. The pictures show Classic Life."
+msgstr "V každom kroku každá bunka spočíta, koľko z 8 buniek okolo nej žije. Pravidlo je jednoducho zoznam, ktoré čísla znamenajú narodenie a ktoré prežitie. Obrázky ukazujú klasický život."
+
+msgid "Choose a rule"
+msgstr "Zvoľte pravidlo"
+
+msgctxt "%1 is the name of a rule"
+msgid "%1 in words"
+msgstr "%1 slovami"
+
+msgid "Your own rule in words"
+msgstr "Vaše vlastné pravidlo slovami"
+
+msgctxt "%1 is a sentence about how a rule behaves"
+msgid "What to expect: %1"
+msgstr "Čo čakať: %1"
+
+msgid "Make your own rule"
+msgstr "Vytvorte si vlastné pravidlo"
+
+msgid "Switch the numbers on and off and watch the preview above. In each picture the middle square is the cell itself, and the filled dots are its living neighbors."
+msgstr "Zapínajte a vypínajte čísla a sledujte náhľad hore. Na každom obrázku je prostredný štvorec samotná bunka a plné bodky sú jej živí susedia."
+
+msgid "A new cell is born when it has this many living neighbors:"
+msgstr "Nová bunka sa narodí pri tomto počte živých susedov:"
+
+msgid "Born with %1 living neighbor"
+msgid_plural "Born with %1 living neighbors"
+msgstr[0] "Narodí sa s %1 živým susedom"
+msgstr[1] "Narodí sa s %1 živými susedmi"
+msgstr[2] "Narodí sa s %1 živými susedmi"
+
+msgid "A living cell stays alive when it has this many living neighbors:"
+msgstr "Živá bunka zostane nažive pri tomto počte živých susedov:"
+
+msgid "Stays alive with %1 living neighbor"
+msgid_plural "Stays alive with %1 living neighbors"
+msgstr[0] "Prežije s %1 živým susedom"
+msgstr[1] "Prežije s %1 živými susedmi"
+msgstr[2] "Prežije s %1 živými susedmi"
+
+msgid "Good to know"
+msgstr "Dobré vedieť"
+
+msgid "Gliders, guns and the other ready-made patterns are built for Classic Life. With another rule, Konway adds small random groups instead."
+msgstr "Klzáky, delá a ďalšie hotové vzory sú určené pre klasický život. S iným pravidlom pridáva Konway namiesto nich malé náhodné skupiny."
+
+msgid "Back to Classic Life"
+msgstr "Späť ku klasickému životu"
+
+msgid "Rule code"
+msgstr "Kód pravidla"
+
+msgid "The usual short form, for rules you find online: birth numbers after B, staying-alive numbers after S."
+msgstr "Zvyčajný krátky zápis pravidiel, ktoré nájdete na internete: čísla narodenia za B, čísla prežitia za S."
+
+msgid "Not a valid code, so the rule stays as it is. It should look like B3/S23."
+msgstr "Neplatný kód, takže pravidlo zostáva, ako je. Mal by vyzerať ako B3/S23."
+
+msgctxt "description of the wallpaper"
+msgid "Conway's Game of Life as a live wallpaper, simulated on the GPU."
+msgstr "Conwayova Hra života ako živá tapeta, simulovaná na grafickej karte."

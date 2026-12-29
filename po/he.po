@@ -1,0 +1,862 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Konway\n"
+"Report-Msgid-Bugs-To: \n"
+"Language: he\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n == 1 ? 0 : n == 2 ? 1 : 2);\n"
+
+msgid "Konway needs hardware-accelerated graphics (OpenGL or Vulkan), but Plasma is using software rendering on this system."
+msgstr "ל־Konway דרושה גרפיקה עם האצת חומרה (OpenGL או Vulkan), אבל פלזמה משתמשת בעיבוד תוכנה במערכת הזאת."
+
+msgctxt "percentage"
+msgid "%1%"
+msgstr "%1%"
+
+msgctxt "@title:tab"
+msgid "Start"
+msgstr "התחלה"
+
+msgctxt "@title:tab"
+msgid "Look"
+msgstr "מראה"
+
+msgctxt "@title:tab"
+msgid "Life"
+msgstr "חיים"
+
+msgctxt "@title:tab"
+msgid "Rules"
+msgstr "כללים"
+
+msgctxt "@title:tab"
+msgid "Comfort"
+msgstr "נוחות"
+
+msgctxt "@title:tab"
+msgid "Power"
+msgstr "צריכת חשמל"
+
+msgid "Live preview at real size"
+msgstr "תצוגה מקדימה חיה בגודל אמיתי"
+
+msgid "Show advanced settings"
+msgstr "הצגת הגדרות מתקדמות"
+
+msgid "Reset This Tab"
+msgstr "איפוס הלשונית הזאת"
+
+msgid "Reset All…"
+msgstr "איפוס הכול…"
+
+msgid "Reset all settings?"
+msgstr "לאפס את כל ההגדרות?"
+
+msgid "Every Konway setting returns to its original value. Nothing changes on the desktop until you press Apply."
+msgstr "כל ההגדרות של Konway חוזרות לערך המקורי. שום דבר לא משתנה בשולחן העבודה עד שלוחצים על „החלה”."
+
+msgid "Gliders"
+msgstr "גלשנים"
+
+msgid "Spaceships"
+msgstr "ספינות חלל"
+
+msgid "Growth seeds"
+msgstr "זרעי צמיחה"
+
+msgid "Blinkers"
+msgstr "מהבהבים"
+
+msgid "Glider guns"
+msgstr "תותחי גלשנים"
+
+msgid "Still shapes"
+msgstr "צורות דוממות"
+
+msgid "Small shapes that cross the screen."
+msgstr "צורות קטנות שחוצות את המסך."
+
+msgid "Travelers"
+msgstr "נוסעים"
+
+msgid "A few cells that grow into a crowd."
+msgstr "כמה תאים שגדלים להמון."
+
+msgid "One may appear when a world starts, firing gliders."
+msgstr "אחד עשוי להופיע בתחילת עולם ולירות גלשנים."
+
+msgid "Larger travelers."
+msgstr "נוסעים גדולים יותר."
+
+msgid "Stay in place and pulse."
+msgstr "נשארים במקום ופועמים."
+
+msgid "Fire gliders without end."
+msgstr "יורים גלשנים בלי סוף."
+
+msgid "Quiet shapes that never change."
+msgstr "צורות שקטות שלא משתנות לעולם."
+
+msgid "Very quiet"
+msgstr "שקט מאוד"
+
+msgid "Calm"
+msgstr "שקט"
+
+msgid "Moderate"
+msgstr "בינוני"
+
+msgid "Busy"
+msgstr "תוסס"
+
+msgid "Very busy"
+msgstr "תוסס מאוד"
+
+msgid "Pace"
+msgstr "קצב"
+
+msgid "Speed"
+msgstr "מהירות"
+
+msgid "How often the world takes a step. 1 to 3 is relaxing, above 6 is lively."
+msgstr "באיזו תדירות העולם עושה צעד. 1 עד 3 מרגיע, מעל 6 תוסס."
+
+msgctxt "simulation steps per second"
+msgid "%1 per second"
+msgstr "%1 בשנייה"
+
+msgctxt "speed"
+msgid "Slow"
+msgstr "לאט"
+
+msgctxt "speed"
+msgid "Fast"
+msgstr "מהר"
+
+msgid "Keeping the world alive"
+msgstr "שמירה על העולם בחיים"
+
+msgid "Add new life"
+msgstr "הוספת חיים חדשים"
+
+msgid "Left alone, every world calms down in the end. Konway can add new cells to keep it going."
+msgstr "כל עולם שנשאר לבדו נרגע בסוף. Konway יכול להוסיף תאים חדשים כדי שימשיך."
+
+msgid "How much"
+msgstr "כמה"
+
+msgid "Higher values refill quiet areas sooner."
+msgstr "ערכים גבוהים ממלאים אזורים שקטים מוקדם יותר."
+
+msgctxt "amount of new life"
+msgid "Quiet"
+msgstr "שקט"
+
+msgctxt "amount of new life"
+msgid "Busy"
+msgstr "תוסס"
+
+msgid "Where"
+msgstr "איפה"
+
+msgid "Konway looks for areas that have gone quiet and adds life there."
+msgstr "Konway מחפש אזורים שנרגעו ומוסיף שם חיים."
+
+msgid "New cells arrive at random places on a timer, as in older versions of Konway."
+msgstr "תאים חדשים מגיעים למקומות אקראיים מדי פעם, כמו בגרסאות הישנות של Konway."
+
+msgid "Quiet Areas"
+msgstr "אזורים שקטים"
+
+msgid "Anywhere"
+msgstr "בכל מקום"
+
+msgid "Check every"
+msgstr "בדיקה כל"
+
+msgctxt "seconds"
+msgid "%1 s"
+msgstr "%1 שנ׳"
+
+msgid "Refill below"
+msgstr "מילוי מתחת ל־"
+
+msgid "New life arrives when fewer parts of the screen than this have living cells."
+msgstr "חיים חדשים מגיעים כשהחלק של המסך שיש בו תאים חיים קטן מזה."
+
+msgid "Surprise chance"
+msgstr "סיכוי להפתעה"
+
+msgid "Chance that a check adds something even when the screen is full enough."
+msgstr "הסיכוי שבדיקה תוסיף משהו גם כשהמסך מלא מספיק."
+
+msgid "What may appear"
+msgstr "מה עשוי להופיע"
+
+msgid "Small random groups. Gliders and other ready-made patterns need the Classic Life rule, which you can choose on the Rules tab."
+msgstr "קבוצות אקראיות קטנות. לגלשנים ולדגמים מוכנים אחרים דרוש הכלל „חיים קלאסיים”, שאפשר לבחור בלשונית „כללים”."
+
+msgid "Pattern choice"
+msgstr "בחירת דגמים"
+
+msgid "Mixed"
+msgstr "מעורבב"
+
+msgid "Famous patterns"
+msgstr "דגמים מפורסמים"
+
+msgid "Small patterns"
+msgstr "דגמים קטנים"
+
+msgid "Extra growth seeds"
+msgstr "עוד זרעי צמיחה"
+
+msgid "Chance that a growth seed is chosen instead of another pattern."
+msgstr "הסיכוי שייבחר זרע צמיחה במקום דגם אחר."
+
+msgid "Largest pattern"
+msgstr "הדגם הגדול ביותר"
+
+msgid "Patterns wider or taller than this are left out."
+msgstr "דגמים רחבים או גבוהים מזה לא ייכללו."
+
+msgid "cells"
+msgstr "תאים"
+
+msgid "No size limit"
+msgstr "בלי מגבלת גודל"
+
+msgid "Mouse"
+msgstr "עכבר"
+
+msgid "Draw on the desktop"
+msgstr "ציור על שולחן העבודה"
+
+msgid "Click to release a glider, or hold and drag to paint living cells."
+msgstr "לחיצה משחררת גלשן, לחיצה ממושכת וגרירה מציירת תאים חיים."
+
+msgid "Brush size"
+msgstr "גודל המכחול"
+
+msgid "World"
+msgstr "עולם"
+
+msgid "Endless edges"
+msgstr "קצוות אין־סופיים"
+
+msgid "What leaves the screen on one side comes back on the other."
+msgstr "מה שיוצא מצד אחד של המסך חוזר מהצד השני."
+
+msgid "Shapes break up when they reach the edge of the screen."
+msgstr "צורות מתפרקות כשהן מגיעות לקצה המסך."
+
+msgid "Cells at the start"
+msgstr "תאים בהתחלה"
+
+msgid "This is very crowded. Most cells will die in the first few steps."
+msgstr "צפוף מאוד. רוב התאים ימותו בצעדים הראשונים."
+
+msgid "How much of the screen is filled when a new world begins."
+msgstr "כמה מהמסך מלא כשעולם חדש מתחיל."
+
+msgid "Pattern library"
+msgstr "ספריית דגמים"
+
+msgid "%1 patterns collected by Game of Life fans. Release one on the desktop to see it at work."
+msgstr "%1 דגמים שאספו חובבי משחק החיים. אפשר לשחרר אחד על שולחן העבודה ולראות אותו בפעולה."
+
+msgid "Kind of pattern"
+msgstr "סוג הדגם"
+
+msgid "All kinds"
+msgstr "כל הסוגים"
+
+msgctxt "pattern kind, width and height"
+msgid "%1, %2 × %3 cells"
+msgstr "%1, %2 × %3 תאים"
+
+msgid "Release"
+msgstr "שחרור"
+
+msgid "No patterns match"
+msgstr "אין דגמים מתאימים"
+
+msgid "Classic"
+msgstr "קלאסי"
+
+msgid "Crisp cells in the colors you choose."
+msgstr "תאים חדים בצבעים שבחרת."
+
+msgid "Flow"
+msgstr "זרימה"
+
+msgid "Soft shapes with colors that drift slowly across the screen."
+msgstr "צורות רכות בצבעים שנסחפים לאט על פני המסך."
+
+msgid "Every cell is a woven knot, colored by its family."
+msgstr "כל תא הוא קשר ארוג בצבע המשפחה שלו."
+
+msgid "Kilim"
+msgstr "קילים"
+
+msgctxt "dark red natural dye"
+msgid "Madder"
+msgstr "פואה"
+
+msgctxt "dark blue natural dye"
+msgid "Indigo"
+msgstr "אינדיגו"
+
+msgctxt "undyed light wool"
+msgid "Wool"
+msgstr "צמר"
+
+msgctxt "woven pattern"
+msgid "Diamonds"
+msgstr "מעוינים"
+
+msgctxt "woven pattern"
+msgid "Combs"
+msgstr "מסרקים"
+
+msgctxt "woven pattern"
+msgid "Hooks"
+msgstr "ווים"
+
+msgctxt "woven pattern"
+msgid "Branches"
+msgstr "ענפים"
+
+msgctxt "woven pattern"
+msgid "Hexagons"
+msgstr "משושים"
+
+msgctxt "woven pattern"
+msgid "Crosses"
+msgstr "פלוסים"
+
+msgctxt "woven pattern"
+msgid "Dancers"
+msgstr "רקדנים"
+
+msgctxt "woven pattern"
+msgid "Stars"
+msgstr "כוכבים"
+
+msgctxt "woven pattern"
+msgid "Plain"
+msgstr "חלק"
+
+msgid "Look"
+msgstr "מראה"
+
+msgid "Color comes from"
+msgstr "הצבע מגיע מ"
+
+msgid "Each cell inherits the color of the cells it was born from, so groups stay recognizable."
+msgstr "כל תא יורש את צבע התאים שמהם נולד, וכך אפשר להמשיך לזהות קבוצות."
+
+msgid "Colors lie across the screen like light, and cells take the color of the place they are in."
+msgstr "הצבעים פרושים על המסך כמו אור, והתאים מקבלים את צבע המקום שבו הם נמצאים."
+
+msgctxt "color comes from"
+msgid "Place"
+msgstr "המקום"
+
+msgctxt "color comes from"
+msgid "Family"
+msgstr "המשפחה"
+
+msgid "Dye"
+msgstr "צבע אריגה"
+
+msgid "The natural dye that sets the ground and yarn colors."
+msgstr "הצבע הטבעי שקובע את צבעי הרקע והחוטים."
+
+msgid "Pattern"
+msgstr "דוגמה"
+
+msgid "The motif woven into the ground. It stays still while the cells live on top of it."
+msgstr "המוטיב הארוג ברקע. הוא נשאר במקומו, והתאים חיים מעליו."
+
+msgid "Smooth changes"
+msgstr "שינויים חלקים"
+
+msgid "Cells grow and fade instead of switching at once. Turn it off to save power."
+msgstr "התאים גדלים ודוהים במקום להתחלף בבת אחת. כדאי לכבות כדי לחסוך בחשמל."
+
+msgid "Colors"
+msgstr "צבעים"
+
+msgid "Show All %1 Palettes"
+msgstr "הצגת כל %1 ערכות הצבעים"
+
+msgid "Show Fewer"
+msgstr "הצגת פחות"
+
+msgid "Your own colors"
+msgstr "צבעים משלך"
+
+msgid "Change any of the three to make your own palette."
+msgstr "שינוי של אחד מהשלושה ייצור ערכת צבעים משלך."
+
+msgid "You are using your own palette."
+msgstr "ערכת הצבעים שלך בשימוש."
+
+msgid "Color of living cells"
+msgstr "צבע התאים החיים"
+
+msgid "Living"
+msgstr "חיים"
+
+msgid "Color of empty cells"
+msgstr "צבע התאים הריקים"
+
+msgid "Empty"
+msgstr "ריקים"
+
+msgid "Color behind the cells"
+msgstr "הצבע מאחורי התאים"
+
+msgid "Ground"
+msgstr "רקע"
+
+msgid "Cells"
+msgstr "תאים"
+
+msgid "Cell size"
+msgstr "גודל התאים"
+
+msgid "Large cells look bold and calm. Small ones leave room for bigger patterns but need more power."
+msgstr "תאים גדולים נראים בולטים ורגועים. הקטנים משאירים מקום לדגמים גדולים יותר אבל צורכים יותר חשמל."
+
+msgctxt "size in pixels"
+msgid "%1 px"
+msgstr "%1 פיקסלים"
+
+msgctxt "cell size"
+msgid "Tiny"
+msgstr "זעיר"
+
+msgctxt "cell size"
+msgid "Large"
+msgstr "גדול"
+
+msgid "Shape"
+msgstr "צורה"
+
+msgid "Squares"
+msgstr "ריבועים"
+
+msgid "Dots"
+msgstr "נקודות"
+
+msgid "Dots on a Grid"
+msgstr "נקודות על רשת"
+
+msgid "Leave a trail"
+msgstr "השארת עקבות"
+
+msgid "Cells fade away when they die instead of vanishing."
+msgstr "תאים דוהים כשהם מתים במקום להיעלם."
+
+msgid "Trail length"
+msgstr "אורך העקבות"
+
+msgid "%1 step"
+msgid_plural "%1 steps"
+msgstr[0] "צעד %1"
+msgstr[1] "%1 צעדים"
+msgstr[2] "%1 צעדים"
+
+msgid "Off"
+msgstr "כבוי"
+
+msgid "Slight"
+msgstr "קלה"
+
+msgid "Deep"
+msgstr "עמוקה"
+
+msgid "Gentle"
+msgstr "עדינה"
+
+msgid "Zen mode"
+msgstr "מצב זן"
+
+msgid "Make the world calmer"
+msgstr "להרגיע את העולם"
+
+msgid "Softer movement, longer trails and gentler new life. The Zen profile turns this on too."
+msgstr "תנועה רכה יותר, עקבות ארוכות יותר וחיים חדשים עדינים יותר. גם הפרופיל „זן” מפעיל את זה."
+
+msgid "Breathing"
+msgstr "נשימה"
+
+msgid "The speed rises and falls slowly, like breath."
+msgstr "המהירות עולה ויורדת לאט, כמו נשימה."
+
+msgid "Long, soft trails"
+msgstr "עקבות ארוכות ורכות"
+
+msgid "Gentle new life"
+msgstr "חיים חדשים עדינים"
+
+msgid "Mostly drifting gliders instead of sudden crowds."
+msgstr "בעיקר גלשנים נסחפים במקום המונים פתאומיים."
+
+msgid "Dim in the evening"
+msgstr "עמעום בערב"
+
+msgid "Darkens the wallpaper during the hours you choose."
+msgstr "מכהה את הטפט בשעות שבחרת."
+
+msgid "How dark"
+msgstr "כמה כהה"
+
+msgid "The preview above shows it now, whatever the time."
+msgstr "התצוגה המקדימה למעלה מראה את זה עכשיו, בכל שעה שהיא."
+
+msgid "Hours"
+msgstr "שעות"
+
+msgid "Both times are the same, so the wallpaper never dims."
+msgstr "שתי השעות זהות, לכן הטפט אף פעם לא מתעמעם."
+
+msgid "Dimming starts at"
+msgstr "העמעום מתחיל בשעה"
+
+msgid "Dimming ends at"
+msgstr "העמעום מסתיים בשעה"
+
+msgid "Easy on the eyes"
+msgstr "נעים לעיניים"
+
+msgid "Reduce contrast and flicker"
+msgstr "הפחתת הניגודיות וההבהוב"
+
+msgid "Softens the colors, keeps the speed at 12 steps per second or less, and adds new life more slowly. This lowers the strain of flashing cells but is not a medical safeguard."
+msgstr "מרכך את הצבעים, שומר על מהירות של 12 צעדים בשנייה לכל היותר ומוסיף חיים חדשים לאט יותר. זה מפחית את המאמץ מתאים מהבהבים אבל אינו הגנה רפואית."
+
+msgid "Contrast"
+msgstr "ניגודיות"
+
+msgid "Color strength"
+msgstr "עוצמת הצבעים"
+
+msgid "Slow it down further"
+msgstr "להאט עוד יותר"
+
+msgid "Share of normal speed"
+msgstr "חלק מהמהירות הרגילה"
+
+msgid "Slow and soft, with large cells. For a calm background."
+msgstr "איטי ורך, עם תאים גדולים. לרקע רגוע."
+
+msgid "Zen"
+msgstr "זן"
+
+msgid "Always something going on, never in the way. A good start."
+msgstr "תמיד קורה משהו, אף פעם לא מפריע. התחלה טובה."
+
+msgid "Balanced"
+msgstr "מאוזן"
+
+msgid "Lively"
+msgstr "תוסס"
+
+msgid "Small, quick cells and a busy screen."
+msgstr "תאים קטנים ומהירים ומסך פעיל."
+
+msgid "Choose a profile"
+msgstr "בחירת פרופיל"
+
+msgid "A profile sets speed, cell size and activity in one go. You can fine-tune everything on the other tabs."
+msgstr "פרופיל קובע בבת אחת את המהירות, את גודל התאים ואת הפעילות. אפשר לכוונן הכול בלשוניות האחרות."
+
+msgid "%1 step per second"
+msgid_plural "%1 steps per second"
+msgstr[0] "צעד %1 בשנייה"
+msgstr[1] "%1 צעדים בשנייה"
+msgstr[2] "%1 צעדים בשנייה"
+
+msgid "You are using your own mix. Choosing a profile replaces its speed, cell size and activity."
+msgstr "השילוב שלך בשימוש. בחירת פרופיל מחליפה את המהירות, את גודל התאים ואת הפעילות."
+
+msgid "Start a new world"
+msgstr "התחלת עולם חדש"
+
+msgid "Clears the desktop and scatters new cells, right away."
+msgstr "מנקה את שולחן העבודה ומפזר מייד תאים חדשים."
+
+msgid "New World"
+msgstr "עולם חדש"
+
+msgid "Clock"
+msgstr "שעון"
+
+msgid "Show a clock in the middle of the world"
+msgstr "הצגת שעון באמצע העולם"
+
+msgid "Drawn from cells. Life flows around it and never covers it."
+msgstr "מצויר מתאים. החיים זורמים סביבו ואף פעם לא מכסים אותו."
+
+msgid "Size"
+msgstr "גודל"
+
+msgctxt "clock size, e.g. 4 of 7"
+msgid "%1 of %2"
+msgstr "%1 מתוך %2"
+
+msgid "Hour format"
+msgstr "תבנית שעה"
+
+msgid "24-hour"
+msgstr "24 שעות"
+
+msgid "12-hour"
+msgstr "12 שעות"
+
+msgid "Show AM or PM"
+msgstr "הצגת AM או PM"
+
+msgid "Two digits for the hour, as in 09:05"
+msgstr "שתי ספרות לשעה, כמו 09:05"
+
+msgid "Keep time while Konway is paused"
+msgstr "השעון ימשיך לפעול כש־Konway מושהה"
+
+msgid "Language"
+msgstr "שפה"
+
+msgid "Language of Konway"
+msgstr "השפה של Konway"
+
+msgid "Changes only Konway's texts. The rest of your system stays as it is."
+msgstr "משנה רק את הטקסטים של Konway. שאר המערכת נשארת כמו שהיא."
+
+msgid "System language (%1)"
+msgstr "שפת המערכת (%1)"
+
+msgid "Pause to save power"
+msgstr "השהיה לחיסכון בחשמל"
+
+msgid "Pause when windows cover the desktop"
+msgstr "השהיה כשחלונות מכסים את שולחן העבודה"
+
+msgid "There is no point in drawing what you cannot see. Konway stops and keeps its last picture until the desktop is visible again."
+msgstr "אין טעם לצייר מה שלא רואים. Konway עוצר ושומר את התמונה האחרונה עד ששולחן העבודה נראה שוב."
+
+msgid "Pause once this much is covered"
+msgstr "השהיה כשמכוסה כך"
+
+msgid "Konway pauses only when windows cover the whole screen."
+msgstr "Konway מושהה רק כשחלונות מכסים את כל המסך."
+
+msgid "Konway keeps running until windows cover %1% of the screen, like the one in the picture. Smaller windows never stop it."
+msgstr "Konway ממשיך לפעול עד שחלונות מכסים %1% מהמסך, כמו החלון שבתמונה. חלונות קטנים יותר אף פעם לא עוצרים אותו."
+
+msgid "All windows open on the same screen count together, and a maximized window counts as the whole screen. Minimized windows and panels do not count. While you are on the desktop or a panel, Konway keeps running."
+msgstr "כל החלונות הפתוחים באותו מסך נספרים יחד, וחלון מוגדל נספר כמסך שלם. חלונות ממוזערים ולוחות לא נספרים. כל עוד נמצאים בשולחן העבודה או בלוח, Konway ממשיך לפעול."
+
+msgid "Also pause whenever you use another app"
+msgstr "להשהות גם בזמן שימוש ביישום אחר"
+
+msgid "Stops as soon as any window has the focus, however small it is. Konway then runs only while you are on the desktop or a panel."
+msgstr "עוצר ברגע שחלון כלשהו מקבל מיקוד, קטן ככל שיהיה. אז Konway פועל רק כשנמצאים בשולחן העבודה או בלוח."
+
+msgid "Fine-tuning"
+msgstr "כוונון עדין"
+
+msgid "Coarser world"
+msgstr "עולם גס יותר"
+
+msgid "Makes every cell this many times larger, so there is less to compute. The Cell size setting stays as it is."
+msgstr "מגדיל כל תא פי המספר הזה, כך שיש פחות לחשב. ההגדרה „גודל התאים” לא משתנה."
+
+msgctxt "multiplier"
+msgid "%1×"
+msgstr "%1×"
+
+msgid "Wake up only as often as needed"
+msgstr "להתעורר רק לפי הצורך"
+
+msgid "Matches Konway's internal timer to the speed you chose. Best left on."
+msgstr "מתאים את הקוצב הפנימי של Konway למהירות שבחרת. כדאי להשאיר פעיל."
+
+msgid "Timer rate"
+msgstr "קצב הקוצב"
+
+msgid "How many times per second Konway checks whether a step is due."
+msgstr "כמה פעמים בשנייה Konway בודק אם הגיע הזמן לצעד."
+
+msgid "Show technical details on the desktop"
+msgstr "הצגת פרטים טכניים על שולחן העבודה"
+
+msgid "Adds an overlay and writes to the system log. Useful when you report a problem."
+msgstr "מוסיף שכבת מידע וכותב ליומן המערכת. שימושי בעת דיווח על תקלה."
+
+msgid "Classic Life"
+msgstr "חיים קלאסיים"
+
+msgid "Conway's original. Gliders travel, small groups blink, crowds rise and calm down again."
+msgstr "הכלל המקורי של קונוויי. גלשנים נודדים, קבוצות קטנות מהבהבות, המונים גדלים ונרגעים שוב."
+
+msgid "Konway is made for this one"
+msgstr "Konway נוצר בשביל הכלל הזה"
+
+msgid "High Life"
+msgstr "High Life"
+
+msgid "Like Classic Life, but a little more fertile. Some shapes copy themselves."
+msgstr "כמו חיים קלאסיים, אבל קצת יותר פורה. יש צורות שמעתיקות את עצמן."
+
+msgid "Day & Night"
+msgstr "יום ולילה"
+
+msgid "Cells gather into large islands with restless shores."
+msgstr "תאים מתקבצים לאיים גדולים עם חופים חסרי מנוחה."
+
+msgid "Maze"
+msgstr "מבוך"
+
+msgid "Corridors grow until they fill the screen, then almost everything stands still."
+msgstr "מסדרונות גדלים עד שהם ממלאים את המסך, ואז כמעט הכול נעצר."
+
+msgid "Lace"
+msgstr "תחרה"
+
+msgid "Cells never die. A lace pattern spreads until there is no room left."
+msgstr "תאים לא מתים לעולם. דוגמת תחרה מתפשטת עד שלא נשאר מקום."
+
+msgid "Sparks"
+msgstr "ניצוצות"
+
+msgid "Every cell lives for a single step, so the screen keeps bursting."
+msgstr "כל תא חי צעד אחד בלבד, ולכן המסך ממשיך להתיז ניצוצות."
+
+msgid "Flickers strongly"
+msgstr "מהבהב חזק"
+
+msgid "Everything dies out. Only the new cells Konway adds will show up briefly."
+msgstr "הכול נכחד. רק התאים החדשים ש־Konway מוסיף ייראו לזמן קצר."
+
+msgid "The screen flickers strongly. This is tiring to look at and can be risky for people sensitive to flashing light."
+msgstr "המסך מהבהב חזק. זה מעייף לצפייה ועלול להיות מסוכן לאנשים שרגישים לאור מהבהב."
+
+msgid "Cells fill almost the whole screen and stay."
+msgstr "תאים ממלאים כמעט את כל המסך ונשארים."
+
+msgid "After a while almost everything stands still."
+msgstr "אחרי זמן מה כמעט הכול נעצר."
+
+msgid "Life settles down, with a little movement here and there."
+msgstr "החיים נרגעים, עם מעט תנועה פה ושם."
+
+msgid "The world stays in motion."
+msgstr "העולם נשאר בתנועה."
+
+msgctxt "list of numbers, %1 is '2, 3' and %2 is the last one"
+msgid "%1 or %2"
+msgstr "%1 או %2"
+
+msgid "An empty spot always stays empty."
+msgstr "מקום ריק נשאר תמיד ריק."
+
+msgid "A new cell is born on an empty spot when exactly %1 of the 8 neighbors are alive."
+msgstr "תא חדש נולד במקום ריק כשבדיוק %1 מתוך 8 השכנים חיים."
+
+msgid "Every living cell dies in the next step."
+msgstr "כל תא חי מת בצעד הבא."
+
+msgid "A living cell never dies."
+msgstr "תא חי לא מת לעולם."
+
+msgid "A living cell stays alive with %1 living neighbors. Otherwise it dies."
+msgstr "תא חי נשאר בחיים עם %1 שכנים חיים. אחרת הוא מת."
+
+msgid "How the world works"
+msgstr "איך העולם עובד"
+
+msgid "Birth"
+msgstr "לידה"
+
+msgid "The right number of neighbors brings an empty spot to life."
+msgstr "המספר הנכון של שכנים מפיח חיים במקום ריק."
+
+msgid "Staying alive"
+msgstr "הישרדות"
+
+msgid "With enough company, a cell lives on."
+msgstr "עם מספיק חברה, תא ממשיך לחיות."
+
+msgid "Dying"
+msgstr "מוות"
+
+msgid "Too lonely or too crowded, and it dies."
+msgstr "בודד מדי או צפוף מדי, והוא מת."
+
+msgid "In every step, each cell counts how many of the 8 cells around it are alive. A rule is simply a list of which numbers mean birth and which mean staying alive. The pictures show Classic Life."
+msgstr "בכל צעד, כל תא סופר כמה מ־8 התאים שסביבו חיים. כלל הוא פשוט רשימה של המספרים שמשמעותם לידה והמספרים שמשמעותם הישרדות. התמונות מראות חיים קלאסיים."
+
+msgid "Choose a rule"
+msgstr "בחירת כלל"
+
+msgctxt "%1 is the name of a rule"
+msgid "%1 in words"
+msgstr "%1 במילים"
+
+msgid "Your own rule in words"
+msgstr "הכלל שלך במילים"
+
+msgctxt "%1 is a sentence about how a rule behaves"
+msgid "What to expect: %1"
+msgstr "למה לצפות: %1"
+
+msgid "Make your own rule"
+msgstr "יצירת כלל משלך"
+
+msgid "Switch the numbers on and off and watch the preview above. In each picture the middle square is the cell itself, and the filled dots are its living neighbors."
+msgstr "אפשר להפעיל ולכבות מספרים ולראות את התצוגה המקדימה למעלה. בכל תמונה הריבוע האמצעי הוא התא עצמו, והנקודות המלאות הן השכנים החיים שלו."
+
+msgid "A new cell is born when it has this many living neighbors:"
+msgstr "תא חדש נולד כשיש לו מספר כזה של שכנים חיים:"
+
+msgid "Born with %1 living neighbor"
+msgid_plural "Born with %1 living neighbors"
+msgstr[0] "נולד עם שכן חי %1"
+msgstr[1] "נולד עם %1 שכנים חיים"
+msgstr[2] "נולד עם %1 שכנים חיים"
+
+msgid "A living cell stays alive when it has this many living neighbors:"
+msgstr "תא חי נשאר בחיים כשיש לו מספר כזה של שכנים חיים:"
+
+msgid "Stays alive with %1 living neighbor"
+msgid_plural "Stays alive with %1 living neighbors"
+msgstr[0] "שורד עם שכן חי %1"
+msgstr[1] "שורד עם %1 שכנים חיים"
+msgstr[2] "שורד עם %1 שכנים חיים"
+
+msgid "Good to know"
+msgstr "כדאי לדעת"
+
+msgid "Gliders, guns and the other ready-made patterns are built for Classic Life. With another rule, Konway adds small random groups instead."
+msgstr "הגלשנים, התותחים והדגמים המוכנים האחרים נבנו לחיים קלאסיים. עם כלל אחר, Konway מוסיף במקומם קבוצות אקראיות קטנות."
+
+msgid "Back to Classic Life"
+msgstr "חזרה לחיים קלאסיים"
+
+msgid "Rule code"
+msgstr "קוד הכלל"
+
+msgid "The usual short form, for rules you find online: birth numbers after B, staying-alive numbers after S."
+msgstr "הצורה המקוצרת הרגילה, לכללים שמוצאים ברשת: מספרי לידה אחרי B, מספרי הישרדות אחרי S."
+
+msgid "Not a valid code, so the rule stays as it is. It should look like B3/S23."
+msgstr "הקוד לא תקין, לכן הכלל נשאר כמו שהוא. הוא אמור להיראות כמו B3/S23."
+
+msgctxt "description of the wallpaper"
+msgid "Conway's Game of Life as a live wallpaper, simulated on the GPU."
+msgstr "משחק החיים של קונוויי כטפט חי, בהדמיה על כרטיס המסך."

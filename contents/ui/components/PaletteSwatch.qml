@@ -3,7 +3,7 @@ import QtQuick.Controls as QQC2
 import QtQuick.Layouts
 import org.kde.kirigami as Kirigami
 
-// A palette chip showing background, dead and alive cell colours.
+// Palette chip: a glider in the palette's own colors.
 QQC2.AbstractButton {
     id: swatch
 
@@ -12,46 +12,57 @@ QQC2.AbstractButton {
     property color aliveColor: "#50C878"
     property bool selected: false
 
-    implicitWidth: Kirigami.Units.gridUnit * 6.2
-    implicitHeight: Kirigami.Units.gridUnit * 3.2
+    readonly property var glider: [0, 1, 0, 0, 0, 0, 1, 0, 1, 1, 1, 0]
+
+    Layout.fillWidth: true
+    Layout.preferredWidth: 1
+    padding: Kirigami.Units.smallSpacing
     hoverEnabled: true
+    focusPolicy: Qt.StrongFocus
+
+    Accessible.role: Accessible.RadioButton
+    Accessible.name: text
+    Accessible.checkable: true
+    Accessible.checked: selected
+    QQC2.ToolTip.visible: hovered && label.truncated
+    QQC2.ToolTip.text: text
 
     background: Rectangle {
-        radius: 6
-        color: swatch.hovered || swatch.visualFocus ? Qt.alpha(Kirigami.Theme.textColor, 0.07) : "transparent"
-        border.width: swatch.selected ? 2 : 1
-        border.color: swatch.selected ? Kirigami.Theme.highlightColor : Qt.alpha(Kirigami.Theme.textColor, 0.22)
+        radius: 5
+        color: swatch.selected ? Qt.alpha(Kirigami.Theme.highlightColor, 0.14)
+                               : (swatch.hovered ? Qt.alpha(Kirigami.Theme.textColor, 0.07) : "transparent")
+        border.width: swatch.selected || swatch.visualFocus ? 2 : 1
+        border.color: swatch.selected || swatch.visualFocus ? Kirigami.Theme.highlightColor : Qt.alpha(Kirigami.Theme.textColor, 0.2)
     }
 
     contentItem: ColumnLayout {
-        spacing: 4
+        spacing: Kirigami.Units.smallSpacing
 
         Rectangle {
             Layout.fillWidth: true
-            Layout.preferredHeight: Kirigami.Units.gridUnit * 1.4
-            radius: 4
+            Layout.preferredHeight: Kirigami.Units.gridUnit * 1.9
+            radius: 5
             color: swatch.bgColor
-            border.width: 1
-            border.color: Qt.alpha(Kirigami.Theme.textColor, 0.15)
 
-            Row {
+            Grid {
                 anchors.centerIn: parent
-                spacing: 3
-
+                columns: 4
+                spacing: 2
                 Repeater {
-                    model: [0, 1, 1, 0]
+                    model: swatch.glider
                     delegate: Rectangle {
                         required property int modelData
-                        width: Kirigami.Units.gridUnit * 0.55
+                        width: Math.round(Kirigami.Units.gridUnit * 0.45)
                         height: width
                         radius: width / 2
-                        color: modelData === 1 ? swatch.aliveColor : swatch.deadColor
+                        color: modelData ? swatch.aliveColor : swatch.deadColor
                     }
                 }
             }
         }
 
         QQC2.Label {
+            id: label
             Layout.fillWidth: true
             text: swatch.text
             elide: Text.ElideRight

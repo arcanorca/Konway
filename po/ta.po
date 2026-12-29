@@ -1,0 +1,858 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Konway\n"
+"Report-Msgid-Bugs-To: \n"
+"Language: ta\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Konway needs hardware-accelerated graphics (OpenGL or Vulkan), but Plasma is using software rendering on this system."
+msgstr "Konway-க்கு வன்பொருள் முடுக்கம் உள்ள வரைகலை (OpenGL அல்லது Vulkan) தேவை, ஆனால் இந்தக் கணினியில் பிளாஸ்மா மென்பொருள் வரைதலைப் பயன்படுத்துகிறது."
+
+msgctxt "percentage"
+msgid "%1%"
+msgstr "%1%"
+
+msgctxt "@title:tab"
+msgid "Start"
+msgstr "தொடக்கம்"
+
+msgctxt "@title:tab"
+msgid "Look"
+msgstr "தோற்றம்"
+
+msgctxt "@title:tab"
+msgid "Life"
+msgstr "வாழ்வு"
+
+msgctxt "@title:tab"
+msgid "Rules"
+msgstr "விதிகள்"
+
+msgctxt "@title:tab"
+msgid "Comfort"
+msgstr "வசதி"
+
+msgctxt "@title:tab"
+msgid "Power"
+msgstr "மின்சாரம்"
+
+msgid "Live preview at real size"
+msgstr "உண்மையான அளவில் நேரடி முன்தோற்றம்"
+
+msgid "Show advanced settings"
+msgstr "மேம்பட்ட அமைப்புகளைக் காட்டு"
+
+msgid "Reset This Tab"
+msgstr "இந்தக் கீற்றை மீட்டமை"
+
+msgid "Reset All…"
+msgstr "அனைத்தையும் மீட்டமை…"
+
+msgid "Reset all settings?"
+msgstr "அனைத்து அமைப்புகளையும் மீட்டமைக்கவா?"
+
+msgid "Every Konway setting returns to its original value. Nothing changes on the desktop until you press Apply."
+msgstr "Konway-இன் அனைத்து அமைப்புகளும் இயல்புநிலைக்குத் திரும்பும். “செயல்படுத்து” என்பதை அழுத்தும் வரை பணிமேடையில் எதுவும் மாறாது."
+
+msgid "Gliders"
+msgstr "கிளைடர்கள்"
+
+msgid "Spaceships"
+msgstr "விண்கலங்கள்"
+
+msgid "Growth seeds"
+msgstr "வளர்ச்சி விதைகள்"
+
+msgid "Blinkers"
+msgstr "மின்னுபவை"
+
+msgid "Glider guns"
+msgstr "கிளைடர் பீரங்கிகள்"
+
+msgid "Still shapes"
+msgstr "அசையா வடிவங்கள்"
+
+msgid "Small shapes that cross the screen."
+msgstr "திரையைக் கடந்து செல்லும் சிறிய வடிவங்கள்."
+
+msgid "Travelers"
+msgstr "பயணிகள்"
+
+msgid "A few cells that grow into a crowd."
+msgstr "கூட்டமாக வளரும் சில செல்கள்."
+
+msgid "One may appear when a world starts, firing gliders."
+msgstr "புதிய உலகம் தொடங்கும்போது ஒன்று தோன்றி கிளைடர்களை எய்யலாம்."
+
+msgid "Larger travelers."
+msgstr "பெரிய பயணிகள்."
+
+msgid "Stay in place and pulse."
+msgstr "இடத்திலேயே இருந்து துடிக்கும்."
+
+msgid "Fire gliders without end."
+msgstr "இடைவிடாமல் கிளைடர்களை எய்யும்."
+
+msgid "Quiet shapes that never change."
+msgstr "ஒருபோதும் மாறாத அமைதியான வடிவங்கள்."
+
+msgid "Very quiet"
+msgstr "மிக அமைதி"
+
+msgid "Calm"
+msgstr "அமைதி"
+
+msgid "Moderate"
+msgstr "மிதம்"
+
+msgid "Busy"
+msgstr "துடிப்பு"
+
+msgid "Very busy"
+msgstr "மிகத் துடிப்பு"
+
+msgid "Pace"
+msgstr "வேகம்"
+
+msgid "Speed"
+msgstr "விரைவு"
+
+msgid "How often the world takes a step. 1 to 3 is relaxing, above 6 is lively."
+msgstr "உலகம் எவ்வளவு அடிக்கடி ஒரு படி முன்னேறும். 1 முதல் 3 வரை இதமானது, 6-க்கு மேல் துடிப்பானது."
+
+msgctxt "simulation steps per second"
+msgid "%1 per second"
+msgstr "நொடிக்கு %1"
+
+msgctxt "speed"
+msgid "Slow"
+msgstr "மெதுவாக"
+
+msgctxt "speed"
+msgid "Fast"
+msgstr "வேகமாக"
+
+msgid "Keeping the world alive"
+msgstr "உலகை உயிருடன் வைத்திருத்தல்"
+
+msgid "Add new life"
+msgstr "புதிய வாழ்வைச் சேர்"
+
+msgid "Left alone, every world calms down in the end. Konway can add new cells to keep it going."
+msgstr "தனியே விடப்படும் எந்த உலகமும் இறுதியில் அமைதியடையும். அது தொடர, Konway புதிய செல்களைச் சேர்க்கலாம்."
+
+msgid "How much"
+msgstr "எவ்வளவு"
+
+msgid "Higher values refill quiet areas sooner."
+msgstr "அதிக மதிப்புகள் அமைதியான இடங்களை விரைவாக நிரப்பும்."
+
+msgctxt "amount of new life"
+msgid "Quiet"
+msgstr "அமைதி"
+
+msgctxt "amount of new life"
+msgid "Busy"
+msgstr "துடிப்பு"
+
+msgid "Where"
+msgstr "எங்கே"
+
+msgid "Konway looks for areas that have gone quiet and adds life there."
+msgstr "அமைதியடைந்த இடங்களை Konway தேடி, அங்கே வாழ்வைச் சேர்க்கும்."
+
+msgid "New cells arrive at random places on a timer, as in older versions of Konway."
+msgstr "Konway-இன் பழைய பதிப்புகளில் போல, புதிய செல்கள் அவ்வப்போது எங்கேனும் தோன்றும்."
+
+msgid "Quiet Areas"
+msgstr "அமைதியான இடங்கள்"
+
+msgid "Anywhere"
+msgstr "எங்கேயும்"
+
+msgid "Check every"
+msgstr "சரிபார்க்கும் இடைவெளி"
+
+msgctxt "seconds"
+msgid "%1 s"
+msgstr "%1 வி"
+
+msgid "Refill below"
+msgstr "இதற்குக் கீழ் நிரப்பு"
+
+msgid "New life arrives when fewer parts of the screen than this have living cells."
+msgstr "திரையில் உயிருள்ள செல்களின் பங்கு இதைவிடக் குறைந்தால் புதிய வாழ்வு வரும்."
+
+msgid "Surprise chance"
+msgstr "ஆச்சரிய வாய்ப்பு"
+
+msgid "Chance that a check adds something even when the screen is full enough."
+msgstr "திரை போதுமான அளவு நிரம்பியிருந்தாலும் சரிபார்ப்பு எதையேனும் சேர்க்கும் வாய்ப்பு."
+
+msgid "What may appear"
+msgstr "என்ன தோன்றலாம்"
+
+msgid "Small random groups. Gliders and other ready-made patterns need the Classic Life rule, which you can choose on the Rules tab."
+msgstr "சிறிய தற்செயல் குழுக்கள். கிளைடர்களுக்கும் பிற ஆயத்த வடிவங்களுக்கும் “செம்மை வாழ்வு” விதி தேவை; அதை “விதிகள்” கீற்றில் தேர்ந்தெடுக்கலாம்."
+
+msgid "Pattern choice"
+msgstr "வடிவத் தேர்வு"
+
+msgid "Mixed"
+msgstr "கலவை"
+
+msgid "Famous patterns"
+msgstr "புகழ்பெற்ற வடிவங்கள்"
+
+msgid "Small patterns"
+msgstr "சிறிய வடிவங்கள்"
+
+msgid "Extra growth seeds"
+msgstr "கூடுதல் வளர்ச்சி விதைகள்"
+
+msgid "Chance that a growth seed is chosen instead of another pattern."
+msgstr "வேறு வடிவத்திற்குப் பதிலாக வளர்ச்சி விதை தேர்ந்தெடுக்கப்படும் வாய்ப்பு."
+
+msgid "Largest pattern"
+msgstr "மிகப் பெரிய வடிவம்"
+
+msgid "Patterns wider or taller than this are left out."
+msgstr "இதைவிட அகலமான அல்லது உயரமான வடிவங்கள் தவிர்க்கப்படும்."
+
+msgid "cells"
+msgstr "செல்கள்"
+
+msgid "No size limit"
+msgstr "அளவு வரம்பு இல்லை"
+
+msgid "Mouse"
+msgstr "சுட்டி"
+
+msgid "Draw on the desktop"
+msgstr "பணிமேடையில் வரை"
+
+msgid "Click to release a glider, or hold and drag to paint living cells."
+msgstr "கிளைடரை விடக் கிளிக் செய்யவும், அல்லது அழுத்தி இழுத்து உயிருள்ள செல்களை வரையவும்."
+
+msgid "Brush size"
+msgstr "தூரிகை அளவு"
+
+msgid "World"
+msgstr "உலகம்"
+
+msgid "Endless edges"
+msgstr "முடிவற்ற ஓரங்கள்"
+
+msgid "What leaves the screen on one side comes back on the other."
+msgstr "திரையின் ஒரு பக்கம் வெளியேறுவது மறுபக்கம் திரும்பி வரும்."
+
+msgid "Shapes break up when they reach the edge of the screen."
+msgstr "திரையின் ஓரத்தை அடையும்போது வடிவங்கள் சிதறும்."
+
+msgid "Cells at the start"
+msgstr "தொடக்கத்தில் செல்கள்"
+
+msgid "This is very crowded. Most cells will die in the first few steps."
+msgstr "இங்கே நெரிசல் அதிகம். பெரும்பாலான செல்கள் முதல் சில படிகளில் இறந்துவிடும்."
+
+msgid "How much of the screen is filled when a new world begins."
+msgstr "புதிய உலகம் தொடங்கும்போது திரை எவ்வளவு நிரம்பியிருக்கும்."
+
+msgid "Pattern library"
+msgstr "வடிவ நூலகம்"
+
+msgid "%1 patterns collected by Game of Life fans. Release one on the desktop to see it at work."
+msgstr "வாழ்வு விளையாட்டு ஆர்வலர்கள் சேகரித்த %1 வடிவங்கள். ஒன்றைப் பணிமேடையில் விட்டு அது இயங்குவதைப் பாருங்கள்."
+
+msgid "Kind of pattern"
+msgstr "வடிவத்தின் வகை"
+
+msgid "All kinds"
+msgstr "எல்லா வகைகளும்"
+
+msgctxt "pattern kind, width and height"
+msgid "%1, %2 × %3 cells"
+msgstr "%1, %2 × %3 செல்கள்"
+
+msgid "Release"
+msgstr "விடு"
+
+msgid "No patterns match"
+msgstr "பொருந்தும் வடிவம் இல்லை"
+
+msgid "Classic"
+msgstr "செம்மை"
+
+msgid "Crisp cells in the colors you choose."
+msgstr "நீங்கள் தேர்ந்தெடுத்த நிறங்களில் தெளிவான செல்கள்."
+
+msgid "Flow"
+msgstr "ஓட்டம்"
+
+msgid "Soft shapes with colors that drift slowly across the screen."
+msgstr "திரையில் மெதுவாக மிதக்கும் நிறங்களுடன் மென்மையான வடிவங்கள்."
+
+msgid "Every cell is a woven knot, colored by its family."
+msgstr "ஒவ்வொரு செல்லும் தன் குடும்பத்தின் நிறத்தில் நெய்த ஒரு முடிச்சு."
+
+msgid "Kilim"
+msgstr "கிலிம்"
+
+msgctxt "dark red natural dye"
+msgid "Madder"
+msgstr "மஞ்சிட்டி"
+
+msgctxt "dark blue natural dye"
+msgid "Indigo"
+msgstr "அவுரி"
+
+msgctxt "undyed light wool"
+msgid "Wool"
+msgstr "கம்பளி"
+
+msgctxt "woven pattern"
+msgid "Diamonds"
+msgstr "சாய்சதுரங்கள்"
+
+msgctxt "woven pattern"
+msgid "Combs"
+msgstr "சீப்புகள்"
+
+msgctxt "woven pattern"
+msgid "Hooks"
+msgstr "கொக்கிகள்"
+
+msgctxt "woven pattern"
+msgid "Branches"
+msgstr "கிளைகள்"
+
+msgctxt "woven pattern"
+msgid "Hexagons"
+msgstr "அறுகோணங்கள்"
+
+msgctxt "woven pattern"
+msgid "Crosses"
+msgstr "கூட்டல் குறிகள்"
+
+msgctxt "woven pattern"
+msgid "Dancers"
+msgstr "நடனமாடுவோர்"
+
+msgctxt "woven pattern"
+msgid "Stars"
+msgstr "நட்சத்திரங்கள்"
+
+msgctxt "woven pattern"
+msgid "Plain"
+msgstr "வெறுமை"
+
+msgid "Look"
+msgstr "பாணி"
+
+msgid "Color comes from"
+msgstr "நிறம் எங்கிருந்து"
+
+msgid "Each cell inherits the color of the cells it was born from, so groups stay recognizable."
+msgstr "ஒவ்வொரு செல்லும் தான் பிறந்த செல்களின் நிறத்தைப் பெறும், அதனால் குழுக்களை அடையாளம் காணலாம்."
+
+msgid "Colors lie across the screen like light, and cells take the color of the place they are in."
+msgstr "நிறங்கள் ஒளி போல திரையில் பரவியிருக்கும்; செல்கள் தாம் இருக்கும் இடத்தின் நிறத்தைப் பெறும்."
+
+msgctxt "color comes from"
+msgid "Place"
+msgstr "இடம்"
+
+msgctxt "color comes from"
+msgid "Family"
+msgstr "குடும்பம்"
+
+msgid "Dye"
+msgstr "சாயம்"
+
+msgid "The natural dye that sets the ground and yarn colors."
+msgstr "தரை, நூல்களின் நிறங்களைத் தீர்மானிக்கும் இயற்கைச் சாயம்."
+
+msgid "Pattern"
+msgstr "கோலம்"
+
+msgid "The motif woven into the ground. It stays still while the cells live on top of it."
+msgstr "தரையில் நெய்யப்பட்ட வடிவம். அது அசையாமல் இருக்கும், செல்கள் அதன் மேல் வாழும்."
+
+msgid "Smooth changes"
+msgstr "மென்மையான மாற்றங்கள்"
+
+msgid "Cells grow and fade instead of switching at once. Turn it off to save power."
+msgstr "செல்கள் சட்டென மாறாமல் வளர்ந்து மங்கும். மின்சாரத்தைச் சேமிக்க இதை அணைக்கவும்."
+
+msgid "Colors"
+msgstr "நிறங்கள்"
+
+msgid "Show All %1 Palettes"
+msgstr "அனைத்து %1 நிறத்தட்டுகளையும் காட்டு"
+
+msgid "Show Fewer"
+msgstr "குறைவாகக் காட்டு"
+
+msgid "Your own colors"
+msgstr "உங்கள் சொந்த நிறங்கள்"
+
+msgid "Change any of the three to make your own palette."
+msgstr "உங்கள் சொந்த நிறத்தட்டை உருவாக்க மூன்றில் எதையும் மாற்றவும்."
+
+msgid "You are using your own palette."
+msgstr "உங்கள் சொந்த நிறத்தட்டைப் பயன்படுத்துகிறீர்கள்."
+
+msgid "Color of living cells"
+msgstr "உயிருள்ள செல்களின் நிறம்"
+
+msgid "Living"
+msgstr "உயிருள்ளவை"
+
+msgid "Color of empty cells"
+msgstr "காலி செல்களின் நிறம்"
+
+msgid "Empty"
+msgstr "காலி"
+
+msgid "Color behind the cells"
+msgstr "செல்களுக்குப் பின்னால் உள்ள நிறம்"
+
+msgid "Ground"
+msgstr "தரை"
+
+msgid "Cells"
+msgstr "செல்கள்"
+
+msgid "Cell size"
+msgstr "செல் அளவு"
+
+msgid "Large cells look bold and calm. Small ones leave room for bigger patterns but need more power."
+msgstr "பெரிய செல்கள் தெளிவாகவும் அமைதியாகவும் தெரியும். சிறியவை பெரிய வடிவங்களுக்கு இடம் தரும், ஆனால் அதிக மின்சாரம் தேவை."
+
+msgctxt "size in pixels"
+msgid "%1 px"
+msgstr "%1 px"
+
+msgctxt "cell size"
+msgid "Tiny"
+msgstr "மிகச் சிறியது"
+
+msgctxt "cell size"
+msgid "Large"
+msgstr "பெரியது"
+
+msgid "Shape"
+msgstr "வடிவம்"
+
+msgid "Squares"
+msgstr "சதுரங்கள்"
+
+msgid "Dots"
+msgstr "புள்ளிகள்"
+
+msgid "Dots on a Grid"
+msgstr "கட்டத்தில் புள்ளிகள்"
+
+msgid "Leave a trail"
+msgstr "தடம் விடு"
+
+msgid "Cells fade away when they die instead of vanishing."
+msgstr "செல்கள் இறக்கும்போது சட்டென மறையாமல் மெல்ல மங்கும்."
+
+msgid "Trail length"
+msgstr "தடத்தின் நீளம்"
+
+msgid "%1 step"
+msgid_plural "%1 steps"
+msgstr[0] "%1 படி"
+msgstr[1] "%1 படிகள்"
+
+msgid "Off"
+msgstr "அணை"
+
+msgid "Slight"
+msgstr "மெல்லிய"
+
+msgid "Deep"
+msgstr "ஆழம்"
+
+msgid "Gentle"
+msgstr "மென்மை"
+
+msgid "Zen mode"
+msgstr "ஜென் பயன்முறை"
+
+msgid "Make the world calmer"
+msgstr "உலகை அமைதியாக்கு"
+
+msgid "Softer movement, longer trails and gentler new life. The Zen profile turns this on too."
+msgstr "மென்மையான அசைவு, நீண்ட தடங்கள், மென்மையான புதிய வாழ்வு. “ஜென்” தன்விவரமும் இதை இயக்கும்."
+
+msgid "Breathing"
+msgstr "சுவாசம்"
+
+msgid "The speed rises and falls slowly, like breath."
+msgstr "வேகம் மூச்சு போல மெதுவாகக் கூடிக் குறையும்."
+
+msgid "Long, soft trails"
+msgstr "நீண்ட, மென்மையான தடங்கள்"
+
+msgid "Gentle new life"
+msgstr "மென்மையான புதிய வாழ்வு"
+
+msgid "Mostly drifting gliders instead of sudden crowds."
+msgstr "திடீர்க் கூட்டங்களுக்குப் பதிலாகப் பெரும்பாலும் மிதக்கும் கிளைடர்கள்."
+
+msgid "Dim in the evening"
+msgstr "மாலையில் மங்கலாக்கு"
+
+msgid "Darkens the wallpaper during the hours you choose."
+msgstr "நீங்கள் தேர்ந்தெடுக்கும் நேரங்களில் பின்புலப்படத்தை இருட்டாக்கும்."
+
+msgid "How dark"
+msgstr "எவ்வளவு இருட்டு"
+
+msgid "The preview above shows it now, whatever the time."
+msgstr "நேரம் எதுவானாலும், மேலுள்ள முன்தோற்றம் இதை இப்போதே காட்டும்."
+
+msgid "Hours"
+msgstr "நேரங்கள்"
+
+msgid "Both times are the same, so the wallpaper never dims."
+msgstr "இரு நேரங்களும் ஒன்றே, அதனால் பின்புலப்படம் ஒருபோதும் மங்காது."
+
+msgid "Dimming starts at"
+msgstr "மங்கல் தொடக்கம்"
+
+msgid "Dimming ends at"
+msgstr "மங்கல் முடிவு"
+
+msgid "Easy on the eyes"
+msgstr "கண்களுக்கு இதம்"
+
+msgid "Reduce contrast and flicker"
+msgstr "மாறுபாட்டையும் மினுமினுப்பையும் குறை"
+
+msgid "Softens the colors, keeps the speed at 12 steps per second or less, and adds new life more slowly. This lowers the strain of flashing cells but is not a medical safeguard."
+msgstr "நிறங்களை மென்மையாக்கும், வேகத்தை நொடிக்கு 12 படிகள் அல்லது குறைவாக வைக்கும், புதிய வாழ்வை மெதுவாகச் சேர்க்கும். மின்னும் செல்களால் வரும் சோர்வைக் குறைக்கும், ஆனால் இது மருத்துவப் பாதுகாப்பு அல்ல."
+
+msgid "Contrast"
+msgstr "மாறுபாடு"
+
+msgid "Color strength"
+msgstr "நிறச் செறிவு"
+
+msgid "Slow it down further"
+msgstr "மேலும் மெதுவாக்கு"
+
+msgid "Share of normal speed"
+msgstr "வழக்கமான வேகத்தின் பங்கு"
+
+msgid "Slow and soft, with large cells. For a calm background."
+msgstr "பெரிய செல்களுடன் மெதுவாகவும் மென்மையாகவும். அமைதியான பின்னணிக்கு."
+
+msgid "Zen"
+msgstr "ஜென்"
+
+msgid "Always something going on, never in the way. A good start."
+msgstr "எப்போதும் ஏதேனும் நடக்கும், ஆனால் ஒருபோதும் தொந்தரவு செய்யாது. நல்ல தொடக்கம்."
+
+msgid "Balanced"
+msgstr "சமநிலை"
+
+msgid "Lively"
+msgstr "உயிர்ப்பு"
+
+msgid "Small, quick cells and a busy screen."
+msgstr "சிறிய, வேகமான செல்களும் துடிப்பான திரையும்."
+
+msgid "Choose a profile"
+msgstr "தன்விவரத்தைத் தேர்ந்தெடு"
+
+msgid "A profile sets speed, cell size and activity in one go. You can fine-tune everything on the other tabs."
+msgstr "தன்விவரம் வேகம், செல் அளவு, செயல்பாடு ஆகியவற்றை ஒரே முறையில் அமைக்கும். மற்ற கீற்றுகளில் அனைத்தையும் நுணுக்கமாக மாற்றலாம்."
+
+msgid "%1 step per second"
+msgid_plural "%1 steps per second"
+msgstr[0] "நொடிக்கு %1 படி"
+msgstr[1] "நொடிக்கு %1 படிகள்"
+
+msgid "You are using your own mix. Choosing a profile replaces its speed, cell size and activity."
+msgstr "உங்கள் சொந்தக் கலவையைப் பயன்படுத்துகிறீர்கள். தன்விவரத்தைத் தேர்ந்தெடுத்தால் வேகம், செல் அளவு, செயல்பாடு மாறும்."
+
+msgid "Start a new world"
+msgstr "புதிய உலகைத் தொடங்கு"
+
+msgid "Clears the desktop and scatters new cells, right away."
+msgstr "பணிமேடையைக் காலி செய்து உடனே புதிய செல்களைத் தூவும்."
+
+msgid "New World"
+msgstr "புதிய உலகம்"
+
+msgid "Clock"
+msgstr "கடிகாரம்"
+
+msgid "Show a clock in the middle of the world"
+msgstr "உலகின் நடுவில் கடிகாரத்தைக் காட்டு"
+
+msgid "Drawn from cells. Life flows around it and never covers it."
+msgstr "செல்களால் வரையப்பட்டது. வாழ்வு அதைச் சுற்றி ஓடும், ஒருபோதும் மறைக்காது."
+
+msgid "Size"
+msgstr "அளவு"
+
+msgctxt "clock size, e.g. 4 of 7"
+msgid "%1 of %2"
+msgstr "%2 இல் %1"
+
+msgid "Hour format"
+msgstr "மணி வடிவம்"
+
+msgid "24-hour"
+msgstr "24 மணி"
+
+msgid "12-hour"
+msgstr "12 மணி"
+
+msgid "Show AM or PM"
+msgstr "AM அல்லது PM காட்டு"
+
+msgid "Two digits for the hour, as in 09:05"
+msgstr "மணிக்கு இரு இலக்கங்கள், 09:05 போல"
+
+msgid "Keep time while Konway is paused"
+msgstr "Konway நின்றிருக்கும்போதும் நேரத்தைக் காட்டு"
+
+msgid "Language"
+msgstr "மொழி"
+
+msgid "Language of Konway"
+msgstr "Konway-இன் மொழி"
+
+msgid "Changes only Konway's texts. The rest of your system stays as it is."
+msgstr "Konway-இன் உரைகளை மட்டும் மாற்றும். கணினியின் மற்ற பகுதிகள் அப்படியே இருக்கும்."
+
+msgid "System language (%1)"
+msgstr "கணினி மொழி (%1)"
+
+msgid "Pause to save power"
+msgstr "மின்சாரம் சேமிக்க நிறுத்து"
+
+msgid "Pause when windows cover the desktop"
+msgstr "சாளரங்கள் பணிமேடையை மறைக்கும்போது நிறுத்து"
+
+msgid "There is no point in drawing what you cannot see. Konway stops and keeps its last picture until the desktop is visible again."
+msgstr "நீங்கள் பார்க்க முடியாததை வரைவதில் பயனில்லை. Konway நின்று, பணிமேடை மீண்டும் தெரியும் வரை கடைசிப் படத்தை வைத்திருக்கும்."
+
+msgid "Pause once this much is covered"
+msgstr "இவ்வளவு மறைந்தால் நிறுத்து"
+
+msgid "Konway pauses only when windows cover the whole screen."
+msgstr "சாளரங்கள் முழுத் திரையையும் மறைக்கும்போது மட்டுமே Konway நிற்கும்."
+
+msgid "Konway keeps running until windows cover %1% of the screen, like the one in the picture. Smaller windows never stop it."
+msgstr "படத்தில் உள்ளது போல, சாளரங்கள் திரையின் %1% மறைக்கும் வரை Konway இயங்கும். அதைவிடச் சிறிய சாளரங்கள் அதை ஒருபோதும் நிறுத்தாது."
+
+msgid "All windows open on the same screen count together, and a maximized window counts as the whole screen. Minimized windows and panels do not count. While you are on the desktop or a panel, Konway keeps running."
+msgstr "ஒரே திரையில் திறந்துள்ள அனைத்துச் சாளரங்களும் சேர்த்துக் கணக்கிடப்படும்; பெரிதாக்கிய சாளரம் முழுத் திரையாகக் கொள்ளப்படும். ஒதுக்கிய சாளரங்களும் பலகைகளும் கணக்கில் இல்லை. நீங்கள் பணிமேடையிலோ பலகையிலோ இருக்கும் வரை Konway இயங்கும்."
+
+msgid "Also pause whenever you use another app"
+msgstr "வேறு செயலியைப் பயன்படுத்தும்போதும் நிறுத்து"
+
+msgid "Stops as soon as any window has the focus, however small it is. Konway then runs only while you are on the desktop or a panel."
+msgstr "எவ்வளவு சிறியதானாலும், ஏதேனும் சாளரம் குவியம் பெற்றவுடன் நிற்கும். பிறகு நீங்கள் பணிமேடையிலோ பலகையிலோ இருக்கும்போது மட்டுமே Konway இயங்கும்."
+
+msgid "Fine-tuning"
+msgstr "நுண் சரிசெய்தல்"
+
+msgid "Coarser world"
+msgstr "பெருவெட்டான உலகம்"
+
+msgid "Makes every cell this many times larger, so there is less to compute. The Cell size setting stays as it is."
+msgstr "ஒவ்வொரு செல்லையும் இத்தனை மடங்கு பெரிதாக்கும், அதனால் கணக்கீடு குறையும். “செல் அளவு” அமைப்பு மாறாது."
+
+msgctxt "multiplier"
+msgid "%1×"
+msgstr "%1×"
+
+msgid "Wake up only as often as needed"
+msgstr "தேவைப்படும்போது மட்டும் விழித்தெழு"
+
+msgid "Matches Konway's internal timer to the speed you chose. Best left on."
+msgstr "Konway-இன் உள் நேரங்காட்டியை நீங்கள் தேர்ந்தெடுத்த வேகத்துடன் பொருத்தும். இயக்கத்தில் வைப்பதே நல்லது."
+
+msgid "Timer rate"
+msgstr "நேரங்காட்டி வீதம்"
+
+msgid "How many times per second Konway checks whether a step is due."
+msgstr "படிக்கு நேரமாகிவிட்டதா என்று Konway நொடிக்கு எத்தனை முறை பார்க்கும்."
+
+msgid "Show technical details on the desktop"
+msgstr "பணிமேடையில் தொழில்நுட்ப விவரங்களைக் காட்டு"
+
+msgid "Adds an overlay and writes to the system log. Useful when you report a problem."
+msgstr "தகவல் அடுக்கைச் சேர்த்து, கணினிப் பதிவில் எழுதும். சிக்கலைத் தெரிவிக்கும்போது உதவும்."
+
+msgid "Classic Life"
+msgstr "செம்மை வாழ்வு"
+
+msgid "Conway's original. Gliders travel, small groups blink, crowds rise and calm down again."
+msgstr "கான்வேயின் மூல விதி. கிளைடர்கள் பயணிக்கும், சிறு குழுக்கள் மின்னும், கூட்டங்கள் வளர்ந்து மீண்டும் அமைதியடையும்."
+
+msgid "Konway is made for this one"
+msgstr "Konway இதற்காகவே உருவாக்கப்பட்டது"
+
+msgid "High Life"
+msgstr "High Life"
+
+msgid "Like Classic Life, but a little more fertile. Some shapes copy themselves."
+msgstr "செம்மை வாழ்வு போன்றது, ஆனால் சற்று வளமானது. சில வடிவங்கள் தம்மைத் தாமே நகலெடுக்கும்."
+
+msgid "Day & Night"
+msgstr "பகலும் இரவும்"
+
+msgid "Cells gather into large islands with restless shores."
+msgstr "செல்கள் அமைதியற்ற கரைகளுடன் பெரிய தீவுகளாகச் சேரும்."
+
+msgid "Maze"
+msgstr "சிக்கல்வழி"
+
+msgid "Corridors grow until they fill the screen, then almost everything stands still."
+msgstr "திரை நிரம்பும் வரை பாதைகள் வளரும், பிறகு ஏறக்குறைய அனைத்தும் நின்றுவிடும்."
+
+msgid "Lace"
+msgstr "சரிகை"
+
+msgid "Cells never die. A lace pattern spreads until there is no room left."
+msgstr "செல்கள் ஒருபோதும் இறக்காது. இடம் தீரும் வரை சரிகை வடிவம் பரவும்."
+
+msgid "Sparks"
+msgstr "தீப்பொறிகள்"
+
+msgid "Every cell lives for a single step, so the screen keeps bursting."
+msgstr "ஒவ்வொரு செல்லும் ஒரே ஒரு படி வாழும், அதனால் திரை இடைவிடாமல் பொறி சிதறும்."
+
+msgid "Flickers strongly"
+msgstr "கடுமையாக மினுமினுக்கும்"
+
+msgid "Everything dies out. Only the new cells Konway adds will show up briefly."
+msgstr "அனைத்தும் இறந்துவிடும். Konway சேர்க்கும் புதிய செல்கள் மட்டும் சிறிது நேரம் தோன்றும்."
+
+msgid "The screen flickers strongly. This is tiring to look at and can be risky for people sensitive to flashing light."
+msgstr "திரை கடுமையாக மினுமினுக்கும். பார்க்கச் சோர்வு தரும்; மின்னும் ஒளிக்கு உணர்திறன் உள்ளவர்களுக்கு ஆபத்தாக இருக்கலாம்."
+
+msgid "Cells fill almost the whole screen and stay."
+msgstr "செல்கள் ஏறக்குறைய முழுத் திரையையும் நிரப்பி அப்படியே இருக்கும்."
+
+msgid "After a while almost everything stands still."
+msgstr "சிறிது நேரத்திற்குப் பிறகு ஏறக்குறைய அனைத்தும் நின்றுவிடும்."
+
+msgid "Life settles down, with a little movement here and there."
+msgstr "வாழ்வு அமைதியடையும், ஆங்காங்கே சிறிது அசைவு இருக்கும்."
+
+msgid "The world stays in motion."
+msgstr "உலகம் இயங்கிக்கொண்டே இருக்கும்."
+
+msgctxt "list of numbers, %1 is '2, 3' and %2 is the last one"
+msgid "%1 or %2"
+msgstr "%1 அல்லது %2"
+
+msgid "An empty spot always stays empty."
+msgstr "காலி இடம் எப்போதும் காலியாகவே இருக்கும்."
+
+msgid "A new cell is born on an empty spot when exactly %1 of the 8 neighbors are alive."
+msgstr "8 அண்டைகளில் சரியாக %1 உயிருடன் இருக்கும்போது காலி இடத்தில் புதிய செல் பிறக்கும்."
+
+msgid "Every living cell dies in the next step."
+msgstr "உயிருள்ள ஒவ்வொரு செல்லும் அடுத்த படியில் இறக்கும்."
+
+msgid "A living cell never dies."
+msgstr "உயிருள்ள செல் ஒருபோதும் இறக்காது."
+
+msgid "A living cell stays alive with %1 living neighbors. Otherwise it dies."
+msgstr "%1 உயிருள்ள அண்டைகள் இருந்தால் உயிருள்ள செல் பிழைக்கும். இல்லையெனில் இறக்கும்."
+
+msgid "How the world works"
+msgstr "உலகம் எப்படி இயங்குகிறது"
+
+msgid "Birth"
+msgstr "பிறப்பு"
+
+msgid "The right number of neighbors brings an empty spot to life."
+msgstr "சரியான எண்ணிக்கை அண்டைகள் காலி இடத்திற்கு உயிர் தரும்."
+
+msgid "Staying alive"
+msgstr "பிழைத்தல்"
+
+msgid "With enough company, a cell lives on."
+msgstr "போதுமான துணை இருந்தால் செல் தொடர்ந்து வாழும்."
+
+msgid "Dying"
+msgstr "இறப்பு"
+
+msgid "Too lonely or too crowded, and it dies."
+msgstr "மிகத் தனிமையிலோ மிக நெரிசலிலோ அது இறக்கும்."
+
+msgid "In every step, each cell counts how many of the 8 cells around it are alive. A rule is simply a list of which numbers mean birth and which mean staying alive. The pictures show Classic Life."
+msgstr "ஒவ்வொரு படியிலும், ஒவ்வொரு செல்லும் தன்னைச் சுற்றியுள்ள 8 செல்களில் எத்தனை உயிருடன் உள்ளன என்று எண்ணும். எந்த எண்ணிக்கைகள் பிறப்பு, எவை பிழைத்தல் என்ற பட்டியலே விதி. படங்கள் செம்மை வாழ்வைக் காட்டுகின்றன."
+
+msgid "Choose a rule"
+msgstr "விதியைத் தேர்ந்தெடு"
+
+msgctxt "%1 is the name of a rule"
+msgid "%1 in words"
+msgstr "%1, சொற்களில்"
+
+msgid "Your own rule in words"
+msgstr "உங்கள் சொந்த விதி, சொற்களில்"
+
+msgctxt "%1 is a sentence about how a rule behaves"
+msgid "What to expect: %1"
+msgstr "எதிர்பார்க்க வேண்டியது: %1"
+
+msgid "Make your own rule"
+msgstr "உங்கள் சொந்த விதியை உருவாக்குங்கள்"
+
+msgid "Switch the numbers on and off and watch the preview above. In each picture the middle square is the cell itself, and the filled dots are its living neighbors."
+msgstr "எண்களை இயக்கி அணைத்து, மேலுள்ள முன்தோற்றத்தைப் பாருங்கள். ஒவ்வொரு படத்திலும் நடுச் சதுரம் அந்தச் செல்; நிரம்பிய புள்ளிகள் அதன் உயிருள்ள அண்டைகள்."
+
+msgid "A new cell is born when it has this many living neighbors:"
+msgstr "இத்தனை உயிருள்ள அண்டைகள் இருக்கும்போது புதிய செல் பிறக்கும்:"
+
+msgid "Born with %1 living neighbor"
+msgid_plural "Born with %1 living neighbors"
+msgstr[0] "%1 உயிருள்ள அண்டையுடன் பிறக்கும்"
+msgstr[1] "%1 உயிருள்ள அண்டைகளுடன் பிறக்கும்"
+
+msgid "A living cell stays alive when it has this many living neighbors:"
+msgstr "இத்தனை உயிருள்ள அண்டைகள் இருக்கும்போது உயிருள்ள செல் பிழைக்கும்:"
+
+msgid "Stays alive with %1 living neighbor"
+msgid_plural "Stays alive with %1 living neighbors"
+msgstr[0] "%1 உயிருள்ள அண்டையுடன் பிழைக்கும்"
+msgstr[1] "%1 உயிருள்ள அண்டைகளுடன் பிழைக்கும்"
+
+msgid "Good to know"
+msgstr "அறிந்துகொள்ள"
+
+msgid "Gliders, guns and the other ready-made patterns are built for Classic Life. With another rule, Konway adds small random groups instead."
+msgstr "கிளைடர்கள், பீரங்கிகள், பிற ஆயத்த வடிவங்கள் செம்மை வாழ்வுக்காக உருவாக்கப்பட்டவை. வேறு விதியுடன், Konway அவற்றுக்குப் பதிலாகச் சிறிய தற்செயல் குழுக்களைச் சேர்க்கும்."
+
+msgid "Back to Classic Life"
+msgstr "செம்மை வாழ்வுக்குத் திரும்பு"
+
+msgid "Rule code"
+msgstr "விதிக் குறியீடு"
+
+msgid "The usual short form, for rules you find online: birth numbers after B, staying-alive numbers after S."
+msgstr "இணையத்தில் காணும் விதிகளின் வழக்கமான குறுக்கம்: B-க்குப் பின் பிறப்பு எண்கள், S-க்குப் பின் பிழைக்கும் எண்கள்."
+
+msgid "Not a valid code, so the rule stays as it is. It should look like B3/S23."
+msgstr "இது சரியான குறியீடு அல்ல, அதனால் விதி மாறாமல் இருக்கும். B3/S23 போல இருக்க வேண்டும்."
+
+msgctxt "description of the wallpaper"
+msgid "Conway's Game of Life as a live wallpaper, simulated on the GPU."
+msgstr "கான்வேயின் வாழ்வு விளையாட்டு, வரைகலை அட்டையில் இயங்கும் உயிருள்ள பின்புலப்படமாக."

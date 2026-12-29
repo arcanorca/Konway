@@ -1,0 +1,858 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Konway\n"
+"Report-Msgid-Bugs-To: \n"
+"Language: tg\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Konway needs hardware-accelerated graphics (OpenGL or Vulkan), but Plasma is using software rendering on this system."
+msgstr "Konway графикаи шитобонидашудаи сахтафзорӣ (OpenGL ё Vulkan)-ро талаб мекунад, аммо Plasma дар ин система тасвири нармафзориро истифода мебарад."
+
+msgctxt "percentage"
+msgid "%1%"
+msgstr "%1%"
+
+msgctxt "@title:tab"
+msgid "Start"
+msgstr "Оғоз"
+
+msgctxt "@title:tab"
+msgid "Look"
+msgstr "Намуд"
+
+msgctxt "@title:tab"
+msgid "Life"
+msgstr "Ҳаёт"
+
+msgctxt "@title:tab"
+msgid "Rules"
+msgstr "Қоидаҳо"
+
+msgctxt "@title:tab"
+msgid "Comfort"
+msgstr "Роҳатӣ"
+
+msgctxt "@title:tab"
+msgid "Power"
+msgstr "Барқ"
+
+msgid "Live preview at real size"
+msgstr "Пешнамоиши зинда дар андозаи воқеӣ"
+
+msgid "Show advanced settings"
+msgstr "Нишон додани танзимоти иловагӣ"
+
+msgid "Reset This Tab"
+msgstr "Барқарор кардани ин варақа"
+
+msgid "Reset All…"
+msgstr "Барқарор кардани ҳама…"
+
+msgid "Reset all settings?"
+msgstr "Ҳамаи танзимот барқарор карда шавад?"
+
+msgid "Every Konway setting returns to its original value. Nothing changes on the desktop until you press Apply."
+msgstr "Ҳамаи танзимоти Konway ба қимати аввалааш бармегардад. То “Татбиқ кардан”-ро пахш накунед, дар мизи корӣ чизе тағйир намеёбад."
+
+msgid "Gliders"
+msgstr "Глайдерҳо"
+
+msgid "Spaceships"
+msgstr "Киштиҳои кайҳонӣ"
+
+msgid "Growth seeds"
+msgstr "Тухмиҳои афзоиш"
+
+msgid "Blinkers"
+msgstr "Милт-милткунандаҳо"
+
+msgid "Glider guns"
+msgstr "Тӯпҳои глайдер"
+
+msgid "Still shapes"
+msgstr "Шаклҳои беҳаракат"
+
+msgid "Small shapes that cross the screen."
+msgstr "Шаклҳои хурде, ки аз экран мегузаранд."
+
+msgid "Travelers"
+msgstr "Мусофирон"
+
+msgid "A few cells that grow into a crowd."
+msgstr "Чанд ҳуҷайрае, ки то як издиҳом меафзояд."
+
+msgid "One may appear when a world starts, firing gliders."
+msgstr "Ҳангоми оғози ҷаҳони нав метавонад яке пайдо шуда, глайдер партояд."
+
+msgid "Larger travelers."
+msgstr "Мусофирони калонтар."
+
+msgid "Stay in place and pulse."
+msgstr "Дар ҷояш мемонад ва набз мезанад."
+
+msgid "Fire gliders without end."
+msgstr "Бе ист глайдер мепартояд."
+
+msgid "Quiet shapes that never change."
+msgstr "Шаклҳои орому беҳаракат, ки ҳеҷ гоҳ тағйир намеёбанд."
+
+msgid "Very quiet"
+msgstr "Хеле ором"
+
+msgid "Calm"
+msgstr "Ором"
+
+msgid "Moderate"
+msgstr "Миёна"
+
+msgid "Busy"
+msgstr "Пурҷӯш"
+
+msgid "Very busy"
+msgstr "Хеле пурҷӯш"
+
+msgid "Pace"
+msgstr "Суръат"
+
+msgid "Speed"
+msgstr "Тезӣ"
+
+msgid "How often the world takes a step. 1 to 3 is relaxing, above 6 is lively."
+msgstr "Ҷаҳон чӣ қадар зуд-зуд қадам мезанад. Аз 1 то 3 оромбахш, болотар аз 6 пурҷӯш аст."
+
+msgctxt "simulation steps per second"
+msgid "%1 per second"
+msgstr "%1 дар як сония"
+
+msgctxt "speed"
+msgid "Slow"
+msgstr "Оҳиста"
+
+msgctxt "speed"
+msgid "Fast"
+msgstr "Тез"
+
+msgid "Keeping the world alive"
+msgstr "Зинда нигоҳ доштани ҷаҳон"
+
+msgid "Add new life"
+msgstr "Илова кардани ҳаёти нав"
+
+msgid "Left alone, every world calms down in the end. Konway can add new cells to keep it going."
+msgstr "Ҳар ҷаҳоне, ки ба худаш гузошта мешавад, охир ором мегардад. Konway метавонад барои идомаи он ҳуҷайраҳои нав илова кунад."
+
+msgid "How much"
+msgstr "Чӣ қадар"
+
+msgid "Higher values refill quiet areas sooner."
+msgstr "Қиматҳои баландтар ҷойҳои оромро зудтар пур мекунанд."
+
+msgctxt "amount of new life"
+msgid "Quiet"
+msgstr "Ором"
+
+msgctxt "amount of new life"
+msgid "Busy"
+msgstr "Пурҷӯш"
+
+msgid "Where"
+msgstr "Дар куҷо"
+
+msgid "Konway looks for areas that have gone quiet and adds life there."
+msgstr "Konway ҷойҳои оромшударо меёбад ва ҳаётро ба он ҷо илова мекунад."
+
+msgid "New cells arrive at random places on a timer, as in older versions of Konway."
+msgstr "Ҳуҷайраҳои нав гоҳ-гоҳ дар ҷойи тасодуфӣ меоянд, мисли версияҳои кӯҳнаи Konway."
+
+msgid "Quiet Areas"
+msgstr "Ҷойҳои ором"
+
+msgid "Anywhere"
+msgstr "Дар ҳар ҷо"
+
+msgid "Check every"
+msgstr "Фосилаи санҷиш"
+
+msgctxt "seconds"
+msgid "%1 s"
+msgstr "%1 с"
+
+msgid "Refill below"
+msgstr "Пур кардан, агар камтар бошад"
+
+msgid "New life arrives when fewer parts of the screen than this have living cells."
+msgstr "Вақте ки ҳиссаи экран бо ҳуҷайраҳои зинда аз ин камтар аст, ҳаёти нав меояд."
+
+msgid "Surprise chance"
+msgstr "Эҳтимоли ногаҳонӣ"
+
+msgid "Chance that a check adds something even when the screen is full enough."
+msgstr "Эҳтимоли он ки санҷиш чизе илова мекунад, ҳатто агар экран ба қадри кофӣ пур бошад."
+
+msgid "What may appear"
+msgstr "Чӣ пайдо шуда метавонад"
+
+msgid "Small random groups. Gliders and other ready-made patterns need the Classic Life rule, which you can choose on the Rules tab."
+msgstr "Гурӯҳҳои хурди тасодуфӣ. Барои глайдерҳо ва дигар нақшҳои тайёр қоидаи “Ҳаёти классикӣ” лозим аст, ки онро дар варақаи “Қоидаҳо” интихоб карда метавонед."
+
+msgid "Pattern choice"
+msgstr "Интихоби нақшҳо"
+
+msgid "Mixed"
+msgstr "Омехта"
+
+msgid "Famous patterns"
+msgstr "Нақшҳои машҳур"
+
+msgid "Small patterns"
+msgstr "Нақшҳои хурд"
+
+msgid "Extra growth seeds"
+msgstr "Тухмиҳои афзоиши иловагӣ"
+
+msgid "Chance that a growth seed is chosen instead of another pattern."
+msgstr "Эҳтимоли он ки ба ҷойи нақши дигар тухми афзоиш интихоб мешавад."
+
+msgid "Largest pattern"
+msgstr "Калонтарин нақш"
+
+msgid "Patterns wider or taller than this are left out."
+msgstr "Нақшҳои аз ин васеътар ё баландтар истифода намешаванд."
+
+msgid "cells"
+msgstr "ҳуҷайра"
+
+msgid "No size limit"
+msgstr "Бе маҳдудияти андоза"
+
+msgid "Mouse"
+msgstr "Муш"
+
+msgid "Draw on the desktop"
+msgstr "Дар мизи корӣ кашидан"
+
+msgid "Click to release a glider, or hold and drag to paint living cells."
+msgstr "Барои партофтани глайдер зер кунед ё пахш карда кашед, то ҳуҷайраҳои зинда кашида шаванд."
+
+msgid "Brush size"
+msgstr "Андозаи мӯқалам"
+
+msgid "World"
+msgstr "Ҷаҳон"
+
+msgid "Endless edges"
+msgstr "Канораҳои беохир"
+
+msgid "What leaves the screen on one side comes back on the other."
+msgstr "Он чи аз як тарафи экран мебарояд, аз тарафи дигар бармегардад."
+
+msgid "Shapes break up when they reach the edge of the screen."
+msgstr "Шаклҳо ҳангоми расидан ба канори экран пош мехӯранд."
+
+msgid "Cells at the start"
+msgstr "Ҳуҷайраҳо дар оғоз"
+
+msgid "This is very crowded. Most cells will die in the first few steps."
+msgstr "Ин ҷо хеле танг аст. Аксари ҳуҷайраҳо дар чанд қадами аввал мемиранд."
+
+msgid "How much of the screen is filled when a new world begins."
+msgstr "Ҳангоми оғози ҷаҳони нав экран чӣ қадар пур аст."
+
+msgid "Pattern library"
+msgstr "Китобхонаи нақшҳо"
+
+msgid "%1 patterns collected by Game of Life fans. Release one on the desktop to see it at work."
+msgstr "%1 нақш, ки дӯстдорони Бозии ҳаёт ҷамъ кардаанд. Якеро ба мизи корӣ партоед ва корашро бинед."
+
+msgid "Kind of pattern"
+msgstr "Навъи нақш"
+
+msgid "All kinds"
+msgstr "Ҳамаи навъҳо"
+
+msgctxt "pattern kind, width and height"
+msgid "%1, %2 × %3 cells"
+msgstr "%1, %2 × %3 ҳуҷайра"
+
+msgid "Release"
+msgstr "Партофтан"
+
+msgid "No patterns match"
+msgstr "Нақши мувофиқ нест"
+
+msgid "Classic"
+msgstr "Классикӣ"
+
+msgid "Crisp cells in the colors you choose."
+msgstr "Ҳуҷайраҳои равшан дар рангҳои интихобкардаи шумо."
+
+msgid "Flow"
+msgstr "Ҷараён"
+
+msgid "Soft shapes with colors that drift slowly across the screen."
+msgstr "Шаклҳои мулоим бо рангҳое, ки оҳиста аз экран шино мекунанд."
+
+msgid "Every cell is a woven knot, colored by its family."
+msgstr "Ҳар ҳуҷайра як гиреҳи бофташуда бо ранги оилаи худ аст."
+
+msgid "Kilim"
+msgstr "Гилем"
+
+msgctxt "dark red natural dye"
+msgid "Madder"
+msgstr "Рӯян"
+
+msgctxt "dark blue natural dye"
+msgid "Indigo"
+msgstr "Нил"
+
+msgctxt "undyed light wool"
+msgid "Wool"
+msgstr "Пашм"
+
+msgctxt "woven pattern"
+msgid "Diamonds"
+msgstr "Ромбҳо"
+
+msgctxt "woven pattern"
+msgid "Combs"
+msgstr "Шонаҳо"
+
+msgctxt "woven pattern"
+msgid "Hooks"
+msgstr "Қалмоқҳо"
+
+msgctxt "woven pattern"
+msgid "Branches"
+msgstr "Шохаҳо"
+
+msgctxt "woven pattern"
+msgid "Hexagons"
+msgstr "Шашкунҷаҳо"
+
+msgctxt "woven pattern"
+msgid "Crosses"
+msgstr "Плюсҳо"
+
+msgctxt "woven pattern"
+msgid "Dancers"
+msgstr "Раққосон"
+
+msgctxt "woven pattern"
+msgid "Stars"
+msgstr "Ситораҳо"
+
+msgctxt "woven pattern"
+msgid "Plain"
+msgstr "Содда"
+
+msgid "Look"
+msgstr "Намуд"
+
+msgid "Color comes from"
+msgstr "Ранг аз куҷост"
+
+msgid "Each cell inherits the color of the cells it was born from, so groups stay recognizable."
+msgstr "Ҳар ҳуҷайра ранги ҳуҷайраҳоеро мегирад, ки аз онҳо таваллуд шудааст, бинобар ин гурӯҳҳо шинохта мешаванд."
+
+msgid "Colors lie across the screen like light, and cells take the color of the place they are in."
+msgstr "Рангҳо мисли рӯшноӣ рӯйи экран меистанд ва ҳуҷайраҳо ранги ҷойи худро мегиранд."
+
+msgctxt "color comes from"
+msgid "Place"
+msgstr "Ҷой"
+
+msgctxt "color comes from"
+msgid "Family"
+msgstr "Оила"
+
+msgid "Dye"
+msgstr "Ранги табиӣ"
+
+msgid "The natural dye that sets the ground and yarn colors."
+msgstr "Рангубори табиие, ки ранги замина ва риштаҳоро муайян мекунад."
+
+msgid "Pattern"
+msgstr "Нақш"
+
+msgid "The motif woven into the ground. It stays still while the cells live on top of it."
+msgstr "Нақше, ки дар замина бофта шудааст. Он беҳаракат мемонад ва ҳуҷайраҳо рӯйи он зиндагӣ мекунанд."
+
+msgid "Smooth changes"
+msgstr "Гузаришҳои мулоим"
+
+msgid "Cells grow and fade instead of switching at once. Turn it off to save power."
+msgstr "Ҳуҷайраҳо якбора иваз нашуда, меафзоянд ва хира мешаванд. Барои сарфаи барқ хомӯш кунед."
+
+msgid "Colors"
+msgstr "Рангҳо"
+
+msgid "Show All %1 Palettes"
+msgstr "Нишон додани ҳамаи %1 палитра"
+
+msgid "Show Fewer"
+msgstr "Камтар нишон додан"
+
+msgid "Your own colors"
+msgstr "Рангҳои худи шумо"
+
+msgid "Change any of the three to make your own palette."
+msgstr "Барои сохтани палитраи худ яке аз сетоашро иваз кунед."
+
+msgid "You are using your own palette."
+msgstr "Шумо палитраи худро истифода мебаред."
+
+msgid "Color of living cells"
+msgstr "Ранги ҳуҷайраҳои зинда"
+
+msgid "Living"
+msgstr "Зинда"
+
+msgid "Color of empty cells"
+msgstr "Ранги ҳуҷайраҳои холӣ"
+
+msgid "Empty"
+msgstr "Холӣ"
+
+msgid "Color behind the cells"
+msgstr "Ранги паси ҳуҷайраҳо"
+
+msgid "Ground"
+msgstr "Замина"
+
+msgid "Cells"
+msgstr "Ҳуҷайраҳо"
+
+msgid "Cell size"
+msgstr "Андозаи ҳуҷайра"
+
+msgid "Large cells look bold and calm. Small ones leave room for bigger patterns but need more power."
+msgstr "Ҳуҷайраҳои калон равшан ва ором менамоянд. Хурдҳо барои нақшҳои калон ҷой мегузоранд, аммо барқи бештар мехоҳанд."
+
+msgctxt "size in pixels"
+msgid "%1 px"
+msgstr "%1 px"
+
+msgctxt "cell size"
+msgid "Tiny"
+msgstr "Хурдакак"
+
+msgctxt "cell size"
+msgid "Large"
+msgstr "Калон"
+
+msgid "Shape"
+msgstr "Шакл"
+
+msgid "Squares"
+msgstr "Квадратҳо"
+
+msgid "Dots"
+msgstr "Нуқтаҳо"
+
+msgid "Dots on a Grid"
+msgstr "Нуқтаҳо дар тӯр"
+
+msgid "Leave a trail"
+msgstr "Гузоштани из"
+
+msgid "Cells fade away when they die instead of vanishing."
+msgstr "Ҳуҷайраҳо ҳангоми мурдан якбора гум нашуда, оҳиста хира мешаванд."
+
+msgid "Trail length"
+msgstr "Дарозии из"
+
+msgid "%1 step"
+msgid_plural "%1 steps"
+msgstr[0] "%1 қадам"
+msgstr[1] "%1 қадам"
+
+msgid "Off"
+msgstr "Хомӯш"
+
+msgid "Slight"
+msgstr "Сабук"
+
+msgid "Deep"
+msgstr "Амиқ"
+
+msgid "Gentle"
+msgstr "Нарм"
+
+msgid "Zen mode"
+msgstr "Ҳолати дзен"
+
+msgid "Make the world calmer"
+msgstr "Ором кардани ҷаҳон"
+
+msgid "Softer movement, longer trails and gentler new life. The Zen profile turns this on too."
+msgstr "Ҳаракати мулоимтар, изҳои дарозтар ва ҳаёти нави нармтар. Профили “Дзен” низ инро фаъол мекунад."
+
+msgid "Breathing"
+msgstr "Нафас"
+
+msgid "The speed rises and falls slowly, like breath."
+msgstr "Суръат мисли нафас оҳиста меафзояд ва кам мешавад."
+
+msgid "Long, soft trails"
+msgstr "Изҳои дарозу мулоим"
+
+msgid "Gentle new life"
+msgstr "Ҳаёти нави нарм"
+
+msgid "Mostly drifting gliders instead of sudden crowds."
+msgstr "Бештар глайдерҳои шинокунанда ба ҷойи издиҳомҳои ногаҳонӣ."
+
+msgid "Dim in the evening"
+msgstr "Бегоҳӣ хира кардан"
+
+msgid "Darkens the wallpaper during the hours you choose."
+msgstr "Дар соатҳои интихобкардаи шумо тасвири заминаро тира мекунад."
+
+msgid "How dark"
+msgstr "Чӣ қадар тира"
+
+msgid "The preview above shows it now, whatever the time."
+msgstr "Пешнамоиши боло инро ҳозир нишон медиҳад, соат чанд ҳам бошад."
+
+msgid "Hours"
+msgstr "Соатҳо"
+
+msgid "Both times are the same, so the wallpaper never dims."
+msgstr "Ҳар ду вақт якхела аст, бинобар ин тасвири замина ҳеҷ гоҳ хира намешавад."
+
+msgid "Dimming starts at"
+msgstr "Оғози хирашавӣ"
+
+msgid "Dimming ends at"
+msgstr "Анҷоми хирашавӣ"
+
+msgid "Easy on the eyes"
+msgstr "Барои чашм роҳат"
+
+msgid "Reduce contrast and flicker"
+msgstr "Кам кардани тазод ва милт-милт"
+
+msgid "Softens the colors, keeps the speed at 12 steps per second or less, and adds new life more slowly. This lowers the strain of flashing cells but is not a medical safeguard."
+msgstr "Рангҳоро мулоим мекунад, суръатро дар 12 қадам дар сония ё камтар нигоҳ медорад ва ҳаёти навро оҳистатар илова мекунад. Ин хастагиро аз ҳуҷайраҳои милт-милткунанда кам мекунад, аммо муҳофизати тиббӣ нест."
+
+msgid "Contrast"
+msgstr "Тазод"
+
+msgid "Color strength"
+msgstr "Қувваи ранг"
+
+msgid "Slow it down further"
+msgstr "Боз ҳам оҳистатар кардан"
+
+msgid "Share of normal speed"
+msgstr "Ҳиссаи суръати муқаррарӣ"
+
+msgid "Slow and soft, with large cells. For a calm background."
+msgstr "Оҳиста ва мулоим, бо ҳуҷайраҳои калон. Барои заминаи ором."
+
+msgid "Zen"
+msgstr "Дзен"
+
+msgid "Always something going on, never in the way. A good start."
+msgstr "Ҳамеша чизе рӯй медиҳад, вале ҳеҷ гоҳ халал намерасонад. Барои оғоз хуб аст."
+
+msgid "Balanced"
+msgstr "Мутавозин"
+
+msgid "Lively"
+msgstr "Зинда"
+
+msgid "Small, quick cells and a busy screen."
+msgstr "Ҳуҷайраҳои хурду тез ва экрани пурҷӯш."
+
+msgid "Choose a profile"
+msgstr "Профилро интихоб кунед"
+
+msgid "A profile sets speed, cell size and activity in one go. You can fine-tune everything on the other tabs."
+msgstr "Профил суръат, андозаи ҳуҷайра ва фаъолиятро якбора таъйин мекунад. Дар варақаҳои дигар ҳама чизро дақиқ танзим карда метавонед."
+
+msgid "%1 step per second"
+msgid_plural "%1 steps per second"
+msgstr[0] "%1 қадам дар як сония"
+msgstr[1] "%1 қадам дар як сония"
+
+msgid "You are using your own mix. Choosing a profile replaces its speed, cell size and activity."
+msgstr "Шумо омехтаи худро истифода мебаред. Интихоби профил суръат, андозаи ҳуҷайра ва фаъолиятро иваз мекунад."
+
+msgid "Start a new world"
+msgstr "Оғози ҷаҳони нав"
+
+msgid "Clears the desktop and scatters new cells, right away."
+msgstr "Мизи кориро тоза мекунад ва дарҳол ҳуҷайраҳои нав мепошад."
+
+msgid "New World"
+msgstr "Ҷаҳони нав"
+
+msgid "Clock"
+msgstr "Соат"
+
+msgid "Show a clock in the middle of the world"
+msgstr "Нишон додани соат дар мобайни ҷаҳон"
+
+msgid "Drawn from cells. Life flows around it and never covers it."
+msgstr "Бо ҳуҷайраҳо кашида шудааст. Ҳаёт аз гирди он мегузарад ва ҳеҷ гоҳ онро намепӯшонад."
+
+msgid "Size"
+msgstr "Андоза"
+
+msgctxt "clock size, e.g. 4 of 7"
+msgid "%1 of %2"
+msgstr "%1 аз %2"
+
+msgid "Hour format"
+msgstr "Формати соат"
+
+msgid "24-hour"
+msgstr "24-соата"
+
+msgid "12-hour"
+msgstr "12-соата"
+
+msgid "Show AM or PM"
+msgstr "Нишон додани AM ё PM"
+
+msgid "Two digits for the hour, as in 09:05"
+msgstr "Ду рақам барои соат, мисли 09:05"
+
+msgid "Keep time while Konway is paused"
+msgstr "Ҳангоми таваққуфи Konway ҳам вақтро нишон додан"
+
+msgid "Language"
+msgstr "Забон"
+
+msgid "Language of Konway"
+msgstr "Забони Konway"
+
+msgid "Changes only Konway's texts. The rest of your system stays as it is."
+msgstr "Танҳо матнҳои Konway-ро иваз мекунад. Боқимондаи система ҳамон тавр мемонад."
+
+msgid "System language (%1)"
+msgstr "Забони система (%1)"
+
+msgid "Pause to save power"
+msgstr "Таваққуф барои сарфаи барқ"
+
+msgid "Pause when windows cover the desktop"
+msgstr "Таваққуф вақте ки равзанаҳо мизи кориро мепӯшонанд"
+
+msgid "There is no point in drawing what you cannot see. Konway stops and keeps its last picture until the desktop is visible again."
+msgstr "Кашидани чизе, ки намебинед, маъно надорад. Konway меистад ва тасвири охиринашро нигоҳ медорад, то мизи корӣ боз намоён шавад."
+
+msgid "Pause once this much is covered"
+msgstr "Таваққуф вақте ки ин қадар пӯшида аст"
+
+msgid "Konway pauses only when windows cover the whole screen."
+msgstr "Konway танҳо вақте меистад, ки равзанаҳо тамоми экранро пӯшонанд."
+
+msgid "Konway keeps running until windows cover %1% of the screen, like the one in the picture. Smaller windows never stop it."
+msgstr "То равзанаҳо %1% экранро напӯшонанд, мисли тасвир, Konway кор мекунад. Равзанаҳои хурдтар онро ҳеҷ гоҳ намебозданд."
+
+msgid "All windows open on the same screen count together, and a maximized window counts as the whole screen. Minimized windows and panels do not count. While you are on the desktop or a panel, Konway keeps running."
+msgstr "Ҳамаи равзанаҳои кушодаи як экран якҷоя ҳисоб мешаванд ва равзанаи васеъкардашуда тамоми экран ҳисоб меёбад. Равзанаҳои ҷамъкардашуда ва панелҳо ҳисоб намешаванд. То вақте ки шумо дар мизи корӣ ё панел ҳастед, Konway кор мекунад."
+
+msgid "Also pause whenever you use another app"
+msgstr "Ҳангоми истифодаи барномаи дигар ҳам таваққуф"
+
+msgid "Stops as soon as any window has the focus, however small it is. Konway then runs only while you are on the desktop or a panel."
+msgstr "Ҳамин ки ягон равзана фаъол шавад, ҳарчанд хурд бошад ҳам, меистад. Он гоҳ Konway танҳо вақте кор мекунад, ки шумо дар мизи корӣ ё панел бошед."
+
+msgid "Fine-tuning"
+msgstr "Танзими дақиқ"
+
+msgid "Coarser world"
+msgstr "Ҷаҳони дағалтар"
+
+msgid "Makes every cell this many times larger, so there is less to compute. The Cell size setting stays as it is."
+msgstr "Ҳар ҳуҷайраро ин қадар маротиба калон мекунад, то ҳисобкунӣ кам шавад. Танзими “Андозаи ҳуҷайра” тағйир намеёбад."
+
+msgctxt "multiplier"
+msgid "%1×"
+msgstr "%1×"
+
+msgid "Wake up only as often as needed"
+msgstr "Танҳо ҳангоми зарурат бедор шудан"
+
+msgid "Matches Konway's internal timer to the speed you chose. Best left on."
+msgstr "Вақтсанҷи дохилии Konway-ро ба суръати интихобкардаи шумо мувофиқ мекунад. Беҳтар аст фаъол монад."
+
+msgid "Timer rate"
+msgstr "Басомади вақтсанҷ"
+
+msgid "How many times per second Konway checks whether a step is due."
+msgstr "Konway дар як сония чанд маротиба месанҷад, ки вақти қадам расидааст ё не."
+
+msgid "Show technical details on the desktop"
+msgstr "Нишон додани тафсилоти техникӣ дар мизи корӣ"
+
+msgid "Adds an overlay and writes to the system log. Useful when you report a problem."
+msgstr "Қабати маълумот илова мекунад ва ба журнали система менависад. Ҳангоми хабар додан аз мушкилот муфид аст."
+
+msgid "Classic Life"
+msgstr "Ҳаёти классикӣ"
+
+msgid "Conway's original. Gliders travel, small groups blink, crowds rise and calm down again."
+msgstr "Қоидаи аслии Конвей. Глайдерҳо сафар мекунанд, гурӯҳҳои хурд милт-милт мекунанд, издиҳомҳо меафзоянд ва боз ором мешаванд."
+
+msgid "Konway is made for this one"
+msgstr "Konway маҳз барои ҳамин сохта шудааст"
+
+msgid "High Life"
+msgstr "High Life"
+
+msgid "Like Classic Life, but a little more fertile. Some shapes copy themselves."
+msgstr "Мисли Ҳаёти классикӣ, вале каме серҳосилтар. Баъзе шаклҳо худашонро нусха мекунанд."
+
+msgid "Day & Night"
+msgstr "Рӯзу шаб"
+
+msgid "Cells gather into large islands with restless shores."
+msgstr "Ҳуҷайраҳо дар ҷазираҳои калон бо соҳилҳои ноором ҷамъ мешаванд."
+
+msgid "Maze"
+msgstr "Ҳазортӯ"
+
+msgid "Corridors grow until they fill the screen, then almost everything stands still."
+msgstr "Долонҳо то пур шудани экран меафзоянд, баъд қариб ҳама чиз меистад."
+
+msgid "Lace"
+msgstr "Тӯрӣ"
+
+msgid "Cells never die. A lace pattern spreads until there is no room left."
+msgstr "Ҳуҷайраҳо ҳеҷ гоҳ намемиранд. Нақши тӯрӣ то тамом шудани ҷой паҳн мешавад."
+
+msgid "Sparks"
+msgstr "Шарораҳо"
+
+msgid "Every cell lives for a single step, so the screen keeps bursting."
+msgstr "Ҳар ҳуҷайра танҳо як қадам зиндагӣ мекунад, бинобар ин экран бе ист шарора мезанад."
+
+msgid "Flickers strongly"
+msgstr "Сахт милт-милт мекунад"
+
+msgid "Everything dies out. Only the new cells Konway adds will show up briefly."
+msgstr "Ҳама чиз мемирад. Танҳо ҳуҷайраҳои наве, ки Konway илова мекунад, каме намоён мешаванд."
+
+msgid "The screen flickers strongly. This is tiring to look at and can be risky for people sensitive to flashing light."
+msgstr "Экран сахт милт-милт мекунад. Тамошояш хастакунанда аст ва барои одамони ба нури милт-милткунанда ҳассос хатарнок буда метавонад."
+
+msgid "Cells fill almost the whole screen and stay."
+msgstr "Ҳуҷайраҳо қариб тамоми экранро пур мекунанд ва мемонанд."
+
+msgid "After a while almost everything stands still."
+msgstr "Пас аз чанде қариб ҳама чиз меистад."
+
+msgid "Life settles down, with a little movement here and there."
+msgstr "Ҳаёт ором мешавад ва ҷо-ҷо каме ҳаракат мемонад."
+
+msgid "The world stays in motion."
+msgstr "Ҷаҳон дар ҳаракат мемонад."
+
+msgctxt "list of numbers, %1 is '2, 3' and %2 is the last one"
+msgid "%1 or %2"
+msgstr "%1 ё %2"
+
+msgid "An empty spot always stays empty."
+msgstr "Ҷойи холӣ ҳамеша холӣ мемонад."
+
+msgid "A new cell is born on an empty spot when exactly %1 of the 8 neighbors are alive."
+msgstr "Вақте ки аз 8 ҳамсоя расо %1-тоаш зинда бошад, дар ҷойи холӣ ҳуҷайраи нав таваллуд мешавад."
+
+msgid "Every living cell dies in the next step."
+msgstr "Ҳар ҳуҷайраи зинда дар қадами оянда мемирад."
+
+msgid "A living cell never dies."
+msgstr "Ҳуҷайраи зинда ҳеҷ гоҳ намемирад."
+
+msgid "A living cell stays alive with %1 living neighbors. Otherwise it dies."
+msgstr "Ҳуҷайраи зинда бо %1 ҳамсояи зинда зинда мемонад. Вагарна мемирад."
+
+msgid "How the world works"
+msgstr "Ҷаҳон чӣ тавр кор мекунад"
+
+msgid "Birth"
+msgstr "Таваллуд"
+
+msgid "The right number of neighbors brings an empty spot to life."
+msgstr "Шумораи дурусти ҳамсояҳо ба ҷойи холӣ ҷон мебахшад."
+
+msgid "Staying alive"
+msgstr "Зинда мондан"
+
+msgid "With enough company, a cell lives on."
+msgstr "Бо ҳамроҳони кофӣ ҳуҷайра зиндагиро давом медиҳад."
+
+msgid "Dying"
+msgstr "Марг"
+
+msgid "Too lonely or too crowded, and it dies."
+msgstr "Агар хеле танҳо ё хеле дар танг бошад, мемирад."
+
+msgid "In every step, each cell counts how many of the 8 cells around it are alive. A rule is simply a list of which numbers mean birth and which mean staying alive. The pictures show Classic Life."
+msgstr "Дар ҳар қадам ҳар ҳуҷайра мешуморад, ки аз 8 ҳуҷайраи гирдаш чандтоаш зинда аст. Қоида танҳо рӯйхатест, ки кадом шумораҳо таваллуд ва кадомаш зинда мондан аст. Тасвирҳо Ҳаёти классикиро нишон медиҳанд."
+
+msgid "Choose a rule"
+msgstr "Қоидаро интихоб кунед"
+
+msgctxt "%1 is the name of a rule"
+msgid "%1 in words"
+msgstr "%1 бо калимаҳо"
+
+msgid "Your own rule in words"
+msgstr "Қоидаи худи шумо бо калимаҳо"
+
+msgctxt "%1 is a sentence about how a rule behaves"
+msgid "What to expect: %1"
+msgstr "Чиро интизор шудан мумкин: %1"
+
+msgid "Make your own rule"
+msgstr "Қоидаи худро созед"
+
+msgid "Switch the numbers on and off and watch the preview above. In each picture the middle square is the cell itself, and the filled dots are its living neighbors."
+msgstr "Рақамҳоро фаъол ва хомӯш кунед ва пешнамоиши болоро бинед. Дар ҳар тасвир квадрати мобайнӣ худи ҳуҷайра аст ва нуқтаҳои пур ҳамсояҳои зиндаи он."
+
+msgid "A new cell is born when it has this many living neighbors:"
+msgstr "Ҳуҷайраи нав бо ин қадар ҳамсояи зинда таваллуд мешавад:"
+
+msgid "Born with %1 living neighbor"
+msgid_plural "Born with %1 living neighbors"
+msgstr[0] "Бо %1 ҳамсояи зинда таваллуд мешавад"
+msgstr[1] "Бо %1 ҳамсояи зинда таваллуд мешавад"
+
+msgid "A living cell stays alive when it has this many living neighbors:"
+msgstr "Ҳуҷайраи зинда бо ин қадар ҳамсояи зинда зинда мемонад:"
+
+msgid "Stays alive with %1 living neighbor"
+msgid_plural "Stays alive with %1 living neighbors"
+msgstr[0] "Бо %1 ҳамсояи зинда мемонад"
+msgstr[1] "Бо %1 ҳамсояи зинда мемонад"
+
+msgid "Good to know"
+msgstr "Донистанаш хуб аст"
+
+msgid "Gliders, guns and the other ready-made patterns are built for Classic Life. With another rule, Konway adds small random groups instead."
+msgstr "Глайдерҳо, тӯпҳо ва дигар нақшҳои тайёр барои Ҳаёти классикӣ сохта шудаанд. Бо қоидаи дигар Konway ба ҷойи онҳо гурӯҳҳои хурди тасодуфӣ илова мекунад."
+
+msgid "Back to Classic Life"
+msgstr "Бозгашт ба Ҳаёти классикӣ"
+
+msgid "Rule code"
+msgstr "Рамзи қоида"
+
+msgid "The usual short form, for rules you find online: birth numbers after B, staying-alive numbers after S."
+msgstr "Шакли кӯтоҳи маъмулии қоидаҳое, ки дар интернет меёбед: рақамҳои таваллуд пас аз B, рақамҳои зинда мондан пас аз S."
+
+msgid "Not a valid code, so the rule stays as it is. It should look like B3/S23."
+msgstr "Рамз дуруст нест, бинобар ин қоида ҳамон тавр мемонад. Он бояд мисли B3/S23 бошад."
+
+msgctxt "description of the wallpaper"
+msgid "Conway's Game of Life as a live wallpaper, simulated on the GPU."
+msgstr "Бозии ҳаёти Конвей ҳамчун тасвири заминаи зинда, ки дар корти графикӣ ҳисоб мешавад."

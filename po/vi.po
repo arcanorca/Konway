@@ -1,0 +1,854 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Konway\n"
+"Report-Msgid-Bugs-To: \n"
+"Language: vi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Konway needs hardware-accelerated graphics (OpenGL or Vulkan), but Plasma is using software rendering on this system."
+msgstr "Konway cần đồ họa được tăng tốc phần cứng (OpenGL hoặc Vulkan), nhưng Plasma đang dùng kết xuất phần mềm trên hệ thống này."
+
+msgctxt "percentage"
+msgid "%1%"
+msgstr "%1%"
+
+msgctxt "@title:tab"
+msgid "Start"
+msgstr "Bắt đầu"
+
+msgctxt "@title:tab"
+msgid "Look"
+msgstr "Diện mạo"
+
+msgctxt "@title:tab"
+msgid "Life"
+msgstr "Sự sống"
+
+msgctxt "@title:tab"
+msgid "Rules"
+msgstr "Quy tắc"
+
+msgctxt "@title:tab"
+msgid "Comfort"
+msgstr "Dễ chịu"
+
+msgctxt "@title:tab"
+msgid "Power"
+msgstr "Năng lượng"
+
+msgid "Live preview at real size"
+msgstr "Xem thử trực tiếp ở kích thước thật"
+
+msgid "Show advanced settings"
+msgstr "Hiện các thiết lập nâng cao"
+
+msgid "Reset This Tab"
+msgstr "Đặt lại thẻ này"
+
+msgid "Reset All…"
+msgstr "Đặt lại tất cả…"
+
+msgid "Reset all settings?"
+msgstr "Đặt lại mọi thiết lập?"
+
+msgid "Every Konway setting returns to its original value. Nothing changes on the desktop until you press Apply."
+msgstr "Mọi thiết lập của Konway sẽ trở về giá trị ban đầu. Trên bàn làm việc chưa có gì thay đổi cho đến khi bạn bấm “Áp dụng”."
+
+msgid "Gliders"
+msgstr "Tàu lượn"
+
+msgid "Spaceships"
+msgstr "Phi thuyền"
+
+msgid "Growth seeds"
+msgstr "Hạt giống tăng trưởng"
+
+msgid "Blinkers"
+msgstr "Đèn nháy"
+
+msgid "Glider guns"
+msgstr "Súng bắn tàu lượn"
+
+msgid "Still shapes"
+msgstr "Hình đứng yên"
+
+msgid "Small shapes that cross the screen."
+msgstr "Những hình nhỏ băng qua màn hình."
+
+msgid "Travelers"
+msgstr "Lữ khách"
+
+msgid "A few cells that grow into a crowd."
+msgstr "Vài tế bào lớn dần thành cả đám đông."
+
+msgid "One may appear when a world starts, firing gliders."
+msgstr "Khi một thế giới bắt đầu, có thể xuất hiện một khẩu bắn ra tàu lượn."
+
+msgid "Larger travelers."
+msgstr "Lữ khách lớn hơn."
+
+msgid "Stay in place and pulse."
+msgstr "Ở yên tại chỗ và nhịp đập đều."
+
+msgid "Fire gliders without end."
+msgstr "Bắn tàu lượn không ngừng."
+
+msgid "Quiet shapes that never change."
+msgstr "Những hình yên tĩnh không bao giờ thay đổi."
+
+msgid "Very quiet"
+msgstr "Rất yên tĩnh"
+
+msgid "Calm"
+msgstr "Yên tĩnh"
+
+msgid "Moderate"
+msgstr "Vừa phải"
+
+msgid "Busy"
+msgstr "Nhộn nhịp"
+
+msgid "Very busy"
+msgstr "Rất nhộn nhịp"
+
+msgid "Pace"
+msgstr "Nhịp độ"
+
+msgid "Speed"
+msgstr "Tốc độ"
+
+msgid "How often the world takes a step. 1 to 3 is relaxing, above 6 is lively."
+msgstr "Thế giới tiến một bước thường xuyên đến mức nào. Từ 1 đến 3 là thư giãn, trên 6 là sôi động."
+
+msgctxt "simulation steps per second"
+msgid "%1 per second"
+msgstr "%1 mỗi giây"
+
+msgctxt "speed"
+msgid "Slow"
+msgstr "Chậm"
+
+msgctxt "speed"
+msgid "Fast"
+msgstr "Nhanh"
+
+msgid "Keeping the world alive"
+msgstr "Giữ cho thế giới sống"
+
+msgid "Add new life"
+msgstr "Thêm sự sống mới"
+
+msgid "Left alone, every world calms down in the end. Konway can add new cells to keep it going."
+msgstr "Nếu để mặc, thế giới nào rồi cũng lắng xuống. Konway có thể thêm tế bào mới để nó tiếp tục."
+
+msgid "How much"
+msgstr "Bao nhiêu"
+
+msgid "Higher values refill quiet areas sooner."
+msgstr "Giá trị càng cao thì vùng yên tĩnh càng sớm được lấp đầy."
+
+msgctxt "amount of new life"
+msgid "Quiet"
+msgstr "Yên tĩnh"
+
+msgctxt "amount of new life"
+msgid "Busy"
+msgstr "Nhộn nhịp"
+
+msgid "Where"
+msgstr "Ở đâu"
+
+msgid "Konway looks for areas that have gone quiet and adds life there."
+msgstr "Konway tìm những vùng đã lắng xuống và thêm sự sống vào đó."
+
+msgid "New cells arrive at random places on a timer, as in older versions of Konway."
+msgstr "Tế bào mới đến những chỗ ngẫu nhiên theo định kỳ, như ở các phiên bản Konway cũ."
+
+msgid "Quiet Areas"
+msgstr "Vùng yên tĩnh"
+
+msgid "Anywhere"
+msgstr "Bất cứ đâu"
+
+msgid "Check every"
+msgstr "Kiểm tra mỗi"
+
+msgctxt "seconds"
+msgid "%1 s"
+msgstr "%1 giây"
+
+msgid "Refill below"
+msgstr "Thêm khi dưới"
+
+msgid "New life arrives when fewer parts of the screen than this have living cells."
+msgstr "Sự sống mới xuất hiện khi phần màn hình có tế bào sống ít hơn mức này."
+
+msgid "Surprise chance"
+msgstr "Cơ hội bất ngờ"
+
+msgid "Chance that a check adds something even when the screen is full enough."
+msgstr "Khả năng một lần kiểm tra vẫn thêm gì đó dù màn hình đã đủ đầy."
+
+msgid "What may appear"
+msgstr "Những gì có thể xuất hiện"
+
+msgid "Small random groups. Gliders and other ready-made patterns need the Classic Life rule, which you can choose on the Rules tab."
+msgstr "Các nhóm nhỏ ngẫu nhiên. Tàu lượn và các mẫu có sẵn khác cần quy tắc “Sự sống cổ điển”, có thể chọn ở thẻ “Quy tắc”."
+
+msgid "Pattern choice"
+msgstr "Lựa chọn mẫu"
+
+msgid "Mixed"
+msgstr "Trộn lẫn"
+
+msgid "Famous patterns"
+msgstr "Mẫu nổi tiếng"
+
+msgid "Small patterns"
+msgstr "Mẫu nhỏ"
+
+msgid "Extra growth seeds"
+msgstr "Thêm hạt giống tăng trưởng"
+
+msgid "Chance that a growth seed is chosen instead of another pattern."
+msgstr "Khả năng một hạt giống tăng trưởng được chọn thay cho mẫu khác."
+
+msgid "Largest pattern"
+msgstr "Mẫu lớn nhất"
+
+msgid "Patterns wider or taller than this are left out."
+msgstr "Những mẫu rộng hơn hoặc cao hơn mức này sẽ bị bỏ qua."
+
+msgid "cells"
+msgstr "tế bào"
+
+msgid "No size limit"
+msgstr "Không giới hạn kích thước"
+
+msgid "Mouse"
+msgstr "Chuột"
+
+msgid "Draw on the desktop"
+msgstr "Vẽ trên bàn làm việc"
+
+msgid "Click to release a glider, or hold and drag to paint living cells."
+msgstr "Bấm để thả một tàu lượn, hoặc giữ và kéo để vẽ tế bào sống."
+
+msgid "Brush size"
+msgstr "Kích thước cọ"
+
+msgid "World"
+msgstr "Thế giới"
+
+msgid "Endless edges"
+msgstr "Cạnh vô tận"
+
+msgid "What leaves the screen on one side comes back on the other."
+msgstr "Thứ gì rời màn hình ở một bên sẽ quay lại từ bên kia."
+
+msgid "Shapes break up when they reach the edge of the screen."
+msgstr "Các hình tan rã khi chạm tới cạnh màn hình."
+
+msgid "Cells at the start"
+msgstr "Tế bào lúc bắt đầu"
+
+msgid "This is very crowded. Most cells will die in the first few steps."
+msgstr "Quá đông đúc. Phần lớn tế bào sẽ chết trong vài bước đầu."
+
+msgid "How much of the screen is filled when a new world begins."
+msgstr "Bao nhiêu phần màn hình được lấp đầy khi thế giới mới bắt đầu."
+
+msgid "Pattern library"
+msgstr "Thư viện mẫu"
+
+msgid "%1 patterns collected by Game of Life fans. Release one on the desktop to see it at work."
+msgstr "%1 mẫu do những người yêu thích Trò chơi sự sống sưu tầm. Hãy thả một mẫu lên bàn làm việc để xem nó hoạt động."
+
+msgid "Kind of pattern"
+msgstr "Loại mẫu"
+
+msgid "All kinds"
+msgstr "Mọi loại"
+
+msgctxt "pattern kind, width and height"
+msgid "%1, %2 × %3 cells"
+msgstr "%1, %2 × %3 tế bào"
+
+msgid "Release"
+msgstr "Thả"
+
+msgid "No patterns match"
+msgstr "Không có mẫu phù hợp"
+
+msgid "Classic"
+msgstr "Cổ điển"
+
+msgid "Crisp cells in the colors you choose."
+msgstr "Tế bào sắc nét với màu bạn chọn."
+
+msgid "Flow"
+msgstr "Dòng chảy"
+
+msgid "Soft shapes with colors that drift slowly across the screen."
+msgstr "Những hình mềm mại với màu sắc trôi chậm trên màn hình."
+
+msgid "Every cell is a woven knot, colored by its family."
+msgstr "Mỗi tế bào là một nút dệt mang màu của gia đình nó."
+
+msgid "Kilim"
+msgstr "Kilim"
+
+msgctxt "dark red natural dye"
+msgid "Madder"
+msgstr "Đỏ thiên thảo"
+
+msgctxt "dark blue natural dye"
+msgid "Indigo"
+msgstr "Chàm"
+
+msgctxt "undyed light wool"
+msgid "Wool"
+msgstr "Len"
+
+msgctxt "woven pattern"
+msgid "Diamonds"
+msgstr "Hình thoi"
+
+msgctxt "woven pattern"
+msgid "Combs"
+msgstr "Răng lược"
+
+msgctxt "woven pattern"
+msgid "Hooks"
+msgstr "Móc câu"
+
+msgctxt "woven pattern"
+msgid "Branches"
+msgstr "Cành cây"
+
+msgctxt "woven pattern"
+msgid "Hexagons"
+msgstr "Lục giác"
+
+msgctxt "woven pattern"
+msgid "Crosses"
+msgstr "Chữ thập"
+
+msgctxt "woven pattern"
+msgid "Dancers"
+msgstr "Người múa"
+
+msgctxt "woven pattern"
+msgid "Stars"
+msgstr "Ngôi sao"
+
+msgctxt "woven pattern"
+msgid "Plain"
+msgstr "Trơn"
+
+msgid "Look"
+msgstr "Diện mạo"
+
+msgid "Color comes from"
+msgstr "Màu đến từ"
+
+msgid "Each cell inherits the color of the cells it was born from, so groups stay recognizable."
+msgstr "Mỗi tế bào thừa hưởng màu của những tế bào sinh ra nó, nên vẫn nhận ra được từng nhóm."
+
+msgid "Colors lie across the screen like light, and cells take the color of the place they are in."
+msgstr "Màu trải trên màn hình như ánh sáng, và tế bào mang màu của nơi nó đang ở."
+
+msgctxt "color comes from"
+msgid "Place"
+msgstr "Vị trí"
+
+msgctxt "color comes from"
+msgid "Family"
+msgstr "Gia đình"
+
+msgid "Dye"
+msgstr "Thuốc nhuộm"
+
+msgid "The natural dye that sets the ground and yarn colors."
+msgstr "Thuốc nhuộm tự nhiên quyết định màu nền và màu sợi."
+
+msgid "Pattern"
+msgstr "Hoa văn"
+
+msgid "The motif woven into the ground. It stays still while the cells live on top of it."
+msgstr "Họa tiết dệt vào nền. Nó đứng yên, còn các tế bào sống bên trên."
+
+msgid "Smooth changes"
+msgstr "Thay đổi mượt mà"
+
+msgid "Cells grow and fade instead of switching at once. Turn it off to save power."
+msgstr "Tế bào lớn lên và mờ dần thay vì đổi ngay lập tức. Tắt đi để tiết kiệm năng lượng."
+
+msgid "Colors"
+msgstr "Màu sắc"
+
+msgid "Show All %1 Palettes"
+msgstr "Hiện tất cả %1 bảng màu"
+
+msgid "Show Fewer"
+msgstr "Hiện ít hơn"
+
+msgid "Your own colors"
+msgstr "Màu của riêng bạn"
+
+msgid "Change any of the three to make your own palette."
+msgstr "Đổi bất kỳ màu nào trong ba màu để tạo bảng màu của riêng bạn."
+
+msgid "You are using your own palette."
+msgstr "Bạn đang dùng bảng màu của riêng mình."
+
+msgid "Color of living cells"
+msgstr "Màu của tế bào sống"
+
+msgid "Living"
+msgstr "Sống"
+
+msgid "Color of empty cells"
+msgstr "Màu của tế bào trống"
+
+msgid "Empty"
+msgstr "Trống"
+
+msgid "Color behind the cells"
+msgstr "Màu phía sau tế bào"
+
+msgid "Ground"
+msgstr "Nền"
+
+msgid "Cells"
+msgstr "Tế bào"
+
+msgid "Cell size"
+msgstr "Kích thước tế bào"
+
+msgid "Large cells look bold and calm. Small ones leave room for bigger patterns but need more power."
+msgstr "Tế bào lớn trông rõ ràng và bình lặng. Tế bào nhỏ chừa chỗ cho mẫu lớn hơn nhưng tốn nhiều năng lượng hơn."
+
+msgctxt "size in pixels"
+msgid "%1 px"
+msgstr "%1 px"
+
+msgctxt "cell size"
+msgid "Tiny"
+msgstr "Tí hon"
+
+msgctxt "cell size"
+msgid "Large"
+msgstr "Lớn"
+
+msgid "Shape"
+msgstr "Hình dạng"
+
+msgid "Squares"
+msgstr "Hình vuông"
+
+msgid "Dots"
+msgstr "Chấm tròn"
+
+msgid "Dots on a Grid"
+msgstr "Chấm tròn trên lưới"
+
+msgid "Leave a trail"
+msgstr "Để lại vệt"
+
+msgid "Cells fade away when they die instead of vanishing."
+msgstr "Tế bào mờ dần khi chết thay vì biến mất."
+
+msgid "Trail length"
+msgstr "Độ dài vệt"
+
+msgid "%1 step"
+msgid_plural "%1 steps"
+msgstr[0] "%1 bước"
+
+msgid "Off"
+msgstr "Tắt"
+
+msgid "Slight"
+msgstr "Nhẹ"
+
+msgid "Deep"
+msgstr "Sâu"
+
+msgid "Gentle"
+msgstr "Êm dịu"
+
+msgid "Zen mode"
+msgstr "Chế độ thiền"
+
+msgid "Make the world calmer"
+msgstr "Làm thế giới bình lặng hơn"
+
+msgid "Softer movement, longer trails and gentler new life. The Zen profile turns this on too."
+msgstr "Chuyển động mềm hơn, vệt dài hơn và sự sống mới nhẹ nhàng hơn. Hồ sơ “Thiền” cũng bật tính năng này."
+
+msgid "Breathing"
+msgstr "Hơi thở"
+
+msgid "The speed rises and falls slowly, like breath."
+msgstr "Tốc độ tăng giảm chậm rãi như hơi thở."
+
+msgid "Long, soft trails"
+msgstr "Vệt dài và mềm"
+
+msgid "Gentle new life"
+msgstr "Sự sống mới nhẹ nhàng"
+
+msgid "Mostly drifting gliders instead of sudden crowds."
+msgstr "Chủ yếu là tàu lượn trôi qua thay vì những đám đông bất ngờ."
+
+msgid "Dim in the evening"
+msgstr "Tối dần vào buổi tối"
+
+msgid "Darkens the wallpaper during the hours you choose."
+msgstr "Làm tối ảnh nền trong những giờ bạn chọn."
+
+msgid "How dark"
+msgstr "Tối đến mức nào"
+
+msgid "The preview above shows it now, whatever the time."
+msgstr "Phần xem thử ở trên hiển thị ngay bây giờ, bất kể mấy giờ."
+
+msgid "Hours"
+msgstr "Giờ"
+
+msgid "Both times are the same, so the wallpaper never dims."
+msgstr "Hai mốc giờ giống nhau nên ảnh nền không bao giờ tối đi."
+
+msgid "Dimming starts at"
+msgstr "Bắt đầu tối lúc"
+
+msgid "Dimming ends at"
+msgstr "Hết tối lúc"
+
+msgid "Easy on the eyes"
+msgstr "Dịu mắt"
+
+msgid "Reduce contrast and flicker"
+msgstr "Giảm tương phản và nhấp nháy"
+
+msgid "Softens the colors, keeps the speed at 12 steps per second or less, and adds new life more slowly. This lowers the strain of flashing cells but is not a medical safeguard."
+msgstr "Làm dịu màu sắc, giữ tốc độ không quá 12 bước mỗi giây và thêm sự sống mới chậm hơn. Cách này giảm mỏi mắt do tế bào nhấp nháy nhưng không phải là biện pháp bảo vệ y tế."
+
+msgid "Contrast"
+msgstr "Tương phản"
+
+msgid "Color strength"
+msgstr "Độ đậm của màu"
+
+msgid "Slow it down further"
+msgstr "Làm chậm hơn nữa"
+
+msgid "Share of normal speed"
+msgstr "Tỉ lệ so với tốc độ thường"
+
+msgid "Slow and soft, with large cells. For a calm background."
+msgstr "Chậm và mềm, với tế bào lớn. Dành cho một nền yên bình."
+
+msgid "Zen"
+msgstr "Thiền"
+
+msgid "Always something going on, never in the way. A good start."
+msgstr "Luôn có điều gì đó diễn ra mà không bao giờ vướng víu. Khởi đầu tốt."
+
+msgid "Balanced"
+msgstr "Cân bằng"
+
+msgid "Lively"
+msgstr "Sôi động"
+
+msgid "Small, quick cells and a busy screen."
+msgstr "Tế bào nhỏ, nhanh và một màn hình nhộn nhịp."
+
+msgid "Choose a profile"
+msgstr "Chọn một hồ sơ"
+
+msgid "A profile sets speed, cell size and activity in one go. You can fine-tune everything on the other tabs."
+msgstr "Hồ sơ đặt tốc độ, kích thước tế bào và mức hoạt động cùng một lúc. Bạn có thể tinh chỉnh mọi thứ ở các thẻ khác."
+
+msgid "%1 step per second"
+msgid_plural "%1 steps per second"
+msgstr[0] "%1 bước mỗi giây"
+
+msgid "You are using your own mix. Choosing a profile replaces its speed, cell size and activity."
+msgstr "Bạn đang dùng cách phối riêng. Chọn hồ sơ sẽ thay thế tốc độ, kích thước tế bào và mức hoạt động."
+
+msgid "Start a new world"
+msgstr "Bắt đầu thế giới mới"
+
+msgid "Clears the desktop and scatters new cells, right away."
+msgstr "Dọn sạch bàn làm việc và rải tế bào mới ngay lập tức."
+
+msgid "New World"
+msgstr "Thế giới mới"
+
+msgid "Clock"
+msgstr "Đồng hồ"
+
+msgid "Show a clock in the middle of the world"
+msgstr "Hiện đồng hồ ở giữa thế giới"
+
+msgid "Drawn from cells. Life flows around it and never covers it."
+msgstr "Được vẽ bằng tế bào. Sự sống chảy quanh và không bao giờ che khuất nó."
+
+msgid "Size"
+msgstr "Kích thước"
+
+msgctxt "clock size, e.g. 4 of 7"
+msgid "%1 of %2"
+msgstr "%1 trên %2"
+
+msgid "Hour format"
+msgstr "Định dạng giờ"
+
+msgid "24-hour"
+msgstr "24 giờ"
+
+msgid "12-hour"
+msgstr "12 giờ"
+
+msgid "Show AM or PM"
+msgstr "Hiện AM hoặc PM"
+
+msgid "Two digits for the hour, as in 09:05"
+msgstr "Hai chữ số cho giờ, như 09:05"
+
+msgid "Keep time while Konway is paused"
+msgstr "Giữ đúng giờ khi Konway tạm dừng"
+
+msgid "Language"
+msgstr "Ngôn ngữ"
+
+msgid "Language of Konway"
+msgstr "Ngôn ngữ của Konway"
+
+msgid "Changes only Konway's texts. The rest of your system stays as it is."
+msgstr "Chỉ thay đổi chữ của Konway. Phần còn lại của hệ thống giữ nguyên."
+
+msgid "System language (%1)"
+msgstr "Ngôn ngữ hệ thống (%1)"
+
+msgid "Pause to save power"
+msgstr "Tạm dừng để tiết kiệm năng lượng"
+
+msgid "Pause when windows cover the desktop"
+msgstr "Tạm dừng khi cửa sổ che bàn làm việc"
+
+msgid "There is no point in drawing what you cannot see. Konway stops and keeps its last picture until the desktop is visible again."
+msgstr "Vẽ những gì bạn không thấy thì chẳng để làm gì. Konway dừng lại và giữ hình cuối cùng cho đến khi bàn làm việc hiện ra trở lại."
+
+msgid "Pause once this much is covered"
+msgstr "Tạm dừng khi bị che chừng này"
+
+msgid "Konway pauses only when windows cover the whole screen."
+msgstr "Konway chỉ tạm dừng khi cửa sổ che toàn bộ màn hình."
+
+msgid "Konway keeps running until windows cover %1% of the screen, like the one in the picture. Smaller windows never stop it."
+msgstr "Konway tiếp tục chạy cho đến khi cửa sổ che %1% màn hình, như cửa sổ trong hình. Cửa sổ nhỏ hơn không bao giờ làm nó dừng."
+
+msgid "All windows open on the same screen count together, and a maximized window counts as the whole screen. Minimized windows and panels do not count. While you are on the desktop or a panel, Konway keeps running."
+msgstr "Mọi cửa sổ đang mở trên cùng màn hình được tính gộp, và một cửa sổ phóng to hết cỡ được tính là cả màn hình. Cửa sổ thu nhỏ và bảng không được tính. Khi bạn đang ở bàn làm việc hoặc bảng, Konway vẫn chạy."
+
+msgid "Also pause whenever you use another app"
+msgstr "Tạm dừng cả khi bạn dùng ứng dụng khác"
+
+msgid "Stops as soon as any window has the focus, however small it is. Konway then runs only while you are on the desktop or a panel."
+msgstr "Dừng ngay khi có bất kỳ cửa sổ nào được chọn, dù nhỏ đến đâu. Khi đó Konway chỉ chạy lúc bạn ở bàn làm việc hoặc bảng."
+
+msgid "Fine-tuning"
+msgstr "Tinh chỉnh"
+
+msgid "Coarser world"
+msgstr "Thế giới thô hơn"
+
+msgid "Makes every cell this many times larger, so there is less to compute. The Cell size setting stays as it is."
+msgstr "Phóng to mỗi tế bào lên chừng này lần để bớt phải tính toán. Thiết lập “Kích thước tế bào” giữ nguyên."
+
+msgctxt "multiplier"
+msgid "%1×"
+msgstr "%1×"
+
+msgid "Wake up only as often as needed"
+msgstr "Chỉ thức dậy khi cần"
+
+msgid "Matches Konway's internal timer to the speed you chose. Best left on."
+msgstr "Khớp bộ hẹn giờ bên trong Konway với tốc độ bạn chọn. Nên để bật."
+
+msgid "Timer rate"
+msgstr "Tần suất bộ hẹn giờ"
+
+msgid "How many times per second Konway checks whether a step is due."
+msgstr "Mỗi giây Konway kiểm tra bao nhiêu lần xem đã đến lúc tiến một bước chưa."
+
+msgid "Show technical details on the desktop"
+msgstr "Hiện chi tiết kỹ thuật trên bàn làm việc"
+
+msgid "Adds an overlay and writes to the system log. Useful when you report a problem."
+msgstr "Thêm một lớp thông tin và ghi vào nhật ký hệ thống. Hữu ích khi bạn báo lỗi."
+
+msgid "Classic Life"
+msgstr "Sự sống cổ điển"
+
+msgid "Conway's original. Gliders travel, small groups blink, crowds rise and calm down again."
+msgstr "Nguyên bản của Conway. Tàu lượn di chuyển, nhóm nhỏ nhấp nháy, đám đông lớn lên rồi lại lắng xuống."
+
+msgid "Konway is made for this one"
+msgstr "Konway được làm ra cho quy tắc này"
+
+msgid "High Life"
+msgstr "High Life"
+
+msgid "Like Classic Life, but a little more fertile. Some shapes copy themselves."
+msgstr "Giống sự sống cổ điển nhưng sinh sôi hơn một chút. Vài hình tự sao chép chính mình."
+
+msgid "Day & Night"
+msgstr "Ngày và đêm"
+
+msgid "Cells gather into large islands with restless shores."
+msgstr "Tế bào tụ thành những hòn đảo lớn với bờ biển không yên."
+
+msgid "Maze"
+msgstr "Mê cung"
+
+msgid "Corridors grow until they fill the screen, then almost everything stands still."
+msgstr "Các hành lang lớn dần cho đến khi lấp đầy màn hình, rồi gần như mọi thứ đứng yên."
+
+msgid "Lace"
+msgstr "Ren"
+
+msgid "Cells never die. A lace pattern spreads until there is no room left."
+msgstr "Tế bào không bao giờ chết. Hoa văn ren lan ra cho đến khi hết chỗ."
+
+msgid "Sparks"
+msgstr "Tia lửa"
+
+msgid "Every cell lives for a single step, so the screen keeps bursting."
+msgstr "Mỗi tế bào chỉ sống một bước, nên màn hình liên tục lóe sáng."
+
+msgid "Flickers strongly"
+msgstr "Nhấp nháy mạnh"
+
+msgid "Everything dies out. Only the new cells Konway adds will show up briefly."
+msgstr "Mọi thứ đều lụi tàn. Chỉ những tế bào mới do Konway thêm sẽ hiện ra trong chốc lát."
+
+msgid "The screen flickers strongly. This is tiring to look at and can be risky for people sensitive to flashing light."
+msgstr "Màn hình nhấp nháy mạnh. Nhìn lâu sẽ mỏi mắt và có thể nguy hiểm cho người nhạy cảm với ánh sáng nhấp nháy."
+
+msgid "Cells fill almost the whole screen and stay."
+msgstr "Tế bào lấp đầy gần như cả màn hình và ở lại."
+
+msgid "After a while almost everything stands still."
+msgstr "Sau một lúc, gần như mọi thứ đứng yên."
+
+msgid "Life settles down, with a little movement here and there."
+msgstr "Sự sống lắng xuống, đây đó còn chút chuyển động."
+
+msgid "The world stays in motion."
+msgstr "Thế giới luôn chuyển động."
+
+msgctxt "list of numbers, %1 is '2, 3' and %2 is the last one"
+msgid "%1 or %2"
+msgstr "%1 hoặc %2"
+
+msgid "An empty spot always stays empty."
+msgstr "Chỗ trống luôn luôn trống."
+
+msgid "A new cell is born on an empty spot when exactly %1 of the 8 neighbors are alive."
+msgstr "Một tế bào mới sinh ra ở chỗ trống khi đúng %1 trong 8 hàng xóm còn sống."
+
+msgid "Every living cell dies in the next step."
+msgstr "Mọi tế bào sống đều chết ở bước tiếp theo."
+
+msgid "A living cell never dies."
+msgstr "Tế bào sống không bao giờ chết."
+
+msgid "A living cell stays alive with %1 living neighbors. Otherwise it dies."
+msgstr "Tế bào sống tiếp tục sống khi có %1 hàng xóm còn sống. Nếu không, nó chết."
+
+msgid "How the world works"
+msgstr "Thế giới hoạt động thế nào"
+
+msgid "Birth"
+msgstr "Sinh ra"
+
+msgid "The right number of neighbors brings an empty spot to life."
+msgstr "Đúng số hàng xóm sẽ đem sự sống đến chỗ trống."
+
+msgid "Staying alive"
+msgstr "Sống tiếp"
+
+msgid "With enough company, a cell lives on."
+msgstr "Có đủ bạn bè, tế bào sẽ sống tiếp."
+
+msgid "Dying"
+msgstr "Chết đi"
+
+msgid "Too lonely or too crowded, and it dies."
+msgstr "Quá cô đơn hoặc quá chật chội, và nó chết."
+
+msgid "In every step, each cell counts how many of the 8 cells around it are alive. A rule is simply a list of which numbers mean birth and which mean staying alive. The pictures show Classic Life."
+msgstr "Ở mỗi bước, mỗi tế bào đếm xem có bao nhiêu trong 8 tế bào xung quanh còn sống. Quy tắc chỉ đơn giản là danh sách những số nào nghĩa là sinh ra và những số nào nghĩa là sống tiếp. Các hình minh họa sự sống cổ điển."
+
+msgid "Choose a rule"
+msgstr "Chọn một quy tắc"
+
+msgctxt "%1 is the name of a rule"
+msgid "%1 in words"
+msgstr "%1 bằng lời"
+
+msgid "Your own rule in words"
+msgstr "Quy tắc của bạn bằng lời"
+
+msgctxt "%1 is a sentence about how a rule behaves"
+msgid "What to expect: %1"
+msgstr "Điều sẽ xảy ra: %1"
+
+msgid "Make your own rule"
+msgstr "Tạo quy tắc của riêng bạn"
+
+msgid "Switch the numbers on and off and watch the preview above. In each picture the middle square is the cell itself, and the filled dots are its living neighbors."
+msgstr "Bật tắt các con số và xem phần xem thử ở trên. Trong mỗi hình, ô vuông ở giữa là chính tế bào đó, các chấm tô đặc là hàng xóm còn sống."
+
+msgid "A new cell is born when it has this many living neighbors:"
+msgstr "Tế bào mới sinh ra khi có chừng này hàng xóm còn sống:"
+
+msgid "Born with %1 living neighbor"
+msgid_plural "Born with %1 living neighbors"
+msgstr[0] "Sinh ra khi có %1 hàng xóm còn sống"
+
+msgid "A living cell stays alive when it has this many living neighbors:"
+msgstr "Tế bào sống tiếp tục sống khi có chừng này hàng xóm còn sống:"
+
+msgid "Stays alive with %1 living neighbor"
+msgid_plural "Stays alive with %1 living neighbors"
+msgstr[0] "Sống tiếp khi có %1 hàng xóm còn sống"
+
+msgid "Good to know"
+msgstr "Nên biết"
+
+msgid "Gliders, guns and the other ready-made patterns are built for Classic Life. With another rule, Konway adds small random groups instead."
+msgstr "Tàu lượn, súng và các mẫu có sẵn khác được làm cho sự sống cổ điển. Với quy tắc khác, Konway thêm các nhóm nhỏ ngẫu nhiên thay vào đó."
+
+msgid "Back to Classic Life"
+msgstr "Trở về sự sống cổ điển"
+
+msgid "Rule code"
+msgstr "Mã quy tắc"
+
+msgid "The usual short form, for rules you find online: birth numbers after B, staying-alive numbers after S."
+msgstr "Dạng viết tắt thông dụng cho các quy tắc bạn tìm thấy trên mạng: số sinh ra sau B, số sống tiếp sau S."
+
+msgid "Not a valid code, so the rule stays as it is. It should look like B3/S23."
+msgstr "Mã không hợp lệ nên quy tắc giữ nguyên. Mã phải có dạng như B3/S23."
+
+msgctxt "description of the wallpaper"
+msgid "Conway's Game of Life as a live wallpaper, simulated on the GPU."
+msgstr "Trò chơi sự sống của Conway làm ảnh nền động, mô phỏng trên card đồ họa."
