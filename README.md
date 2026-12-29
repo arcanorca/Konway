@@ -12,7 +12,7 @@ Conway's Game of Life as a live wallpaper for KDE Plasma 6. The simulation runs 
 
 Life has four short rules and no goal. A few cells can settle into a still shape within seconds, or keep a whole screen busy for an hour. Konway puts that on your desktop, and gently adds new cells when the screen goes quiet.
 
-All pictures here were recorded in a Plasma 6.6 session. For the looks below, the cells are a little larger than the default.
+All pictures here were recorded in a Plasma 6.6 session. In the recordings of the looks, the cells are a little larger than the default.
 
 ## Looks
 
