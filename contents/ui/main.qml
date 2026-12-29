@@ -120,6 +120,7 @@ WallpaperItem {
     property string cfgVisualStyle: Looks.normalizeStyle(cfgString("visualStyle", "Classic"))
     property string cfgFlowColorSource: cfgString("flowColorSource", "Place")
     property string cfgKilimDye: cfgString("kilimDye", "Madder")
+    property string cfgKilimPattern: cfgString("kilimPattern", "Diamond")
     property bool cfgSmoothMotion: cfgBool("smoothMotion", true)
     // Flow and Kilim colour cells by lineage, which the step shader only tracks on request.
     property bool livingLook: cfgVisualStyle !== "Classic"
@@ -1948,6 +1949,7 @@ WallpaperItem {
         gridSize: Qt.vector2d(simGridWidth, simGridHeight)
         colorFromKin: cfgFlowColorSource === "Family"
         dye: cfgKilimDye
+        pattern: cfgKilimPattern
         smoothMotion: cfgSmoothMotion
         stepsPerSecond: effectiveTps
         contrast: cfgPhotoSafe ? cfgSafeContrast : 1.0

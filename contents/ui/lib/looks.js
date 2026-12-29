@@ -9,12 +9,23 @@ var kilimDyes = ({
     "Wool": { "ground": "#E8DEC8", "yarns": ["#5C3B2B", "#BC4230", "#2F5F94", "#5F8F50", "#D4912C"] }
 })
 
+// Ground patterns of Kilim, drawn in tools/motifs. "Plain" has none.
+var kilimPatterns = ["Diamond", "Comb", "Hook", "Branch", "Hexagon", "Cross", "Dancers", "Star", "Plain"];
+
 function normalizeStyle(style) {
     return styles.indexOf(style) >= 0 ? style : "Classic";
 }
 
 function dyeSet(dye) {
     return kilimDyes[dye] || kilimDyes["Madder"];
+}
+
+function patternFile(pattern) {
+    if (pattern === "Plain") {
+        return "";
+    }
+    const known = kilimPatterns.indexOf(pattern) >= 0 ? pattern : "Diamond";
+    return "motif-" + known.toLowerCase() + ".png";
 }
 
 // Two plain colors for the things QML draws itself: clock, backdrop, evening dim.

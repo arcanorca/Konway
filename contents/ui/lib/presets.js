@@ -42,6 +42,7 @@ var defaults = {
     visualStyle: "Classic",
     flowColorSource: "Place",
     kilimDye: "Madder",
+    kilimPattern: "Diamond",
     smoothMotion: true,
     photosensitiveSafe: false,
     safeContrast: 0.78,

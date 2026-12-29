@@ -263,6 +263,24 @@ def test_kilim_is_woven_from_the_wool_photograph():
         world.spin(0.5)
 
 
+def test_kilim_patterns_differ_and_unknown_ones_fall_back():
+    from PySide6.QtCore import QSize
+
+    world = Wallpaper(visualStyle="Kilim", initialDensity=0.05)
+    world.wait("simulationInitialized && stampApplied && worldSettled")
+    world.hold()
+    world.wait("livingSurface.phase === 1")
+    names = world.js("Looks.kilimPatterns.join()").split(",")
+    drawn = {}
+    for name in names + ["Gone"]:
+        world.set(kilimPattern=name)
+        world.spin(0.3)
+        image = world.image().scaled(QSize(COLS, ROWS))
+        drawn[name] = bytes(image.pixelColor(x, y).red() for y in range(ROWS) for x in range(COLS))
+    assert drawn["Gone"] == drawn["Diamond"]
+    assert len({drawn[name] for name in names}) == len(names), "two patterns look the same"
+
+
 def test_startup_draws_a_world_at_every_intensity():
     for intensity, low, high in ((0.05, 0.005, 0.12), (0.5, 0.04, 0.20), (0.8, 0.3, 0.9)):
         world = Wallpaper(initialDensity=intensity)
