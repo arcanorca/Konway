@@ -7,8 +7,10 @@ import "lib/mainConstants.js" as MainConstants
 import "lib/activityMap.js" as ActivityMap
 import "lib/chill.js" as Chill
 import "lib/clockFormat.js" as ClockFormat
+import "lib/looks.js" as Looks
 import "lib/rules.js" as Rules
 import "lib/startup.js" as Startup
+import "components"
 
 WallpaperItem {
     id: root
@@ -36,11 +38,14 @@ WallpaperItem {
     // The first generations always run, so a paused wallpaper has something to show.
     readonly property int settleGenerations: 12
     property bool worldSettled: false
+    property int settleAt: settleGenerations
     property bool pendingResetRequested: false
     property string pendingResetReason: ""
 
     property real randomSeed: 0.0
     property int generation: 0
+    // Drifts through the hues so that seeds planted at the same spot differ over time.
+    readonly property real lineageEpoch: (generation * 0.0137) % 1.0
     property int inactivityCounter: 0
     property int stepsSincePatternInjection: 0
     property int rescueCooldownSteps: 0
@@ -112,6 +117,17 @@ WallpaperItem {
     property string cfgCellShape: cfgString("cellShape", "Go Board")
     property bool cfgDyingFadeEnabled: cfgBool("dyingFadeEnabled", true)
     property int cfgDyingFadeTicks: cfgInt("dyingFadeTicks", 1, 1, 8)
+    property string cfgVisualStyle: Looks.normalizeStyle(cfgString("visualStyle", "Classic"))
+    property string cfgFlowColorSource: cfgString("flowColorSource", "Place")
+    property string cfgKilimDye: cfgString("kilimDye", "Madder")
+    property string cfgKilimPattern: cfgString("kilimPattern", "Diamond")
+    property bool cfgSmoothMotion: cfgBool("smoothMotion", true)
+    // Flow and Kilim colour cells by lineage, which the step shader only tracks on request.
+    property bool livingLook: cfgVisualStyle !== "Classic"
+    property var livingLookColors: Looks.overlayColors(cfgVisualStyle, cfgKilimDye)
+    property color worldInkColor: livingLook ? livingLookColors.ink : cfgAliveColor
+    property color worldDeadColor: livingLook ? livingLookColors.ground : cfgDeadColor
+    property color worldGroundColor: livingLook ? livingLookColors.ground : cfgBackgroundColor
 
     property bool cfgPhotoSafe: cfgBool("photosensitiveSafe", false)
     property real cfgSafeContrast: cfgReal("safeContrast", 0.78, 0.4, 1.0)
@@ -302,12 +318,12 @@ WallpaperItem {
         const contrast = cfgPhotoSafe ? clamp01(cfgSafeContrast) : 1.0;
         const centered = (clamp01(activity) - 0.5) * contrast + 0.5;
         const balanced = clamp01(centered);
-        let r = cfgDeadColor.r + (cfgAliveColor.r - cfgDeadColor.r) * balanced;
-        let g = cfgDeadColor.g + (cfgAliveColor.g - cfgDeadColor.g) * balanced;
-        let b = cfgDeadColor.b + (cfgAliveColor.b - cfgDeadColor.b) * balanced;
-        r = cfgBackgroundColor.r + (r - cfgBackgroundColor.r) * 0.9;
-        g = cfgBackgroundColor.g + (g - cfgBackgroundColor.g) * 0.9;
-        b = cfgBackgroundColor.b + (b - cfgBackgroundColor.b) * 0.9;
+        let r = worldDeadColor.r + (worldInkColor.r - worldDeadColor.r) * balanced;
+        let g = worldDeadColor.g + (worldInkColor.g - worldDeadColor.g) * balanced;
+        let b = worldDeadColor.b + (worldInkColor.b - worldDeadColor.b) * balanced;
+        r = worldGroundColor.r + (r - worldGroundColor.r) * 0.9;
+        g = worldGroundColor.g + (g - worldGroundColor.g) * 0.9;
+        b = worldGroundColor.b + (b - worldGroundColor.b) * 0.9;
         const safeAdjusted = applySafeSaturation(Qt.rgba(clamp01(r), clamp01(g), clamp01(b), 1.0));
         return Qt.rgba(safeAdjusted.r, safeAdjusted.g, safeAdjusted.b, alpha === undefined ? 1.0 : clamp01(alpha));
     }
@@ -1607,6 +1623,7 @@ WallpaperItem {
         pendingResetReason = reason;
         // Let the new world draw itself even while paused.
         worldSettled = false;
+        settleAt = settleGenerations;
         if (canResetNow()) {
             resetTimer.reason = reason;
             resetTimer.restart();
@@ -1701,7 +1718,8 @@ WallpaperItem {
         stepsSincePatternInjection += 1;
         rescueCooldownSteps = Math.max(0, rescueCooldownSteps - 1);
         generation += 1;
-        if (generation >= settleGenerations && !worldSettled) {
+        livingSurface.worldStepped();
+        if (generation >= settleAt && !worldSettled) {
             worldSettled = true;
         }
         awaitFrame();
@@ -1710,7 +1728,7 @@ WallpaperItem {
 
     Rectangle {
         anchors.fill: parent
-        color: cfgBackgroundColor
+        color: worldGroundColor
     }
 
     ShaderEffect {
@@ -1733,8 +1751,8 @@ WallpaperItem {
         property real clockEnabled: clockModeEnabled && clockRegionValid ? 1.0 : 0.0
         property real clockPad: clockBarrierPadding
         property real dyingDecayStep: 1.0 / Math.max(1, effectiveDyingFadeTicks)
-        property real _padding0: 0.0
-        property real _padding1: 0.0
+        property real lineage: livingLook ? 1.0 : 0.0
+        property real lineageEpoch: root.lineageEpoch
 
         fragmentShader: Qt.resolvedUrl("../shaders/life_step.frag.qsb")
     }
@@ -1770,8 +1788,8 @@ WallpaperItem {
         property real clockEnabled: clockModeEnabled && clockRegionValid ? 1.0 : 0.0
         property real clockPad: clockBarrierPadding
         property real dyingDecayStep: 1.0 / Math.max(1, effectiveDyingFadeTicks)
-        property real _padding0: 0.0
-        property real _padding1: 0.0
+        property real lineage: livingLook ? 1.0 : 0.0
+        property real lineageEpoch: root.lineageEpoch
 
         fragmentShader: Qt.resolvedUrl("../shaders/life_step.frag.qsb")
     }
@@ -1900,7 +1918,7 @@ WallpaperItem {
 
     ShaderEffect {
         id: visualizePass
-        visible: worldVisible
+        visible: !livingLook && worldVisible
         anchors.fill: parent
 
         property variant stateTexture: currentStateIsA ? stateATexture : stateBTexture
@@ -1919,6 +1937,23 @@ WallpaperItem {
         property real _padding1: 0.0
 
         fragmentShader: Qt.resolvedUrl("../shaders/visualize.frag.qsb")
+    }
+
+    LivingSurface {
+        id: livingSurface
+        visible: livingLook && worldVisible
+        anchors.fill: parent
+
+        style: cfgVisualStyle
+        stateTexture: currentStateIsA ? stateATexture : stateBTexture
+        gridSize: Qt.vector2d(simGridWidth, simGridHeight)
+        colorFromKin: cfgFlowColorSource === "Family"
+        dye: cfgKilimDye
+        pattern: cfgKilimPattern
+        smoothMotion: cfgSmoothMotion
+        stepsPerSecond: effectiveTps
+        contrast: cfgPhotoSafe ? cfgSafeContrast : 1.0
+        saturation: cfgPhotoSafe ? cfgSafeSaturation : 1.0
     }
 
     Rectangle {
@@ -1979,7 +2014,7 @@ WallpaperItem {
         id: chillDimOverlay
         anchors.fill: parent
         z: 18
-        color: Qt.darker(cfgBackgroundColor, 3.0)
+        color: Qt.darker(worldGroundColor, 3.0)
         opacity: chillDimAmount
         visible: chillDimAmount > 0.002
         Behavior on opacity { NumberAnimation { duration: 1500 } }
@@ -2192,6 +2227,12 @@ WallpaperItem {
     onViewportWidthPxChanged: requestReset("size changed")
     onViewportHeightPxChanged: requestReset("size changed")
 
+    // Classic and the living looks read the state texture differently. A few generations
+    // convert it, also when the change is made while the world is paused.
+    onLivingLookChanged: {
+        settleAt = generation + settleGenerations;
+        worldSettled = false;
+    }
     onCfgCellSizeChanged: requestReset("cell size changed")
     onCfgWrapEdgesChanged: requestReset("topology changed")
     onCfgRuleStringChanged: requestReset("rule changed")

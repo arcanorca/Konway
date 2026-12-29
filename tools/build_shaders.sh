@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-# Bakes contents/shaders/*.frag into the .qsb files that Qt loads.
+# Bakes contents/shaders/*.frag and *.vert into the .qsb files that Qt loads.
 # Set QSB to use a specific qsb binary.
 
 script_dir="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
@@ -28,8 +28,13 @@ if [[ "$("${qsb_bin}" --help 2>/dev/null)" == *--qsbversion* ]]; then
   compat=(--qsbversion 64)
 fi
 
-for source in "${shader_dir}"/*.frag; do
-  "${qsb_bin}" --glsl "100 es,120,150" --hlsl 50 --msl 12 ${compat[@]+"${compat[@]}"} \
-    -o "${source}.qsb" "${source}"
+for source in "${shader_dir}"/*.frag "${shader_dir}"/*.vert; do
+  # Qt Quick only accepts vertex shaders baked as batchable.
+  batchable=()
+  if [[ "${source}" == *.vert ]]; then
+    batchable=(-b)
+  fi
+  "${qsb_bin}" ${batchable[@]+"${batchable[@]}"} --glsl "100 es,120,150" --hlsl 50 --msl 12 \
+    ${compat[@]+"${compat[@]}"} -o "${source}.qsb" "${source}"
   echo "Baked $(basename "${source}").qsb"
 done

@@ -18,8 +18,8 @@ layout(std140, binding = 0) uniform buf {
     float clockEnabled;
     float clockPad;
     float dyingDecayStep;
-    float _padding0;
-    float _padding1;
+    float lineage;
+    float lineageEpoch;
 } ubuf;
 
 layout(binding = 1) uniform sampler2D prevState;
@@ -47,7 +47,11 @@ float smoothHashNoise(vec2 p)
     return mix(mix(a, b, u.x), mix(c, d, u.x), u.y);
 }
 
-float sampleAlive(vec2 pixel)
+// How long Kilim keeps a dead stitch before it fades, in generations. Same in kilim.frag.
+const float HOLD = 3.0;
+const float FADE = 4.0;
+
+vec4 sampleCell(vec2 pixel)
 {
     vec2 coord = pixel;
     if (ubuf.wrapEdges > 0.5) {
@@ -55,12 +59,12 @@ float sampleAlive(vec2 pixel)
         coord += ubuf.texSize * (vec2(lessThan(coord, vec2(0.0))) - vec2(greaterThanEqual(coord, ubuf.texSize)));
     } else {
         if (coord.x < 0.0 || coord.y < 0.0 || coord.x >= ubuf.texSize.x || coord.y >= ubuf.texSize.y) {
-            return 0.0;
+            return vec4(0.0);
         }
     }
 
     vec2 uv = (coord + vec2(0.5)) / ubuf.texSize;
-    return step(0.5, texture(prevState, uv).r);
+    return texture(prevState, uv);
 }
 
 float isRuleBitSet(float mask, float neighborCount)
@@ -75,6 +79,17 @@ float isRuleBitSet(float mask, float neighborCount)
     }
     float shifted = floor(mask / bit + 0.001);
     return step(1.0, mod(shifted + 0.25, 2.0));
+}
+
+// Lineage hue lives in the blue channel as 1..255; 0 means "no hue yet".
+float encodeHue(float turns)
+{
+    return (floor(fract(turns) * 254.0) + 1.0) / 255.0;
+}
+
+float decodeHue(float stored)
+{
+    return max(stored * 255.0 - 1.0, 0.0) / 254.0;
 }
 
 bool isInsideClockIsolation(vec2 pixel)
@@ -97,6 +112,9 @@ void main()
     vec4 prevSample = texture(prevState, prevUv);
     float prevAlive = step(0.5, prevSample.r);
     float prevDying = clamp(prevSample.g, 0.0, 1.0);
+
+    bool trackLineage = ubuf.lineage > 0.5;
+    vec2 kin = vec2(0.0);
 
     float alive;
     if (ubuf.seedMode > 0.5) {
@@ -121,7 +139,13 @@ void main()
                 if (ox == 0 && oy == 0) {
                     continue;
                 }
-                neighbors += sampleAlive(pixel + vec2(float(ox), float(oy)));
+                vec4 cell = sampleCell(pixel + vec2(float(ox), float(oy)));
+                float cellAlive = step(0.5, cell.r);
+                neighbors += cellAlive;
+                if (trackLineage && cellAlive > 0.5 && cell.b > 0.002) {
+                    float angle = decodeHue(cell.b) * 6.2831853;
+                    kin += vec2(cos(angle), sin(angle));
+                }
             }
         }
 
@@ -149,6 +173,45 @@ void main()
 
     if (ubuf.seedMode > 0.5) {
         dying = 0.0;
+    }
+
+    if (trackLineage) {
+        // Green, dead: 255 - generations since death.
+        // Green, alive: 0..3 in the generation of birth, then 4 and up, one per generation.
+        // The birth value tells how much of an earlier stitch was still showing (3 = all of
+        // it), so a cell that blinks can stay on the cloth instead of flashing.
+        // Blue: hue. Newborns take the mean hue of their live neighbours plus a small drift;
+        // cells that did not grow from neighbours (seeds, stamps) take one from their place.
+        float tick = 1.0 / 255.0;
+        if (aliveBinary > 0.5) {
+            if (prevAlive > 0.5) {
+                dying = min(max(prevDying, 3.0 * tick) + tick, 1.0);
+            } else {
+                float gone = (1.0 - prevDying) * 255.0 + 1.0;
+                float left = prevSample.b > 0.002 ? clamp((HOLD + FADE - gone) / FADE, 0.0, 1.0) : 0.0;
+                dying = floor(left * 3.0 + 0.5) * tick;
+            }
+        } else {
+            dying = prevAlive > 0.5 ? 1.0 : max(prevDying - tick, 0.0);
+        }
+        if (ubuf.seedMode > 0.5) {
+            dying = 0.0;
+        }
+
+        float hue = prevSample.b;
+        if (aliveBinary > 0.5 && (prevAlive < 0.5 || hue < 0.5 * tick)) {
+            if (dying > 0.5 * tick && dying < 3.5 * tick) {
+                // Still on the cloth: keep the hue it had.
+                hue = prevSample.b;
+            } else if (dot(kin, kin) > 0.01) {
+                float drift = (hash21(pixel + vec2(ubuf.lineageEpoch * 61.0, 7.0)) - 0.5) * 0.07;
+                hue = encodeHue(atan(kin.y, kin.x) / 6.2831853 + 1.0 + drift);
+            } else {
+                hue = encodeHue(smoothHashNoise(pixel / 26.0) * 1.9 + ubuf.lineageEpoch);
+            }
+        }
+        fragColor = vec4(aliveBinary, dying, hue, 1.0) * ubuf.qt_Opacity;
+        return;
     }
 
     fragColor = vec4(aliveBinary, dying, 0.0, 1.0) * ubuf.qt_Opacity;
