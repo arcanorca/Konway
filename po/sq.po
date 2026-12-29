@@ -313,6 +313,42 @@ msgctxt "undyed light wool"
 msgid "Wool"
 msgstr "Lesh"
 
+msgctxt "woven pattern"
+msgid "Diamonds"
+msgstr "Rombe"
+
+msgctxt "woven pattern"
+msgid "Combs"
+msgstr "Krehra"
+
+msgctxt "woven pattern"
+msgid "Hooks"
+msgstr "Grepa"
+
+msgctxt "woven pattern"
+msgid "Branches"
+msgstr "Degë"
+
+msgctxt "woven pattern"
+msgid "Hexagons"
+msgstr "Gjashtëkëndësha"
+
+msgctxt "woven pattern"
+msgid "Crosses"
+msgstr "Kryqe"
+
+msgctxt "woven pattern"
+msgid "Dancers"
+msgstr "Valltarë"
+
+msgctxt "woven pattern"
+msgid "Stars"
+msgstr "Yje"
+
+msgctxt "woven pattern"
+msgid "Plain"
+msgstr "Pa motiv"
+
 msgid "Look"
 msgstr "Pamja"
 
@@ -338,6 +374,12 @@ msgstr "Boja"
 
 msgid "The natural dye that sets the ground and yarn colors."
 msgstr "Boja natyrale që cakton ngjyrat e sfondit dhe të fijeve."
+
+msgid "Pattern"
+msgstr "Motivi"
+
+msgid "The motif woven into the ground. It stays still while the cells live on top of it."
+msgstr "Motivi i endur në sfond. Ai rri i palëvizur, ndërsa qelizat jetojnë mbi të."
 
 msgid "Smooth changes"
 msgstr "Ndryshime të buta"

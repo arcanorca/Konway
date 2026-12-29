@@ -313,6 +313,42 @@ msgctxt "undyed light wool"
 msgid "Wool"
 msgstr "Vilna"
 
+msgctxt "woven pattern"
+msgid "Diamonds"
+msgstr "Rombai"
+
+msgctxt "woven pattern"
+msgid "Combs"
+msgstr "Šukos"
+
+msgctxt "woven pattern"
+msgid "Hooks"
+msgstr "Kabliukai"
+
+msgctxt "woven pattern"
+msgid "Branches"
+msgstr "Šakos"
+
+msgctxt "woven pattern"
+msgid "Hexagons"
+msgstr "Šešiakampiai"
+
+msgctxt "woven pattern"
+msgid "Crosses"
+msgstr "Kryžiai"
+
+msgctxt "woven pattern"
+msgid "Dancers"
+msgstr "Šokėjai"
+
+msgctxt "woven pattern"
+msgid "Stars"
+msgstr "Žvaigždės"
+
+msgctxt "woven pattern"
+msgid "Plain"
+msgstr "Be rašto"
+
 msgid "Look"
 msgstr "Išvaizda"
 
@@ -338,6 +374,12 @@ msgstr "Dažai"
 
 msgid "The natural dye that sets the ground and yarn colors."
 msgstr "Natūralūs dažai, nustatantys pagrindo ir siūlų spalvas."
+
+msgid "Pattern"
+msgstr "Raštas"
+
+msgid "The motif woven into the ground. It stays still while the cells live on top of it."
+msgstr "Į pagrindą įaustas motyvas. Jis nejuda, o ląstelės gyvena ant jo."
 
 msgid "Smooth changes"
 msgstr "Tolygūs pokyčiai"

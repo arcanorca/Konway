@@ -313,6 +313,42 @@ msgctxt "undyed light wool"
 msgid "Wool"
 msgstr "Vuna"
 
+msgctxt "woven pattern"
+msgid "Diamonds"
+msgstr "Rombovi"
+
+msgctxt "woven pattern"
+msgid "Combs"
+msgstr "Češljevi"
+
+msgctxt "woven pattern"
+msgid "Hooks"
+msgstr "Kuke"
+
+msgctxt "woven pattern"
+msgid "Branches"
+msgstr "Grane"
+
+msgctxt "woven pattern"
+msgid "Hexagons"
+msgstr "Šestouglovi"
+
+msgctxt "woven pattern"
+msgid "Crosses"
+msgstr "Krstići"
+
+msgctxt "woven pattern"
+msgid "Dancers"
+msgstr "Igrači"
+
+msgctxt "woven pattern"
+msgid "Stars"
+msgstr "Zvijezde"
+
+msgctxt "woven pattern"
+msgid "Plain"
+msgstr "Bez šare"
+
 msgid "Look"
 msgstr "Izgled"
 
@@ -338,6 +374,12 @@ msgstr "Boja za tkanje"
 
 msgid "The natural dye that sets the ground and yarn colors."
 msgstr "Prirodna boja koja određuje boje podloge i prediva."
+
+msgid "Pattern"
+msgstr "Šara"
+
+msgid "The motif woven into the ground. It stays still while the cells live on top of it."
+msgstr "Motiv utkan u podlogu. On miruje, a ćelije žive na njemu."
 
 msgid "Smooth changes"
 msgstr "Glatke promjene"

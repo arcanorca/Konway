@@ -313,6 +313,42 @@ msgctxt "undyed light wool"
 msgid "Wool"
 msgstr "羊毛白"
 
+msgctxt "woven pattern"
+msgid "Diamonds"
+msgstr "菱形"
+
+msgctxt "woven pattern"
+msgid "Combs"
+msgstr "梳齿"
+
+msgctxt "woven pattern"
+msgid "Hooks"
+msgstr "弯钩"
+
+msgctxt "woven pattern"
+msgid "Branches"
+msgstr "枝条"
+
+msgctxt "woven pattern"
+msgid "Hexagons"
+msgstr "六边形"
+
+msgctxt "woven pattern"
+msgid "Crosses"
+msgstr "十字"
+
+msgctxt "woven pattern"
+msgid "Dancers"
+msgstr "舞者"
+
+msgctxt "woven pattern"
+msgid "Stars"
+msgstr "星形"
+
+msgctxt "woven pattern"
+msgid "Plain"
+msgstr "素色"
+
 msgid "Look"
 msgstr "外观"
 
@@ -338,6 +374,12 @@ msgstr "染料"
 
 msgid "The natural dye that sets the ground and yarn colors."
 msgstr "决定底色和纱线颜色的天然染料。"
+
+msgid "Pattern"
+msgstr "图案"
+
+msgid "The motif woven into the ground. It stays still while the cells live on top of it."
+msgstr "织在底色里的图案。它静止不动，细胞在它上面生活。"
 
 msgid "Smooth changes"
 msgstr "平滑变化"

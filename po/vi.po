@@ -313,6 +313,42 @@ msgctxt "undyed light wool"
 msgid "Wool"
 msgstr "Len"
 
+msgctxt "woven pattern"
+msgid "Diamonds"
+msgstr "Hình thoi"
+
+msgctxt "woven pattern"
+msgid "Combs"
+msgstr "Răng lược"
+
+msgctxt "woven pattern"
+msgid "Hooks"
+msgstr "Móc câu"
+
+msgctxt "woven pattern"
+msgid "Branches"
+msgstr "Cành cây"
+
+msgctxt "woven pattern"
+msgid "Hexagons"
+msgstr "Lục giác"
+
+msgctxt "woven pattern"
+msgid "Crosses"
+msgstr "Chữ thập"
+
+msgctxt "woven pattern"
+msgid "Dancers"
+msgstr "Người múa"
+
+msgctxt "woven pattern"
+msgid "Stars"
+msgstr "Ngôi sao"
+
+msgctxt "woven pattern"
+msgid "Plain"
+msgstr "Trơn"
+
 msgid "Look"
 msgstr "Diện mạo"
 
@@ -338,6 +374,12 @@ msgstr "Thuốc nhuộm"
 
 msgid "The natural dye that sets the ground and yarn colors."
 msgstr "Thuốc nhuộm tự nhiên quyết định màu nền và màu sợi."
+
+msgid "Pattern"
+msgstr "Hoa văn"
+
+msgid "The motif woven into the ground. It stays still while the cells live on top of it."
+msgstr "Họa tiết dệt vào nền. Nó đứng yên, còn các tế bào sống bên trên."
 
 msgid "Smooth changes"
 msgstr "Thay đổi mượt mà"

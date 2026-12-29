@@ -313,6 +313,42 @@ msgctxt "undyed light wool"
 msgid "Wool"
 msgstr "Olann"
 
+msgctxt "woven pattern"
+msgid "Diamonds"
+msgstr "Muileataí"
+
+msgctxt "woven pattern"
+msgid "Combs"
+msgstr "Cíora"
+
+msgctxt "woven pattern"
+msgid "Hooks"
+msgstr "Crúcaí"
+
+msgctxt "woven pattern"
+msgid "Branches"
+msgstr "Craobhacha"
+
+msgctxt "woven pattern"
+msgid "Hexagons"
+msgstr "Heicseagáin"
+
+msgctxt "woven pattern"
+msgid "Crosses"
+msgstr "Crosa"
+
+msgctxt "woven pattern"
+msgid "Dancers"
+msgstr "Damhsóirí"
+
+msgctxt "woven pattern"
+msgid "Stars"
+msgstr "Réaltaí"
+
+msgctxt "woven pattern"
+msgid "Plain"
+msgstr "Simplí"
+
 msgid "Look"
 msgstr "Stíl"
 
@@ -338,6 +374,12 @@ msgstr "Ruaim"
 
 msgid "The natural dye that sets the ground and yarn colors."
 msgstr "An ruaim nádúrtha a shocraíonn dathanna an chúlra agus na snáithí."
+
+msgid "Pattern"
+msgstr "Patrún"
+
+msgid "The motif woven into the ground. It stays still while the cells live on top of it."
+msgstr "An móitíf atá fite sa chúlra. Fanann sé socair agus maireann na cealla os a chionn."
 
 msgid "Smooth changes"
 msgstr "Athruithe míne"

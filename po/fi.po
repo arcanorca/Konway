@@ -313,6 +313,42 @@ msgctxt "undyed light wool"
 msgid "Wool"
 msgstr "Villa"
 
+msgctxt "woven pattern"
+msgid "Diamonds"
+msgstr "Vinoneliöt"
+
+msgctxt "woven pattern"
+msgid "Combs"
+msgstr "Kammat"
+
+msgctxt "woven pattern"
+msgid "Hooks"
+msgstr "Koukut"
+
+msgctxt "woven pattern"
+msgid "Branches"
+msgstr "Oksat"
+
+msgctxt "woven pattern"
+msgid "Hexagons"
+msgstr "Kuusikulmiot"
+
+msgctxt "woven pattern"
+msgid "Crosses"
+msgstr "Ristit"
+
+msgctxt "woven pattern"
+msgid "Dancers"
+msgstr "Tanssijat"
+
+msgctxt "woven pattern"
+msgid "Stars"
+msgstr "Tähdet"
+
+msgctxt "woven pattern"
+msgid "Plain"
+msgstr "Yksivärinen"
+
 msgid "Look"
 msgstr "Ulkoasu"
 
@@ -338,6 +374,12 @@ msgstr "Väriaine"
 
 msgid "The natural dye that sets the ground and yarn colors."
 msgstr "Luonnonväri, joka määrää pohjan ja lankojen värit."
+
+msgid "Pattern"
+msgstr "Kuvio"
+
+msgid "The motif woven into the ground. It stays still while the cells live on top of it."
+msgstr "Pohjaan kudottu kuvio. Se pysyy paikallaan, ja solut elävät sen päällä."
 
 msgid "Smooth changes"
 msgstr "Pehmeät muutokset"

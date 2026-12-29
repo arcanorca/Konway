@@ -313,6 +313,42 @@ msgctxt "undyed light wool"
 msgid "Wool"
 msgstr "Wol"
 
+msgctxt "woven pattern"
+msgid "Diamonds"
+msgstr "Belah ketupat"
+
+msgctxt "woven pattern"
+msgid "Combs"
+msgstr "Sisir"
+
+msgctxt "woven pattern"
+msgid "Hooks"
+msgstr "Kait"
+
+msgctxt "woven pattern"
+msgid "Branches"
+msgstr "Ranting"
+
+msgctxt "woven pattern"
+msgid "Hexagons"
+msgstr "Segi enam"
+
+msgctxt "woven pattern"
+msgid "Crosses"
+msgstr "Silang"
+
+msgctxt "woven pattern"
+msgid "Dancers"
+msgstr "Penari"
+
+msgctxt "woven pattern"
+msgid "Stars"
+msgstr "Bintang"
+
+msgctxt "woven pattern"
+msgid "Plain"
+msgstr "Polos"
+
 msgid "Look"
 msgstr "Tampilan"
 
@@ -338,6 +374,12 @@ msgstr "Pewarna"
 
 msgid "The natural dye that sets the ground and yarn colors."
 msgstr "Pewarna alami yang menentukan warna dasar dan benang."
+
+msgid "Pattern"
+msgstr "Pola"
+
+msgid "The motif woven into the ground. It stays still while the cells live on top of it."
+msgstr "Motif yang ditenun pada dasar. Motif ini diam, sementara sel hidup di atasnya."
 
 msgid "Smooth changes"
 msgstr "Perubahan halus"

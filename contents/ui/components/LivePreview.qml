@@ -11,6 +11,7 @@ Rectangle {
     property string look: "Classic"
     property bool colorFromKin: false
     property string dye: "Madder"
+    property string pattern: "Diamond"
     property bool smoothMotion: true
     property color aliveColor: "#50C878"
     property color deadColor: "#1A1A1A"
@@ -207,6 +208,7 @@ Rectangle {
             gridSize: Qt.vector2d(preview.gridW, preview.gridH)
             colorFromKin: preview.colorFromKin
             dye: preview.dye
+            pattern: preview.pattern
             smoothMotion: preview.smoothMotion
             stepsPerSecond: preview.stepsPerSecond
             contrast: preview.safe ? preview.contrast : 1.0

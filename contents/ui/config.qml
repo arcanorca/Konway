@@ -67,6 +67,7 @@ Item {
     property string cfg_visualStyle
     property string cfg_flowColorSource
     property string cfg_kilimDye
+    property string cfg_kilimPattern
     property bool cfg_smoothMotion
 
     property bool cfg_chillMode
@@ -119,7 +120,7 @@ Item {
 
     readonly property var tabs: [
         { source: "configGeneral.qml", icon: "go-home", keys: ["reseedRequest", "clockMode", "clockHourFormat", "clockShowAmPm", "clockLeadingZero", "clockWhilePaused", "clockScale", "language"] },
-        { source: "configAppearance.qml", icon: "preferences-desktop-color", keys: ["visualStyle", "flowColorSource", "kilimDye", "smoothMotion", "palette", "aliveColor", "deadColor", "backgroundColor", "cellShape", "cellSize", "dyingFadeEnabled", "dyingFadeTicks"] },
+        { source: "configAppearance.qml", icon: "preferences-desktop-color", keys: ["visualStyle", "flowColorSource", "kilimDye", "kilimPattern", "smoothMotion", "palette", "aliveColor", "deadColor", "backgroundColor", "cellShape", "cellSize", "dyingFadeEnabled", "dyingFadeTicks"] },
         { source: "configActivity.qml", icon: "media-playback-start", keys: ["tps", "wrapEdges", "initialDensity", "autoInject", "injectionStyle", "liveliness", "injectIntervalMs", "minAliveRatio", "rarePatternChance", "forcedInjectChance", "injectorMode", "categoryWeights", "enabledCategories", "maxPatternSize", "allowLargePatterns", "previewPatternId", "cursorDrawEnabled", "cursorBrushSize"] },
         { source: "configRules.qml", icon: "view-grid", keys: ["ruleString"] },
         { source: "configComfort.qml", icon: "weather-clear-night", keys: ["chillMode", "chillBreathing", "chillSoftFade", "chillGentleInjection", "chillDimEnabled", "chillDimLevel", "chillDimStart", "chillDimEnd", "photosensitiveSafe", "safeContrast", "safeSaturation", "safeUltraLowTpsEnabled", "safeUltraLowTps"] },
@@ -262,6 +263,7 @@ Item {
             look: Looks.normalizeStyle(root.cfg_visualStyle)
             colorFromKin: root.cfg_flowColorSource === "Family"
             dye: root.cfg_kilimDye
+            pattern: root.cfg_kilimPattern
             smoothMotion: root.cfg_smoothMotion
             aliveColor: root.cfg_aliveColor
             deadColor: root.cfg_deadColor

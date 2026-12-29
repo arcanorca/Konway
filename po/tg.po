@@ -313,6 +313,42 @@ msgctxt "undyed light wool"
 msgid "Wool"
 msgstr "Пашм"
 
+msgctxt "woven pattern"
+msgid "Diamonds"
+msgstr "Ромбҳо"
+
+msgctxt "woven pattern"
+msgid "Combs"
+msgstr "Шонаҳо"
+
+msgctxt "woven pattern"
+msgid "Hooks"
+msgstr "Қалмоқҳо"
+
+msgctxt "woven pattern"
+msgid "Branches"
+msgstr "Шохаҳо"
+
+msgctxt "woven pattern"
+msgid "Hexagons"
+msgstr "Шашкунҷаҳо"
+
+msgctxt "woven pattern"
+msgid "Crosses"
+msgstr "Плюсҳо"
+
+msgctxt "woven pattern"
+msgid "Dancers"
+msgstr "Раққосон"
+
+msgctxt "woven pattern"
+msgid "Stars"
+msgstr "Ситораҳо"
+
+msgctxt "woven pattern"
+msgid "Plain"
+msgstr "Содда"
+
 msgid "Look"
 msgstr "Намуд"
 
@@ -338,6 +374,12 @@ msgstr "Ранги табиӣ"
 
 msgid "The natural dye that sets the ground and yarn colors."
 msgstr "Рангубори табиие, ки ранги замина ва риштаҳоро муайян мекунад."
+
+msgid "Pattern"
+msgstr "Нақш"
+
+msgid "The motif woven into the ground. It stays still while the cells live on top of it."
+msgstr "Нақше, ки дар замина бофта шудааст. Он беҳаракат мемонад ва ҳуҷайраҳо рӯйи он зиндагӣ мекунанд."
 
 msgid "Smooth changes"
 msgstr "Гузаришҳои мулоим"

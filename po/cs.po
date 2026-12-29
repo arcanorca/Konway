@@ -313,6 +313,42 @@ msgctxt "undyed light wool"
 msgid "Wool"
 msgstr "Vlna"
 
+msgctxt "woven pattern"
+msgid "Diamonds"
+msgstr "Kosočtverce"
+
+msgctxt "woven pattern"
+msgid "Combs"
+msgstr "Hřebeny"
+
+msgctxt "woven pattern"
+msgid "Hooks"
+msgstr "Háčky"
+
+msgctxt "woven pattern"
+msgid "Branches"
+msgstr "Větve"
+
+msgctxt "woven pattern"
+msgid "Hexagons"
+msgstr "Šestiúhelníky"
+
+msgctxt "woven pattern"
+msgid "Crosses"
+msgstr "Křížky"
+
+msgctxt "woven pattern"
+msgid "Dancers"
+msgstr "Tanečníci"
+
+msgctxt "woven pattern"
+msgid "Stars"
+msgstr "Hvězdy"
+
+msgctxt "woven pattern"
+msgid "Plain"
+msgstr "Bez vzoru"
+
 msgid "Look"
 msgstr "Vzhled"
 
@@ -338,6 +374,12 @@ msgstr "Barvivo"
 
 msgid "The natural dye that sets the ground and yarn colors."
 msgstr "Přírodní barvivo, které určuje barvy podkladu a příze."
+
+msgid "Pattern"
+msgstr "Vzor"
+
+msgid "The motif woven into the ground. It stays still while the cells live on top of it."
+msgstr "Motiv vetkaný do podkladu. Zůstává v klidu a buňky žijí na něm."
 
 msgid "Smooth changes"
 msgstr "Plynulé změny"

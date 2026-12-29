@@ -313,6 +313,42 @@ msgctxt "undyed light wool"
 msgid "Wool"
 msgstr "صوف"
 
+msgctxt "woven pattern"
+msgid "Diamonds"
+msgstr "معينات"
+
+msgctxt "woven pattern"
+msgid "Combs"
+msgstr "أمشاط"
+
+msgctxt "woven pattern"
+msgid "Hooks"
+msgstr "خطاطيف"
+
+msgctxt "woven pattern"
+msgid "Branches"
+msgstr "أغصان"
+
+msgctxt "woven pattern"
+msgid "Hexagons"
+msgstr "مسدسات"
+
+msgctxt "woven pattern"
+msgid "Crosses"
+msgstr "علامات زائد"
+
+msgctxt "woven pattern"
+msgid "Dancers"
+msgstr "راقصون"
+
+msgctxt "woven pattern"
+msgid "Stars"
+msgstr "نجوم"
+
+msgctxt "woven pattern"
+msgid "Plain"
+msgstr "سادة"
+
 msgid "Look"
 msgstr "المظهر"
 
@@ -338,6 +374,12 @@ msgstr "الصبغة"
 
 msgid "The natural dye that sets the ground and yarn colors."
 msgstr "الصبغة الطبيعية التي تحدد لوني الأرضية والخيوط."
+
+msgid "Pattern"
+msgstr "النقش"
+
+msgid "The motif woven into the ground. It stays still while the cells live on top of it."
+msgstr "الزخرفة المنسوجة في الأرضية. تبقى ساكنة بينما تعيش الخلايا فوقها."
 
 msgid "Smooth changes"
 msgstr "تغيّرات سلسة"

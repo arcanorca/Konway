@@ -313,6 +313,42 @@ msgctxt "undyed light wool"
 msgid "Wool"
 msgstr "양털"
 
+msgctxt "woven pattern"
+msgid "Diamonds"
+msgstr "마름모"
+
+msgctxt "woven pattern"
+msgid "Combs"
+msgstr "빗"
+
+msgctxt "woven pattern"
+msgid "Hooks"
+msgstr "갈고리"
+
+msgctxt "woven pattern"
+msgid "Branches"
+msgstr "가지"
+
+msgctxt "woven pattern"
+msgid "Hexagons"
+msgstr "육각형"
+
+msgctxt "woven pattern"
+msgid "Crosses"
+msgstr "십자"
+
+msgctxt "woven pattern"
+msgid "Dancers"
+msgstr "춤추는 사람들"
+
+msgctxt "woven pattern"
+msgid "Stars"
+msgstr "별"
+
+msgctxt "woven pattern"
+msgid "Plain"
+msgstr "민무늬"
+
 msgid "Look"
 msgstr "모양"
 
@@ -338,6 +374,12 @@ msgstr "염료"
 
 msgid "The natural dye that sets the ground and yarn colors."
 msgstr "바탕과 실의 색을 정하는 천연 염료입니다."
+
+msgid "Pattern"
+msgstr "무늬"
+
+msgid "The motif woven into the ground. It stays still while the cells live on top of it."
+msgstr "바탕에 짜 넣은 무늬입니다. 무늬는 움직이지 않고 세포가 그 위에서 살아갑니다."
 
 msgid "Smooth changes"
 msgstr "부드러운 변화"

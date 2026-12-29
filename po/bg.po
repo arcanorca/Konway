@@ -313,6 +313,42 @@ msgctxt "undyed light wool"
 msgid "Wool"
 msgstr "Вълна"
 
+msgctxt "woven pattern"
+msgid "Diamonds"
+msgstr "Ромбове"
+
+msgctxt "woven pattern"
+msgid "Combs"
+msgstr "Гребени"
+
+msgctxt "woven pattern"
+msgid "Hooks"
+msgstr "Куки"
+
+msgctxt "woven pattern"
+msgid "Branches"
+msgstr "Клони"
+
+msgctxt "woven pattern"
+msgid "Hexagons"
+msgstr "Шестоъгълници"
+
+msgctxt "woven pattern"
+msgid "Crosses"
+msgstr "Кръстове"
+
+msgctxt "woven pattern"
+msgid "Dancers"
+msgstr "Танцьори"
+
+msgctxt "woven pattern"
+msgid "Stars"
+msgstr "Звезди"
+
+msgctxt "woven pattern"
+msgid "Plain"
+msgstr "Без шарка"
+
 msgid "Look"
 msgstr "Изглед"
 
@@ -338,6 +374,12 @@ msgstr "Багрило"
 
 msgid "The natural dye that sets the ground and yarn colors."
 msgstr "Естественото багрило, което определя цветовете на основата и преждата."
+
+msgid "Pattern"
+msgstr "Шарка"
+
+msgid "The motif woven into the ground. It stays still while the cells live on top of it."
+msgstr "Мотивът, изтъкан в основата. Той стои неподвижен, а клетките живеят върху него."
 
 msgid "Smooth changes"
 msgstr "Плавни промени"

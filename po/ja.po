@@ -313,6 +313,42 @@ msgctxt "undyed light wool"
 msgid "Wool"
 msgstr "羊毛"
 
+msgctxt "woven pattern"
+msgid "Diamonds"
+msgstr "ひし形"
+
+msgctxt "woven pattern"
+msgid "Combs"
+msgstr "くし"
+
+msgctxt "woven pattern"
+msgid "Hooks"
+msgstr "かぎ"
+
+msgctxt "woven pattern"
+msgid "Branches"
+msgstr "枝"
+
+msgctxt "woven pattern"
+msgid "Hexagons"
+msgstr "六角形"
+
+msgctxt "woven pattern"
+msgid "Crosses"
+msgstr "十字"
+
+msgctxt "woven pattern"
+msgid "Dancers"
+msgstr "踊り手"
+
+msgctxt "woven pattern"
+msgid "Stars"
+msgstr "星"
+
+msgctxt "woven pattern"
+msgid "Plain"
+msgstr "無地"
+
 msgid "Look"
 msgstr "外観"
 
@@ -338,6 +374,12 @@ msgstr "染料"
 
 msgid "The natural dye that sets the ground and yarn colors."
 msgstr "地と糸の色を決める天然の染料です。"
+
+msgid "Pattern"
+msgstr "模様"
+
+msgid "The motif woven into the ground. It stays still while the cells live on top of it."
+msgstr "地に織り込まれた模様です。模様は動かず、セルはその上で生きます。"
 
 msgid "Smooth changes"
 msgstr "なめらかな変化"

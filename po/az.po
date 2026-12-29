@@ -313,6 +313,42 @@ msgctxt "undyed light wool"
 msgid "Wool"
 msgstr "Yun"
 
+msgctxt "woven pattern"
+msgid "Diamonds"
+msgstr "Romblar"
+
+msgctxt "woven pattern"
+msgid "Combs"
+msgstr "Daraqlar"
+
+msgctxt "woven pattern"
+msgid "Hooks"
+msgstr "Qarmaqlar"
+
+msgctxt "woven pattern"
+msgid "Branches"
+msgstr "Budaqlar"
+
+msgctxt "woven pattern"
+msgid "Hexagons"
+msgstr "Altıbucaqlılar"
+
+msgctxt "woven pattern"
+msgid "Crosses"
+msgstr "Artılar"
+
+msgctxt "woven pattern"
+msgid "Dancers"
+msgstr "Rəqqaslar"
+
+msgctxt "woven pattern"
+msgid "Stars"
+msgstr "Ulduzlar"
+
+msgctxt "woven pattern"
+msgid "Plain"
+msgstr "Sadə"
+
 msgid "Look"
 msgstr "Görünüş"
 
@@ -338,6 +374,12 @@ msgstr "Boya"
 
 msgid "The natural dye that sets the ground and yarn colors."
 msgstr "Zəminin və ipliklərin rəngini müəyyən edən təbii boya."
+
+msgid "Pattern"
+msgstr "Naxış"
+
+msgid "The motif woven into the ground. It stays still while the cells live on top of it."
+msgstr "Zəminə toxunmuş motiv. O tərpənmir, hüceyrələr onun üstündə yaşayır."
 
 msgid "Smooth changes"
 msgstr "Yumşaq keçidlər"

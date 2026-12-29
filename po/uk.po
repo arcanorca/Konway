@@ -313,6 +313,42 @@ msgctxt "undyed light wool"
 msgid "Wool"
 msgstr "Вовна"
 
+msgctxt "woven pattern"
+msgid "Diamonds"
+msgstr "Ромби"
+
+msgctxt "woven pattern"
+msgid "Combs"
+msgstr "Гребені"
+
+msgctxt "woven pattern"
+msgid "Hooks"
+msgstr "Гачки"
+
+msgctxt "woven pattern"
+msgid "Branches"
+msgstr "Гілки"
+
+msgctxt "woven pattern"
+msgid "Hexagons"
+msgstr "Шестикутники"
+
+msgctxt "woven pattern"
+msgid "Crosses"
+msgstr "Хрести"
+
+msgctxt "woven pattern"
+msgid "Dancers"
+msgstr "Танцюристи"
+
+msgctxt "woven pattern"
+msgid "Stars"
+msgstr "Зірки"
+
+msgctxt "woven pattern"
+msgid "Plain"
+msgstr "Без візерунка"
+
 msgid "Look"
 msgstr "Вигляд"
 
@@ -338,6 +374,12 @@ msgstr "Барвник"
 
 msgid "The natural dye that sets the ground and yarn colors."
 msgstr "Природний барвник, який визначає кольори основи й пряжі."
+
+msgid "Pattern"
+msgstr "Візерунок"
+
+msgid "The motif woven into the ground. It stays still while the cells live on top of it."
+msgstr "Мотив, витканий на тлі. Він нерухомий, а клітини живуть поверх нього."
 
 msgid "Smooth changes"
 msgstr "Плавні зміни"

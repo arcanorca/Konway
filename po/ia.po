@@ -313,6 +313,42 @@ msgctxt "undyed light wool"
 msgid "Wool"
 msgstr "Lana"
 
+msgctxt "woven pattern"
+msgid "Diamonds"
+msgstr "Rhombos"
+
+msgctxt "woven pattern"
+msgid "Combs"
+msgstr "Pectines"
+
+msgctxt "woven pattern"
+msgid "Hooks"
+msgstr "Croches"
+
+msgctxt "woven pattern"
+msgid "Branches"
+msgstr "Brancas"
+
+msgctxt "woven pattern"
+msgid "Hexagons"
+msgstr "Hexagonos"
+
+msgctxt "woven pattern"
+msgid "Crosses"
+msgstr "Cruces"
+
+msgctxt "woven pattern"
+msgid "Dancers"
+msgstr "Dansatores"
+
+msgctxt "woven pattern"
+msgid "Stars"
+msgstr "Stellas"
+
+msgctxt "woven pattern"
+msgid "Plain"
+msgstr "Simple"
+
 msgid "Look"
 msgstr "Stilo"
 
@@ -338,6 +374,12 @@ msgstr "Tinctura"
 
 msgid "The natural dye that sets the ground and yarn colors."
 msgstr "Le tinctura natural que decide le colores del fundo e del filos."
+
+msgid "Pattern"
+msgstr "Patrono"
+
+msgid "The motif woven into the ground. It stays still while the cells live on top of it."
+msgstr "Le motivo texite in le fundo. Illo resta immobile durante que le cellulas vive super illo."
 
 msgid "Smooth changes"
 msgstr "Transitiones suave"

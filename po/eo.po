@@ -313,6 +313,42 @@ msgctxt "undyed light wool"
 msgid "Wool"
 msgstr "Lano"
 
+msgctxt "woven pattern"
+msgid "Diamonds"
+msgstr "Romboj"
+
+msgctxt "woven pattern"
+msgid "Combs"
+msgstr "Kombiloj"
+
+msgctxt "woven pattern"
+msgid "Hooks"
+msgstr "Hokoj"
+
+msgctxt "woven pattern"
+msgid "Branches"
+msgstr "Branĉoj"
+
+msgctxt "woven pattern"
+msgid "Hexagons"
+msgstr "Seslateroj"
+
+msgctxt "woven pattern"
+msgid "Crosses"
+msgstr "Krucoj"
+
+msgctxt "woven pattern"
+msgid "Dancers"
+msgstr "Dancantoj"
+
+msgctxt "woven pattern"
+msgid "Stars"
+msgstr "Steloj"
+
+msgctxt "woven pattern"
+msgid "Plain"
+msgstr "Sen desegno"
+
 msgid "Look"
 msgstr "Aspekto"
 
@@ -338,6 +374,12 @@ msgstr "Tinkturo"
 
 msgid "The natural dye that sets the ground and yarn colors."
 msgstr "La natura tinkturo, kiu difinas la kolorojn de fono kaj fadenoj."
+
+msgid "Pattern"
+msgstr "Desegno"
+
+msgid "The motif woven into the ground. It stays still while the cells live on top of it."
+msgstr "La motivo teksita en la fonon. Ĝi restas senmova, dum la ĉeloj vivas sur ĝi."
 
 msgid "Smooth changes"
 msgstr "Glataj ŝanĝoj"

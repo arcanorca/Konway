@@ -322,6 +322,42 @@ msgctxt "undyed light wool"
 msgid "Wool"
 msgstr ""
 
+msgctxt "woven pattern"
+msgid "Diamonds"
+msgstr ""
+
+msgctxt "woven pattern"
+msgid "Combs"
+msgstr ""
+
+msgctxt "woven pattern"
+msgid "Hooks"
+msgstr ""
+
+msgctxt "woven pattern"
+msgid "Branches"
+msgstr ""
+
+msgctxt "woven pattern"
+msgid "Hexagons"
+msgstr ""
+
+msgctxt "woven pattern"
+msgid "Crosses"
+msgstr ""
+
+msgctxt "woven pattern"
+msgid "Dancers"
+msgstr ""
+
+msgctxt "woven pattern"
+msgid "Stars"
+msgstr ""
+
+msgctxt "woven pattern"
+msgid "Plain"
+msgstr ""
+
 msgid "Look"
 msgstr ""
 
@@ -346,6 +382,12 @@ msgid "Dye"
 msgstr ""
 
 msgid "The natural dye that sets the ground and yarn colors."
+msgstr ""
+
+msgid "Pattern"
+msgstr ""
+
+msgid "The motif woven into the ground. It stays still while the cells live on top of it."
 msgstr ""
 
 msgid "Smooth changes"

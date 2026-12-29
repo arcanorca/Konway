@@ -313,6 +313,42 @@ msgctxt "undyed light wool"
 msgid "Wool"
 msgstr "len soweli"
 
+msgctxt "woven pattern"
+msgid "Diamonds"
+msgstr "leko sike"
+
+msgctxt "woven pattern"
+msgid "Combs"
+msgstr "ilo linja"
+
+msgctxt "woven pattern"
+msgid "Hooks"
+msgstr "palisa pi nena lili"
+
+msgctxt "woven pattern"
+msgid "Branches"
+msgstr "palisa kasi"
+
+msgctxt "woven pattern"
+msgid "Hexagons"
+msgstr "sike leko"
+
+msgctxt "woven pattern"
+msgid "Crosses"
+msgstr "palisa tu"
+
+msgctxt "woven pattern"
+msgid "Dancers"
+msgstr "jan tawa"
+
+msgctxt "woven pattern"
+msgid "Stars"
+msgstr "suno"
+
+msgctxt "woven pattern"
+msgid "Plain"
+msgstr "ala"
+
 msgid "Look"
 msgstr "nasin"
 
@@ -338,6 +374,12 @@ msgstr "telo kule"
 
 msgid "The natural dye that sets the ground and yarn colors."
 msgstr "telo kule kasi li lawa e kule anpa e kule linja."
+
+msgid "Pattern"
+msgstr "sitelen len"
+
+msgid "The motif woven into the ground. It stays still while the cells live on top of it."
+msgstr "sitelen ni li lon len anpa. ona li tawa ala. leko li ali lon sewi ona."
 
 msgid "Smooth changes"
 msgstr "ante pona"

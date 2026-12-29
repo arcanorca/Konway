@@ -313,6 +313,42 @@ msgctxt "undyed light wool"
 msgid "Wool"
 msgstr "მატყლი"
 
+msgctxt "woven pattern"
+msgid "Diamonds"
+msgstr "რომბები"
+
+msgctxt "woven pattern"
+msgid "Combs"
+msgstr "სავარცხლები"
+
+msgctxt "woven pattern"
+msgid "Hooks"
+msgstr "კაუჭები"
+
+msgctxt "woven pattern"
+msgid "Branches"
+msgstr "ტოტები"
+
+msgctxt "woven pattern"
+msgid "Hexagons"
+msgstr "ექვსკუთხედები"
+
+msgctxt "woven pattern"
+msgid "Crosses"
+msgstr "ჯვრები"
+
+msgctxt "woven pattern"
+msgid "Dancers"
+msgstr "მოცეკვავეები"
+
+msgctxt "woven pattern"
+msgid "Stars"
+msgstr "ვარსკვლავები"
+
+msgctxt "woven pattern"
+msgid "Plain"
+msgstr "უბრალო"
+
 msgid "Look"
 msgstr "იერსახე"
 
@@ -338,6 +374,12 @@ msgstr "საღებავი"
 
 msgid "The natural dye that sets the ground and yarn colors."
 msgstr "ბუნებრივი საღებავი, რომელიც ფონისა და ძაფების ფერებს განსაზღვრავს."
+
+msgid "Pattern"
+msgstr "ორნამენტი"
+
+msgid "The motif woven into the ground. It stays still while the cells live on top of it."
+msgstr "ფონში ჩაქსოვილი მოტივი. ის უძრავია, უჯრედები კი მის ზემოდან ცხოვრობენ."
 
 msgid "Smooth changes"
 msgstr "რბილი ცვლილებები"

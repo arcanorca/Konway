@@ -313,6 +313,42 @@ msgctxt "undyed light wool"
 msgid "Wool"
 msgstr "پشم"
 
+msgctxt "woven pattern"
+msgid "Diamonds"
+msgstr "لوزی"
+
+msgctxt "woven pattern"
+msgid "Combs"
+msgstr "شانه"
+
+msgctxt "woven pattern"
+msgid "Hooks"
+msgstr "قلاب"
+
+msgctxt "woven pattern"
+msgid "Branches"
+msgstr "شاخه"
+
+msgctxt "woven pattern"
+msgid "Hexagons"
+msgstr "شش‌ضلعی"
+
+msgctxt "woven pattern"
+msgid "Crosses"
+msgstr "بعلاوه"
+
+msgctxt "woven pattern"
+msgid "Dancers"
+msgstr "رقصندگان"
+
+msgctxt "woven pattern"
+msgid "Stars"
+msgstr "ستاره"
+
+msgctxt "woven pattern"
+msgid "Plain"
+msgstr "ساده"
+
 msgid "Look"
 msgstr "ظاهر"
 
@@ -338,6 +374,12 @@ msgstr "رنگینه"
 
 msgid "The natural dye that sets the ground and yarn colors."
 msgstr "رنگینهٔ طبیعی که رنگ زمینه و نخ‌ها را تعیین می‌کند."
+
+msgid "Pattern"
+msgstr "نقش"
+
+msgid "The motif woven into the ground. It stays still while the cells live on top of it."
+msgstr "نقشی که در زمینه بافته شده است. نقش ثابت می‌ماند و یاخته‌ها روی آن زندگی می‌کنند."
 
 msgid "Smooth changes"
 msgstr "تغییرات نرم"

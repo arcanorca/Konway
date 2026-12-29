@@ -313,6 +313,42 @@ msgctxt "undyed light wool"
 msgid "Wool"
 msgstr "കമ്പിളി"
 
+msgctxt "woven pattern"
+msgid "Diamonds"
+msgstr "സമഭുജങ്ങൾ"
+
+msgctxt "woven pattern"
+msgid "Combs"
+msgstr "ചീപ്പുകൾ"
+
+msgctxt "woven pattern"
+msgid "Hooks"
+msgstr "കൊളുത്തുകൾ"
+
+msgctxt "woven pattern"
+msgid "Branches"
+msgstr "ചില്ലകൾ"
+
+msgctxt "woven pattern"
+msgid "Hexagons"
+msgstr "ഷഡ്ഭുജങ്ങൾ"
+
+msgctxt "woven pattern"
+msgid "Crosses"
+msgstr "അധികചിഹ്നങ്ങൾ"
+
+msgctxt "woven pattern"
+msgid "Dancers"
+msgstr "നർത്തകർ"
+
+msgctxt "woven pattern"
+msgid "Stars"
+msgstr "നക്ഷത്രങ്ങൾ"
+
+msgctxt "woven pattern"
+msgid "Plain"
+msgstr "ലളിതം"
+
 msgid "Look"
 msgstr "ശൈലി"
 
@@ -338,6 +374,12 @@ msgstr "ചായം"
 
 msgid "The natural dye that sets the ground and yarn colors."
 msgstr "നിലത്തിന്റെയും നൂലുകളുടെയും നിറം നിശ്ചയിക്കുന്ന പ്രകൃതിദത്ത ചായം."
+
+msgid "Pattern"
+msgstr "ചിത്രപ്പണി"
+
+msgid "The motif woven into the ground. It stays still while the cells live on top of it."
+msgstr "നിലത്തിൽ നെയ്തുചേർത്ത രൂപം. അത് അനങ്ങാതെ നിൽക്കുന്നു, കോശങ്ങൾ അതിനു മുകളിൽ ജീവിക്കുന്നു."
 
 msgid "Smooth changes"
 msgstr "മൃദുവായ മാറ്റങ്ങൾ"

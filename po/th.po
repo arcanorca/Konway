@@ -313,6 +313,42 @@ msgctxt "undyed light wool"
 msgid "Wool"
 msgstr "ขนแกะ"
 
+msgctxt "woven pattern"
+msgid "Diamonds"
+msgstr "ข้าวหลามตัด"
+
+msgctxt "woven pattern"
+msgid "Combs"
+msgstr "ซี่หวี"
+
+msgctxt "woven pattern"
+msgid "Hooks"
+msgstr "ตะขอ"
+
+msgctxt "woven pattern"
+msgid "Branches"
+msgstr "กิ่งไม้"
+
+msgctxt "woven pattern"
+msgid "Hexagons"
+msgstr "หกเหลี่ยม"
+
+msgctxt "woven pattern"
+msgid "Crosses"
+msgstr "กากบาท"
+
+msgctxt "woven pattern"
+msgid "Dancers"
+msgstr "คนเต้นรำ"
+
+msgctxt "woven pattern"
+msgid "Stars"
+msgstr "ดาว"
+
+msgctxt "woven pattern"
+msgid "Plain"
+msgstr "เรียบ"
+
 msgid "Look"
 msgstr "รูปลักษณ์"
 
@@ -338,6 +374,12 @@ msgstr "สีย้อม"
 
 msgid "The natural dye that sets the ground and yarn colors."
 msgstr "สีย้อมธรรมชาติที่กำหนดสีพื้นและสีเส้นด้าย"
+
+msgid "Pattern"
+msgstr "ลวดลาย"
+
+msgid "The motif woven into the ground. It stays still while the cells live on top of it."
+msgstr "ลายที่ทอลงบนพื้น ลายอยู่นิ่ง ส่วนเซลล์มีชีวิตอยู่ด้านบน"
 
 msgid "Smooth changes"
 msgstr "เปลี่ยนแปลงอย่างนุ่มนวล"

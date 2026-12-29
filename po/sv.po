@@ -313,6 +313,42 @@ msgctxt "undyed light wool"
 msgid "Wool"
 msgstr "Ull"
 
+msgctxt "woven pattern"
+msgid "Diamonds"
+msgstr "Romber"
+
+msgctxt "woven pattern"
+msgid "Combs"
+msgstr "Kammar"
+
+msgctxt "woven pattern"
+msgid "Hooks"
+msgstr "Hakar"
+
+msgctxt "woven pattern"
+msgid "Branches"
+msgstr "Grenar"
+
+msgctxt "woven pattern"
+msgid "Hexagons"
+msgstr "Sexhörningar"
+
+msgctxt "woven pattern"
+msgid "Crosses"
+msgstr "Kors"
+
+msgctxt "woven pattern"
+msgid "Dancers"
+msgstr "Dansande"
+
+msgctxt "woven pattern"
+msgid "Stars"
+msgstr "Stjärnor"
+
+msgctxt "woven pattern"
+msgid "Plain"
+msgstr "Enfärgad"
+
 msgid "Look"
 msgstr "Utseende"
 
@@ -338,6 +374,12 @@ msgstr "Färgämne"
 
 msgid "The natural dye that sets the ground and yarn colors."
 msgstr "Det naturliga färgämnet som bestämmer grundens och garnets färger."
+
+msgid "Pattern"
+msgstr "Mönster"
+
+msgid "The motif woven into the ground. It stays still while the cells live on top of it."
+msgstr "Motivet som är vävt i bottnen. Det ligger stilla medan cellerna lever ovanpå."
 
 msgid "Smooth changes"
 msgstr "Mjuka förändringar"

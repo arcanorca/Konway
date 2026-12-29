@@ -313,6 +313,42 @@ msgctxt "undyed light wool"
 msgid "Wool"
 msgstr "Wol"
 
+msgctxt "woven pattern"
+msgid "Diamonds"
+msgstr "Ruiten"
+
+msgctxt "woven pattern"
+msgid "Combs"
+msgstr "Kammen"
+
+msgctxt "woven pattern"
+msgid "Hooks"
+msgstr "Haken"
+
+msgctxt "woven pattern"
+msgid "Branches"
+msgstr "Takken"
+
+msgctxt "woven pattern"
+msgid "Hexagons"
+msgstr "Zeshoeken"
+
+msgctxt "woven pattern"
+msgid "Crosses"
+msgstr "Kruisen"
+
+msgctxt "woven pattern"
+msgid "Dancers"
+msgstr "Dansers"
+
+msgctxt "woven pattern"
+msgid "Stars"
+msgstr "Sterren"
+
+msgctxt "woven pattern"
+msgid "Plain"
+msgstr "Effen"
+
 msgid "Look"
 msgstr "Uiterlijk"
 
@@ -338,6 +374,12 @@ msgstr "Verfstof"
 
 msgid "The natural dye that sets the ground and yarn colors."
 msgstr "De natuurlijke verfstof die de kleuren van ondergrond en garen bepaalt."
+
+msgid "Pattern"
+msgstr "Patroon"
+
+msgid "The motif woven into the ground. It stays still while the cells live on top of it."
+msgstr "Het motief dat in de grond is geweven. Het blijft stil terwijl de cellen erop leven."
 
 msgid "Smooth changes"
 msgstr "Vloeiende veranderingen"

@@ -313,6 +313,42 @@ msgctxt "undyed light wool"
 msgid "Wool"
 msgstr "Artilea"
 
+msgctxt "woven pattern"
+msgid "Diamonds"
+msgstr "Erronboak"
+
+msgctxt "woven pattern"
+msgid "Combs"
+msgstr "Orraziak"
+
+msgctxt "woven pattern"
+msgid "Hooks"
+msgstr "Kakoak"
+
+msgctxt "woven pattern"
+msgid "Branches"
+msgstr "Adarrak"
+
+msgctxt "woven pattern"
+msgid "Hexagons"
+msgstr "Hexagonoak"
+
+msgctxt "woven pattern"
+msgid "Crosses"
+msgstr "Gurutzeak"
+
+msgctxt "woven pattern"
+msgid "Dancers"
+msgstr "Dantzariak"
+
+msgctxt "woven pattern"
+msgid "Stars"
+msgstr "Izarrak"
+
+msgctxt "woven pattern"
+msgid "Plain"
+msgstr "Soila"
+
 msgid "Look"
 msgstr "Itxura"
 
@@ -338,6 +374,12 @@ msgstr "Tindua"
 
 msgid "The natural dye that sets the ground and yarn colors."
 msgstr "Hondoaren eta harien koloreak zehazten dituen tindu naturala."
+
+msgid "Pattern"
+msgstr "Marrazkia"
+
+msgid "The motif woven into the ground. It stays still while the cells live on top of it."
+msgstr "Hondoan ehundutako motiboa. Geldirik dago, eta zelulak haren gainean bizi dira."
 
 msgid "Smooth changes"
 msgstr "Aldaketa leunak"

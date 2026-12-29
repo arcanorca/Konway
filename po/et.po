@@ -313,6 +313,42 @@ msgctxt "undyed light wool"
 msgid "Wool"
 msgstr "Vill"
 
+msgctxt "woven pattern"
+msgid "Diamonds"
+msgstr "Rombid"
+
+msgctxt "woven pattern"
+msgid "Combs"
+msgstr "Kammid"
+
+msgctxt "woven pattern"
+msgid "Hooks"
+msgstr "Konksud"
+
+msgctxt "woven pattern"
+msgid "Branches"
+msgstr "Oksad"
+
+msgctxt "woven pattern"
+msgid "Hexagons"
+msgstr "Kuusnurgad"
+
+msgctxt "woven pattern"
+msgid "Crosses"
+msgstr "Ristid"
+
+msgctxt "woven pattern"
+msgid "Dancers"
+msgstr "Tantsijad"
+
+msgctxt "woven pattern"
+msgid "Stars"
+msgstr "Tähed"
+
+msgctxt "woven pattern"
+msgid "Plain"
+msgstr "Ühevärviline"
+
 msgid "Look"
 msgstr "Välimus"
 
@@ -338,6 +374,12 @@ msgstr "Värvaine"
 
 msgid "The natural dye that sets the ground and yarn colors."
 msgstr "Looduslik värvaine, mis määrab põhja ja lõngade värvid."
+
+msgid "Pattern"
+msgstr "Muster"
+
+msgid "The motif woven into the ground. It stays still while the cells live on top of it."
+msgstr "Põhja kootud motiiv. See püsib paigal, rakud elavad selle peal."
 
 msgid "Smooth changes"
 msgstr "Sujuvad muutused"

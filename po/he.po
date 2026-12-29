@@ -313,6 +313,42 @@ msgctxt "undyed light wool"
 msgid "Wool"
 msgstr "צמר"
 
+msgctxt "woven pattern"
+msgid "Diamonds"
+msgstr "מעוינים"
+
+msgctxt "woven pattern"
+msgid "Combs"
+msgstr "מסרקים"
+
+msgctxt "woven pattern"
+msgid "Hooks"
+msgstr "ווים"
+
+msgctxt "woven pattern"
+msgid "Branches"
+msgstr "ענפים"
+
+msgctxt "woven pattern"
+msgid "Hexagons"
+msgstr "משושים"
+
+msgctxt "woven pattern"
+msgid "Crosses"
+msgstr "פלוסים"
+
+msgctxt "woven pattern"
+msgid "Dancers"
+msgstr "רקדנים"
+
+msgctxt "woven pattern"
+msgid "Stars"
+msgstr "כוכבים"
+
+msgctxt "woven pattern"
+msgid "Plain"
+msgstr "חלק"
+
 msgid "Look"
 msgstr "מראה"
 
@@ -338,6 +374,12 @@ msgstr "צבע אריגה"
 
 msgid "The natural dye that sets the ground and yarn colors."
 msgstr "הצבע הטבעי שקובע את צבעי הרקע והחוטים."
+
+msgid "Pattern"
+msgstr "דוגמה"
+
+msgid "The motif woven into the ground. It stays still while the cells live on top of it."
+msgstr "המוטיב הארוג ברקע. הוא נשאר במקומו, והתאים חיים מעליו."
 
 msgid "Smooth changes"
 msgstr "שינויים חלקים"

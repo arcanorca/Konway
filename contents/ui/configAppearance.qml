@@ -30,6 +30,20 @@ PageScroll {
         "Indigo": L10n.trc("dark blue natural dye", "Indigo"),
         "Wool": L10n.trc("undyed light wool", "Wool")
     })
+    readonly property var patternNames: ({
+        "Diamond": L10n.trc("woven pattern", "Diamonds"),
+        "Comb": L10n.trc("woven pattern", "Combs"),
+        "Hook": L10n.trc("woven pattern", "Hooks"),
+        "Branch": L10n.trc("woven pattern", "Branches"),
+        "Hexagon": L10n.trc("woven pattern", "Hexagons"),
+        "Cross": L10n.trc("woven pattern", "Crosses"),
+        "Dancers": L10n.trc("woven pattern", "Dancers"),
+        "Star": L10n.trc("woven pattern", "Stars"),
+        "Plain": L10n.trc("woven pattern", "Plain")
+    })
+    // An unknown name is drawn as the first pattern, so its card is the selected one.
+    readonly property string kilimPattern: Looks.kilimPatterns.indexOf(cfg.cfg_kilimPattern) >= 0
+        ? cfg.cfg_kilimPattern : Looks.kilimPatterns[0]
 
     function sameColor(a, b) {
         return Qt.colorEqual(a, b);
@@ -93,6 +107,7 @@ PageScroll {
                         look: lookCard.modelData
                         colorFromKin: page.cfg.cfg_flowColorSource === "Family"
                         dye: page.cfg.cfg_kilimDye
+                        pattern: page.cfg.cfg_kilimPattern
                         aliveColor: page.cfg.cfg_aliveColor
                         deadColor: page.cfg.cfg_deadColor
                         groundColor: page.cfg.cfg_backgroundColor
@@ -128,6 +143,32 @@ PageScroll {
                 options: Object.keys(Looks.kilimDyes).map(id => ({ id: id, label: page.dyeNames[id] || id }))
                 current: page.cfg.cfg_kilimDye
                 onPicked: id => page.cfg.cfg_kilimDye = id
+            }
+        }
+
+        SettingRow {
+            visible: page.look === "Kilim"
+            stacked: true
+            title: L10n.tr("Pattern")
+            description: L10n.tr("The motif woven into the ground. It stays still while the cells live on top of it.")
+
+            GridLayout {
+                Layout.fillWidth: true
+                columns: page.narrow ? 3 : (page.availableWidth < Kirigami.Units.gridUnit * 60 ? 5 : 9)
+                columnSpacing: Kirigami.Units.smallSpacing
+                rowSpacing: Kirigami.Units.smallSpacing
+
+                Repeater {
+                    model: Looks.kilimPatterns
+                    delegate: PatternSwatch {
+                        required property string modelData
+                        text: page.patternNames[modelData] || modelData
+                        pattern: modelData
+                        dye: page.cfg.cfg_kilimDye
+                        selected: page.kilimPattern === modelData
+                        onClicked: page.cfg.cfg_kilimPattern = modelData
+                    }
+                }
             }
         }
 

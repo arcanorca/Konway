@@ -313,6 +313,42 @@ msgctxt "undyed light wool"
 msgid "Wool"
 msgstr "Lână"
 
+msgctxt "woven pattern"
+msgid "Diamonds"
+msgstr "Romburi"
+
+msgctxt "woven pattern"
+msgid "Combs"
+msgstr "Piepteni"
+
+msgctxt "woven pattern"
+msgid "Hooks"
+msgstr "Cârlige"
+
+msgctxt "woven pattern"
+msgid "Branches"
+msgstr "Ramuri"
+
+msgctxt "woven pattern"
+msgid "Hexagons"
+msgstr "Hexagoane"
+
+msgctxt "woven pattern"
+msgid "Crosses"
+msgstr "Cruci"
+
+msgctxt "woven pattern"
+msgid "Dancers"
+msgstr "Dansatori"
+
+msgctxt "woven pattern"
+msgid "Stars"
+msgstr "Stele"
+
+msgctxt "woven pattern"
+msgid "Plain"
+msgstr "Simplu"
+
 msgid "Look"
 msgstr "Aspect"
 
@@ -338,6 +374,12 @@ msgstr "Vopsea"
 
 msgid "The natural dye that sets the ground and yarn colors."
 msgstr "Vopseaua naturală care stabilește culorile fondului și ale firelor."
+
+msgid "Pattern"
+msgstr "Model"
+
+msgid "The motif woven into the ground. It stays still while the cells live on top of it."
+msgstr "Motivul țesut în fundal. Rămâne nemișcat în timp ce celulele trăiesc deasupra lui."
 
 msgid "Smooth changes"
 msgstr "Schimbări line"

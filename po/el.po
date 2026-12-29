@@ -313,6 +313,42 @@ msgctxt "undyed light wool"
 msgid "Wool"
 msgstr "Μαλλί"
 
+msgctxt "woven pattern"
+msgid "Diamonds"
+msgstr "Ρόμβοι"
+
+msgctxt "woven pattern"
+msgid "Combs"
+msgstr "Χτένες"
+
+msgctxt "woven pattern"
+msgid "Hooks"
+msgstr "Γάντζοι"
+
+msgctxt "woven pattern"
+msgid "Branches"
+msgstr "Κλαδιά"
+
+msgctxt "woven pattern"
+msgid "Hexagons"
+msgstr "Εξάγωνα"
+
+msgctxt "woven pattern"
+msgid "Crosses"
+msgstr "Σταυροί"
+
+msgctxt "woven pattern"
+msgid "Dancers"
+msgstr "Χορευτές"
+
+msgctxt "woven pattern"
+msgid "Stars"
+msgstr "Αστέρια"
+
+msgctxt "woven pattern"
+msgid "Plain"
+msgstr "Απλό"
+
 msgid "Look"
 msgstr "Εμφάνιση"
 
@@ -338,6 +374,12 @@ msgstr "Βαφή"
 
 msgid "The natural dye that sets the ground and yarn colors."
 msgstr "Η φυσική βαφή που ορίζει τα χρώματα του φόντου και των νημάτων."
+
+msgid "Pattern"
+msgstr "Σχέδιο"
+
+msgid "The motif woven into the ground. It stays still while the cells live on top of it."
+msgstr "Το μοτίβο που είναι υφασμένο στο φόντο. Μένει ακίνητο, ενώ τα κύτταρα ζουν πάνω του."
 
 msgid "Smooth changes"
 msgstr "Ομαλές αλλαγές"

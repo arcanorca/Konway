@@ -313,6 +313,42 @@ msgctxt "undyed light wool"
 msgid "Wool"
 msgstr "ऊन"
 
+msgctxt "woven pattern"
+msgid "Diamonds"
+msgstr "समचतुर्भुज"
+
+msgctxt "woven pattern"
+msgid "Combs"
+msgstr "कंघी"
+
+msgctxt "woven pattern"
+msgid "Hooks"
+msgstr "अंकुश"
+
+msgctxt "woven pattern"
+msgid "Branches"
+msgstr "टहनियाँ"
+
+msgctxt "woven pattern"
+msgid "Hexagons"
+msgstr "षट्भुज"
+
+msgctxt "woven pattern"
+msgid "Crosses"
+msgstr "धन चिह्न"
+
+msgctxt "woven pattern"
+msgid "Dancers"
+msgstr "नर्तक"
+
+msgctxt "woven pattern"
+msgid "Stars"
+msgstr "तारे"
+
+msgctxt "woven pattern"
+msgid "Plain"
+msgstr "सादा"
+
 msgid "Look"
 msgstr "रूप"
 
@@ -338,6 +374,12 @@ msgstr "रंजक"
 
 msgid "The natural dye that sets the ground and yarn colors."
 msgstr "प्राकृतिक रंजक, जो ज़मीन और धागों के रंग तय करता है।"
+
+msgid "Pattern"
+msgstr "नमूना"
+
+msgid "The motif woven into the ground. It stays still while the cells live on top of it."
+msgstr "ज़मीन में बुना हुआ नमूना। यह स्थिर रहता है और कोशिकाएँ इसके ऊपर जीती हैं।"
 
 msgid "Smooth changes"
 msgstr "सहज बदलाव"

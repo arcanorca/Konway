@@ -313,6 +313,42 @@ msgctxt "undyed light wool"
 msgid "Wool"
 msgstr "Gyapjú"
 
+msgctxt "woven pattern"
+msgid "Diamonds"
+msgstr "Rombuszok"
+
+msgctxt "woven pattern"
+msgid "Combs"
+msgstr "Fésűk"
+
+msgctxt "woven pattern"
+msgid "Hooks"
+msgstr "Kampók"
+
+msgctxt "woven pattern"
+msgid "Branches"
+msgstr "Ágak"
+
+msgctxt "woven pattern"
+msgid "Hexagons"
+msgstr "Hatszögek"
+
+msgctxt "woven pattern"
+msgid "Crosses"
+msgstr "Keresztek"
+
+msgctxt "woven pattern"
+msgid "Dancers"
+msgstr "Táncosok"
+
+msgctxt "woven pattern"
+msgid "Stars"
+msgstr "Csillagok"
+
+msgctxt "woven pattern"
+msgid "Plain"
+msgstr "Sima"
+
 msgid "Look"
 msgstr "Megjelenés"
 
@@ -338,6 +374,12 @@ msgstr "Festék"
 
 msgid "The natural dye that sets the ground and yarn colors."
 msgstr "A természetes festék, amely az alap és a fonalak színét megadja."
+
+msgid "Pattern"
+msgstr "Minta"
+
+msgid "The motif woven into the ground. It stays still while the cells live on top of it."
+msgstr "Az alapba szőtt motívum. Mozdulatlan marad, miközben a sejtek rajta élnek."
 
 msgid "Smooth changes"
 msgstr "Lágy változások"
