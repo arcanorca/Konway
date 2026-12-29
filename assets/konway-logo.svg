@@ -1,9 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="8 8 240 240">
   <title>Konway</title>
   <!-- A glider flies down and right and leaves five bands of colour behind.
-       One band is 21 units, half a cell. Bands run on under the next one, so no seam shows. -->
+       One band is 21 units, half a cell. Bands run on under the next one, so no seam shows.
+       The corners of the tile step in by a quarter cell at a time. -->
   <defs>
-    <clipPath id="tile"><rect x="8" y="8" width="240" height="240" rx="54"/></clipPath>
+    <clipPath id="tile"><path d="M29 8H227V18.5H237.5V29H248V227H237.5V237.5H227V248H29V237.5H18.5V227H8V29H18.5V18.5H29Z"/></clipPath>
   </defs>
   <g clip-path="url(#tile)">
     <path fill="#D8D5DE" d="M8 8H248V248H8Z"/>
