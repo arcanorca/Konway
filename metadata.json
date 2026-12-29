@@ -3,11 +3,11 @@
   "KPlugin": {
     "Id": "com.github.arcanorca.konway",
     "Name": "Konway",
-    "Description": "GPU-accelerated Konway live wallpaper with safe visuals and pattern energy injection.",
+    "Description": "Conway's Game of Life as a live wallpaper, simulated on the GPU.",
     "Icon": "preferences-desktop-wallpaper",
     "License": "GPL-3.0-or-later",
-    "Version": "0.2.0",
-    "Website": "https://example.invalid/konway",
+    "Version": "0.2.1",
+    "Website": "https://github.com/arcanorca/Konway",
     "Category": "Appearance",
     "Authors": [
       {

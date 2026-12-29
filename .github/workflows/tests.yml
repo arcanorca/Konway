@@ -1,0 +1,36 @@
+name: Tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    strategy:
+      fail-fast: false
+      matrix:
+        # 6.6 is the oldest Qt that Plasma 6 runs on.
+        pyside: ["PySide6-Essentials==6.6.3.1", "PySide6-Essentials"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install Qt and a virtual display
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends xvfb libegl1 libgl1 libgl1-mesa-dri libdbus-1-3 \
+            libfontconfig1 libxcb-cursor0 libxcb-icccm4 libxcb-image0 libxcb-keysyms1 libxcb-randr0 \
+            libxcb-render-util0 libxcb-shape0 libxcb-xinerama0 libxcb-xkb1 libxkbcommon-x11-0
+          pip install "${{ matrix.pyside }}"
+      - name: Libraries, settings and pattern data
+        run: node tests/libraries.test.js
+      - name: Adaptive injector
+        run: node tools/simulate_injection.js --quiet
+      - name: What the wallpaper draws
+        run: xvfb-run -a -s "-screen 0 1280x1024x24" python3 tests/test_wallpaper.py

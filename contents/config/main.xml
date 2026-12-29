@@ -54,7 +54,7 @@
       <default>3</default>
     </entry>
     <entry name="stepsPerFrame" type="Int">
-      <label>Simulation bursts per timer frame</label>
+      <label>Unused since 0.2.1, kept so older settings still load</label>
       <default>1</default>
     </entry>
     <entry name="wrapEdges" type="Bool">
@@ -260,8 +260,18 @@
       <default>60</default>
     </entry>
     <entry name="pauseWhenHidden" type="Bool">
-      <label>Pause simulation when wallpaper is hidden</label>
+      <label>Pause whenever no Plasma window has focus</label>
+      <default>false</default>
+    </entry>
+    <entry name="pauseWhenCovered" type="Bool">
+      <label>Pause while windows cover most of the screen</label>
       <default>true</default>
+    </entry>
+    <entry name="pauseCoverPercent" type="Int">
+      <label>Share of the screen, in percent, that must be covered before pausing</label>
+      <default>90</default>
+      <min>5</min>
+      <max>100</max>
     </entry>
   </group>
 </kcfg>

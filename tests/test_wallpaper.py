@@ -1,0 +1,361 @@
+#!/usr/bin/env python3
+"""Runs contents/ui/main.qml outside Plasma and checks what it draws.
+
+Needs PySide6 (6.6 or newer) and a display; Xvfb is enough:
+
+    pip install PySide6
+    xvfb-run -s "-screen 0 1280x1024x24" python3 tests/test_wallpaper.py
+
+tests/mock stands in for the Plasma module. Each test starts a fresh process, so tests can
+run side by side: name one or more to run only those.
+"""
+
+import os
+import subprocess
+import sys
+import time
+from collections import Counter
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+CELL = 10
+COLS, ROWS = 64, 48
+ALIVE, DEAD = (255, 255, 255), (0, 0, 0)
+
+# Plain colours and square cells make every cell readable from a screenshot.
+READABLE = {
+    "aliveColor": "#ffffff", "deadColor": "#000000", "backgroundColor": "#000000",
+    "cellShape": "Square", "dyingFadeEnabled": False, "cellSize": CELL,
+    "autoInject": False, "pauseWhenCovered": False, "tps": 20,
+}
+
+
+class Wallpaper:
+    def __init__(self, **config):
+        from PySide6.QtCore import QUrl
+        from PySide6.QtGui import QGuiApplication
+        from PySide6.QtQml import QQmlExpression, qmlContext
+        from PySide6.QtQuick import QQuickView, QQuickWindow, QSGRendererInterface
+
+        if os.environ.get("QT_QUICK_BACKEND") != "software":
+            QQuickWindow.setGraphicsApi(QSGRendererInterface.GraphicsApi.OpenGL)
+        self.app = QGuiApplication.instance() or QGuiApplication(sys.argv)
+        self.config = {**READABLE, **config}
+        self.view = QQuickView()
+        self.view.engine().addImportPath(str(ROOT / "tests" / "mock"))
+        self.warnings = []
+        self.view.engine().warnings.connect(lambda found: self.warnings.extend(w.toString() for w in found))
+        self.view.setResizeMode(QQuickView.ResizeMode.SizeRootObjectToView)
+        self.view.resize(COLS * CELL, ROWS * CELL)
+        self.view.setInitialProperties({"configuration": self.config})
+        self.view.setSource(QUrl.fromLocalFile(str(ROOT / "contents/ui/main.qml")))
+        assert not self.view.errors(), [e.toString() for e in self.view.errors()]
+        self.root = self.view.rootObject()
+        self._expression = lambda text: QQmlExpression(qmlContext(self.root), self.root, text)
+        self.view.show()
+
+    def js(self, text):
+        expression = self._expression(text)
+        value = expression.evaluate()
+        assert not expression.hasError(), expression.error().toString()
+        return value[0] if isinstance(value, tuple) else value
+
+    def set(self, **changes):
+        self.config = {**self.config, **changes}
+        self.root.setProperty("configuration", self.config)
+
+    def spin(self, seconds):
+        end = time.monotonic() + seconds
+        while time.monotonic() < end:
+            self.app.processEvents()
+            time.sleep(0.002)
+
+    def wait(self, condition, timeout=10):
+        end = time.monotonic() + timeout
+        while not self.js(condition):
+            assert time.monotonic() < end, f"timed out waiting for: {condition}"
+            self.app.processEvents()
+            time.sleep(0.001)
+
+    def image(self):
+        return self.view.grabWindow()
+
+    def hold(self):
+        """Stops the clockwork between generations, with the last one drawn."""
+        self.js("stepTimer.stop()")
+        self.wait("!framePending")
+
+    def step(self):
+        self.js("runOneStep()")
+        self.wait("!framePending")
+
+    def cells(self):
+        image = self.image()
+        scale = image.width() / (COLS * CELL)
+        out = set()
+        for y in range(ROWS):
+            for x in range(COLS):
+                colour = image.pixelColor(int((x + 0.5) * CELL * scale), int((y + 0.5) * CELL * scale))
+                if max(colour.red(), colour.green(), colour.blue()) > 128:
+                    out.add((x, y))
+        return out
+
+
+def evolve(cells, born=(3,), survive=(2, 3), wrap=True):
+    counts = Counter()
+    for x, y in cells:
+        for dx in (-1, 0, 1):
+            for dy in (-1, 0, 1):
+                nx, ny = x + dx, y + dy
+                if wrap:
+                    nx, ny = nx % COLS, ny % ROWS
+                if (dx or dy) and 0 <= nx < COLS and 0 <= ny < ROWS:
+                    counts[nx, ny] += 1
+    # A survivor may have no neighbours at all, so look at living cells as well.
+    return {c for c in set(counts) | cells if counts[c] in (survive if c in cells else born)}
+
+
+def check_evolution(born, survive, wrap=True, generations=25, **config):
+    world = Wallpaper(wrapEdges=wrap, **config)
+    world.wait("simulationInitialized && stampApplied")
+    world.hold()
+    expected = world.cells()
+    assert expected, "the world started empty"
+    for generation in range(generations):
+        world.step()
+        expected = evolve(expected, born, survive, wrap)
+        actual = world.cells()
+        assert actual == expected, f"generation {generation}: {len(actual ^ expected)} cells differ"
+    assert not world.warnings, world.warnings
+
+
+def test_life_is_exact():
+    check_evolution((3,), (2, 3))
+
+
+def test_life_without_wrap_is_exact():
+    check_evolution((3,), (2, 3), wrap=False)
+
+
+def test_day_and_night_is_exact():
+    check_evolution((3, 6, 7, 8), (3, 4, 6, 7, 8), ruleString="B3678/S34678", initialDensity=0.8)
+
+
+def test_life_without_death_is_exact():
+    check_evolution((3,), tuple(range(9)), ruleString="b3 / s012345678")
+
+
+def test_life_with_lineage_is_exact():
+    # Flow cells are bright in at least one channel; ground and trails are not. Kilim runs
+    # on the same generations, but its yarns are too close to its trails to tell by colour.
+    for source in ("Place", "Family"):
+        check_evolution((3,), (2, 3), smoothMotion=False, visualStyle="Flow", flowColorSource=source)
+
+
+def test_smooth_motion_comes_to_rest():
+    world = Wallpaper(visualStyle="Flow", tps=3)
+    world.wait("simulationInitialized && worldSettled")
+    world.hold()
+    world.step()
+    assert world.js("livingSurface.phase") < 1
+    world.wait("livingSurface.phase === 1", timeout=2)
+    expected = world.cells()
+    world.spin(0.3)
+    frames = []
+    world.view.frameSwapped.connect(lambda: frames.append(1))
+    world.spin(0.5)
+    assert world.cells() == expected
+    assert len(frames) <= 1, f"{len(frames)} frames drawn at rest"
+
+
+def test_look_changes_while_paused():
+    world = Wallpaper(pauseWhenHidden=True)
+    world.wait("worldSettled && !renderRunning")
+    for look in ("Kilim", "Classic", "Flow", "no such look"):
+        generation = int(world.js("generation"))
+        world.set(visualStyle=look)
+        if look != "Classic" or generation:
+            world.wait(f"generation >= {generation + 12} && !renderRunning")
+        world.spin(0.4)
+        assert world.cells(), look
+    # An unknown look falls back to Classic, whose cells are pure white on black here.
+    image = world.image()
+    colours = {image.pixelColor(x * CELL + 5, y * CELL + 5).name() for x in range(COLS) for y in range(ROWS)}
+    assert colours <= {"#000000", "#e6e6e6", "#ffffff"}, colours
+    assert not world.warnings, world.warnings
+
+
+def test_families_keep_different_colours():
+    world = Wallpaper(visualStyle="Classic", initialDensity=0.6)
+    world.wait("worldSettled")
+    world.set(visualStyle="Kilim", smoothMotion=False)
+    world.wait("worldSettled")
+    world.hold()
+    image = world.image()
+    colours = [image.pixelColor(x * CELL + 5, y * CELL + 5) for x in range(COLS) for y in range(ROWS)]
+    hues = {c.hue() // 40 for c in colours if max(c.red(), c.green(), c.blue()) > 110}
+    assert len(hues) >= 3, f"all cells share a yarn: {hues}"
+
+
+def test_startup_draws_a_world_at_every_intensity():
+    for intensity, low, high in ((0.05, 0.005, 0.12), (0.5, 0.04, 0.20), (0.8, 0.3, 0.9)):
+        world = Wallpaper(initialDensity=intensity)
+        world.wait("simulationInitialized")
+        world.hold()
+        share = len(world.cells()) / (COLS * ROWS)
+        assert low <= share <= high, (intensity, share)
+        world.view.close()
+
+
+def test_startup_gun_fires():
+    world = Wallpaper(initialDensity=0.05)
+    gun = "patternById['gosperglidergun']"
+    world.wait("simulationInitialized && stampApplied")
+    world.js("discardStamp()")
+    world.hold()
+    ok = world.js(f"placePattern(loadPatternCells({gun}), true, false, 1, 60)")
+    assert ok
+    world.wait("stampPainted")
+    world.step()
+    start = world.cells()
+    assert len(start) == 36, len(start)
+    expected = start
+    for _ in range(60):
+        world.step()
+        expected = evolve(expected)
+        assert world.cells() == expected
+    assert len(expected) == 46, f"two gliders should have left the gun: {len(expected)}"
+
+
+def test_paused_world_stays_visible():
+    # The test window is never the active application, so this pauses as soon as it may.
+    world = Wallpaper(pauseWhenHidden=True)
+    world.wait("simulationInitialized && worldSettled")
+    world.spin(0.3)
+    assert not world.js("renderRunning")
+    generation = world.js("generation")
+    before = world.cells()
+    assert before, "a paused world must not be blank"
+    world.spin(1)
+    assert world.js("generation") == generation and world.cells() == before
+    world.set(pauseWhenHidden=False)
+    world.wait(f"generation > {int(generation)} + 3")
+
+
+def test_settings_apply_while_paused():
+    world = Wallpaper(pauseWhenHidden=True)
+    world.wait("worldSettled && !renderRunning")
+    world.set(cellSize=20)
+    world.wait("simGridWidth === 32 && worldSettled && !renderRunning")
+    assert world.js("generation") >= 12
+
+
+def test_coverage_threshold():
+    world = Wallpaper(pauseWhenCovered=True, pauseCoverPercent=40)
+    world.wait("worldSettled")
+    world.js("coveredFraction = 0.05")
+    world.spin(0.1)
+    assert world.js("renderRunning"), "a small window must not pause the world"
+    world.js("coveredFraction = 0.40")
+    world.spin(0.1)
+    assert not world.js("renderRunning")
+    assert world.cells()
+
+
+def test_second_click_does_not_repeat_the_first():
+    world = Wallpaper(initialDensity=0.05)
+    world.wait("simulationInitialized && stampApplied")
+    assert world.js("stampGliderAtScreen(150, 150)")
+    assert world.js("stampCanvas.pendingCells.length") == 5
+    assert world.js("stampGliderAtScreen(350, 150)")
+    assert world.js("stampCanvas.pendingCells.length") == 10, "both clicks wait for the same generation"
+    world.wait("stampApplied")
+    assert world.js("stampGliderAtScreen(450, 250)")
+    assert world.js("stampCanvas.pendingCells.length") == 5
+
+
+def test_quick_drag_leaves_no_gaps():
+    world = Wallpaper(cursorBrushSize=1)
+    world.wait("simulationInitialized && stampApplied")
+    world.js("paintStroke(5, 5, 305, 5)")
+    assert world.js("stampCanvas.pendingCells.length") == 31
+
+
+def test_clock_area_stays_empty():
+    world = Wallpaper(clockMode="Hybrid Local Time", clockScale=0.35, initialDensity=0.8)
+    world.wait("simulationInitialized && generation > 5")
+    x, y = int(world.js("clockRegionX")), int(world.js("clockRegionY"))
+    assert world.js("clockRegionValid && clockCurrentCells.length > 0")
+    world.set(clockMode="Hybrid Local Time")
+    assert not world.js(f"filterStampCells([{{x:{x},y:{y}}}]).length")
+
+
+def test_no_categories_means_none():
+    world = Wallpaper(enabledCategories="", autoInject=True, injectionStyle="Classic")
+    world.wait("simulationInitialized")
+    assert world.js("parseEnabledCategories().length") == 0
+    assert not world.js("injectRescuePattern()") and not world.js("seedStartupGun()")
+
+
+def test_classic_only_uses_allowed_categories():
+    world = Wallpaper(enabledCategories="still_lifes", autoInject=True, injectionStyle="Classic")
+    world.wait("simulationInitialized")
+    assert not world.js("injectRescuePattern()")
+    for _ in range(50):
+        assert world.js("pickPatternCandidate('Mixed').category") == "still_lifes"
+
+
+def test_activity_map_matches_the_world():
+    for style in ("Adaptive", "Classic"):
+        world = Wallpaper(autoInject=True, injectionStyle=style, tps=5)
+        world.wait("activityState && activityState.probes >= 2")
+        assert world.js("tileProbeHealthy") and world.js("activityState.occEma") > 0.05, style
+        world.view.close()
+
+
+def test_saved_requests_are_not_replayed():
+    world = Wallpaper(previewSeedRequest="1700000000000", previewPatternId="glider", reseedRequest="old")
+    world.wait("generation > 5")
+    assert world.js("lastPreviewSeedRequest") == "1700000000000"
+    generation = world.js("generation")
+    world.spin(0.5)
+    assert world.js("generation") > generation, "the world must not restart"
+    world.set(reseedRequest="new")
+    world.wait("generation < 5")
+
+
+def test_software_rendering_explains_itself():
+    world = Wallpaper()
+    world.spin(1)
+    assert world.js("graphicsSupported") is False and not world.js("renderRunning")
+    image = world.image()
+    colours = {image.pixel(x, y) for x in range(0, image.width(), 2) for y in range(0, image.height(), 2)}
+    assert len(colours) > 5, "the notice should be drawn"
+
+
+def main():
+    tests = {k[5:]: v for k, v in globals().items() if k.startswith("test_")}
+    names = sys.argv[1:]
+    if len(names) == 1 and os.environ.get("KONWAY_TEST_CHILD"):
+        tests[names[0]]()
+        return 0
+    failed = []
+    for name in names or tests:
+        env = dict(os.environ, KONWAY_TEST_CHILD="1", LIBGL_ALWAYS_SOFTWARE="1")
+        if name.startswith("software"):
+            env["QT_QUICK_BACKEND"] = "software"
+        try:
+            run = subprocess.run([sys.executable, __file__, name], env=env, capture_output=True, text=True, timeout=60)
+            ok, output = run.returncode == 0, run.stdout + run.stderr
+        except subprocess.TimeoutExpired:
+            ok, output = False, "timed out"
+        print(("ok   " if ok else "FAIL ") + name, flush=True)
+        if not ok:
+            failed.append(name)
+            print("     " + "\n     ".join(output.strip().splitlines()[-8:]))
+    print(f"{len(failed)} failed" if failed else "all passed")
+    return 1 if failed else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
