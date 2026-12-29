@@ -15,7 +15,7 @@
       "speed": "c/8",
       "bboxW": 5,
       "bboxH": 4,
-      "rule": "125/36",
+      "rule": "B36/S125",
       "weight": 1.2,
       "source": "https://conwaylife.com/patterns/2x2glider.rle",
       "rleFile": "rle/gliders/2x2glider.rle"
@@ -763,7 +763,7 @@
       "speed": "c/12",
       "bboxW": 88,
       "bboxH": 88,
-      "rule": "23/3",
+      "rule": "B3/S23",
       "weight": 1.0,
       "source": "https://conwaylife.com/patterns/10enginecordership.rle",
       "rleFile": "rle/spaceships/10enginecordership.rle"
@@ -797,7 +797,7 @@
       "speed": "c/12",
       "bboxW": 76,
       "bboxH": 76,
-      "rule": "23/3",
+      "rule": "B3/S23",
       "weight": 1.0,
       "source": "https://conwaylife.com/patterns/4enginecordership.rle",
       "rleFile": "rle/spaceships/4enginecordership.rle"
@@ -814,7 +814,7 @@
       "speed": "c/12",
       "bboxW": 66,
       "bboxH": 61,
-      "rule": "23/3",
+      "rule": "B3/S23",
       "weight": 1.0,
       "source": "https://conwaylife.com/patterns/6enginecordership.rle",
       "rleFile": "rle/spaceships/6enginecordership.rle"
@@ -984,7 +984,7 @@
       "speed": null,
       "bboxW": 6,
       "bboxH": 6,
-      "rule": "23/3",
+      "rule": "B3/S23",
       "weight": 0.4,
       "source": "https://conwaylife.com/patterns/beehiveatbeehive.rle",
       "rleFile": "rle/still_lifes/beehiveatbeehive.rle"

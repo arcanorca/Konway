@@ -46,7 +46,9 @@ var defaults = {
     simDownscale: 1,
     syncFpsWithTps: true,
     maxFps: 60,
-    pauseWhenHidden: true,
+    pauseWhenHidden: false,
+    pauseWhenCovered: true,
+    pauseCoverPercent: 90,
     chillMode: false,
     chillBreathing: 0.25,
     chillSoftFade: true,
@@ -59,6 +61,8 @@ var defaults = {
 
 var practicalPresetOrder = ["Zen", "Balanced", "Lively"];
 
+// Profiles never touch the safety limits or the pause options: those are personal needs,
+// not a matter of style.
 var practicalPresets = {
     "Zen": {
         cellSize: 12,
@@ -74,12 +78,6 @@ var practicalPresets = {
         simDownscale: 1,
         syncFpsWithTps: true,
         maxFps: 30,
-        pauseWhenHidden: true,
-        photosensitiveSafe: false,
-        safeContrast: 0.78,
-        safeSaturation: 0.50,
-        safeUltraLowTpsEnabled: false,
-        safeUltraLowTps: 0.99,
         clockScale: 0.75
     },
     "Balanced": {
@@ -96,12 +94,6 @@ var practicalPresets = {
         simDownscale: 1,
         syncFpsWithTps: true,
         maxFps: 60,
-        pauseWhenHidden: true,
-        photosensitiveSafe: false,
-        safeContrast: 0.78,
-        safeSaturation: 0.50,
-        safeUltraLowTpsEnabled: false,
-        safeUltraLowTps: 0.99,
         clockScale: 1.00
     },
     "Lively": {
@@ -118,12 +110,6 @@ var practicalPresets = {
         simDownscale: 1,
         syncFpsWithTps: true,
         maxFps: 75,
-        pauseWhenHidden: true,
-        photosensitiveSafe: false,
-        safeContrast: 0.78,
-        safeSaturation: 0.50,
-        safeUltraLowTpsEnabled: false,
-        safeUltraLowTps: 0.99,
         clockScale: 1.25
     }
 };

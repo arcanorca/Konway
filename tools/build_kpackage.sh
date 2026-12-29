@@ -31,15 +31,15 @@ zip_path="${dist_dir}/${base_name}.kpackage.zip"
 rm -f "${tgz_path}" "${zip_path}"
 
 # Package root must contain metadata.json + contents/ for KPackage tools.
-tar -czf "${tgz_path}" -C "${repo_root}" metadata.json contents README.md tools
+tar -czf "${tgz_path}" -C "${repo_root}" metadata.json contents README.md LICENSE
 (
   cd "${repo_root}"
-  zip -qr "${zip_path}" metadata.json contents README.md tools
+  zip -qr "${zip_path}" metadata.json contents README.md LICENSE
 )
 
 echo "Created:"
 echo "  ${tgz_path}"
 echo "  ${zip_path}"
 echo
-echo "Local install test:"
+echo "Install (use --upgrade if Konway is already installed):"
 echo "  kpackagetool6 --type Plasma/Wallpaper --install \"${tgz_path}\""

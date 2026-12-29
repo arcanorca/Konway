@@ -39,7 +39,7 @@ A lightweight Conway's Game of Life live wallpaper for KDE Plasma 6. The simulat
 - **Any B/S rule:** Life (`B3/S23`), HighLife (`B36/S23`), Day & Night (`B3678/S34678`), Seeds (`B2/S`) and others.
 - **Mouse:** click places a glider, drag paints cells.
 - **Comfort options:** fading phosphor-style trails, contrast and saturation limits, and a speed limiter.
-- **Power:** pauses when Plasma is inactive (on by default) and lowers detail automatically if the grid gets too dense.
+- **Power:** pauses once windows cover most of the screen (90% by default), keeps the last frame visible while paused, and lowers detail automatically if the grid gets too dense.
 
 ## Settings tabs
 
@@ -54,6 +54,11 @@ A lightweight Conway's Game of Life live wallpaper for KDE Plasma 6. The simulat
 | Safety | Contrast, saturation and speed limits |
 
 The **Advanced** switch reveals rarely needed options on every tab. The window also works at small sizes.
+
+## Requirements
+
+- KDE Plasma 6 (Qt 6.6 or newer), on Wayland or X11. Plasma 5 is not supported.
+- Hardware-accelerated graphics (OpenGL or Vulkan). With software rendering Konway shows a notice instead of the simulation.
 
 ## Install
 
@@ -70,7 +75,10 @@ cd Konway
 **From a package:**
 
 ```bash
-kpackagetool6 --type Plasma/Wallpaper --upgrade dist/com.github.arcanorca.konway-<version>.kpackage.tar.gz
+# First install
+kpackagetool6 --type Plasma/Wallpaper --install com.github.arcanorca.konway-<version>.kpackage.tar.gz
+# Update an existing install
+kpackagetool6 --type Plasma/Wallpaper --upgrade com.github.arcanorca.konway-<version>.kpackage.tar.gz
 ```
 
 If Plasma shows the old version, restart it:
@@ -85,8 +93,25 @@ kquitapp6 plasmashell && kstart plasmashell
 - Rebuild the pattern index after editing `.rle` files: `./tools/build_patterns_index.py`
 - Build install packages into `dist/`: `./tools/build_kpackage.sh`
 - Check the adaptive injector without Plasma: `node tools/simulate_injection.js`
+- Test the libraries and settings: `node tests/libraries.test.js`
+- Test what the wallpaper draws (needs `pip install PySide6`): `xvfb-run -s "-screen 0 1280x1024x24" python3 tests/test_wallpaper.py`
 
 ## Changelog
+
+### 0.2.1
+
+- Fixed: the wallpaper went blank as soon as any window had focus, however small. A paused world now keeps its last frame, and "Pause when inactive" is off by default.
+- New: pauses only once windows cover a chosen share of that screen (90% by default). Overlapping windows count once; a maximized window counts as the whole screen.
+- Fixed: Classic injection never measured the screen, ignored disabled categories and kept sending the same spaceship ([#4](https://github.com/arcanorca/Konway/issues/4)), and filled the log with `grabToImage` errors ([#3](https://github.com/arcanorca/Konway/issues/3)).
+- Fixed: turning every pattern category off turned them all back on.
+- Fixed: a second click could stamp the first glider again, and quick drags left gaps.
+- Fixed: the startup glider gun was damaged before it could fire, and the first seconds stood still.
+- Fixed: high seed intensity froze the desktop for a moment.
+- Fixed: choosing a profile silently switched Safe mode off.
+- Fixed: the last pattern preview was replayed at every login.
+- The rule arithmetic no longer depends on how a graphics card rounds, and the world restarts if the graphics context is lost.
+- The install command in this README now also works on a first install.
+- A notice explains when Plasma is using software rendering.
 
 ### 0.2.0
 

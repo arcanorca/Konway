@@ -129,7 +129,7 @@ function run(label, seed, minutes, options) {
             const ctx = {
                 nowSec: sec, liveliness: options.liveliness, chill: !!options.chill,
                 gridW: GRID_W, gridH: GRID_H, wrap: true, lifeRule: true,
-                allowShips: true, allowGrowth: true, clock: options.clock || null
+                allowGliders: true, allowSpaceships: true, allowGrowth: true, clock: options.clock || null
             };
             const act = lib.decide(state, ctx, rng);
             if (act) {
