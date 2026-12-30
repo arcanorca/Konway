@@ -212,7 +212,7 @@ Bug reports, ideas and patches are welcome in the [issues](https://github.com/ar
 
 ## Changelog
 
-### Next
+### 0.4.0
 
 - Fixed: drawing with the mouse did nothing on Plasma 6.8.3 and newer. It no longer depends on which clicks the desktop passes on to the wallpaper.
 - Fixed: cells could appear late, or get lost, while the mouse was still moving.
