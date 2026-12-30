@@ -715,32 +715,50 @@ msgstr "High Life"
 msgid "Like Classic Life, but a little more fertile. Some shapes copy themselves."
 msgstr "Giống sự sống cổ điển nhưng sinh sôi hơn một chút. Vài hình tự sao chép chính mình."
 
-msgid "Day & Night"
-msgstr "Ngày và đêm"
+msgid "Restless Life"
+msgstr "Sự sống không yên"
 
-msgid "Cells gather into large islands with restless shores."
-msgstr "Tế bào tụ thành những hòn đảo lớn với bờ biển không yên."
+msgid "Crowds like in Classic Life, but they never calm down."
+msgstr "Đám đông như trong sự sống cổ điển, nhưng không bao giờ lắng xuống."
 
-msgid "Maze"
-msgstr "Mê cung"
+msgid "Endless Maze"
+msgstr "Mê cung vô tận"
 
-msgid "Corridors grow until they fill the screen, then almost everything stands still."
-msgstr "Các hành lang lớn dần cho đến khi lấp đầy màn hình, rồi gần như mọi thứ đứng yên."
+msgid "Old walls crumble and new ones grow in the gaps, so the maze never stops redrawing itself."
+msgstr "Tường cũ đổ, tường mới mọc vào chỗ trống, nên mê cung không ngừng tự vẽ lại."
 
-msgid "Lace"
-msgstr "Ren"
+msgid "Comets"
+msgstr "Sao chổi"
 
-msgid "Cells never die. A lace pattern spreads until there is no room left."
-msgstr "Tế bào không bao giờ chết. Hoa văn ren lan ra cho đến khi hết chỗ."
+msgid "Bright heads race across the screen, each with a tail behind it."
+msgstr "Những đầu sáng lao qua màn hình, mỗi đầu kéo theo một cái đuôi."
 
-msgid "Sparks"
-msgstr "Tia lửa"
+msgid "Waves"
+msgstr "Sóng"
 
-msgid "Every cell lives for a single step, so the screen keeps bursting."
-msgstr "Mỗi tế bào chỉ sống một bước, nên màn hình liên tục lóe sáng."
+msgid "Waves roll over the screen, collide and start again."
+msgstr "Sóng cuộn qua màn hình, va vào nhau rồi bắt đầu lại."
 
-msgid "Flickers strongly"
-msgstr "Nhấp nháy mạnh"
+msgid "Rival Mazes"
+msgstr "Mê cung tranh đua"
+
+msgid "Three families build mazes and keep taking ground from each other."
+msgstr "Ba gia đình xây mê cung và không ngừng giành đất của nhau."
+
+msgid "Families compete"
+msgstr "Các gia đình tranh đua"
+
+msgid "Tribes"
+msgstr "Bộ lạc"
+
+msgid "Three restless families. Each hunts one of the others and flees from the third."
+msgstr "Ba gia đình không chịu ngồi yên. Mỗi gia đình săn một gia đình và chạy trốn gia đình còn lại."
+
+msgid "Ram's Horns"
+msgstr "Sừng cừu đực"
+
+msgid "Three families chase each other in endless spirals, like the ram's horns on a kilim."
+msgstr "Ba gia đình đuổi nhau thành những vòng xoáy bất tận, như hoa văn sừng cừu đực trên kilim."
 
 msgid "Everything dies out. Only the new cells Konway adds will show up briefly."
 msgstr "Mọi thứ đều lụi tàn. Chỉ những tế bào mới do Konway thêm sẽ hiện ra trong chốc lát."
@@ -778,6 +796,24 @@ msgstr "Tế bào sống không bao giờ chết."
 
 msgid "A living cell stays alive with %1 living neighbors. Otherwise it dies."
 msgstr "Tế bào sống tiếp tục sống khi có %1 hàng xóm còn sống. Nếu không, nó chết."
+
+msgid "Cells die of old age. Steps they live at most: %1"
+msgstr "Tế bào chết vì già. Số bước sống tối đa: %1"
+
+msgid "After a death the spot rests before a new cell can be born there. Steps of rest: %1"
+msgstr "Sau khi có tế bào chết, chỗ đó nghỉ rồi tế bào mới mới có thể sinh ra. Số bước nghỉ: %1"
+
+msgid "There are three families, and each one is hunted by the next, in a circle."
+msgstr "Có ba gia đình, mỗi gia đình bị gia đình kế tiếp săn, thành một vòng tròn."
+
+msgid "Hunters kill the cells they touch."
+msgstr "Kẻ săn giết những tế bào chúng chạm vào."
+
+msgid "A cell touched by hunters joins their family."
+msgstr "Tế bào bị kẻ săn chạm vào sẽ gia nhập gia đình của chúng."
+
+msgid "New cells on the border between two families join the hunters."
+msgstr "Tế bào mới ở ranh giới giữa hai gia đình sẽ theo về phe kẻ săn."
 
 msgid "How the world works"
 msgstr "Thế giới hoạt động thế nào"
@@ -836,6 +872,24 @@ msgstr "Tế bào sống tiếp tục sống khi có chừng này hàng xóm cò
 msgid "Stays alive with %1 living neighbor"
 msgid_plural "Stays alive with %1 living neighbors"
 msgstr[0] "Sống tiếp khi có %1 hàng xóm còn sống"
+
+msgid "Three rival families"
+msgstr "Ba gia đình đối địch"
+
+msgid "Each family has its own color, hunts another and is hunted by the third."
+msgstr "Mỗi gia đình có màu riêng, săn một gia đình và bị gia đình thứ ba săn."
+
+msgid "Old age"
+msgstr "Tuổi già"
+
+msgid "Steps after which a cell dies in any case. This keeps rules that fill the screen in motion."
+msgstr "Số bước mà sau đó tế bào chắc chắn chết. Nhờ vậy các quy tắc lấp đầy màn hình vẫn luôn chuyển động."
+
+msgid "Rest after a death"
+msgstr "Nghỉ sau khi chết"
+
+msgid "Steps before a new cell can be born on the same spot. Moving shapes leave tails."
+msgstr "Số bước trước khi tế bào mới có thể sinh ra ở cùng chỗ. Hình di chuyển để lại đuôi."
 
 msgid "Good to know"
 msgstr "Nên biết"

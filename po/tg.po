@@ -717,32 +717,50 @@ msgstr "High Life"
 msgid "Like Classic Life, but a little more fertile. Some shapes copy themselves."
 msgstr "Мисли Ҳаёти классикӣ, вале каме серҳосилтар. Баъзе шаклҳо худашонро нусха мекунанд."
 
-msgid "Day & Night"
-msgstr "Рӯзу шаб"
+msgid "Restless Life"
+msgstr "Ҳаёти беқарор"
 
-msgid "Cells gather into large islands with restless shores."
-msgstr "Ҳуҷайраҳо дар ҷазираҳои калон бо соҳилҳои ноором ҷамъ мешаванд."
+msgid "Crowds like in Classic Life, but they never calm down."
+msgstr "Издиҳом мисли Ҳаёти классикӣ, вале ҳеҷ гоҳ ором намешавад."
 
-msgid "Maze"
-msgstr "Ҳазортӯ"
+msgid "Endless Maze"
+msgstr "Лабиринти беохир"
 
-msgid "Corridors grow until they fill the screen, then almost everything stands still."
-msgstr "Долонҳо то пур шудани экран меафзоянд, баъд қариб ҳама чиз меистад."
+msgid "Old walls crumble and new ones grow in the gaps, so the maze never stops redrawing itself."
+msgstr "Деворҳои кӯҳна фурӯ меафтанд, дар ҷойҳои холӣ навашон мерӯянд ва лабиринт беист худро аз нав мекашад."
 
-msgid "Lace"
-msgstr "Тӯрӣ"
+msgid "Comets"
+msgstr "Ситораҳои думдор"
 
-msgid "Cells never die. A lace pattern spreads until there is no room left."
-msgstr "Ҳуҷайраҳо ҳеҷ гоҳ намемиранд. Нақши тӯрӣ то тамом шудани ҷой паҳн мешавад."
+msgid "Bright heads race across the screen, each with a tail behind it."
+msgstr "Сарҳои дурахшон дар экран метозанд ва ҳар яке аз паси худ дум мекашад."
 
-msgid "Sparks"
-msgstr "Шарораҳо"
+msgid "Waves"
+msgstr "Мавҷҳо"
 
-msgid "Every cell lives for a single step, so the screen keeps bursting."
-msgstr "Ҳар ҳуҷайра танҳо як қадам зиндагӣ мекунад, бинобар ин экран бе ист шарора мезанад."
+msgid "Waves roll over the screen, collide and start again."
+msgstr "Мавҷҳо дар экран меғелтанд, бармехӯранд ва аз нав сар мешаванд."
 
-msgid "Flickers strongly"
-msgstr "Сахт милт-милт мекунад"
+msgid "Rival Mazes"
+msgstr "Лабиринтҳои рақиб"
+
+msgid "Three families build mazes and keep taking ground from each other."
+msgstr "Се оила лабиринт месозанд ва пайваста замини якдигарро мегиранд."
+
+msgid "Families compete"
+msgstr "Оилаҳо рақобат мекунанд"
+
+msgid "Tribes"
+msgstr "Қабилаҳо"
+
+msgid "Three restless families. Each hunts one of the others and flees from the third."
+msgstr "Се оилаи беқарор. Ҳар яке дигареро шикор мекунад ва аз сеюмӣ мегурезад."
+
+msgid "Ram's Horns"
+msgstr "Шохи қӯчқор"
+
+msgid "Three families chase each other in endless spirals, like the ram's horns on a kilim."
+msgstr "Се оила мисли шохи қӯчқор дар гилем бо печҳои беохир якдигарро думболагирӣ мекунанд."
 
 msgid "Everything dies out. Only the new cells Konway adds will show up briefly."
 msgstr "Ҳама чиз мемирад. Танҳо ҳуҷайраҳои наве, ки Konway илова мекунад, каме намоён мешаванд."
@@ -780,6 +798,24 @@ msgstr "Ҳуҷайраи зинда ҳеҷ гоҳ намемирад."
 
 msgid "A living cell stays alive with %1 living neighbors. Otherwise it dies."
 msgstr "Ҳуҷайраи зинда бо %1 ҳамсояи зинда зинда мемонад. Вагарна мемирад."
+
+msgid "Cells die of old age. Steps they live at most: %1"
+msgstr "Ҳуҷайраҳо аз пирӣ мемиранд. Қадамҳои зиёдтарини умр: %1"
+
+msgid "After a death the spot rests before a new cell can be born there. Steps of rest: %1"
+msgstr "Пас аз марг он ҷой пеш аз таваллуди ҳуҷайраи нав истироҳат мекунад. Қадамҳои истироҳат: %1"
+
+msgid "There are three families, and each one is hunted by the next, in a circle."
+msgstr "Се оила ҳаст ва ҳар якеро оилаи навбатӣ давра ба давра шикор мекунад."
+
+msgid "Hunters kill the cells they touch."
+msgstr "Шикорчиён ҳуҷайраҳоеро, ки ба онҳо мерасанд, мекушанд."
+
+msgid "A cell touched by hunters joins their family."
+msgstr "Ҳуҷайрае, ки шикорчиён ба он мерасанд, ба оилаи онҳо ҳамроҳ мешавад."
+
+msgid "New cells on the border between two families join the hunters."
+msgstr "Ҳуҷайраҳои нав дар сарҳади ду оила ба шикорчиён ҳамроҳ мешаванд."
 
 msgid "How the world works"
 msgstr "Ҷаҳон чӣ тавр кор мекунад"
@@ -840,6 +876,24 @@ msgid "Stays alive with %1 living neighbor"
 msgid_plural "Stays alive with %1 living neighbors"
 msgstr[0] "Бо %1 ҳамсояи зинда мемонад"
 msgstr[1] "Бо %1 ҳамсояи зинда мемонад"
+
+msgid "Three rival families"
+msgstr "Се оилаи рақиб"
+
+msgid "Each family has its own color, hunts another and is hunted by the third."
+msgstr "Ҳар оила ранги худро дорад, якеро шикор мекунад ва сеюмӣ онро шикор мекунад."
+
+msgid "Old age"
+msgstr "Пирӣ"
+
+msgid "Steps after which a cell dies in any case. This keeps rules that fill the screen in motion."
+msgstr "Шумораи қадамҳое, ки пас аз он ҳуҷайра дар ҳар ҳол мемирад. Ин қоидаҳои экранро пуркунандаро дар ҳаракат нигоҳ медорад."
+
+msgid "Rest after a death"
+msgstr "Истироҳат пас аз марг"
+
+msgid "Steps before a new cell can be born on the same spot. Moving shapes leave tails."
+msgstr "Қадамҳо пеш аз он ки дар ҳамон ҷой ҳуҷайраи нав таваллуд шавад. Шаклҳои ҳаракаткунанда дум мегузоранд."
 
 msgid "Good to know"
 msgstr "Донистанаш хуб аст"

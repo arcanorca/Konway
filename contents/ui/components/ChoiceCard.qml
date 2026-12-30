@@ -10,7 +10,6 @@ QQC2.AbstractButton {
     property string title: ""
     property string description: ""
     property string note: ""
-    property bool noteIsWarning: false
     property bool selected: false
     // Whether several cards of the group can be on at once.
     property bool multiple: false
@@ -82,8 +81,7 @@ QQC2.AbstractButton {
             text: card.note
             wrapMode: Text.WordWrap
             font: Kirigami.Theme.smallFont
-            color: card.noteIsWarning ? Kirigami.Theme.neutralTextColor : Kirigami.Theme.textColor
-            opacity: card.noteIsWarning ? 1 : 0.6
+            opacity: 0.6
         }
 
         Item { Layout.fillHeight: true }

@@ -69,6 +69,7 @@ ScreenPicture {
         // Cells are one or two pixels here: too small for round shapes and board lines.
         property real cellShapeMode: 0.0
         property real goBoardGrid: 0.0
+        property vector2d tracked: Qt.vector2d(0, 0)
 
         fragmentShader: Qt.resolvedUrl("../../shaders/visualize.frag.qsb")
     }

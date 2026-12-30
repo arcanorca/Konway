@@ -717,32 +717,50 @@ msgstr "High Life"
 msgid "Like Classic Life, but a little more fertile. Some shapes copy themselves."
 msgstr "As klass’sch Leven, man en beten fruchtborer. Welk Formen maakt Koppien vun sik sülven."
 
-msgid "Day & Night"
-msgstr "Dag un Nacht"
+msgid "Restless Life"
+msgstr "Rohloos Leven"
 
-msgid "Cells gather into large islands with restless shores."
-msgstr "Zellen sammelt sik to grote Eilannen mit unrohige Küsten."
+msgid "Crowds like in Classic Life, but they never calm down."
+msgstr "Swarms as in Klass’sch Leven, man se kaamt nienich to Roh."
 
-msgid "Maze"
-msgstr "Irrgoorn"
+msgid "Endless Maze"
+msgstr "Ennloos Irrgoorn"
 
-msgid "Corridors grow until they fill the screen, then almost everything stands still."
-msgstr "Gäng wasst, bet se den Schirm vull maakt hebbt, un denn steiht meist allens still."
+msgid "Old walls crumble and new ones grow in the gaps, so the maze never stops redrawing itself."
+msgstr "Ole Muern fallt in, un nee wasst in de Löcker. So tekent sik de Irrgoorn jümmers nee."
 
-msgid "Lace"
-msgstr "Spitzen"
+msgid "Comets"
+msgstr "Kometen"
 
-msgid "Cells never die. A lace pattern spreads until there is no room left."
-msgstr "Zellen starvt nie. En Munster as Spitzen geiht uteneen, bet keen Platz mehr dor is."
+msgid "Bright heads race across the screen, each with a tail behind it."
+msgstr "Helle Köpp suust över den Schirm, jedeen mit en Steert achteran."
 
-msgid "Sparks"
-msgstr "Funken"
+msgid "Waves"
+msgstr "Bülgen"
 
-msgid "Every cell lives for a single step, so the screen keeps bursting."
-msgstr "Jede Zell leevt bloots een Schritt, un so sprütt de Schirm ahn Paus Funken."
+msgid "Waves roll over the screen, collide and start again."
+msgstr "Bülgen rullt över den Schirm, stööt tohoop un fangt vun vörn an."
 
-msgid "Flickers strongly"
-msgstr "Flackert dull"
+msgid "Rival Mazes"
+msgstr "Strieden Irrgoorns"
+
+msgid "Three families build mazes and keep taking ground from each other."
+msgstr "Dree Familien buut Irrgoorns un nehmt sik jümmers wedder Land weg."
+
+msgid "Families compete"
+msgstr "Familien striedt"
+
+msgid "Tribes"
+msgstr "Stämm"
+
+msgid "Three restless families. Each hunts one of the others and flees from the third."
+msgstr "Dree rohlose Familien. Jede jaagt een vun de annern un neiht vör de drüdde ut."
+
+msgid "Ram's Horns"
+msgstr "Buckhöörn"
+
+msgid "Three families chase each other in endless spirals, like the ram's horns on a kilim."
+msgstr "Dree Familien jaagt sik in ennlose Spiralen, as de Buckhöörn op en Kelim."
 
 msgid "Everything dies out. Only the new cells Konway adds will show up briefly."
 msgstr "Allens starvt ut. Bloots de neen Zellen, de Konway toföögt, wiest sik en korte Tiet."
@@ -780,6 +798,24 @@ msgstr "En levennige Zell starvt nie."
 
 msgid "A living cell stays alive with %1 living neighbors. Otherwise it dies."
 msgstr "En levennige Zell blifft mit %1 levennige Navers an’t Leven. Sünst starvt se."
+
+msgid "Cells die of old age. Steps they live at most: %1"
+msgstr "Zellen starvt vun’t Öller. So veel Schreed leevt se hööchstens: %1"
+
+msgid "After a death the spot rests before a new cell can be born there. Steps of rest: %1"
+msgstr "Na en Dood roht de Steed, ehr dor en nee Zell boren warrn kann. Schreed Roh: %1"
+
+msgid "There are three families, and each one is hunted by the next, in a circle."
+msgstr "Dat gifft dree Familien, un jede warrt vun de neegste jaagt, jümmers in’n Krink."
+
+msgid "Hunters kill the cells they touch."
+msgstr "Jägers maakt de Zellen doot, de se anröhrt."
+
+msgid "A cell touched by hunters joins their family."
+msgstr "En Zell, de vun Jägers anröhrt warrt, geiht in jem ehr Familie."
+
+msgid "New cells on the border between two families join the hunters."
+msgstr "Nee Zellen an de Grenz twischen twee Familien höört to de Jägers."
 
 msgid "How the world works"
 msgstr "Wo de Welt löppt"
@@ -840,6 +876,24 @@ msgid "Stays alive with %1 living neighbor"
 msgid_plural "Stays alive with %1 living neighbors"
 msgstr[0] "Överleevt mit %1 levennigen Naver"
 msgstr[1] "Överleevt mit %1 levennige Navers"
+
+msgid "Three rival families"
+msgstr "Dree strieden Familien"
+
+msgid "Each family has its own color, hunts another and is hunted by the third."
+msgstr "Jede Familie hett ehr egen Klöör, jaagt en anner un warrt vun de drüdde jaagt."
+
+msgid "Old age"
+msgstr "Öller"
+
+msgid "Steps after which a cell dies in any case. This keeps rules that fill the screen in motion."
+msgstr "Schreed, na de en Zell op jeden Fall starvt. So blievt Regeln, de den Schirm vull maakt, in Gang."
+
+msgid "Rest after a death"
+msgstr "Roh na en Dood"
+
+msgid "Steps before a new cell can be born on the same spot. Moving shapes leave tails."
+msgstr "Schreed, ehr op de sülve Steed en nee Zell boren warrn kann. Formen in Gang treckt Steerten na."
 
 msgid "Good to know"
 msgstr "Goot to weten"

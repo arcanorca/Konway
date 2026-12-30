@@ -719,32 +719,50 @@ msgstr "High Life"
 msgid "Like Classic Life, but a little more fertile. Some shapes copy themselves."
 msgstr "Як класичне життя, але трохи плідніше. Деякі фігури копіюють самі себе."
 
-msgid "Day & Night"
-msgstr "День і ніч"
+msgid "Restless Life"
+msgstr "Невгамовне життя"
 
-msgid "Cells gather into large islands with restless shores."
-msgstr "Клітинки збираються у великі острови з неспокійними берегами."
+msgid "Crowds like in Classic Life, but they never calm down."
+msgstr "Натовпи, як у класичному житті, тільки вони ніколи не вгамовуються."
 
-msgid "Maze"
-msgstr "Лабіринт"
+msgid "Endless Maze"
+msgstr "Нескінченний лабіринт"
 
-msgid "Corridors grow until they fill the screen, then almost everything stands still."
-msgstr "Коридори ростуть, доки не заповнять екран, а тоді майже все завмирає."
+msgid "Old walls crumble and new ones grow in the gaps, so the maze never stops redrawing itself."
+msgstr "Старі стіни руйнуються, у прогалинах ростуть нові, і лабіринт без упину перемальовує себе."
 
-msgid "Lace"
-msgstr "Мереживо"
+msgid "Comets"
+msgstr "Комети"
 
-msgid "Cells never die. A lace pattern spreads until there is no room left."
-msgstr "Клітинки ніколи не вмирають. Мереживо розростається, доки не скінчиться місце."
+msgid "Bright heads race across the screen, each with a tail behind it."
+msgstr "Яскраві голови мчать екраном, і за кожною тягнеться хвіст."
 
-msgid "Sparks"
-msgstr "Іскри"
+msgid "Waves"
+msgstr "Хвилі"
 
-msgid "Every cell lives for a single step, so the screen keeps bursting."
-msgstr "Кожна клітинка живе лише один крок, тож екран увесь час іскрить."
+msgid "Waves roll over the screen, collide and start again."
+msgstr "Хвилі котяться екраном, стикаються й починаються знову."
 
-msgid "Flickers strongly"
-msgstr "Сильно блимає"
+msgid "Rival Mazes"
+msgstr "Лабіринти-суперники"
+
+msgid "Three families build mazes and keep taking ground from each other."
+msgstr "Три родини будують лабіринти й постійно відбирають одна в одної землю."
+
+msgid "Families compete"
+msgstr "Родини змагаються"
+
+msgid "Tribes"
+msgstr "Племена"
+
+msgid "Three restless families. Each hunts one of the others and flees from the third."
+msgstr "Три невгамовні родини. Кожна полює на одну й тікає від третьої."
+
+msgid "Ram's Horns"
+msgstr "Баранячі роги"
+
+msgid "Three families chase each other in endless spirals, like the ram's horns on a kilim."
+msgstr "Три родини ганяються одна за одною нескінченними спіралями, наче баранячі роги на килимі."
 
 msgid "Everything dies out. Only the new cells Konway adds will show up briefly."
 msgstr "Усе вимирає. Ненадовго з'являтимуться лише нові клітинки, які додасть Konway."
@@ -782,6 +800,24 @@ msgstr "Жива клітинка ніколи не помирає."
 
 msgid "A living cell stays alive with %1 living neighbors. Otherwise it dies."
 msgstr "Жива клітинка лишається живою, якщо живих сусідів %1. Інакше вона помирає."
+
+msgid "Cells die of old age. Steps they live at most: %1"
+msgstr "Клітинки помирають від старості. Найбільше кроків життя: %1"
+
+msgid "After a death the spot rests before a new cell can be born there. Steps of rest: %1"
+msgstr "Після смерті місце відпочиває, перш ніж там народиться нова клітинка. Кроків відпочинку: %1"
+
+msgid "There are three families, and each one is hunted by the next, in a circle."
+msgstr "Родин три, і на кожну по колу полює наступна."
+
+msgid "Hunters kill the cells they touch."
+msgstr "Мисливці вбивають клітинки, яких торкаються."
+
+msgid "A cell touched by hunters joins their family."
+msgstr "Клітинка, якої торкнулися мисливці, переходить до їхньої родини."
+
+msgid "New cells on the border between two families join the hunters."
+msgstr "Нові клітинки на межі двох родин переходять до мисливців."
 
 msgid "How the world works"
 msgstr "Як влаштований світ"
@@ -844,6 +880,24 @@ msgid_plural "Stays alive with %1 living neighbors"
 msgstr[0] "Виживає при %1 живому сусіді"
 msgstr[1] "Виживає при %1 живих сусідах"
 msgstr[2] "Виживає при %1 живих сусідах"
+
+msgid "Three rival families"
+msgstr "Три родини-суперниці"
+
+msgid "Each family has its own color, hunts another and is hunted by the third."
+msgstr "Кожна родина має свій колір, полює на одну, а третя полює на неї."
+
+msgid "Old age"
+msgstr "Старість"
+
+msgid "Steps after which a cell dies in any case. This keeps rules that fill the screen in motion."
+msgstr "Через стільки кроків клітинка помирає в будь-якому разі. Це не дає правилам, що заповнюють екран, завмерти."
+
+msgid "Rest after a death"
+msgstr "Відпочинок після смерті"
+
+msgid "Steps before a new cell can be born on the same spot. Moving shapes leave tails."
+msgstr "Через стільки кроків на тому самому місці може народитися нова клітинка. Рухомі фігури лишають хвости."
 
 msgid "Good to know"
 msgstr "Варто знати"

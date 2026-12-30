@@ -2,6 +2,7 @@ import QtQuick
 import QtQuick.Controls as QQC2
 import org.kde.kirigami as Kirigami
 import "../lib/looks.js" as Looks
+import "../lib/rules.js" as Rules
 
 // A small running world drawn with the wallpaper's own shaders, so colors, cell size,
 // speed and rule look exactly as they will on the desktop.
@@ -24,8 +25,7 @@ Rectangle {
     property real saturation: 1.0
     property int cellSize: 10
     property real stepsPerSecond: 3
-    property int bornMask: 8
-    property int surviveMask: 12
+    property var rule: Rules.parseRule(Rules.LIFE)
     property bool wrap: true
     // 0 .. 1, or negative to add nothing after the start.
     property real liveliness: 0.5
@@ -94,8 +94,7 @@ Rectangle {
     onGridWChanged: Qt.callLater(restart)
     onGridHChanged: Qt.callLater(restart)
     onLivingChanged: Qt.callLater(restart)
-    onBornMaskChanged: Qt.callLater(restart)
-    onSurviveMaskChanged: Qt.callLater(restart)
+    onRuleChanged: Qt.callLater(restart)
     Component.onCompleted: restart()
 
     Timer {
@@ -121,14 +120,16 @@ Rectangle {
         property real wrapEdges: preview.wrap ? 1.0 : 0.0
         property real seedMode: preview.seeding ? 1.0 : 0.0
         property real applyStamp: stampCells.count > 0 ? 1.0 : 0.0
-        property real bornMask: preview.bornMask
-        property real surviveMask: preview.surviveMask
+        property real bornMask: preview.rule.born
+        property real surviveMask: preview.rule.survive
         property vector4d clockRect: Qt.vector4d(0, 0, 0, 0)
         property real clockEnabled: 0.0
         property real clockPad: 0.0
         property real dyingDecayStep: 1.0 / Math.max(1, preview.fadeTicks)
-        property real lineage: preview.living ? 1.0 : 0.0
+        property real lineage: preview.living || preview.rule.tracked ? 1.0 : 0.0
         property real lineageEpoch: (preview.generation * 0.0137) % 1.0
+        property vector2d aging: Rules.aging(preview.rule)
+        property vector4d families: Rules.families(preview.rule)
 
         fragmentShader: Qt.resolvedUrl("../../shaders/life_step.frag.qsb")
     }
@@ -198,6 +199,7 @@ Rectangle {
             property vector2d texSize: Qt.vector2d(preview.gridW, preview.gridH)
             property real cellShapeMode: preview.cellShape === "Go Board" ? 2.0 : (preview.cellShape === "Circle" ? 1.0 : 0.0)
             property real goBoardGrid: preview.cellShape === "Go Board" ? 1.0 : 0.0
+            property vector2d tracked: Rules.drawing(preview.rule, preview.fadeTicks)
 
             fragmentShader: Qt.resolvedUrl("../../shaders/visualize.frag.qsb")
         }
@@ -209,7 +211,7 @@ Rectangle {
             style: preview.look
             stateTexture: world
             gridSize: Qt.vector2d(preview.gridW, preview.gridH)
-            colorFromKin: preview.colorFromKin
+            colorFromKin: preview.colorFromKin || preview.rule.families
             dye: preview.dye
             pattern: preview.pattern
             smoothMotion: preview.smoothMotion

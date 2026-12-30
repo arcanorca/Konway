@@ -717,32 +717,50 @@ msgstr "High Life"
 msgid "Like Classic Life, but a little more fertile. Some shapes copy themselves."
 msgstr "Si jeta klasike, por pak më pjellore. Disa forma kopjojnë vetveten."
 
-msgid "Day & Night"
-msgstr "Ditë e natë"
+msgid "Restless Life"
+msgstr "Jetë e paqetë"
 
-msgid "Cells gather into large islands with restless shores."
-msgstr "Qelizat mblidhen në ishuj të mëdhenj me brigje të paqeta."
+msgid "Crowds like in Classic Life, but they never calm down."
+msgstr "Turma si te Jeta klasike, por që s'qetësohen kurrë."
 
-msgid "Maze"
-msgstr "Labirint"
+msgid "Endless Maze"
+msgstr "Labirint pa fund"
 
-msgid "Corridors grow until they fill the screen, then almost everything stands still."
-msgstr "Korridoret rriten derisa mbushin ekranin, pastaj pothuaj gjithçka ndalet."
+msgid "Old walls crumble and new ones grow in the gaps, so the maze never stops redrawing itself."
+msgstr "Muret e vjetra shemben dhe në boshllëqe rriten të reja, ndaj labirinti s'pushon së rivizatuari veten."
 
-msgid "Lace"
-msgstr "Dantellë"
+msgid "Comets"
+msgstr "Kometa"
 
-msgid "Cells never die. A lace pattern spreads until there is no room left."
-msgstr "Qelizat s'vdesin kurrë. Një dantellë përhapet derisa s'mbetet më vend."
+msgid "Bright heads race across the screen, each with a tail behind it."
+msgstr "Koka të ndritshme vrapojnë nëpër ekran, secila me një bisht pas."
 
-msgid "Sparks"
-msgstr "Shkëndija"
+msgid "Waves"
+msgstr "Valë"
 
-msgid "Every cell lives for a single step, so the screen keeps bursting."
-msgstr "Çdo qelizë jeton vetëm një hap, ndaj ekrani shkëndijon pa pushim."
+msgid "Waves roll over the screen, collide and start again."
+msgstr "Valët përshkojnë ekranin, përplasen dhe fillojnë nga e para."
 
-msgid "Flickers strongly"
-msgstr "Dridhet fort"
+msgid "Rival Mazes"
+msgstr "Labirinte rivale"
+
+msgid "Three families build mazes and keep taking ground from each other."
+msgstr "Tri familje ndërtojnë labirinte dhe vazhdimisht i marrin terren njëra-tjetrës."
+
+msgid "Families compete"
+msgstr "Familjet garojnë"
+
+msgid "Tribes"
+msgstr "Fise"
+
+msgid "Three restless families. Each hunts one of the others and flees from the third."
+msgstr "Tri familje të paqeta. Secila gjuan një tjetër dhe ikën nga e treta."
+
+msgid "Ram's Horns"
+msgstr "Brirë dashi"
+
+msgid "Three families chase each other in endless spirals, like the ram's horns on a kilim."
+msgstr "Tri familje ndjekin njëra-tjetrën në spirale pa fund, si brirët e dashit në një qilim."
 
 msgid "Everything dies out. Only the new cells Konway adds will show up briefly."
 msgstr "Gjithçka shuhet. Për pak do të duken vetëm qelizat e reja që shton Konway."
@@ -780,6 +798,24 @@ msgstr "Një qelizë e gjallë s'vdes kurrë."
 
 msgid "A living cell stays alive with %1 living neighbors. Otherwise it dies."
 msgstr "Një qelizë e gjallë mbetet gjallë me %1 fqinjë të gjallë. Ndryshe vdes."
+
+msgid "Cells die of old age. Steps they live at most: %1"
+msgstr "Qelizat vdesin nga pleqëria. Hapa që jetojnë shumta: %1"
+
+msgid "After a death the spot rests before a new cell can be born there. Steps of rest: %1"
+msgstr "Pas një vdekjeje, vendi pushon para se të lindë aty një qelizë e re. Hapa pushimi: %1"
+
+msgid "There are three families, and each one is hunted by the next, in a circle."
+msgstr "Ka tri familje dhe secilën e gjuan pasuesja, në rreth."
+
+msgid "Hunters kill the cells they touch."
+msgstr "Gjahtarët vrasin qelizat që prekin."
+
+msgid "A cell touched by hunters joins their family."
+msgstr "Një qelizë e prekur nga gjahtarët kalon në familjen e tyre."
+
+msgid "New cells on the border between two families join the hunters."
+msgstr "Qelizat e reja në kufirin mes dy familjeve u bashkohen gjahtarëve."
 
 msgid "How the world works"
 msgstr "Si funksionon bota"
@@ -840,6 +876,24 @@ msgid "Stays alive with %1 living neighbor"
 msgid_plural "Stays alive with %1 living neighbors"
 msgstr[0] "Mbijeton me %1 fqinj të gjallë"
 msgstr[1] "Mbijeton me %1 fqinjë të gjallë"
+
+msgid "Three rival families"
+msgstr "Tri familje rivale"
+
+msgid "Each family has its own color, hunts another and is hunted by the third."
+msgstr "Çdo familje ka ngjyrën e vet, gjuan një tjetër dhe gjuhet nga e treta."
+
+msgid "Old age"
+msgstr "Pleqëria"
+
+msgid "Steps after which a cell dies in any case. This keeps rules that fill the screen in motion."
+msgstr "Hapa pas të cilëve një qelizë vdes në çdo rast. Kështu rregullat që mbushin ekranin mbeten në lëvizje."
+
+msgid "Rest after a death"
+msgstr "Pushim pas një vdekjeje"
+
+msgid "Steps before a new cell can be born on the same spot. Moving shapes leave tails."
+msgstr "Hapa para se të lindë një qelizë e re në të njëjtin vend. Format në lëvizje lënë bisht."
 
 msgid "Good to know"
 msgstr "Është mirë ta dini"

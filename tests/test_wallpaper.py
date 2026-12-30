@@ -129,6 +129,129 @@ def check_evolution(born, survive, wrap=True, generations=25, **config):
     assert not world.warnings, world.warnings
 
 
+def families_and_cells(world):
+    """Living cells with their family, in a world whose cell colour is FAMILY_RED."""
+    image = world.image()
+    scale = image.width() / (COLS * CELL)
+    out = {}
+    for y in range(ROWS):
+        for x in range(COLS):
+            c = image.pixelColor(int((x + 0.5) * CELL * scale), int((y + 0.5) * CELL * scale))
+            channels = [c.red(), c.green(), c.blue()]
+            if max(channels) > 100:
+                out[x, y] = channels.index(max(channels))
+    return out
+
+
+FAMILY_RED = "#ff8080"
+
+
+def evolve_tracked(cells, home, age, born, survive, rest=0, span=0, families=False, kill=0, take=0, grown=1):
+    """One generation of the rules in lib/rules.js. `cells` maps living cells to families,
+    `home` has the last family of every spot, `age` the steps since its last change."""
+    after, homes, ages = {}, dict(home), {}
+    for x in range(COLS):
+        for y in range(ROWS):
+            spot = (x, y)
+            around = [((x + dx) % COLS, (y + dy) % ROWS) for dx in (-1, 0, 1) for dy in (-1, 0, 1) if dx or dy]
+            around = [c for c in around if c in cells]
+            family = cells.get(spot, 0)
+            if spot in cells:
+                lives = len(around) in survive and not (span and age[spot] >= span)
+                hunter = (family + 1) % 3
+                hunters = sum(cells[c] == hunter and age[c] >= grown for c in around)
+                if families and kill and hunters >= kill:
+                    lives = False
+                elif families and take and hunters >= take:
+                    lives, family = True, hunter
+            else:
+                lives = len(around) in born and age[spot] >= rest
+                if families and lives:
+                    counts = [sum(cells[c] == k for c in around) for k in range(3)]
+                    claims = {k for k in range(3) if counts[k] == max(counts)}
+                    if not kill and counts.count(0) == 1:
+                        claims = {k for k in range(3) if counts[k]}
+                    if len(claims) == 1:
+                        family, = claims
+                    elif len(claims) == 2:
+                        family, = {k for k in claims if (k - 1) % 3 in claims}
+                    else:
+                        family = home.get(spot)
+            if lives:
+                after[spot] = family
+                homes[spot] = family
+            same = lives == (spot in cells) and after.get(spot) == cells.get(spot)
+            ages[spot] = age[spot] + 1 if same else 0
+    return after, homes, ages
+
+
+def check_tracked(code, generations, **rule):
+    world = Wallpaper(ruleString=code, initialDensity=0.7, aliveColor=FAMILY_RED)
+    world.wait("simulationInitialized")
+    world.hold()
+    # A fresh world, so that the age of every cell is known.
+    world.js("resetSimulation('test')")
+    world.js("discardStamp()")
+    world.wait("!framePending")
+    cells = families_and_cells(world)
+    assert len(cells) > 100
+    if rule.get("families"):
+        assert set(cells.values()) == {0, 1, 2}, "a family is missing at the start"
+    age = {(x, y): 0 if (x, y) in cells else 255 for x in range(COLS) for y in range(ROWS)}
+    home = dict(cells)
+    for generation in range(generations):
+        world.step()
+        cells, home, age = evolve_tracked(cells, home, age, **rule)
+        actual = families_and_cells(world)
+        # Three equal claims leave a spot to its last family. A picture cannot show which one
+        # that is where no cell has lived yet.
+        for spot in [c for c in cells if cells[c] is None and c in actual]:
+            cells[spot] = home[spot] = actual[spot]
+        wrong = [c for c in set(cells) | set(actual) if cells.get(c) != actual.get(c)]
+        assert not wrong, f"{code}, generation {generation}: {len(wrong)} cells differ, first {wrong[0]}"
+    assert not world.warnings, world.warnings
+
+
+def test_resting_spots_and_old_age_are_exact():
+    check_tracked("B2/S/C3", 25, born=(2,), survive=(), rest=1)
+    check_tracked("B3/S1234/C6/L60", 70, born=(3,), survive=(1, 2, 3, 4), rest=4, span=60)
+
+
+def test_rival_families_are_exact():
+    check_tracked("B3/S023/F3/T1", 25, born=(3,), survive=(0, 2, 3), families=True, take=1)
+    check_tracked("B35678/S012345678/C4/F3/E2/K10", 40, born=(3, 5, 6, 7, 8), survive=range(9), rest=2,
+                  families=True, kill=2, grown=10)
+    check_tracked("B3/S1234/C6/L60/F3", 70, born=(3,), survive=(1, 2, 3, 4), rest=4, span=60, families=True)
+
+
+def test_families_survive_a_change_of_look():
+    world = Wallpaper(ruleString="B35678/S012345678/C4/F3/E2/K10", initialDensity=0.7, aliveColor=FAMILY_RED)
+    world.wait("generation > 30")
+    world.hold()
+    before = families_and_cells(world)
+    assert set(before.values()) == {0, 1, 2}
+    for look in ("Kilim", "Flow", "Classic"):
+        world.set(visualStyle=look, smoothMotion=False)
+        world.spin(0.3)
+    assert families_and_cells(world) == before
+
+
+def test_a_stamp_brings_its_own_family():
+    world = Wallpaper(ruleString="B3/S012345678/F3/E2/K10", initialDensity=0.8, aliveColor=FAMILY_RED, cursorBrushSize=5)
+    world.wait("generation > 20")
+    world.hold()
+    changed = 0
+    for x in range(60, 600, 90):
+        before = families_and_cells(world)
+        world.js(f"paintStroke({x}, 240, {x}, 240)")
+        world.wait("stampPainted")
+        world.step()
+        after = families_and_cells(world)
+        changed += any(before.get((x // CELL + dx, 24 + dy), -1) not in (-1, after.get((x // CELL + dx, 24 + dy)))
+                       for dx in range(-1, 2) for dy in range(-1, 2))
+    assert changed, "painting on a full world changed no family"
+
+
 def test_life_is_exact():
     check_evolution((3,), (2, 3))
 

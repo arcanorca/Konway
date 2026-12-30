@@ -10,9 +10,10 @@ import "lib/rules.js" as Rules
 PageScroll {
     id: page
 
-    readonly property int born: cfg.ruleMasks.born
-    readonly property int survive: cfg.ruleMasks.survive
-    readonly property string activePreset: RuleBook.presetFor(cfg.ruleMasks.normalized)
+    readonly property var rule: cfg.rule
+    readonly property int born: rule.born
+    readonly property int survive: rule.survive
+    readonly property string activePreset: RuleBook.presetFor(rule.normalized)
     property string verdict: ""
 
     readonly property var presetText: ({
@@ -25,23 +26,36 @@ PageScroll {
             title: L10n.tr("High Life"),
             description: L10n.tr("Like Classic Life, but a little more fertile. Some shapes copy themselves.")
         },
-        "daynight": {
-            title: L10n.tr("Day & Night"),
-            description: L10n.tr("Cells gather into large islands with restless shores.")
+        "restless": {
+            title: L10n.tr("Restless Life"),
+            description: L10n.tr("Crowds like in Classic Life, but they never calm down.")
         },
         "maze": {
-            title: L10n.tr("Maze"),
-            description: L10n.tr("Corridors grow until they fill the screen, then almost everything stands still.")
+            title: L10n.tr("Endless Maze"),
+            description: L10n.tr("Old walls crumble and new ones grow in the gaps, so the maze never stops redrawing itself.")
         },
-        "lace": {
-            title: L10n.tr("Lace"),
-            description: L10n.tr("Cells never die. A lace pattern spreads until there is no room left.")
+        "comets": {
+            title: L10n.tr("Comets"),
+            description: L10n.tr("Bright heads race across the screen, each with a tail behind it.")
         },
-        "seeds": {
-            title: L10n.tr("Sparks"),
-            description: L10n.tr("Every cell lives for a single step, so the screen keeps bursting."),
-            note: L10n.tr("Flickers strongly"),
-            warning: true
+        "waves": {
+            title: L10n.tr("Waves"),
+            description: L10n.tr("Waves roll over the screen, collide and start again.")
+        },
+        "mazes": {
+            title: L10n.tr("Rival Mazes"),
+            description: L10n.tr("Three families build mazes and keep taking ground from each other."),
+            note: L10n.tr("Families compete")
+        },
+        "tribes": {
+            title: L10n.tr("Tribes"),
+            description: L10n.tr("Three restless families. Each hunts one of the others and flees from the third."),
+            note: L10n.tr("Families compete")
+        },
+        "horns": {
+            title: L10n.tr("Ram's Horns"),
+            description: L10n.tr("Three families chase each other in endless spirals, like the ram's horns on a kilim."),
+            note: L10n.tr("Families compete")
         }
     })
 
@@ -72,19 +86,40 @@ PageScroll {
             ? L10n.tr("A living cell never dies.")
             : L10n.tr("A living cell stays alive with %1 living neighbors. Otherwise it dies.", listCounts(survive)))
 
-    function setRule(bornMask, surviveMask) {
-        cfg.cfg_ruleString = "B" + Rules.maskToDigits(bornMask) + "/S" + Rules.maskToDigits(surviveMask);
+    // The rule in words, one sentence for each part.
+    readonly property var sentences: {
+        const found = [bornSentence];
+        // "Never dies" would be wrong where age or hunters kill.
+        if (survive !== 511 || (rule.span === 0 && rule.killAt === 0)) {
+            found.push(surviveSentence);
+        }
+        if (rule.span > 0) {
+            found.push(L10n.tr("Cells die of old age. Steps they live at most: %1", rule.span));
+        }
+        if (rule.rest > 0) {
+            found.push(L10n.tr("After a death the spot rests before a new cell can be born there. Steps of rest: %1", rule.rest));
+        }
+        if (rule.families) {
+            found.push(L10n.tr("There are three families, and each one is hunted by the next, in a circle."));
+            found.push(rule.killAt > 0 ? L10n.tr("Hunters kill the cells they touch.")
+                : (rule.takeAt > 0 ? L10n.tr("A cell touched by hunters joins their family.")
+                    : L10n.tr("New cells on the border between two families join the hunters.")));
+        }
+        return found;
     }
 
-    onBornChanged: judgeTimer.restart()
-    onSurviveChanged: judgeTimer.restart()
+    function changeRule(fields) {
+        cfg.cfg_ruleString = Rules.changed(rule, fields);
+    }
+
+    onRuleChanged: judgeTimer.restart()
     Component.onCompleted: judgeTimer.restart()
 
     // Plays the rule through once the user stops clicking.
     Timer {
         id: judgeTimer
         interval: 250
-        onTriggered: page.verdict = MiniLife.judgeRule(page.born, page.survive)
+        onTriggered: page.verdict = MiniLife.judgeRule(page.rule)
     }
 
     SettingGroup {
@@ -140,26 +175,25 @@ PageScroll {
                 delegate: ChoiceCard {
                     id: ruleCard
                     required property var modelData
-                    readonly property var masks: Rules.parseRule(modelData.rule)
+                    readonly property var rule: Rules.parseRule(modelData.rule)
                     readonly property var words: page.presetText[modelData.id]
 
                     title: words.title
                     description: words.description
                     note: words.note || ""
-                    noteIsWarning: !!words.warning
                     selected: page.activePreset === modelData.id
                     onClicked: page.cfg.cfg_ruleString = modelData.rule
 
                     LifeThumb {
                         anchors.fill: parent
-                        columns: 36
-                        bornMask: ruleCard.masks.born
-                        surviveMask: ruleCard.masks.survive
+                        columns: ruleCard.modelData.columns
+                        rule: ruleCard.rule
+                        warmup: ruleCard.modelData.warmup
+                        seed: ruleCard.modelData.seed
                         density: ruleCard.modelData.density
-                        // A flickering rule must not flicker unasked.
-                        stepsPerSecond: ruleCard.words.warning ? 1 : 4
                         color: page.cfg.groundColor
                         aliveColor: page.cfg.inkColor
+                        familyColors: page.cfg.familyColors
                     }
                 }
             }
@@ -183,7 +217,7 @@ PageScroll {
             }
             QQC2.Label {
                 Layout.fillWidth: true
-                text: "• " + page.bornSentence + "\n• " + page.surviveSentence
+                text: "• " + page.sentences.join("\n• ")
                 wrapMode: Text.WordWrap
             }
             QQC2.Label {
@@ -215,7 +249,7 @@ PageScroll {
                     opacity: enabled ? 1 : 0
                     on: ((page.born >> count) & 1) === 1
                     spokenName: L10n.trp("Born with %1 living neighbor", "Born with %1 living neighbors", count)
-                    onClicked: page.setRule(page.born ^ (1 << count), page.survive)
+                    onClicked: page.changeRule({ born: page.born ^ (1 << count) })
                 }
             }
         }
@@ -232,9 +266,38 @@ PageScroll {
                     centerAlive: true
                     on: ((page.survive >> count) & 1) === 1
                     spokenName: L10n.trp("Stays alive with %1 living neighbor", "Stays alive with %1 living neighbors", count)
-                    onClicked: page.setRule(page.born, page.survive ^ (1 << count))
+                    onClicked: page.changeRule({ survive: page.survive ^ (1 << count) })
                 }
             }
+        }
+
+        SwitchRow {
+            title: L10n.tr("Three rival families")
+            description: L10n.tr("Each family has its own color, hunts another and is hunted by the third.")
+            checked: page.rule.families
+            onToggled: on => page.changeRule({ families: on })
+        }
+
+        SliderRow {
+            title: L10n.tr("Old age")
+            description: L10n.tr("Steps after which a cell dies in any case. This keeps rules that fill the screen in motion.")
+            from: 0
+            to: 200
+            stepSize: 10
+            value: page.rule.span
+            formatter: v => v > 0 ? String(Math.round(v)) : L10n.tr("Off")
+            onValueEdited: v => page.changeRule({ span: Math.round(v) })
+        }
+
+        SliderRow {
+            title: L10n.tr("Rest after a death")
+            description: L10n.tr("Steps before a new cell can be born on the same spot. Moving shapes leave tails.")
+            from: 0
+            to: 20
+            stepSize: 1
+            value: page.rule.rest
+            formatter: v => v > 0 ? String(Math.round(v)) : L10n.tr("Off")
+            onValueEdited: v => page.changeRule({ rest: Math.round(v) })
         }
 
         SettingRow {

@@ -1,6 +1,7 @@
 import QtQuick
 import org.kde.kirigami as Kirigami
 import "../lib/miniLife.js" as MiniLife
+import "../lib/rules.js" as Rules
 
 // Small running world for cards and lists. Starts from `points` (centered) when given,
 // otherwise from random cells, and starts over when it dies out or after `lifetime`.
@@ -8,15 +9,18 @@ Rectangle {
     id: thumb
 
     property int columns: 32
-    property int bornMask: 8
-    property int surviveMask: 12
+    property var rule: Rules.parseRule(Rules.LIFE)
     property var points: null
     property real density: 0.24
     property int seed: 11
     property real stepsPerSecond: 4
     property int lifetime: 120
+    // Steps to run ahead of the first picture.
+    property int warmup: 0
     property bool running: true
     property color aliveColor: "#50C878"
+    // Colors of rival families, for rules that have them.
+    property var familyColors: []
 
     property var world: null
     property int generation: 0
@@ -36,16 +40,19 @@ Rectangle {
         } else {
             MiniLife.sprinkle(world, density, seed);
         }
+        for (let i = 0; i < warmup; ++i) {
+            MiniLife.step(world, rule);
+        }
         generation = 0;
         canvas.requestPaint();
     }
 
     onRowsChanged: restart()
     onColumnsChanged: restart()
-    onBornMaskChanged: restart()
-    onSurviveMaskChanged: restart()
+    onRuleChanged: restart()
     onPointsChanged: restart()
     onAliveColorChanged: canvas.requestPaint()
+    onFamilyColorsChanged: canvas.requestPaint()
     Component.onCompleted: restart()
 
     Timer {
@@ -53,7 +60,7 @@ Rectangle {
         repeat: true
         running: thumb.running && thumb.visible && thumb.world !== null
         onTriggered: {
-            const result = MiniLife.step(thumb.world, thumb.bornMask, thumb.surviveMask);
+            const result = MiniLife.step(thumb.world, thumb.rule);
             thumb.generation += 1;
             if (result.alive === 0 || thumb.generation >= thumb.lifetime) {
                 thumb.restart();
@@ -75,11 +82,16 @@ Rectangle {
             }
             const cell = Math.max(width / world.w, height / world.h);
             const size = Math.max(1, cell * 0.86);
-            ctx.fillStyle = thumb.aliveColor;
-            for (let y = 0; y < world.h; ++y) {
-                for (let x = 0; x < world.w; ++x) {
-                    if (world.cells[y * world.w + x]) {
-                        ctx.fillRect(x * cell, y * cell, size, size);
+            const trail = thumb.rule.rest > 0 ? thumb.rule.rest + 4 : 0;
+            const rivals = thumb.rule.families && thumb.familyColors.length === 3;
+            for (let k = 0; k < (rivals ? 3 : 1); ++k) {
+                ctx.fillStyle = rivals ? thumb.familyColors[k] : thumb.aliveColor;
+                for (let i = 0; i < world.cells.length; ++i) {
+                    // Where a spot has to rest after a death, the cell leaves a trail.
+                    const light = world.cells[i] ? 1 : (world.age[i] < trail ? 0.5 * (1 - world.age[i] / trail) : 0);
+                    if (light > 0 && (!rivals || world.family[i] === k)) {
+                        ctx.globalAlpha = light;
+                        ctx.fillRect(i % world.w * cell, Math.floor(i / world.w) * cell, size, size);
                     }
                 }
             }

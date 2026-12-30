@@ -715,32 +715,50 @@ msgstr "高級生命"
 msgid "Like Classic Life, but a little more fertile. Some shapes copy themselves."
 msgstr "類似經典生命，但更容易繁殖。有些圖形會自我複製。"
 
-msgid "Day & Night"
-msgstr "晝與夜"
+msgid "Restless Life"
+msgstr "躁動生命"
 
-msgid "Cells gather into large islands with restless shores."
-msgstr "細胞聚集成大片島嶼，海岸線躁動不安。"
+msgid "Crowds like in Classic Life, but they never calm down."
+msgstr "像經典生命裡那樣的群落，但永遠不會平靜下來。"
 
-msgid "Maze"
-msgstr "迷宮"
+msgid "Endless Maze"
+msgstr "無盡迷宮"
 
-msgid "Corridors grow until they fill the screen, then almost everything stands still."
-msgstr "走廊不斷生長，直到布滿螢幕，然後幾乎一切都靜止下來。"
+msgid "Old walls crumble and new ones grow in the gaps, so the maze never stops redrawing itself."
+msgstr "舊牆崩塌，新牆在缺口中生長，迷宮就這樣不停地重畫自己。"
 
-msgid "Lace"
-msgstr "蕾絲"
+msgid "Comets"
+msgstr "彗星"
 
-msgid "Cells never die. A lace pattern spreads until there is no room left."
-msgstr "細胞永不死亡。蕾絲花紋不斷蔓延，直到沒有空位。"
+msgid "Bright heads race across the screen, each with a tail behind it."
+msgstr "明亮的彗頭飛掠螢幕，每個身後都拖著一條尾巴。"
 
-msgid "Sparks"
-msgstr "火花"
+msgid "Waves"
+msgstr "波浪"
 
-msgid "Every cell lives for a single step, so the screen keeps bursting."
-msgstr "每個細胞只活一步，因此螢幕不斷迸發火花。"
+msgid "Waves roll over the screen, collide and start again."
+msgstr "波浪滾過螢幕，相撞後又重新開始。"
 
-msgid "Flickers strongly"
-msgstr "閃爍強烈"
+msgid "Rival Mazes"
+msgstr "迷宮爭霸"
+
+msgid "Three families build mazes and keep taking ground from each other."
+msgstr "三個家族修築迷宮，不停地爭奪彼此的地盤。"
+
+msgid "Families compete"
+msgstr "家族相爭"
+
+msgid "Tribes"
+msgstr "部落"
+
+msgid "Three restless families. Each hunts one of the others and flees from the third."
+msgstr "三個躁動的家族。每個都獵捕另一個，同時躲避第三個。"
+
+msgid "Ram's Horns"
+msgstr "公羊角"
+
+msgid "Three families chase each other in endless spirals, like the ram's horns on a kilim."
+msgstr "三個家族盤成無盡的漩渦互相追逐，就像基里姆上的公羊角紋。"
 
 msgid "Everything dies out. Only the new cells Konway adds will show up briefly."
 msgstr "一切都會消亡。只有 Konway 加入的新細胞會短暫出現。"
@@ -778,6 +796,24 @@ msgstr "活細胞永不死亡。"
 
 msgid "A living cell stays alive with %1 living neighbors. Otherwise it dies."
 msgstr "活細胞在有 %1 個活鄰居時繼續存活，否則死亡。"
+
+msgid "Cells die of old age. Steps they live at most: %1"
+msgstr "細胞會老死。最多存活步數：%1"
+
+msgid "After a death the spot rests before a new cell can be born there. Steps of rest: %1"
+msgstr "死亡之後，該位置要休息一陣才能誕生新細胞。休息步數：%1"
+
+msgid "There are three families, and each one is hunted by the next, in a circle."
+msgstr "共有三個家族，每個都被下一個獵捕，循環往復。"
+
+msgid "Hunters kill the cells they touch."
+msgstr "獵手會殺死它們碰到的細胞。"
+
+msgid "A cell touched by hunters joins their family."
+msgstr "被獵手碰到的細胞會加入它們的家族。"
+
+msgid "New cells on the border between two families join the hunters."
+msgstr "在兩個家族交界處誕生的新細胞會加入獵手一方。"
 
 msgid "How the world works"
 msgstr "世界如何運轉"
@@ -836,6 +872,24 @@ msgstr "活鄰居達到這些數量時，活細胞繼續存活："
 msgid "Stays alive with %1 living neighbor"
 msgid_plural "Stays alive with %1 living neighbors"
 msgstr[0] "有 %1 個活鄰居時存活"
+
+msgid "Three rival families"
+msgstr "三個敵對家族"
+
+msgid "Each family has its own color, hunts another and is hunted by the third."
+msgstr "每個家族有自己的顏色，獵捕一個家族，又被第三個獵捕。"
+
+msgid "Old age"
+msgstr "衰老"
+
+msgid "Steps after which a cell dies in any case. This keeps rules that fill the screen in motion."
+msgstr "細胞無論如何都會在這麼多步後死亡。這能讓填滿螢幕的規則保持運動。"
+
+msgid "Rest after a death"
+msgstr "死後休息"
+
+msgid "Steps before a new cell can be born on the same spot. Moving shapes leave tails."
+msgstr "同一位置誕生新細胞前要等待的步數。移動的圖形會拖出尾巴。"
 
 msgid "Good to know"
 msgstr "小提示"

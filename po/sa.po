@@ -717,32 +717,50 @@ msgstr "High Life"
 msgid "Like Classic Life, but a little more fertile. Some shapes copy themselves."
 msgstr "पारम्परिकजीवनवत्, किन्तु किञ्चित् उर्वरतरम्। काश्चन आकृतयः स्वप्रतिकृतिं कुर्वन्ति।"
 
-msgid "Day & Night"
-msgstr "दिवारात्रम्"
+msgid "Restless Life"
+msgstr "अशान्तं जीवनम्"
 
-msgid "Cells gather into large islands with restless shores."
-msgstr "कोशिकाः चञ्चलतटयुक्तेषु बृहद्द्वीपेषु सङ्गच्छन्ते।"
+msgid "Crowds like in Classic Life, but they never calm down."
+msgstr "पारम्परिकजीवनवत् जनसम्मर्दाः, किन्तु ते कदापि न शाम्यन्ति।"
 
-msgid "Maze"
-msgstr "व्यूहः"
+msgid "Endless Maze"
+msgstr "अनन्तः चक्रव्यूहः"
 
-msgid "Corridors grow until they fill the screen, then almost everything stands still."
-msgstr "मार्गाः पटलपूरणपर्यन्तं वर्धन्ते, ततः प्रायः सर्वं तिष्ठति।"
+msgid "Old walls crumble and new ones grow in the gaps, so the maze never stops redrawing itself."
+msgstr "पुरातन्यः भित्तयः पतन्ति, रिक्तस्थानेषु नवाः वर्धन्ते, अतः चक्रव्यूहः आत्मानं पुनः पुनः आलिखति।"
 
-msgid "Lace"
-msgstr "जालिका"
+msgid "Comets"
+msgstr "धूमकेतवः"
 
-msgid "Cells never die. A lace pattern spreads until there is no room left."
-msgstr "कोशिकाः कदापि न म्रियन्ते। जालिकाप्रतिमानम् अवकाशक्षयं यावत् प्रसरति।"
+msgid "Bright heads race across the screen, each with a tail behind it."
+msgstr "दीप्तानि शिरांसि पटले धावन्ति, प्रत्येकस्य पृष्ठतः पुच्छम्।"
 
-msgid "Sparks"
-msgstr "स्फुलिङ्गाः"
+msgid "Waves"
+msgstr "तरङ्गाः"
 
-msgid "Every cell lives for a single step, so the screen keeps bursting."
-msgstr "प्रत्येकं कोशिका एकम् एव पदं जीवति, अतः पटलम् अविरतं स्फुरति।"
+msgid "Waves roll over the screen, collide and start again."
+msgstr "तरङ्गाः पटले प्रवहन्ति, संघट्टन्ते, पुनः आरभन्ते च।"
 
-msgid "Flickers strongly"
-msgstr "तीव्रं स्फुरति"
+msgid "Rival Mazes"
+msgstr "प्रतिस्पर्धिनः चक्रव्यूहाः"
+
+msgid "Three families build mazes and keep taking ground from each other."
+msgstr "त्रीणि कुलानि चक्रव्यूहान् रचयन्ति, परस्परात् भूमिं च निरन्तरं हरन्ति।"
+
+msgid "Families compete"
+msgstr "कुलानां स्पर्धा"
+
+msgid "Tribes"
+msgstr "गणाः"
+
+msgid "Three restless families. Each hunts one of the others and flees from the third."
+msgstr "त्रीणि अशान्तानि कुलानि। प्रत्येकम् अन्यतरस्य मृगयां करोति, तृतीयात् च पलायते।"
+
+msgid "Ram's Horns"
+msgstr "मेषशृङ्गे"
+
+msgid "Three families chase each other in endless spirals, like the ram's horns on a kilim."
+msgstr "त्रीणि कुलानि अनन्तेषु आवर्तेषु परस्परम् अनुधावन्ति, किलिमस्थे मेषशृङ्गे इव।"
 
 msgid "Everything dies out. Only the new cells Konway adds will show up briefly."
 msgstr "सर्वं म्रियते। केवलं Konway इत्यनेन योजिताः नवाः कोशिकाः अल्पकालं दृश्यन्ते।"
@@ -780,6 +798,24 @@ msgstr "सजीवकोशिका कदापि न म्रियते
 
 msgid "A living cell stays alive with %1 living neighbors. Otherwise it dies."
 msgstr "सजीवकोशिका %1 सजीवैः प्रतिवेशिभिः सह जीवति। अन्यथा म्रियते।"
+
+msgid "Cells die of old age. Steps they live at most: %1"
+msgstr "कोशिकाः वार्धक्येन म्रियन्ते। अधिकतमानि जीवनपदानि: %1"
+
+msgid "After a death the spot rests before a new cell can be born there. Steps of rest: %1"
+msgstr "मृत्योः अनन्तरं तत् स्थानं विश्राम्यति, ततः एव तत्र नवा कोशिका जायते। विश्रामपदानि: %1"
+
+msgid "There are three families, and each one is hunted by the next, in a circle."
+msgstr "त्रीणि कुलानि सन्ति, प्रत्येकस्य च मृगयां अग्रिमं करोति, चक्ररूपेण।"
+
+msgid "Hunters kill the cells they touch."
+msgstr "व्याधाः याः कोशिकाः स्पृशन्ति ताः घ्नन्ति।"
+
+msgid "A cell touched by hunters joins their family."
+msgstr "व्याधैः स्पृष्टा कोशिका तेषां कुले प्रविशति।"
+
+msgid "New cells on the border between two families join the hunters."
+msgstr "द्वयोः कुलयोः सीमायां जाताः नवाः कोशिकाः व्याधेषु मिलन्ति।"
 
 msgid "How the world works"
 msgstr "लोकः कथं चलति"
@@ -840,6 +876,24 @@ msgid "Stays alive with %1 living neighbor"
 msgid_plural "Stays alive with %1 living neighbors"
 msgstr[0] "%1 सजीवेन प्रतिवेशिना जीवति"
 msgstr[1] "%1 सजीवैः प्रतिवेशिभिः जीवति"
+
+msgid "Three rival families"
+msgstr "त्रीणि प्रतिस्पर्धिकुलानि"
+
+msgid "Each family has its own color, hunts another and is hunted by the third."
+msgstr "प्रत्येकस्य कुलस्य स्वकीयः वर्णः, तत् एकस्य मृगयां करोति, तृतीयं च तस्य।"
+
+msgid "Old age"
+msgstr "वार्धक्यम्"
+
+msgid "Steps after which a cell dies in any case. This keeps rules that fill the screen in motion."
+msgstr "एतावद्भ्यः पदेभ्यः अनन्तरं कोशिका अवश्यं म्रियते। अनेन पटलपूरकाः नियमाः गतिमन्तः तिष्ठन्ति।"
+
+msgid "Rest after a death"
+msgstr "मृत्योः अनन्तरं विश्रामः"
+
+msgid "Steps before a new cell can be born on the same spot. Moving shapes leave tails."
+msgstr "तस्मिन्नेव स्थाने नवकोशिकाजन्मनः पूर्वं पदानि। चलन्त्यः आकृतयः पुच्छानि त्यजन्ति।"
 
 msgid "Good to know"
 msgstr "ज्ञातव्यम्"

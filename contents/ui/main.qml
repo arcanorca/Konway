@@ -209,7 +209,11 @@ WallpaperItem {
     property bool clockModeEnabled: cfgClockMode === "Hybrid Local Time"
     property var activeRule: Rules.parseRule(cfgRuleString)
     property bool lifeRuleActive: activeRule.normalized === Rules.LIFE
-    readonly property bool gliderFlies: MiniLife.carriesGlider(activeRule.born, activeRule.survive)
+    readonly property bool gliderFlies: MiniLife.carriesGlider(activeRule)
+    readonly property vector2d ruleAging: Rules.aging(activeRule)
+    readonly property vector4d ruleFamilies: Rules.families(activeRule)
+    // The age and family of cells, for looks and rules that need them.
+    readonly property bool trackLineage: livingLook || activeRule.tracked
 
     // Adaptive injector: tile-level activity model fed by the GPU tile probe.
     // The Classic injector reads the same map to see how much of the screen has life.
@@ -1367,8 +1371,10 @@ WallpaperItem {
         property real clockEnabled: clockModeEnabled && clockRegionValid ? 1.0 : 0.0
         property real clockPad: clockBarrierPadding
         property real dyingDecayStep: 1.0 / Math.max(1, effectiveDyingFadeTicks)
-        property real lineage: livingLook ? 1.0 : 0.0
+        property real lineage: trackLineage ? 1.0 : 0.0
         property real lineageEpoch: root.lineageEpoch
+        property vector2d aging: root.ruleAging
+        property vector4d families: root.ruleFamilies
 
         fragmentShader: Qt.resolvedUrl("../shaders/life_step.frag.qsb")
     }
@@ -1404,8 +1410,10 @@ WallpaperItem {
         property real clockEnabled: clockModeEnabled && clockRegionValid ? 1.0 : 0.0
         property real clockPad: clockBarrierPadding
         property real dyingDecayStep: 1.0 / Math.max(1, effectiveDyingFadeTicks)
-        property real lineage: livingLook ? 1.0 : 0.0
+        property real lineage: trackLineage ? 1.0 : 0.0
         property real lineageEpoch: root.lineageEpoch
+        property vector2d aging: root.ruleAging
+        property vector4d families: root.ruleFamilies
 
         fragmentShader: Qt.resolvedUrl("../shaders/life_step.frag.qsb")
     }
@@ -1592,6 +1600,7 @@ WallpaperItem {
         property real goBoardGrid: cfgCellShape === "Go Board" ? 1.0 : 0.0
         property variant clockTexture: clockCells.texture
         property vector3d clockTurn: root.clockTurn
+        property vector2d tracked: Rules.drawing(activeRule, effectiveDyingFadeTicks)
 
         fragmentShader: Qt.resolvedUrl("../shaders/visualize.frag.qsb")
     }
@@ -1604,7 +1613,7 @@ WallpaperItem {
         style: cfgVisualStyle
         stateTexture: currentStateIsA ? stateATexture : stateBTexture
         gridSize: Qt.vector2d(simGridWidth, simGridHeight)
-        colorFromKin: cfgFlowColorSource === "Family"
+        colorFromKin: cfgFlowColorSource === "Family" || activeRule.families
         dye: cfgKilimDye
         pattern: cfgKilimPattern
         smoothMotion: cfgSmoothMotion
@@ -1813,9 +1822,9 @@ WallpaperItem {
     onViewportWidthPxChanged: requestReset("size changed")
     onViewportHeightPxChanged: requestReset("size changed")
 
-    // Classic and the living looks read the state texture differently. A few generations
+    // The state texture holds ages and hues only while lineage is tracked. A few generations
     // convert it, also when the change is made while the world is paused.
-    onLivingLookChanged: {
+    onTrackLineageChanged: {
         settleAt = generation + settleGenerations;
         worldSettled = false;
     }

@@ -17,11 +17,29 @@ layout(std140, binding = 0) uniform buf {
     float cellShapeMode;
     float goBoardGrid;
     vec3 clockTurn;
+    // Rules that track cells, see life_step.frag: rival families, length of the trails or 0.
+    vec2 tracked;
 } ubuf;
 
 layout(binding = 1) uniform sampler2D stateTexture;
 layout(binding = 2) uniform sampler2D prevStateTexture;
 layout(binding = 3) uniform sampler2D clockTexture;
+
+// Rival families wear the cell color and the two colors a third of the way around the
+// color circle from it, equally light. Greys have no such colors, so they differ in depth.
+vec3 familyColor(float stored)
+{
+    float k = min(floor(max(stored * 255.0 - 1.0, 0.0) / 254.0 * 3.0), 2.0);
+    vec3 color = ubuf.aliveColor.rgb;
+    float luma = dot(color, vec3(0.2126, 0.7152, 0.0722));
+    vec3 chroma = color - vec3(luma);
+    float vivid = smoothstep(0.02, 0.2, max(abs(chroma.r), max(abs(chroma.g), abs(chroma.b))));
+    vec3 turned = k < 0.5 ? color : (k < 1.5 ? color.brg : color.gbr);
+    float turnedLuma = max(dot(turned, vec3(0.2126, 0.7152, 0.0722)), 0.001);
+    turned = turnedLuma > luma ? turned * luma / turnedLuma
+        : mix(turned, vec3(1.0), (luma - turnedLuma) / max(1.0 - turnedLuma, 0.001));
+    return mix(mix(color, ubuf.deadColor.rgb, k * 0.3), turned, vivid);
+}
 
 void main()
 {
@@ -29,6 +47,10 @@ void main()
     float alive = step(0.5, stateSample.r);
     float prevAlive = step(0.5, texture(prevStateTexture, qt_TexCoord0).r);
     float dyingTrail = clamp(stateSample.g, 0.0, 1.0);
+    if (ubuf.tracked.y > 0.5) {
+        dyingTrail = max(1.0 - (1.0 - stateSample.g) * 255.0 / ubuf.tracked.y, 0.0);
+    }
+    vec3 aliveColor = ubuf.tracked.x > 0.5 ? familyColor(stateSample.b) : ubuf.aliveColor.rgb;
     float instantDying = (1.0 - alive) * prevAlive;
     float dying = max(dyingTrail, instantDying) * clamp(ubuf.dyingPower, 0.0, 1.0);
     float activity = max(alive, dying);
@@ -42,6 +64,7 @@ void main()
             vec2 cellIndex = floor(qt_TexCoord0 * ubuf.texSize);
             float moment = fract(52.9829189 * fract(dot(cellIndex, vec2(0.06711056, 0.00583715))));
             activity = step(7.5, ubuf.clockTurn.x > moment ? change.y : change.x);
+            aliveColor = ubuf.aliveColor.rgb;
         }
     }
 
@@ -54,7 +77,7 @@ void main()
 
     float centered = (shapedActivity - 0.5) * ubuf.contrast + 0.5;
     float balanced = clamp(centered, 0.0, 1.0);
-    vec3 color = mix(ubuf.deadColor.rgb, ubuf.aliveColor.rgb, balanced);
+    vec3 color = mix(ubuf.deadColor.rgb, aliveColor, balanced);
     color = mix(ubuf.backgroundColor.rgb, color, 0.9);
 
     if (ubuf.goBoardGrid > 0.5) {

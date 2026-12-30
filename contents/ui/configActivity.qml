@@ -11,7 +11,7 @@ PageScroll {
     id: page
 
     readonly property bool adaptive: cfg.cfg_injectionStyle !== "Classic"
-    readonly property bool classicRule: cfg.ruleMasks.normalized === Rules.LIFE
+    readonly property bool classicRule: cfg.rule.normalized === Rules.LIFE
     readonly property var categoryIds: ["gliders", "spaceships", "methuselahs", "oscillators", "guns", "still_lifes"]
     readonly property var categoryNames: ({
         "gliders": L10n.tr("Gliders"),
@@ -363,8 +363,7 @@ PageScroll {
                     Layout.preferredHeight: Kirigami.Units.gridUnit * 2.6
                     columns: Math.max(12, entry.modelData.bboxW + 6, Math.ceil((entry.modelData.bboxH + 6) * 1.8))
                     points: page.cellsOf(entry.modelData.id)
-                    bornMask: Rules.parseRule(entry.modelData.rule).born
-                    surviveMask: Rules.parseRule(entry.modelData.rule).survive
+                    rule: Rules.parseRule(entry.modelData.rule)
                     color: page.cfg.groundColor
                     aliveColor: page.cfg.inkColor
                     lifetime: 60
