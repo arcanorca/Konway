@@ -69,7 +69,7 @@
     "Description[zh_TW]": "將康威生命遊戲作為動態桌布，由顯示卡即時模擬。",
     "Icon": "preferences-desktop-wallpaper",
     "License": "GPL-3.0-or-later",
-    "Version": "0.3.0",
+    "Version": "0.4.0",
     "Website": "https://github.com/arcanorca/Konway",
     "Category": "Appearance",
     "Authors": [
