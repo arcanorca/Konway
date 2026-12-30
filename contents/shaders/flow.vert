@@ -23,7 +23,7 @@ layout(std140, binding = 0) uniform buf {
     // The clock, see ../ui/components/ClockTexture.qml.
     vec4 clockArea;
     float clockPitch;
-    vec3 clockTurn;
+    float clockShown;
     // Own colors: how many of the tints count, 0 for all hues. A ground with alpha 0 is not used.
     float tints;
     vec4 tint0;

@@ -734,7 +734,7 @@ def clock_cells(world):
     """What the clock should show in its area now, and where that area is."""
     # Read as text: the engine hands out arrays as wrapped values.
     import json
-    area = json.loads(world.js("JSON.stringify(clockSides[clockSide])"))
+    area = json.loads(world.js("JSON.stringify(clockOnScreen)"))
     area["ink"] = {(area["x"] + i % area["w"], area["y"] + i // area["w"])
                    for i, role in enumerate(area["face"]["roles"]) if role >= 8}
     return area
@@ -749,7 +749,7 @@ def test_clock_is_drawn_from_whole_cells():
     # A bright cell of the clock is as wide as any living cell, and nothing else is bright.
     for look in ("Classic", "Flow"):
         world = Wallpaper(visualStyle=look, smoothMotion=False, **CLOCK)
-        world.wait("worldSettled && !clockTurnPending && clockSides[clockSide]")
+        world.wait("worldSettled && clockTurnProgress === 1 && clockArea")
         world.hold()
         world.spin(0.2)
         ink = clock_cells(world)["ink"]
@@ -769,25 +769,30 @@ def test_clock_area_is_kept_free():
 def test_clock_changes_to_the_next_time():
     show = "showClockFace(ClockFace.faceFor('{}', '', cfgClockScale, false, simGridWidth, simGridHeight), false)"
     world = Wallpaper(**CLOCK)
-    world.wait("worldSettled && !clockTurnPending && clockSides[clockSide]")
+    world.wait("worldSettled && clockTurnProgress === 1 && clockArea")
     world.hold()
     world.js("clockTimer.stop()")
     for time_shown in ("23:59", "0:00", "10:47"):
         world.js(show.format(time_shown))
-        world.wait("!clockTurnPending")
-        assert world.js("clockTurnProgress") < 1, "the change should be gradual"
+        world.wait("clockTurnProgress > 0.4")
+        # What is on screen follows the cells on their way, a frame or two behind.
+        world.js("clockTurnAnimation.stop()")
+        world.spin(0.2)
+        walking = clock_cells(world)["ink"]
+        assert in_clock(world, world.cells()) == walking, f"on the way to {time_shown}"
+        world.js("clockTurnAnimation.start()")
         world.wait("clockTurnProgress === 1")
+        assert walking != clock_cells(world)["ink"], "the change should be gradual"
         world.spin(0.2)
         assert in_clock(world, world.cells()) == clock_cells(world)["ink"], time_shown
 
 
 def test_clock_keeps_time_while_paused():
     world = Wallpaper(pauseWhenHidden=True, **CLOCK)
-    world.wait("worldSettled && !renderRunning && !clockTurnPending")
+    world.wait("worldSettled && !renderRunning && clockArea")
     generation = world.js("generation")
-    side = world.js("clockSide")
     world.js("clockLastMinuteToken = -1")
-    world.wait(f"clockSide !== {int(side)}")
+    world.wait("clockLastMinuteToken !== -1")
     world.spin(0.3)
     assert world.js("generation") == generation and world.js("clockTurnProgress") == 1
     assert in_clock(world, world.cells()) == clock_cells(world)["ink"]
@@ -800,7 +805,7 @@ def test_clock_keeps_its_color_among_families():
     # The spots below the digits still belong to families, whose colors must not show.
     world = Wallpaper(ruleString="B3/S1234/C6/L60/F3", dyingFadeEnabled=True,
                       **{**CLOCK, "aliveColor": FAMILY_RED})
-    world.wait("worldSettled && !clockTurnPending && clockSides[clockSide]")
+    world.wait("worldSettled && clockTurnProgress === 1 && clockArea")
     world.hold()
     world.spin(0.2)
     ink = clock_cells(world)["ink"]
@@ -815,7 +820,7 @@ def test_clock_is_readable_on_large_and_small_cells():
     for cell in (4, 24, 40):
         for look in ("Classic", "Flow"):
             world = Wallpaper(visualStyle=look, smoothMotion=False, **{**CLOCK, "cellSize": cell})
-            world.wait("worldSettled && !clockTurnPending && clockSides[clockSide]")
+            world.wait("worldSettled && clockTurnProgress === 1 && clockArea")
             world.hold()
             world.spin(0.2)
             area = clock_cells(world)
@@ -875,7 +880,7 @@ def test_families_change_over_smoothly():
 def test_kilim_weaves_the_clock():
     # The digits get the wool relief of the cells around them instead of one flat colour.
     world = Wallpaper(visualStyle="Kilim", smoothMotion=False, **CLOCK)
-    world.wait("worldSettled && !clockTurnPending && clockSides[clockSide]")
+    world.wait("worldSettled && clockTurnProgress === 1 && clockArea")
     world.hold()
     world.spin(0.2)
     image = world.image()
@@ -897,7 +902,7 @@ def test_clock_is_readable_among_own_colours():
                           ("Kilim", {"kilimDye": "Custom", "kilimColors": dark}),
                           ("Kilim", {"kilimDye": "Custom", "kilimColors": dark, "familyColors": "", "ruleString": "B3/S23"})):
         world = Wallpaper(visualStyle=look, **{**CLOCK, **own, **colours})
-        world.wait("worldSettled && !clockTurnPending && clockSides[clockSide]")
+        world.wait("worldSettled && clockTurnProgress === 1 && clockArea")
         world.hold()
         world.spin(0.2)
         area = clock_cells(world)

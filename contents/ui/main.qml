@@ -62,18 +62,16 @@ WallpaperItem {
     property int clockRegionW: 0
     property int clockRegionH: 0
     property int clockLastMinuteToken: -1
-    // The clock is a block of cells, see lib/clockFace.js. Its texture holds two
-    // times: a new one is painted over the one that is out of sight, then the looks change
-    // from side to side.
-    property var clockSides: [null, null]
-    property int clockSide: 0
-    property bool clockTurnPending: false
-    property bool clockTurnInstant: false
+    // The clock is a block of cells, see lib/clockFace.js. When the time changes, its cells
+    // walk to their new places; until they are there, what is shown differs from clockArea.
+    property var clockArea: null
+    property var clockOnScreen: null
+    property var clockWalk: null
     property real clockTurnProgress: 1.0
     readonly property int clockTurnMs: 1800
-    readonly property int clockBarrierPadding: 2
+    // Life may come right up to the clock.
+    readonly property int clockBarrierPadding: 0
     readonly property bool clockShown: clockModeEnabled && clockRegionValid && (renderRunning || cfgClockWhilePaused)
-    readonly property vector3d clockTurn: Qt.vector3d(clockTurnProgress, clockSide, clockShown ? 1 : 0)
 
     property string lastPreviewSeedRequest: ""
     property string lastReseedRequest: ""
@@ -385,8 +383,8 @@ WallpaperItem {
     function setClockRegion(x, y, w, h) {
         clockRegionX = Math.max(0, Math.floor(x));
         clockRegionY = Math.max(0, Math.floor(y));
-        clockRegionW = Math.max(1, Math.floor(w));
-        clockRegionH = Math.max(1, Math.floor(h));
+        clockRegionW = Math.max(0, Math.floor(w));
+        clockRegionH = Math.max(0, Math.floor(h));
         clockRegionValid = true;
     }
 
@@ -437,7 +435,11 @@ WallpaperItem {
 
     function resetClockState() {
         clockLastMinuteToken = -1;
-        clockSides = [null, null];
+        clockTurnAnimation.stop();
+        clockTurnProgress = 1.0;
+        clockWalk = null;
+        clockArea = null;
+        clockOnScreen = null;
         clearClockRegion();
     }
 
@@ -455,34 +457,33 @@ WallpaperItem {
         };
     }
 
-    // Keeps life out of the cells of `face`, centred in the world, and paints it.
-    function showClockFace(face, instant) {
-        const area = ClockFace.placed(face, simGridWidth, simGridHeight);
-        const shown = clockSides[clockSide];
-        const old = shown && shown.pitch === area.pitch ? shown : null;
-        // While the old time is still in sight, its cells must stay free as well.
-        const region = ClockFace.covered(ClockFace.around(area, old));
+    function keepClockFree(area, woven) {
+        const region = ClockFace.covered(area, woven);
         setClockRegion(region.x, region.y, region.w, region.h);
-
-        const sides = [old, old];
-        sides[1 - clockSide] = area;
-        clockTurnInstant = instant || !old;
-        clockTurnPending = true;
-        clockSides = sides;
     }
 
-    function startClockTurn() {
-        if (!clockTurnPending) {
+    // Keeps life out of the cells of `face`, centred in the world, and shows it.
+    function showClockFace(face, instant) {
+        const area = ClockFace.placed(face, simGridWidth, simGridHeight);
+        clockWalk = instant ? null : ClockFace.walk(clockArea, area);
+        clockArea = area;
+        if (!clockWalk) {
+            finishClockTurn();
             return;
         }
-        clockTurnPending = false;
+        // A woven border hides the life it moves over, so there the narrower one is enough.
+        const before = clockWalk.before;
+        keepClockFree(!face.woven ? ClockFace.around(before, area) : (before.w < area.w ? before : area), face.woven);
+        clockTurnProgress = 0.0;
+        clockTurnAnimation.begin();
+    }
+
+    function finishClockTurn() {
         clockTurnAnimation.stop();
-        clockSide = 1 - clockSide;
-        clockTurnProgress = clockTurnInstant ? 1.0 : 0.0;
-        if (!clockTurnInstant) {
-            clockTurnAnimation.begin();
-        }
-        clockTurnInstant = false;
+        clockTurnProgress = 1.0;
+        clockWalk = null;
+        clockOnScreen = clockArea;
+        keepClockFree(clockArea, clockArea.face.woven);
     }
 
     function refreshClock(instant) {
@@ -1448,21 +1449,14 @@ WallpaperItem {
 
     ClockTexture {
         id: clockCells
-        sides: root.clockSides
-        onPainted: clockTurnStart.restart()
-    }
-
-    // The texture is drawn with the next frame; the change must not start before that.
-    Timer {
-        id: clockTurnStart
-        interval: 80
-        onTriggered: root.startClockTurn()
+        shown: root.clockOnScreen
+        room: root.clockWalk ? ClockFace.around(root.clockWalk.before, root.clockWalk.after) : null
     }
 
     Timer {
         id: clockTurnAnimation
         property real started: 0
-        interval: 50
+        interval: 40
         repeat: true
         function begin() {
             started = Date.now();
@@ -1470,9 +1464,12 @@ WallpaperItem {
         }
         onTriggered: {
             const progress = (Date.now() - started) / clockTurnMs;
-            clockTurnProgress = progress >= 0 && progress < 1 && renderRunning ? progress : 1.0;
-            if (clockTurnProgress >= 1.0) {
-                stop();
+            // A clock set backwards must not leave the cells on their way.
+            if (progress >= 0 && progress < 1 && renderRunning) {
+                clockTurnProgress = progress;
+                clockOnScreen = ClockFace.onTheWay(clockWalk, progress);
+            } else {
+                root.finishClockTurn();
             }
         }
     }
@@ -1569,7 +1566,7 @@ WallpaperItem {
         clockTexture: clockCells.texture
         clockArea: clockCells.area
         clockPitch: clockCells.pitch
-        clockTurn: root.clockTurn
+        clockOn: root.clockShown
     }
 
     LivingSurface {
@@ -1592,7 +1589,7 @@ WallpaperItem {
         clockTexture: clockCells.texture
         clockArea: clockCells.area
         clockPitch: clockCells.pitch
-        clockTurn: root.clockTurn
+        clockOn: root.clockShown
     }
 
     Rectangle {

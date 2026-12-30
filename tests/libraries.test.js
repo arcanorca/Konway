@@ -32,7 +32,7 @@ const ruleBook = load("contents/ui/lib/ruleBook.js", ["presets", "presetFor"]);
 const presets = load("contents/ui/lib/presets.js", ["defaults", "practicalPresets", "practicalPresetOrder"]);
 const languages = load("contents/ui/lib/languages.js", ["list", "rightToLeft", "codeFor", "systemLanguage"]);
 const looks = load("contents/ui/lib/looks.js", ["hexCode", "colorList", "joinColors", "dyeSet", "flowSet", "chosen", "familyColors", "kilimDyes", "flowPalettes"]);
-const clock = load("contents/ui/lib/clockFace.js", ["sizes", "digitRows", "build", "faceFor", "choices", "covered", "around", "placed", "LINE", "TOOTH", "GAP", "KNOT"]);
+const clock = load("contents/ui/lib/clockFace.js", ["sizes", "digitRows", "build", "faceFor", "choices", "covered", "around", "placed", "walk", "onTheWay", "LINE", "TOOTH", "GAP", "KNOT"]);
 const patterns = load("contents/patterns/patternData.js", ["patternIndex", "patternCellsById"]);
 
 test("rules: common forms mean the same", () => {
@@ -336,16 +336,67 @@ test("clock: every size stays about as large whatever the size of the cells", ()
     });
 });
 
+test("clock: the cells of one time walk to the next without jumps", () => {
+    const at = (time, suffix, scale, woven) =>
+        clock.placed(clock.faceFor(time, suffix, scale, woven, 192, 108, 10), 192, 108);
+    const ink = (area) => new Set(area.face.roles.flatMap((role, i) =>
+        role >= 8 ? [(area.x + i % area.w) + "," + (area.y + Math.floor(i / area.w))] : []));
+    for (const { scale } of clock.sizes) {
+        for (const [from, to, suffix] of [["12:34", "12:35", ""], ["9:59", "10:00", ""], ["12:59", "1:00", "PM"], ["23:59", "0:00", ""]]) {
+            const [before, after] = [at(from, suffix, scale, true), at(to, suffix, scale, true)];
+            const plan = clock.walk(before, after);
+            assert.deepStrictEqual(ink(clock.onTheWay(plan, 0)), ink(before));
+            assert.deepStrictEqual(ink(clock.onTheWay(plan, 1)), ink(after));
+            assert.deepStrictEqual(clock.onTheWay(plan, 1).face.roles, after.face.roles);
+            let last = ink(before);
+            for (let t = 0.02; t <= 1; t += 0.02) {
+                const now = ink(clock.onTheWay(plan, t));
+                // Every cell has one near it a moment earlier: none appears out of nothing.
+                for (const cell of now) {
+                    const [x, y] = cell.split(",").map(Number);
+                    const near = [...last].some((other) => {
+                        const [ox, oy] = other.split(",").map(Number);
+                        return Math.max(Math.abs(x - ox), Math.abs(y - oy)) <= 4;
+                    });
+                    assert.ok(near, `${from} to ${to}, size ${scale}, ${t}: a cell jumps to ${cell}`);
+                }
+                last = now;
+            }
+        }
+    }
+    assert.strictEqual(clock.walk(null, at("1:00", "", 1, true)), null);
+    assert.strictEqual(clock.walk(at("1:00", "", 1, false), at("1:01", "", 1, true)), null);
+});
+
+test("clock: strokes of the large digits have no loose ends", () => {
+    // A cell with a single neighbor along the grid sticks out of its stroke.
+    for (const size of clock.sizes.slice(3)) {
+        for (const ch of "0123456789") {
+            const rows = clock.digitRows(ch, size);
+            const on = (x, y) => (rows[y] || "")[x] === "1" ? 1 : 0;
+            rows.forEach((row, y) => [...row].forEach((_, x) => {
+                if (on(x, y)) {
+                    assert.ok(on(x - 1, y) + on(x + 1, y) + on(x, y - 1) + on(x, y + 1) >= 2, `${ch} at ${x},${y} of size ${size.h}`);
+                }
+            }));
+        }
+    }
+});
+
 test("clock: the area kept free covers all of it, and little more", () => {
     for (const cell of [2, 7, 10, 24, 40, 64]) {
         const [w, h] = [Math.floor(1920 / cell), Math.floor(1080 / cell)];
         for (const { scale } of clock.sizes) {
             const face = clock.faceFor("12:34", "PM", scale, true, w, h, cell);
             const area = clock.placed(face, w, h);
-            const free = clock.covered(area);
+            const free = clock.covered(area, false);
             assert.ok(free.x >= 0 && free.y >= 0 && free.x + free.w <= w && free.y + free.h <= h);
             assert.ok(free.x <= area.x * area.pitch + 0.01 && free.y <= area.y * area.pitch + 0.01);
             assert.ok(free.w * cell - area.w * area.pitch * cell < 2 * cell + 0.1);
+            // Life reaches under a woven border, but never as far as the digits.
+            const under = clock.covered(area, true);
+            assert.ok(under.x >= area.x * area.pitch - 0.01 && under.y >= area.y * area.pitch - 0.01);
+            assert.ok((under.x - area.x * area.pitch) < 1 && (under.y - area.y * area.pitch) < 1);
         }
     }
 });

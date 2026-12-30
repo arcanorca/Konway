@@ -24,7 +24,7 @@ layout(std140, binding = 0) uniform buf {
     // The clock, see ../ui/components/ClockTexture.qml.
     vec4 clockArea;
     float clockPitch;
-    vec3 clockTurn;
+    float clockShown;
 } ubuf;
 
 layout(binding = 1) uniform sampler2D stateTexture;
@@ -157,17 +157,11 @@ void main()
     // Mixed as light, not as sRGB values: half-faded yarn stays a clear color.
     vec3 color = sqrt(mix(ground * ground, yarn * yarn, cover));
 
-    if (ubuf.clockTurn.z > 0.5 && all(greaterThanEqual(clockPos, vec2(0.0))) && all(lessThan(clockPos, ubuf.clockArea.zw))) {
+    if (ubuf.clockShown > 0.5 && all(greaterThanEqual(clockPos, vec2(0.0))) && all(lessThan(clockPos, ubuf.clockArea.zw))) {
         vec2 clockCell = floor(clockPos);
-        vec2 roles = floor(texture(clockTexture, (clockCell + vec2(0.5)) / ubuf.clockArea.zw).rg * 15.0 + 0.5);
-        if (roles.x + roles.y > 0.5) {
-            // A new time is woven in from the bottom up, weft by weft, as on a loom.
-            vec2 change = ubuf.clockTurn.y > 0.5 ? roles : roles.yx;
-            float height = 1.0 - (clockCell.y + 0.5) / ubuf.clockArea.w;
-            float woven = clamp(ubuf.clockTurn.x * 1.15 - height, 0.0, 0.15) / 0.15;
-            vec3 before = clockColor(change.x, color);
-            vec3 after = clockColor(change.y, color);
-            color = sqrt(mix(before * before, after * after, woven));
+        float role = floor(texture(clockTexture, (clockCell + vec2(0.5)) / ubuf.clockArea.zw).r * 15.0 + 0.5);
+        if (role > 0.5) {
+            color = clockColor(role, color);
         }
     }
     color *= 1.0 + 0.04 * abrash;

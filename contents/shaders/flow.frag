@@ -18,7 +18,7 @@ layout(std140, binding = 0) uniform buf {
     // The clock, see ../ui/components/ClockTexture.qml.
     vec4 clockArea;
     float clockPitch;
-    vec3 clockTurn;
+    float clockShown;
     // Own colors: how many of the tints count, 0 for all hues. A ground with alpha 0 is not used.
     float tints;
     vec4 tint0;
@@ -116,16 +116,12 @@ void main()
     }
 
     vec2 clockPos = cellCoord / ubuf.clockPitch - ubuf.clockArea.xy;
-    if (ubuf.clockTurn.z > 0.5 && all(greaterThanEqual(clockPos, vec2(0.0))) && all(lessThan(clockPos, ubuf.clockArea.zw))) {
+    if (ubuf.clockShown > 0.5 && all(greaterThanEqual(clockPos, vec2(0.0))) && all(lessThan(clockPos, ubuf.clockArea.zw))) {
         vec2 clockCell = floor(clockPos);
-        vec2 roles = floor(texture(clockTexture, (clockCell + vec2(0.5)) / ubuf.clockArea.zw).rg * 15.0 + 0.5);
-        if (roles.x + roles.y > 0.5) {
-            // Each cell of a new time grows or shrinks in its own moment.
-            vec2 change = ubuf.clockTurn.y > 0.5 ? roles : roles.yx;
-            float moment = fract(52.9829189 * fract(dot(clockCell, vec2(0.06711056, 0.00583715)))) * 0.7;
-            float turned = smoothstep(moment, moment + 0.3, ubuf.clockTurn.x);
-            vec2 glow = mix(clockLight(change.x), clockLight(change.y), turned);
-            float digit = (change.x < 7.5 || (change.y > 7.5 && turned > 0.5) ? change.y : change.x) - 8.0;
+        float role = floor(texture(clockTexture, (clockCell + vec2(0.5)) / ubuf.clockArea.zw).r * 15.0 + 0.5);
+        if (role > 0.5) {
+            vec2 glow = clockLight(role);
+            float digit = max(role - 8.0, 0.0);
             vec3 light = ubuf.colorFromKin > 0.5 ? kinColor(fract(0.08 + digit * 0.23)) : lightColor;
             float dist = length(clockPos - clockCell - vec2(0.5));
             float edge = 1.2 / max(ubuf.cellPx * ubuf.clockPitch, 1.0);

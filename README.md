@@ -218,7 +218,8 @@ Bug reports, ideas and patches are welcome in the [issues](https://github.com/ar
 - Fixed: cells could appear late, or get lost, while the mouse was still moving.
 - Fixed: a paused wallpaper could miss a change of rule or cell size until it ran again.
 - Drawing works on touchscreens ([#5](https://github.com/arcanorca/Konway/issues/5)).
-- The clock is drawn with the cells of each look: woven into the cloth in Kilim, points of light in Flow. Its digits are redrawn in all seven sizes.
+- The clock is drawn with the cells of each look: woven into the cloth in Kilim, points of light in Flow. Its digits are redrawn in all seven sizes. When the time changes, the cells of the old digits walk to their places in the new ones.
+- Life comes right up to the clock, without an empty strip around it.
 - The clock keeps its size, and stays readable, whatever the cell size: large cells no longer make it large or hide it.
 - Fixed: on screens scaled by 125% or 150% the clock was garbled, and drawing by mouse or touch missed cells.
 - Fixed: once Ram's Horns had filled the screen, colors snapped from one family to the next. They now change smoothly in Kilim and Flow, also in Tribes and Rival Mazes.

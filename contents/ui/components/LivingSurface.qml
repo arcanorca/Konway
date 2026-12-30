@@ -22,8 +22,7 @@ Item {
     property real contrast: 1.0
     property real saturation: 1.0
     property var clockTexture: stateTexture
-    // Progress of the change to a new time, the side of the texture that has it, clock on.
-    property vector3d clockTurn: Qt.vector3d(1, 0, 0)
+    property bool clockOn: false
     // See ClockTexture.
     property vector4d clockArea: Qt.vector4d(0, 0, 1, 1)
     property real clockPitch: 1
@@ -110,7 +109,7 @@ Item {
         ShaderEffect {
             property var stateTexture: surface.stateTexture
             property var clockTexture: surface.clockTexture
-            property vector3d clockTurn: surface.clockTurn
+            property real clockShown: surface.clockOn ? 1.0 : 0.0
             property vector4d clockArea: surface.clockArea
             property real clockPitch: surface.clockPitch
             property real phase: surface.phase
@@ -140,7 +139,7 @@ Item {
         ShaderEffect {
             property var stateTexture: surface.stateTexture
             property var clockTexture: surface.clockTexture
-            property vector3d clockTurn: surface.clockTurn
+            property real clockShown: surface.clockOn ? 1.0 : 0.0
             property vector4d clockArea: surface.clockArea
             property real clockPitch: surface.clockPitch
             property var woolTexture: ShaderEffectSource {
