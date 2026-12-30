@@ -85,7 +85,7 @@ This needs the desktop layout **Desktop**. In **Folder View**, Plasma's default,
 
 ## Read the time
 
-An optional clock is made of the same cells as the world around it: woven with its own border in Kilim, points of light in Flow, plain cells in Classic. Life flows around it and never covers it.
+An optional clock is made of the same cells as the world around it: woven with its own border in Kilim, points of light in Flow, plain cells in Classic. Life flows around it and never covers it. You choose its size on its own: it stays the same on small and on large cells.
 
 <p align="center">
   <img src="assets/kilim_clock.jpg" alt="The clock woven into a Kilim desktop" width="49%">
@@ -219,6 +219,10 @@ Bug reports, ideas and patches are welcome in the [issues](https://github.com/ar
 - Fixed: a paused wallpaper could miss a change of rule or cell size until it ran again.
 - Drawing works on touchscreens ([#5](https://github.com/arcanorca/Konway/issues/5)).
 - The clock is drawn with the cells of each look: woven into the cloth in Kilim, points of light in Flow. Its digits are redrawn in all seven sizes.
+- The clock keeps its size, and stays readable, whatever the cell size: large cells no longer make it large or hide it.
+- Fixed: on screens scaled by 125% or 150% the clock was garbled, and drawing by mouse or touch missed cells.
+- Fixed: once Ram's Horns had filled the screen, colors snapped from one family to the next. They now change smoothly in Kilim and Flow, also in Tribes and Rival Mazes.
+- Fixed: very large cells were squeezed flat on smaller screens.
 - New rules that never come to rest: Restless Life, Endless Maze, Comets, Waves, and three with rival families, Rival Mazes, Tribes and Ram's Horns. Day & Night, Maze, Lace and Sparks left the cards, because they fill up and freeze or flicker strongly. Their codes still work.
 - Own colors everywhere, by color dialog or hex code: a custom dye for Kilim, five palettes and a custom one for Flow, and a color for each rival family in every look.
 - Clearer settings: every look has its colors in one place, own colors open only when chosen, the Rules tab comes before Life and starts with the ready-made rules, and the switch for advanced settings appears only where it does something.

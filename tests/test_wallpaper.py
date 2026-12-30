@@ -715,7 +715,7 @@ def test_touch_draws_too():
 
 def test_clicks_release_gliders_only_where_they_fly():
     for rule, cells in (("B3/S23", 5), ("B36/S23", 5), ("B3678/S34678", 1),
-                        ("B3/S23/F3", 5), ("B2/S/C3", 1), ("B3/S023/F3/T1", 5)):
+                        ("B3/S23/F3", 5), ("B2/S/C3", 1), ("B3/S023/F3/T1", 5), ("B3/S23/L60", 5)):
         world = Wallpaper(ruleString=rule, cursorBrushSize=1)
         world.wait("simulationInitialized && stampApplied")
         world.js("stampClickAt(200, 200)")
@@ -806,6 +806,68 @@ def test_clock_keeps_its_color_among_families():
     assert not world.warnings, world.warnings
 
 
+def test_clock_is_readable_on_large_and_small_cells():
+    # Its cells are then a part of a living cell, or several of them.
+    for cell in (4, 24, 40):
+        for look in ("Classic", "Flow"):
+            world = Wallpaper(visualStyle=look, smoothMotion=False, **{**CLOCK, "cellSize": cell})
+            world.wait("worldSettled && !clockTurnPending && clockSides[clockSide]")
+            world.hold()
+            world.spin(0.2)
+            area = clock_cells(world)
+            assert area["pitch"] > 1 if cell < 10 else area["pitch"] < 1
+            wide, high = (area["pitch"] * COLS * CELL / world.js("simGridWidth"),
+                          area["pitch"] * ROWS * CELL / world.js("simGridHeight"))
+            image = world.image()
+            scale = image.width() / (COLS * CELL)
+            lit = set()
+            for y in range(area["y"], area["y"] + area["h"]):
+                for x in range(area["x"], area["x"] + area["w"]):
+                    c = image.pixelColor(int((x + 0.5) * wide * scale), int((y + 0.5) * high * scale))
+                    if max(c.red(), c.green(), c.blue()) > 128:
+                        lit.add((x, y))
+            assert lit == area["ink"], (look, cell, len(lit ^ area["ink"]))
+            assert not world.warnings, world.warnings
+            world.view.close()
+
+
+def test_families_change_over_smoothly():
+    # Ram's Horns leaves no spot empty, so every change is one from family to family. In
+    # Tribes living cells change over as well.
+    from PySide6.QtCore import Qt
+
+    def shown():
+        image = world.image().scaled(COLS, ROWS, mode=Qt.TransformationMode.SmoothTransformation)
+        colours = [image.pixelColor(x, y) for x in range(COLS) for y in range(ROWS)]
+        return [(c.red(), c.green(), c.blue()) for c in colours]
+
+    def differing(a, b):
+        return sum(max(abs(p - q) for p, q in zip(*pair)) > 30 for pair in zip(a, b))
+
+    horns, tribes = "B35678/S012345678/C4/F3/E2/K10", "B3/S023/F3/T1"
+    own = "#ff2020,#20ff20,#2020ff"
+    for look, rule, colours in (("Kilim", horns, ""), ("Flow", horns, ""), ("Kilim", tribes, ""), ("Flow", tribes, ""),
+                                ("Kilim", horns, own), ("Flow", tribes, own)):
+        world = Wallpaper(visualStyle=look, ruleString=rule, familyColors=colours, initialDensity=0.7)
+        world.wait("simulationInitialized")
+        world.hold()
+        for _ in range(80):
+            world.step()
+        jumps = changes = 0
+        for _ in range(6):
+            world.js("livingSurface.phase = 1")
+            before = shown()
+            world.step()
+            world.js("livingSurface.phase = 0")
+            start = shown()
+            world.js("livingSurface.phase = 1")
+            jumps += differing(before, start)
+            changes += differing(before, shown())
+        assert changes > 50 and jumps < changes * 0.05, f"{look}, {rule}, {colours}: {jumps} of {changes} changes jump"
+        assert not world.warnings, world.warnings
+        world.view.close()
+
+
 def test_kilim_weaves_the_clock():
     # The digits get the wool relief of the cells around them instead of one flat colour.
     world = Wallpaper(visualStyle="Kilim", smoothMotion=False, **CLOCK)
@@ -814,11 +876,39 @@ def test_kilim_weaves_the_clock():
     world.spin(0.2)
     image = world.image()
     area = clock_cells(world)
-    shades = [image.pixelColor(x * CELL + dx, y * CELL + dy).lightness()
+    scale = image.width() / (COLS * CELL)
+    shades = [image.pixelColor(int((x * CELL + dx) * scale), int((y * CELL + dy) * scale)).lightness()
               for x, y in area["ink"] for dx in (3, 5, 7) for dy in (3, 5, 7)]
     assert len(set(shades)) > 30, f"only {len(set(shades))} shades"
     assert sum(shades) / len(shades) > 150, "the digits should be pale yarn"
     assert not world.warnings, world.warnings
+
+
+def test_clock_is_readable_among_own_colours():
+    from PySide6.QtCore import Qt
+
+    own = {"ruleString": "B3/S023/F3/T1", "familyColors": "#ff2020,#20ff20,#2020ff", "smoothMotion": False}
+    dark = "#301010,#401818,#381414,#ff8800,#401818,#301010"
+    for look, colours in (("Flow", {"flowPalette": "Custom", "flowColors": "#200808,#ffb0b0,#ffd0a0,#ffb0e0,#ffe0b0"}),
+                          ("Kilim", {"kilimDye": "Custom", "kilimColors": dark}),
+                          ("Kilim", {"kilimDye": "Custom", "kilimColors": dark, "familyColors": "", "ruleString": "B3/S23"})):
+        world = Wallpaper(visualStyle=look, **{**CLOCK, **own, **colours})
+        world.wait("worldSettled && !clockTurnPending && clockSides[clockSide]")
+        world.hold()
+        world.spin(0.2)
+        area = clock_cells(world)
+        image = world.image().scaled(COLS, ROWS, mode=Qt.TransformationMode.SmoothTransformation)
+
+        def light(cells):
+            colours = [image.pixelColor(x, y) for x, y in cells]
+            return sum(0.2126 * c.redF() + 0.7152 * c.greenF() + 0.0722 * c.blueF() for c in colours) / len(colours)
+
+        # The spots right beside the digits, which are the plain field.
+        roles, w = area["face"]["roles"], area["w"]
+        field = {(area["x"] + i % w, area["y"] + i // w) for i, role in enumerate(roles) if role in (1, 7)}
+        assert abs(light(area["ink"]) - light(field)) > 0.2, (look, colours, light(area["ink"]), light(field))
+        assert not world.warnings, world.warnings
+        world.view.close()
 
 
 def test_a_paused_world_can_still_start_over():

@@ -32,7 +32,7 @@ const ruleBook = load("contents/ui/lib/ruleBook.js", ["presets", "presetFor"]);
 const presets = load("contents/ui/lib/presets.js", ["defaults", "practicalPresets", "practicalPresetOrder"]);
 const languages = load("contents/ui/lib/languages.js", ["list", "rightToLeft", "codeFor", "systemLanguage"]);
 const looks = load("contents/ui/lib/looks.js", ["hexCode", "colorList", "joinColors", "dyeSet", "flowSet", "chosen", "familyColors", "kilimDyes", "flowPalettes"]);
-const clock = load("contents/ui/lib/clockFace.js", ["sizes", "digitRows", "build", "faceFor", "LINE", "TOOTH", "GAP", "KNOT"]);
+const clock = load("contents/ui/lib/clockFace.js", ["sizes", "digitRows", "build", "faceFor", "choices", "covered", "around", "placed", "LINE", "TOOTH", "GAP", "KNOT"]);
 const patterns = load("contents/patterns/patternData.js", ["patternIndex", "patternCellsById"]);
 
 test("rules: common forms mean the same", () => {
@@ -313,7 +313,41 @@ test("clock: takes a smaller size where the chosen one does not fit", () => {
     const large = clock.faceFor("12:34", "", 2, true, 192, 108);
     const small = clock.faceFor("12:34", "", 2, true, 64, 36);
     assert.ok(small.w < large.w && small.w < 64 && small.h < 36);
-    assert.strictEqual(clock.faceFor("12:34", "", 2, true, 20, 12), null);
+    // Finer cells than usual before no clock at all.
+    assert.strictEqual(clock.faceFor("12:34", "", 2, true, 20, 12).pitch, 1 / 2);
+    assert.strictEqual(clock.faceFor("12:34", "", 2, true, 8, 6), null);
+});
+
+test("clock: every size stays about as large whatever the size of the cells", () => {
+    for (let cell = 2; cell <= 64; ++cell) {
+        let last = 0;
+        clock.choices(cell).forEach(({ index, pitch }, wanted) => {
+            const height = clock.sizes[index].h * cell * pitch;
+            const ratio = height / (clock.sizes[wanted].h * 10);
+            assert.ok(ratio > 0.75 && ratio < 1.33, `cell ${cell}, size ${wanted}: ${height} px`);
+            assert.ok(height > last * 1.05, `cell ${cell}, size ${wanted} is no larger than the one before`);
+            assert.ok(cell * pitch >= 5, `cell ${cell}, size ${wanted}: too fine to read`);
+            last = height;
+        });
+    }
+    clock.choices(10).forEach((choice, wanted) => {
+        assert.strictEqual(choice.index, wanted);
+        assert.strictEqual(choice.pitch, 1);
+    });
+});
+
+test("clock: the area kept free covers all of it, and little more", () => {
+    for (const cell of [2, 7, 10, 24, 40, 64]) {
+        const [w, h] = [Math.floor(1920 / cell), Math.floor(1080 / cell)];
+        for (const { scale } of clock.sizes) {
+            const face = clock.faceFor("12:34", "PM", scale, true, w, h, cell);
+            const area = clock.placed(face, w, h);
+            const free = clock.covered(area);
+            assert.ok(free.x >= 0 && free.y >= 0 && free.x + free.w <= w && free.y + free.h <= h);
+            assert.ok(free.x <= area.x * area.pitch + 0.01 && free.y <= area.y * area.pitch + 0.01);
+            assert.ok(free.w * cell - area.w * area.pitch * cell < 2 * cell + 0.1);
+        }
+    }
 });
 
 test("adaptive injector respects the allowed categories", () => {

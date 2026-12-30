@@ -183,10 +183,13 @@ WallpaperItem {
     property int effectiveInjectIntervalMs: cfgPhotoSafe ? Math.max(2500, cfgInjectIntervalMs) : cfgInjectIntervalMs
     property real stepBudget: 0.0
 
+    // Fewer cells than this cannot live. Below it they are squeezed, so it is as low as possible:
+    // the largest cells still have 16 rows on a full HD screen.
+    readonly property int minGrid: 16
     property int viewportWidthPx: Math.max(1, Math.round(width))
     property int viewportHeightPx: Math.max(1, Math.round(height))
-    property int simGridWidth: Math.max(32, Math.floor(viewportWidthPx / Math.max(1, effectiveCellSize * effectiveSimDownscale)))
-    property int simGridHeight: Math.max(32, Math.floor(viewportHeightPx / Math.max(1, effectiveCellSize * effectiveSimDownscale)))
+    property int simGridWidth: Math.max(minGrid, Math.floor(viewportWidthPx / Math.max(1, effectiveCellSize * effectiveSimDownscale)))
+    property int simGridHeight: Math.max(minGrid, Math.floor(viewportHeightPx / Math.max(1, effectiveCellSize * effectiveSimDownscale)))
 
     // Some multi-monitor setups report `visible` unreliably per wallpaper instance.
     // Use geometry-based readiness instead of item visibility for simulation gating.
@@ -304,14 +307,14 @@ WallpaperItem {
         const viewportW = Math.max(1, Math.round(width));
         const viewportH = Math.max(1, Math.round(height));
 
-        let gridW = Math.max(32, Math.floor(viewportW / Math.max(1, cellSize * downscale)));
-        let gridH = Math.max(32, Math.floor(viewportH / Math.max(1, cellSize * downscale)));
+        let gridW = Math.max(minGrid, Math.floor(viewportW / Math.max(1, cellSize * downscale)));
+        let gridH = Math.max(minGrid, Math.floor(viewportH / Math.max(1, cellSize * downscale)));
         let cells = gridW * gridH;
 
         while (cells > simCellBudget && downscale < maxSafetyDownscale) {
             downscale += 1;
-            gridW = Math.max(32, Math.floor(viewportW / Math.max(1, cellSize * downscale)));
-            gridH = Math.max(32, Math.floor(viewportH / Math.max(1, cellSize * downscale)));
+            gridW = Math.max(minGrid, Math.floor(viewportW / Math.max(1, cellSize * downscale)));
+            gridH = Math.max(minGrid, Math.floor(viewportH / Math.max(1, cellSize * downscale)));
             cells = gridW * gridH;
         }
 
@@ -455,17 +458,15 @@ WallpaperItem {
     // Keeps life out of the cells of `face`, centred in the world, and paints it.
     function showClockFace(face, instant) {
         const area = ClockFace.placed(face, simGridWidth, simGridHeight);
-        const old = instant ? null : clockSides[clockSide];
+        const shown = clockSides[clockSide];
+        const old = shown && shown.pitch === area.pitch ? shown : null;
         // While the old time is still in sight, its cells must stay free as well.
-        const x = old ? Math.min(old.x, area.x) : area.x;
-        const y = old ? Math.min(old.y, area.y) : area.y;
-        setClockRegion(x, y,
-            Math.max(area.x + area.w, old ? old.x + old.w : 0) - x,
-            Math.max(area.y + area.h, old ? old.y + old.h : 0) - y);
+        const region = ClockFace.covered(ClockFace.around(area, old));
+        setClockRegion(region.x, region.y, region.w, region.h);
 
-        const sides = clockSides.slice();
+        const sides = [old, old];
         sides[1 - clockSide] = area;
-        clockTurnInstant = instant;
+        clockTurnInstant = instant || !old;
         clockTurnPending = true;
         clockSides = sides;
     }
@@ -493,7 +494,7 @@ WallpaperItem {
             return;
         }
         const face = ClockFace.faceFor(snapshot.text, snapshot.suffix, cfgClockScale,
-            cfgVisualStyle === "Kilim", simGridWidth, simGridHeight);
+            cfgVisualStyle === "Kilim", simGridWidth, simGridHeight, width / simGridWidth);
         if (!face) {
             clearClockRegion();
             return;
@@ -1397,8 +1398,10 @@ WallpaperItem {
     Canvas {
         id: stampCanvas
         visible: false
-        width: simGridWidth
-        height: simGridHeight
+        // As in ClockTexture: larger blocks stay whole on screens scaled by 125% or 150%.
+        readonly property int block: 3
+        width: simGridWidth * block
+        height: simGridHeight * block
         renderStrategy: Canvas.Cooperative
 
         property var pendingCells: []
@@ -1418,11 +1421,11 @@ WallpaperItem {
             ctx.fillStyle = "#0000ff";
             for (let j = 0; j < pendingClears.length; ++j) {
                 const area = pendingClears[j].area;
-                ctx.fillRect(area.x, area.y, area.width, area.height);
+                ctx.fillRect(area.x * block, area.y * block, area.width * block, area.height * block);
             }
             ctx.fillStyle = "#ffffff";
             for (let i = 0; i < pendingCells.length; ++i) {
-                ctx.fillRect(pendingCells[i].x, pendingCells[i].y, 1, 1);
+                ctx.fillRect(pendingCells[i].x * block, pendingCells[i].y * block, block, block);
             }
         }
 
@@ -1445,8 +1448,6 @@ WallpaperItem {
 
     ClockTexture {
         id: clockCells
-        columns: clockModeEnabled ? simGridWidth : 1
-        rows: clockModeEnabled ? simGridHeight : 1
         sides: root.clockSides
         onPainted: clockTurnStart.restart()
     }
@@ -1566,6 +1567,8 @@ WallpaperItem {
         safeContrast: cfgSafeContrast
         safeSaturation: cfgSafeSaturation
         clockTexture: clockCells.texture
+        clockArea: clockCells.area
+        clockPitch: clockCells.pitch
         clockTurn: root.clockTurn
     }
 
@@ -1587,8 +1590,9 @@ WallpaperItem {
         contrast: cfgPhotoSafe ? cfgSafeContrast : 1.0
         saturation: cfgPhotoSafe ? cfgSafeSaturation : 1.0
         clockTexture: clockCells.texture
+        clockArea: clockCells.area
+        clockPitch: clockCells.pitch
         clockTurn: root.clockTurn
-        clockRows: Qt.vector2d(clockRegionY, clockRegionH)
     }
 
     Rectangle {

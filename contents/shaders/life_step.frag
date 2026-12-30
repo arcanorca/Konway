@@ -230,7 +230,7 @@ void main()
         vec4 stamp = texture(stampTexture, (pixel + vec2(0.5)) / ubuf.texSize);
         alive = max(alive * (1.0 - step(0.5, stamp.b)), step(0.5, stamp.r));
         if (rivals && stamp.r > 0.5) {
-            takenOver = prevAlive > 0.5;
+            takenOver = prevAlive > 0.5 && dot(family, homeFamily) < 0.5;
             family = homeFamily;
         }
     }
@@ -277,7 +277,18 @@ void main()
         if (rivals) {
             float yarn = ubuf.seedMode > 0.5 ? familyHue(homeFamily)
                 : (aliveBinary > 0.5 || prevSample.b > 0.002 ? familyHue(family) : 0.0);
-            fragColor = vec4(aliveBinary, dying, yarn, 1.0) * ubuf.qt_Opacity;
+            // Red, alive: 0.6, 0.7 or 0.8 in the generation in which a spot that still shows
+            // the first, second or third family joins another one, and 0.05 more if it was
+            // alive all along. Else 1.
+            float shows = aliveBinary;
+            if (aliveBinary > 0.5 && ubuf.seedMode < 0.5 && prevSample.b > 0.002 && dying > 0.5 * tick
+                && dying < 3.5 * tick) {
+                vec3 before = familyOf(prevSample.b);
+                if (dot(before, family) < 0.5) {
+                    shows = 0.6 + 0.1 * dot(before, vec3(0.0, 1.0, 2.0)) + 0.05 * prevAlive;
+                }
+            }
+            fragColor = vec4(shows, dying, yarn, 1.0) * ubuf.qt_Opacity;
             return;
         }
 

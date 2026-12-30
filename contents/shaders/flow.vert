@@ -20,6 +20,9 @@ layout(std140, binding = 0) uniform buf {
     float colorFromKin;
     float contrast;
     float saturation;
+    // The clock, see ../ui/components/ClockTexture.qml.
+    vec4 clockArea;
+    float clockPitch;
     vec3 clockTurn;
     // Own colors: how many of the tints count, 0 for all hues. A ground with alpha 0 is not used.
     float tints;

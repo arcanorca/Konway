@@ -1,7 +1,10 @@
 .pragma library
 
 // The clock as a drawing made of cells: every look then draws these cells the way it draws
-// its living ones. Nothing here knows about pixels or colours.
+// its living ones. How large they are follows from the size of the clock, not from the size
+// of the living cells: one of them covers a few living cells, exactly one, or a fraction of
+// one. So a clock is as large as asked for, and as readable, on any world. Always whole
+// numbers, so that the two grids line up.
 
 // What a cell of the clock is. Digits count up from DIGIT, so each can have its own family.
 var FIELD = 1;      // quiet cell between the digits
@@ -15,7 +18,8 @@ var DIGIT = 8;
 var COLON = 14;
 var SUFFIX = 15;
 
-// One entry per size in the settings. Height, width and stroke of a digit, in cells.
+// One entry per size in the settings. Height, width and stroke of a digit, in cells. The
+// digits of a size are as tall on the screen as `h` cells of CELL_PX.
 var sizes = [
     { scale: 0.35, h: 5, w: 3, t: 1, gap: 1 },
     { scale: 0.55, h: 7, w: 5, t: 1, gap: 1 },
@@ -25,6 +29,10 @@ var sizes = [
     { scale: 1.75, h: 24, w: 15, t: 4, gap: 3 },
     { scale: 2.00, h: 28, w: 18, t: 4, gap: 4 }
 ];
+
+var CELL_PX = 10;
+// Below this a digit is hard to read.
+var SMALLEST_PX = 4;
 
 // The three smallest sizes are drawn by hand; the others are built from strokes.
 var smallDigits = ({
@@ -299,25 +307,87 @@ function build(text, suffix, index, woven) {
     return { w: w, h: h, roles: roles };
 }
 
+// How to draw every size on a world whose cells are `cellPx` wide: which entry of `sizes`,
+// and `pitch`, the living cells per cell of the clock. Each size is as close as possible to
+// what it should be, and always larger than the one before.
+function choices(cellPx) {
+    var pitches = [];
+    for (var n = 1; n * cellPx <= 2 * CELL_PX || n === 1; ++n) {
+        pitches.push(n);
+    }
+    for (var part = 2; cellPx / part >= CELL_PX / 2; ++part) {
+        pitches.push(1 / part);
+    }
+    var last = 0;
+    return sizes.map(function (wanted) {
+        var best = null;
+        pitches.forEach(function (pitch) {
+            var px = cellPx * pitch;
+            sizes.forEach(function (size, index) {
+                // Mostly the height counts, but digits should not get coarser or finer either.
+                var cost = Math.abs(Math.log(size.h * px / (wanted.h * CELL_PX)))
+                    + 0.2 * Math.abs(Math.log(px / CELL_PX));
+                if (size.h * px > last * 1.08 && (!best || cost < best.cost - 1e-9)) {
+                    best = { index: index, pitch: pitch, cost: cost };
+                }
+            });
+        });
+        last = sizes[best.index].h * cellPx * best.pitch;
+        return best;
+    });
+}
+
 // The clock in the chosen size, or in the largest one that leaves the world some room.
-// Null when not even the smallest fits.
-function faceFor(text, suffix, scale, woven, gridW, gridH) {
+// Null when not even the smallest readable one fits.
+function faceFor(text, suffix, scale, woven, gridW, gridH, cellPx) {
     if (!text) {
         return null;
     }
-    for (var i = sizeIndex(scale); i >= 0; --i) {
-        var face = build(text, suffix, i, woven);
-        if (face.w + 2 < gridW && face.h + 2 < gridH) {
+    cellPx = cellPx || CELL_PX;
+    var all = choices(cellPx);
+    var tries = all.slice(0, sizeIndex(scale) + 1).reverse();
+    for (var part = Math.ceil(1 / all[0].pitch) + 1; cellPx / part >= SMALLEST_PX; ++part) {
+        tries.push({ index: 0, pitch: 1 / part });
+    }
+    for (var i = 0; i < tries.length; ++i) {
+        var face = build(text, suffix, tries[i].index, woven);
+        face.pitch = tries[i].pitch;
+        if (face.w * face.pitch + 2 < gridW && face.h * face.pitch + 2 < gridH) {
             return face;
         }
     }
     return null;
 }
 
-// Where a face goes: the middle of the world.
+// Where a face goes: the middle of the world. Counted in cells of the clock.
 function placed(face, gridW, gridH) {
     return face ? {
-        x: Math.floor((gridW - face.w) / 2), y: Math.floor((gridH - face.h) / 2),
-        w: face.w, h: face.h, face: face
+        x: Math.floor((gridW / face.pitch - face.w) / 2), y: Math.floor((gridH / face.pitch - face.h) / 2),
+        w: face.w, h: face.h, pitch: face.pitch, face: face
     } : null;
+}
+
+// The smallest area that holds both of these, either of which may be null.
+function around(a, b) {
+    if (!a || !b) {
+        return a || b;
+    }
+    var x = Math.min(a.x, b.x);
+    var y = Math.min(a.y, b.y);
+    return {
+        x: x, y: y, pitch: a.pitch,
+        w: Math.max(a.x + a.w, b.x + b.w) - x, h: Math.max(a.y + a.h, b.y + b.h) - y
+    };
+}
+
+// The living cells that an area touches.
+function covered(area) {
+    // Thirds and the like are not exact.
+    var x = Math.floor(area.x * area.pitch + 0.001);
+    var y = Math.floor(area.y * area.pitch + 0.001);
+    return {
+        x: x, y: y,
+        w: Math.ceil((area.x + area.w) * area.pitch - 0.001) - x,
+        h: Math.ceil((area.y + area.h) * area.pitch - 0.001) - y
+    };
 }

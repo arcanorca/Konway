@@ -18,6 +18,8 @@ ShaderEffect {
     property var prevStateTexture: stateTexture
     property var clockTexture: stateTexture
     // As in LivingSurface.
+    property vector4d clockArea: Qt.vector4d(0, 0, 1, 1)
+    property real clockPitch: 1
     property vector3d clockTurn: Qt.vector3d(1, 0, 0)
     property color aliveColor: "#50C878"
     // Of rival families, for rules that have them.
