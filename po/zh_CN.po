@@ -17,17 +17,27 @@ msgstr "点击颜色，或输入其十六进制代码。"
 msgid "The three families take colors that fit the look."
 msgstr "三个家族使用与外观相配的颜色。"
 
+msgid "Family %1"
+msgstr "家族 %1"
+
 msgid "Automatic"
 msgstr "自动"
 
 msgid "Custom"
 msgstr "自定义"
 
-msgid "Family %1"
-msgstr "家族 %1"
-
 msgid "Konway needs hardware-accelerated graphics (OpenGL or Vulkan), but Plasma is using software rendering on this system."
 msgstr "Konway 需要硬件加速图形（OpenGL 或 Vulkan），但此系统上的 Plasma 正在使用软件渲染。"
+
+msgctxt "palette that follows the colors of the desktop"
+msgid "System"
+msgstr "系统"
+
+msgid "Show All %1 Palettes"
+msgstr "显示全部 %1 个配色方案"
+
+msgid "Show Fewer"
+msgstr "收起"
 
 msgid "Hide Live Preview"
 msgstr "隐藏实时预览"
@@ -381,12 +391,6 @@ msgstr "外观"
 
 msgid "Colors"
 msgstr "颜色"
-
-msgid "Show All %1 Palettes"
-msgstr "显示全部 %1 个配色方案"
-
-msgid "Show Fewer"
-msgstr "收起"
 
 msgid "Your own colors"
 msgstr "自定义颜色"

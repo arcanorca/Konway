@@ -17,17 +17,27 @@ msgstr "Cliceáil ar dhath, nó clóscríobh a chód heicsidheachúlach."
 msgid "The three families take colors that fit the look."
 msgstr "Glacann na trí theaghlach dathanna a oireann don chuma."
 
+msgid "Family %1"
+msgstr "Teaghlach %1"
+
 msgid "Automatic"
 msgstr "Uathoibríoch"
 
 msgid "Custom"
 msgstr "Saincheaptha"
 
-msgid "Family %1"
-msgstr "Teaghlach %1"
-
 msgid "Konway needs hardware-accelerated graphics (OpenGL or Vulkan), but Plasma is using software rendering on this system."
 msgstr "Teastaíonn grafaic luasghéaraithe ag crua-earraí (OpenGL nó Vulkan) ó Konway, ach tá Plasma ag úsáid rindreáil bogearraí ar an gcóras seo."
+
+msgctxt "palette that follows the colors of the desktop"
+msgid "System"
+msgstr "Córas"
+
+msgid "Show All %1 Palettes"
+msgstr "Taispeáin gach ceann den %1 pailéad"
+
+msgid "Show Fewer"
+msgstr "Taispeáin níos lú"
 
 msgid "Hide Live Preview"
 msgstr "Folaigh an réamhamharc"
@@ -381,12 +391,6 @@ msgstr "Stíl"
 
 msgid "Colors"
 msgstr "Dathanna"
-
-msgid "Show All %1 Palettes"
-msgstr "Taispeáin gach ceann den %1 pailéad"
-
-msgid "Show Fewer"
-msgstr "Taispeáin níos lú"
 
 msgid "Your own colors"
 msgstr "Do dhathanna féin"

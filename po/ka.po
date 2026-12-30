@@ -17,17 +17,27 @@ msgstr "დააწკაპუნეთ ფერზე ან აკრიფ
 msgid "The three families take colors that fit the look."
 msgstr "სამი ოჯახი იღებს ფერებს, რომლებიც იერსახეს შეეფერება."
 
+msgid "Family %1"
+msgstr "ოჯახი %1"
+
 msgid "Automatic"
 msgstr "ავტომატური"
 
 msgid "Custom"
 msgstr "საკუთარი"
 
-msgid "Family %1"
-msgstr "ოჯახი %1"
-
 msgid "Konway needs hardware-accelerated graphics (OpenGL or Vulkan), but Plasma is using software rendering on this system."
 msgstr "Konway-ს სჭირდება აპარატურულად აჩქარებული გრაფიკა (OpenGL ან Vulkan), მაგრამ Plasma ამ სისტემაზე პროგრამულ რენდერს იყენებს."
+
+msgctxt "palette that follows the colors of the desktop"
+msgid "System"
+msgstr "სისტემა"
+
+msgid "Show All %1 Palettes"
+msgstr "ყველა პალიტრის ჩვენება (%1)"
+
+msgid "Show Fewer"
+msgstr "ნაკლების ჩვენება"
 
 msgid "Hide Live Preview"
 msgstr "ესკიზის დამალვა"
@@ -381,12 +391,6 @@ msgstr "იერსახე"
 
 msgid "Colors"
 msgstr "ფერები"
-
-msgid "Show All %1 Palettes"
-msgstr "ყველა პალიტრის ჩვენება (%1)"
-
-msgid "Show Fewer"
-msgstr "ნაკლების ჩვენება"
 
 msgid "Your own colors"
 msgstr "თქვენი საკუთარი ფერები"

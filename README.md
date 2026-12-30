@@ -35,7 +35,7 @@ Crisp cells as squares, dots or stones on a grid. Pick one of 48 palettes or you
 
 ### Flow
 
-Soft cells on a dark ground, with trails that fade slowly. Pick one of five palettes or your own colors, which reach the cells in one of two ways.
+Soft cells on a dark ground, with trails that fade slowly. Pick one of 45 palettes, the colors of your system or your own, which reach the cells in one of two ways.
 
 <table>
   <tr>
@@ -46,7 +46,7 @@ Soft cells on a dark ground, with trails that fade slowly. Pick one of five pale
 
 ### Kilim
 
-Every cell is a knot of wool, colored by its family. There are three natural dyes, or you choose the ground and the five yarns yourself.
+Every cell is a knot of wool, colored by its family. There are three natural dyes and all the palettes of Flow. **System** follows the color scheme and accent of your desktop, and with **Custom** you choose the ground and the five yarns yourself.
 
 <table>
   <tr>
@@ -224,7 +224,8 @@ Bug reports, ideas and patches are welcome in the [issues](https://github.com/ar
 - Fixed: once Ram's Horns had filled the screen, colors snapped from one family to the next. They now change smoothly in Kilim and Flow, also in Tribes and Rival Mazes.
 - Fixed: very large cells were squeezed flat on smaller screens.
 - New rules that never come to rest: Restless Life, Endless Maze, Comets, Waves, and three with rival families, Rival Mazes, Tribes and Ram's Horns. Day & Night, Maze, Lace and Sparks left the cards, because they fill up and freeze or flicker strongly. Their codes still work.
-- Own colors everywhere, by color dialog or hex code: a custom dye for Kilim, five palettes and a custom one for Flow, and a color for each rival family in every look.
+- Own colors everywhere, by color dialog or hex code: custom palettes for Kilim and Flow, and a color for each rival family in every look.
+- 45 palettes shared by Kilim and Flow, most of them from the themes of [SunReactor](https://github.com/arcanorca/SunReactor), and one that follows the colors of the system.
 - Clearer settings: every look has its colors in one place, own colors open only when chosen, the Rules tab comes before Life and starts with the ready-made rules, and the switch for advanced settings appears only where it does something.
 
 ### 0.3.0

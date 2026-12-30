@@ -17,17 +17,27 @@ msgstr "Bấm vào một màu hoặc nhập mã hex của màu đó."
 msgid "The three families take colors that fit the look."
 msgstr "Ba gia đình dùng những màu hợp với diện mạo."
 
+msgid "Family %1"
+msgstr "Gia đình %1"
+
 msgid "Automatic"
 msgstr "Tự động"
 
 msgid "Custom"
 msgstr "Tùy chỉnh"
 
-msgid "Family %1"
-msgstr "Gia đình %1"
-
 msgid "Konway needs hardware-accelerated graphics (OpenGL or Vulkan), but Plasma is using software rendering on this system."
 msgstr "Konway cần đồ họa được tăng tốc phần cứng (OpenGL hoặc Vulkan), nhưng Plasma đang dùng kết xuất phần mềm trên hệ thống này."
+
+msgctxt "palette that follows the colors of the desktop"
+msgid "System"
+msgstr "Hệ thống"
+
+msgid "Show All %1 Palettes"
+msgstr "Hiện tất cả %1 bảng màu"
+
+msgid "Show Fewer"
+msgstr "Hiện ít hơn"
 
 msgid "Hide Live Preview"
 msgstr "Ẩn bản xem trước"
@@ -381,12 +391,6 @@ msgstr "Diện mạo"
 
 msgid "Colors"
 msgstr "Màu sắc"
-
-msgid "Show All %1 Palettes"
-msgstr "Hiện tất cả %1 bảng màu"
-
-msgid "Show Fewer"
-msgstr "Hiện ít hơn"
 
 msgid "Your own colors"
 msgstr "Màu của riêng bạn"

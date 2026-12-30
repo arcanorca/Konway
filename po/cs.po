@@ -17,17 +17,27 @@ msgstr "Klikněte na barvu nebo napište její hexadecimální kód."
 msgid "The three families take colors that fit the look."
 msgstr "Tři rodiny dostanou barvy, které se hodí ke vzhledu."
 
+msgid "Family %1"
+msgstr "Rodina %1"
+
 msgid "Automatic"
 msgstr "Automaticky"
 
 msgid "Custom"
 msgstr "Vlastní"
 
-msgid "Family %1"
-msgstr "Rodina %1"
-
 msgid "Konway needs hardware-accelerated graphics (OpenGL or Vulkan), but Plasma is using software rendering on this system."
 msgstr "Konway potřebuje hardwarově akcelerovanou grafiku (OpenGL nebo Vulkan), ale Plasma na tomto systému používá softwarové vykreslování."
+
+msgctxt "palette that follows the colors of the desktop"
+msgid "System"
+msgstr "Systém"
+
+msgid "Show All %1 Palettes"
+msgstr "Zobrazit všechny palety (%1)"
+
+msgid "Show Fewer"
+msgstr "Zobrazit méně"
 
 msgid "Hide Live Preview"
 msgstr "Skrýt náhled"
@@ -381,12 +391,6 @@ msgstr "Vzhled"
 
 msgid "Colors"
 msgstr "Barvy"
-
-msgid "Show All %1 Palettes"
-msgstr "Zobrazit všechny palety (%1)"
-
-msgid "Show Fewer"
-msgstr "Zobrazit méně"
 
 msgid "Your own colors"
 msgstr "Vlastní barvy"

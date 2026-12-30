@@ -379,6 +379,35 @@ def test_own_flow_and_kilim_colours_are_drawn():
     assert not world.warnings, world.warnings
 
 
+def test_system_palette_follows_the_desktop():
+    from PySide6.QtGui import QColor, QPalette
+
+    def use(window, accent):
+        palette = QPalette(QColor(window))
+        palette.setColor(QPalette.ColorRole.Window, QColor(window))
+        palette.setColor(QPalette.ColorRole.Highlight, QColor(accent))
+        world.app.setPalette(palette)
+        world.spin(0.3)
+        return world.js("systemColors.list")
+
+    world = Wallpaper(visualStyle="Kilim", kilimDye="System", kilimPattern="Plain", smoothMotion=False)
+    world.wait("generation > 5")
+    world.hold()
+    for window, accent in (("#202326", "#3daee9"), ("#eff0f1", "#e93d58"), ("#202326", "#808080"), ("#eff0f1", "#e8cb2d")):
+        codes = use(window, accent).split(",")
+        assert codes[0].lower() == window
+        channels = [[int(code[i:i + 2], 16) for i in (1, 3, 5)] for code in codes]
+
+        def apart(a, b):
+            return sum((p - q) ** 2 for p, q in zip(channels[a], channels[b])) ** 0.5
+
+        # Rival families wear the first, third and fifth color.
+        assert min(apart(1, 3), apart(3, 5), apart(5, 1)) > 60, (window, accent, codes)
+        assert min(apart(0, k) for k in range(1, 6)) > 60, (window, accent, codes)
+        assert sum(near(c, window, 30) for c in cell_colours(world)) > 500, (window, accent)
+    assert not world.warnings, world.warnings
+
+
 def test_kilim_blinkers_stay_on_the_cloth():
     from PySide6.QtCore import Qt
 

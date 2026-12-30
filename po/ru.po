@@ -17,17 +17,27 @@ msgstr "Нажмите на цвет или введите его шестнад
 msgid "The three families take colors that fit the look."
 msgstr "Три семьи получают цвета, подходящие к облику."
 
+msgid "Family %1"
+msgstr "Семья %1"
+
 msgid "Automatic"
 msgstr "Автоматически"
 
 msgid "Custom"
 msgstr "Свои"
 
-msgid "Family %1"
-msgstr "Семья %1"
-
 msgid "Konway needs hardware-accelerated graphics (OpenGL or Vulkan), but Plasma is using software rendering on this system."
 msgstr "Для Konway нужна графика с аппаратным ускорением (OpenGL или Vulkan), но Plasma использует в этой системе программную отрисовку."
+
+msgctxt "palette that follows the colors of the desktop"
+msgid "System"
+msgstr "Система"
+
+msgid "Show All %1 Palettes"
+msgstr "Показать все палитры (%1)"
+
+msgid "Show Fewer"
+msgstr "Показать меньше"
 
 msgid "Hide Live Preview"
 msgstr "Скрыть просмотр"
@@ -381,12 +391,6 @@ msgstr "Вид"
 
 msgid "Colors"
 msgstr "Цвета"
-
-msgid "Show All %1 Palettes"
-msgstr "Показать все палитры (%1)"
-
-msgid "Show Fewer"
-msgstr "Показать меньше"
 
 msgid "Your own colors"
 msgstr "Ваши собственные цвета"

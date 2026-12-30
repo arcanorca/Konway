@@ -17,17 +17,27 @@ msgstr "Napsauta väriä tai kirjoita sen heksakoodi."
 msgid "The three families take colors that fit the look."
 msgstr "Kolme sukua saavat ulkoasuun sopivat värit."
 
+msgid "Family %1"
+msgstr "Suku %1"
+
 msgid "Automatic"
 msgstr "Automaattinen"
 
 msgid "Custom"
 msgstr "Mukautettu"
 
-msgid "Family %1"
-msgstr "Suku %1"
-
 msgid "Konway needs hardware-accelerated graphics (OpenGL or Vulkan), but Plasma is using software rendering on this system."
 msgstr "Konway tarvitsee laitteistokiihdytetyn grafiikan (OpenGL tai Vulkan), mutta Plasma käyttää tässä järjestelmässä ohjelmistopiirtoa."
+
+msgctxt "palette that follows the colors of the desktop"
+msgid "System"
+msgstr "Järjestelmä"
+
+msgid "Show All %1 Palettes"
+msgstr "Näytä kaikki %1 palettia"
+
+msgid "Show Fewer"
+msgstr "Näytä vähemmän"
 
 msgid "Hide Live Preview"
 msgstr "Piilota esikatselu"
@@ -381,12 +391,6 @@ msgstr "Ulkoasu"
 
 msgid "Colors"
 msgstr "Värit"
-
-msgid "Show All %1 Palettes"
-msgstr "Näytä kaikki %1 palettia"
-
-msgid "Show Fewer"
-msgstr "Näytä vähemmän"
 
 msgid "Your own colors"
 msgstr "Omat värisi"

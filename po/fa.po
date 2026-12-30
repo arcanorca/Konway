@@ -17,17 +17,27 @@ msgstr "روی یک رنگ کلیک کنید یا کد هگز آن را بنوی
 msgid "The three families take colors that fit the look."
 msgstr "سه خانواده رنگ‌هایی می‌گیرند که با ظاهر هماهنگ است."
 
+msgid "Family %1"
+msgstr "خانوادهٔ %1"
+
 msgid "Automatic"
 msgstr "خودکار"
 
 msgid "Custom"
 msgstr "سفارشی"
 
-msgid "Family %1"
-msgstr "خانوادهٔ %1"
-
 msgid "Konway needs hardware-accelerated graphics (OpenGL or Vulkan), but Plasma is using software rendering on this system."
 msgstr "Konway به گرافیک با شتاب سخت‌افزاری (OpenGL یا Vulkan) نیاز دارد، اما پلاسما در این سامانه از پرداخت نرم‌افزاری استفاده می‌کند."
+
+msgctxt "palette that follows the colors of the desktop"
+msgid "System"
+msgstr "سیستم"
+
+msgid "Show All %1 Palettes"
+msgstr "نمایش هر %1 تخته‌رنگ"
+
+msgid "Show Fewer"
+msgstr "نمایش کمتر"
 
 msgid "Hide Live Preview"
 msgstr "پنهان کردن پیش‌نمایش"
@@ -381,12 +391,6 @@ msgstr "ظاهر"
 
 msgid "Colors"
 msgstr "رنگ‌ها"
-
-msgid "Show All %1 Palettes"
-msgstr "نمایش هر %1 تخته‌رنگ"
-
-msgid "Show Fewer"
-msgstr "نمایش کمتر"
 
 msgid "Your own colors"
 msgstr "رنگ‌های خودتان"

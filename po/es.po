@@ -17,17 +17,27 @@ msgstr "Haga clic en un color o escriba su código hexadecimal."
 msgid "The three families take colors that fit the look."
 msgstr "Las tres familias toman colores que encajan con el aspecto."
 
+msgid "Family %1"
+msgstr "Familia %1"
+
 msgid "Automatic"
 msgstr "Automático"
 
 msgid "Custom"
 msgstr "Personalizado"
 
-msgid "Family %1"
-msgstr "Familia %1"
-
 msgid "Konway needs hardware-accelerated graphics (OpenGL or Vulkan), but Plasma is using software rendering on this system."
 msgstr "Konway necesita gráficos con aceleración por hardware (OpenGL o Vulkan), pero Plasma está usando renderizado por software en este sistema."
+
+msgctxt "palette that follows the colors of the desktop"
+msgid "System"
+msgstr "Sistema"
+
+msgid "Show All %1 Palettes"
+msgstr "Mostrar las %1 paletas"
+
+msgid "Show Fewer"
+msgstr "Mostrar menos"
 
 msgid "Hide Live Preview"
 msgstr "Ocultar vista previa"
@@ -381,12 +391,6 @@ msgstr "Aspecto"
 
 msgid "Colors"
 msgstr "Colores"
-
-msgid "Show All %1 Palettes"
-msgstr "Mostrar las %1 paletas"
-
-msgid "Show Fewer"
-msgstr "Mostrar menos"
 
 msgid "Your own colors"
 msgstr "Sus propios colores"

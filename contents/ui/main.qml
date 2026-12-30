@@ -123,14 +123,15 @@ WallpaperItem {
     property int cfgDyingFadeTicks: cfgInt("dyingFadeTicks", 1, 1, 8)
     property string cfgVisualStyle: Looks.normalizeStyle(cfgString("visualStyle", "Classic"))
     property string cfgFlowColorSource: cfgString("flowColorSource", "Place")
-    property string cfgFlowPalette: Looks.chosen(cfgString("flowPalette", "Aurora"), cfgString("flowColors", ""))
-    property string cfgKilimDye: Looks.chosen(cfgString("kilimDye", "Madder"), cfgString("kilimColors", ""))
+    property string cfgFlowPalette: Looks.chosen(cfgString("flowPalette", "Aurora"), cfgString("flowColors", ""), systemColors.list)
+    property string cfgKilimDye: Looks.chosen(cfgString("kilimDye", "Madder"), cfgString("kilimColors", ""), systemColors.list)
     property string cfgFamilyColors: cfgString("familyColors", "")
     property string cfgKilimPattern: cfgString("kilimPattern", "Diamond")
     property bool cfgSmoothMotion: cfgBool("smoothMotion", true)
     // Flow and Kilim colour cells by lineage, which the step shader only tracks on request.
     property bool livingLook: cfgVisualStyle !== "Classic"
     property var livingLookColors: Looks.overlayColors(cfgVisualStyle, cfgKilimDye, cfgFlowPalette)
+    SystemColors { id: systemColors }
     readonly property var familyColors: Looks.familyColors(cfgFamilyColors, cfgVisualStyle, cfgKilimDye, cfgFlowPalette, cfgAliveColor, cfgDeadColor)
     property color worldGroundColor: livingLook ? livingLookColors.ground : cfgBackgroundColor
 

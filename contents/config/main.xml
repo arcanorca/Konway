@@ -187,7 +187,7 @@
       <default>Place</default>
     </entry>
     <entry name="flowPalette" type="String">
-      <label>Colors of Flow: Aurora, Ember, Lagoon, Meadow, Moonlight or Custom</label>
+      <label>Colors of Flow: a palette from lib/looks.js, System or Custom</label>
       <default>Aurora</default>
     </entry>
     <entry name="flowColors" type="String">
@@ -195,7 +195,7 @@
       <default></default>
     </entry>
     <entry name="kilimDye" type="String">
-      <label>Dye set used by Kilim: Madder, Indigo, Wool or Custom</label>
+      <label>Colors of Kilim: a palette from lib/looks.js, System or Custom</label>
       <default>Madder</default>
     </entry>
     <entry name="kilimColors" type="String">

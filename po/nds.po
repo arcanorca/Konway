@@ -17,17 +17,27 @@ msgstr "Klick op en Klöör oder schriev ehr Hexkood."
 msgid "The three families take colors that fit the look."
 msgstr "De dree Familien kriegt Klören, de to dat Utsehn passt."
 
+msgid "Family %1"
+msgstr "Familie %1"
+
 msgid "Automatic"
 msgstr "Automaatsch"
 
 msgid "Custom"
 msgstr "Egen"
 
-msgid "Family %1"
-msgstr "Familie %1"
-
 msgid "Konway needs hardware-accelerated graphics (OpenGL or Vulkan), but Plasma is using software rendering on this system."
 msgstr "Konway bruukt Grafik mit Hardware-Bistand (OpenGL oder Vulkan), man Plasma maalt op dit Systeem mit Software."
+
+msgctxt "palette that follows the colors of the desktop"
+msgid "System"
+msgstr "System"
+
+msgid "Show All %1 Palettes"
+msgstr "All %1 Paletten wiesen"
+
+msgid "Show Fewer"
+msgstr "Weniger wiesen"
 
 msgid "Hide Live Preview"
 msgstr "Vöransicht versteken"
@@ -381,12 +391,6 @@ msgstr "Stil"
 
 msgid "Colors"
 msgstr "Klören"
-
-msgid "Show All %1 Palettes"
-msgstr "All %1 Paletten wiesen"
-
-msgid "Show Fewer"
-msgstr "Weniger wiesen"
 
 msgid "Your own colors"
 msgstr "Dien egen Klören"

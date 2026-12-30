@@ -117,9 +117,11 @@ Item {
     readonly property var practicalPresets: Presets.practicalPresets
 
     readonly property var rule: Rules.parseRule(cfg_ruleString)
-    // Names, or the user's own colors where those are chosen.
-    readonly property string kilimDye: Looks.chosen(cfg_kilimDye, cfg_kilimColors)
-    readonly property string flowPalette: Looks.chosen(cfg_flowPalette, cfg_flowColors)
+    SystemColors { id: systemPalette }
+    readonly property string systemColors: systemPalette.list
+    // Names, or lists of colors for the user's own and those of the system.
+    readonly property string kilimDye: Looks.chosen(cfg_kilimDye, cfg_kilimColors, systemColors)
+    readonly property string flowPalette: Looks.chosen(cfg_flowPalette, cfg_flowColors, systemColors)
     // Own family colors stay at hand while the window is open, even when they are switched off.
     property string lastFamilyColors: ""
     // Classic's own colors were asked for, although they still are those of a palette.

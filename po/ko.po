@@ -17,17 +17,27 @@ msgstr "색을 클릭하거나 16진수 코드를 입력하세요."
 msgid "The three families take colors that fit the look."
 msgstr "세 가족이 모양새에 어울리는 색을 씁니다."
 
+msgid "Family %1"
+msgstr "가족 %1"
+
 msgid "Automatic"
 msgstr "자동"
 
 msgid "Custom"
 msgstr "사용자 지정"
 
-msgid "Family %1"
-msgstr "가족 %1"
-
 msgid "Konway needs hardware-accelerated graphics (OpenGL or Vulkan), but Plasma is using software rendering on this system."
 msgstr "Konway에는 하드웨어 가속 그래픽(OpenGL 또는 Vulkan)이 필요하지만, 이 시스템의 Plasma는 소프트웨어 렌더링을 사용하고 있습니다."
+
+msgctxt "palette that follows the colors of the desktop"
+msgid "System"
+msgstr "시스템"
+
+msgid "Show All %1 Palettes"
+msgstr "팔레트 %1개 모두 표시"
+
+msgid "Show Fewer"
+msgstr "간단히 표시"
 
 msgid "Hide Live Preview"
 msgstr "미리 보기 숨기기"
@@ -381,12 +391,6 @@ msgstr "모양"
 
 msgid "Colors"
 msgstr "색"
-
-msgid "Show All %1 Palettes"
-msgstr "팔레트 %1개 모두 표시"
-
-msgid "Show Fewer"
-msgstr "간단히 표시"
 
 msgid "Your own colors"
 msgstr "나만의 색"

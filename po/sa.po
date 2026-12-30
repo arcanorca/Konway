@@ -17,17 +17,27 @@ msgstr "वर्णं नुदतु अथवा तस्य षोडश�
 msgid "The three families take colors that fit the look."
 msgstr "त्रीणि कुलानि रूपस्य अनुरूपान् वर्णान् गृह्णन्ति।"
 
+msgid "Family %1"
+msgstr "कुलम् %1"
+
 msgid "Automatic"
 msgstr "स्वयञ्चालितम्"
 
 msgid "Custom"
 msgstr "स्वेच्छम्"
 
-msgid "Family %1"
-msgstr "कुलम् %1"
-
 msgid "Konway needs hardware-accelerated graphics (OpenGL or Vulkan), but Plasma is using software rendering on this system."
 msgstr "Konway इत्यस्मै यन्त्रांशत्वरितं चित्रणम् (OpenGL वा Vulkan) आवश्यकं, किन्तु अस्मिन् तन्त्रे प्लाज्मा तन्त्रांशचित्रणं प्रयुङ्क्ते।"
+
+msgctxt "palette that follows the colors of the desktop"
+msgid "System"
+msgstr "तन्त्रम्"
+
+msgid "Show All %1 Palettes"
+msgstr "सर्वाः %1 वर्णमालाः दर्शयतु"
+
+msgid "Show Fewer"
+msgstr "न्यूनं दर्शयतु"
 
 msgid "Hide Live Preview"
 msgstr "पूर्वदर्शनं गोपयतु"
@@ -381,12 +391,6 @@ msgstr "शैली"
 
 msgid "Colors"
 msgstr "वर्णाः"
-
-msgid "Show All %1 Palettes"
-msgstr "सर्वाः %1 वर्णमालाः दर्शयतु"
-
-msgid "Show Fewer"
-msgstr "न्यूनं दर्शयतु"
 
 msgid "Your own colors"
 msgstr "भवतः स्वकीयाः वर्णाः"

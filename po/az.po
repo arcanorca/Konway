@@ -17,17 +17,27 @@ msgstr "Rəngə klikləyin və ya onun onaltılıq kodunu yazın."
 msgid "The three families take colors that fit the look."
 msgstr "Üç ailə görünüşə uyğun rənglər alır."
 
+msgid "Family %1"
+msgstr "Ailə %1"
+
 msgid "Automatic"
 msgstr "Avtomatik"
 
 msgid "Custom"
 msgstr "Fərdi"
 
-msgid "Family %1"
-msgstr "Ailə %1"
-
 msgid "Konway needs hardware-accelerated graphics (OpenGL or Vulkan), but Plasma is using software rendering on this system."
 msgstr "Konway aparat sürətləndirməli qrafika (OpenGL və ya Vulkan) tələb edir, lakin Plasma bu sistemdə proqram təsvirindən istifadə edir."
+
+msgctxt "palette that follows the colors of the desktop"
+msgid "System"
+msgstr "Sistem"
+
+msgid "Show All %1 Palettes"
+msgstr "%1 palitranın hamısını göstər"
+
+msgid "Show Fewer"
+msgstr "Daha az göstər"
 
 msgid "Hide Live Preview"
 msgstr "Önbaxışı gizlət"
@@ -381,12 +391,6 @@ msgstr "Görünüş"
 
 msgid "Colors"
 msgstr "Rənglər"
-
-msgid "Show All %1 Palettes"
-msgstr "%1 palitranın hamısını göstər"
-
-msgid "Show Fewer"
-msgstr "Daha az göstər"
 
 msgid "Your own colors"
 msgstr "Öz rəngləriniz"

@@ -17,17 +17,27 @@ msgstr "Κάντε κλικ σε ένα χρώμα ή γράψτε τον δεκ
 msgid "The three families take colors that fit the look."
 msgstr "Οι τρεις οικογένειες παίρνουν χρώματα που ταιριάζουν στην εμφάνιση."
 
+msgid "Family %1"
+msgstr "Οικογένεια %1"
+
 msgid "Automatic"
 msgstr "Αυτόματα"
 
 msgid "Custom"
 msgstr "Προσαρμοσμένο"
 
-msgid "Family %1"
-msgstr "Οικογένεια %1"
-
 msgid "Konway needs hardware-accelerated graphics (OpenGL or Vulkan), but Plasma is using software rendering on this system."
 msgstr "Το Konway χρειάζεται γραφικά με επιτάχυνση υλικού (OpenGL ή Vulkan), αλλά το Plasma χρησιμοποιεί αποτύπωση μέσω λογισμικού σε αυτό το σύστημα."
+
+msgctxt "palette that follows the colors of the desktop"
+msgid "System"
+msgstr "Σύστημα"
+
+msgid "Show All %1 Palettes"
+msgstr "Εμφάνιση και των %1 παλετών"
+
+msgid "Show Fewer"
+msgstr "Εμφάνιση λιγότερων"
 
 msgid "Hide Live Preview"
 msgstr "Απόκρυψη προεπισκόπησης"
@@ -381,12 +391,6 @@ msgstr "Εμφάνιση"
 
 msgid "Colors"
 msgstr "Χρώματα"
-
-msgid "Show All %1 Palettes"
-msgstr "Εμφάνιση και των %1 παλετών"
-
-msgid "Show Fewer"
-msgstr "Εμφάνιση λιγότερων"
 
 msgid "Your own colors"
 msgstr "Τα δικά σας χρώματα"
