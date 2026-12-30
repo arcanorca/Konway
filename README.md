@@ -103,7 +103,7 @@ A small world at the top of the window shows every change at real size before yo
 <table>
   <tr>
     <td width="50%" align="center"><img src="assets/settings_general.png" width="400"><br><small><b>Start</b></small><br><sub>Three profiles, a new world, and the clock.</sub></td>
-    <td width="50%" align="center"><img src="assets/settings_appearance.png" width="400"><br><small><b>Look</b></small><br><sub>Classic, Flow or Kilim, 48 palettes and cell size.</sub></td>
+    <td width="50%" align="center"><img src="assets/settings_appearance.png" width="400"><br><small><b>Look</b></small><br><sub>Classic, Flow or Kilim, their colors and cell size.</sub></td>
   </tr>
   <tr>
     <td width="50%" align="center"><img src="assets/settings_rules.png" width="400"><br><small><b>Rules</b></small><br><sub>Nine ready-made rules, explained in pictures.</sub></td>

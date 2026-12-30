@@ -158,7 +158,10 @@ void main()
     }
     // The pattern is lighter than a dark ground and a little darker than a pale one.
     vec3 ground = ubuf.groundColor.rgb;
-    ground *= 1.0 + (0.3 - 0.48 * ground.g) * motif;
+    float lift = 0.3 - 0.48 * ground.g;
+    // Without a least amount it would vanish on grounds between the two.
+    lift = lift < 0.0 ? min(lift, -0.12) : max(lift, 0.12);
+    ground *= 1.0 + lift * motif;
     vec3 yarn = mix(ground, yarnColor(cell.b), ubuf.contrast);
     if (cell.r > 0.5 && cell.r < 0.9) {
         // The stitch still shows the family it had before, see life_step.frag.
