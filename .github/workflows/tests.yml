@@ -34,3 +34,5 @@ jobs:
         run: node tools/simulate_injection.js --quiet
       - name: What the wallpaper draws
         run: xvfb-run -a -s "-screen 0 1280x1024x24" python3 tests/test_wallpaper.py
+      - name: The same on a screen scaled by 125%
+        run: QT_SCALE_FACTOR=1.25 xvfb-run -a -s "-screen 0 1280x1024x24" python3 tests/test_wallpaper.py

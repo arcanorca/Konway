@@ -20,8 +20,9 @@ Item {
     property var clockTexture: stateTexture
     // Progress of the change to a new time, the side of the texture that has it, clock on.
     property vector3d clockTurn: Qt.vector3d(1, 0, 0)
-    // First row of the clock and how many it has.
-    property vector2d clockRows: Qt.vector2d(0, 1)
+    // See ClockTexture.
+    property vector4d clockArea: Qt.vector4d(0, 0, 1, 1)
+    property real clockPitch: 1
 
     // Progress of the change between two generations. 1 means at rest: nothing is redrawn.
     property real phase: 1.0
@@ -99,6 +100,8 @@ Item {
             property var stateTexture: surface.stateTexture
             property var clockTexture: surface.clockTexture
             property vector3d clockTurn: surface.clockTurn
+            property vector4d clockArea: surface.clockArea
+            property real clockPitch: surface.clockPitch
             property real phase: surface.phase
             property vector2d texSize: surface.gridSize
             property real cellPx: surface.cellPx
@@ -120,6 +123,8 @@ Item {
             property var stateTexture: surface.stateTexture
             property var clockTexture: surface.clockTexture
             property vector3d clockTurn: surface.clockTurn
+            property vector4d clockArea: surface.clockArea
+            property real clockPitch: surface.clockPitch
             property var woolTexture: ShaderEffectSource {
                 sourceItem: Image {
                     width: 512
@@ -140,7 +145,6 @@ Item {
                     return file ? Qt.resolvedUrl("../../textures/" + file) : "";
                 }
             }
-            property vector2d clockRows: surface.clockRows
             property vector2d motifSize: motifTexture.status === Image.Ready
                 ? Qt.vector2d(motifTexture.sourceSize.width, motifTexture.sourceSize.height)
                 : Qt.vector2d(0, 0)

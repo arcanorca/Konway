@@ -21,8 +21,10 @@ layout(std140, binding = 0) uniform buf {
     vec4 yarn3;
     vec4 yarn4;
     vec2 motifSize;
+    // The clock, see ../ui/components/ClockTexture.qml.
+    vec4 clockArea;
+    float clockPitch;
     vec3 clockTurn;
-    vec2 clockRows;
 } ubuf;
 
 layout(binding = 1) uniform sampler2D stateTexture;
@@ -46,6 +48,39 @@ vec3 yarnColor(float stored)
     return ubuf.yarn4.rgb;
 }
 
+float lumaOf(vec3 color)
+{
+    return dot(color, vec3(0.2126, 0.7152, 0.0722));
+}
+
+// The yarn of the digits: the first one, unless it is too close to the field to be read.
+// Then the one that stands out most, bleached or darkened as far as needed.
+vec3 clockInk(vec3 field)
+{
+    const float ENOUGH = 0.4;
+    float back = lumaOf(field);
+    vec3 ink = ubuf.yarn0.rgb;
+    float apart = abs(lumaOf(ink) - back);
+    if (apart < ENOUGH) {
+        vec3 yarn = ubuf.yarn1.rgb;
+        for (int i = 0; i < 4; ++i) {
+            yarn = i == 1 ? ubuf.yarn2.rgb : (i == 2 ? ubuf.yarn3.rgb : (i == 3 ? ubuf.yarn4.rgb : yarn));
+            float other = abs(lumaOf(yarn) - back);
+            if (other > apart) {
+                ink = yarn;
+                apart = other;
+            }
+        }
+    }
+    if (apart < ENOUGH) {
+        float goal = back < 0.5 ? back + ENOUGH : back - ENOUGH;
+        float luma = lumaOf(ink);
+        ink = goal > luma ? mix(ink, vec3(1.0), (goal - luma) / max(1.0 - luma, 0.001))
+            : ink * goal / max(luma, 0.001);
+    }
+    return ink;
+}
+
 // What the clock weaves into a cell, see ../ui/lib/clockFace.js. The panel is a rug of its
 // own: a field a shade away from the ground, a border of teeth, and the digits in the
 // palest or darkest yarn with a one-stitch outline.
@@ -61,8 +96,11 @@ vec3 clockColor(float role, vec3 around)
     if (role < 5.5) return mix(ground, ubuf.yarn4.rgb, ubuf.contrast);
     if (role < 6.5) return ground * (ground.g > 0.5 ? 0.9 : 0.5);
     if (role < 7.5) return field;
-    if (role < 13.5) return mix(ground, ubuf.yarn0.rgb, ubuf.contrast);
-    return mix(ground, ubuf.yarn1.rgb, ubuf.contrast);
+    vec3 ink = clockInk(field);
+    if (role > 13.5 && abs(lumaOf(ubuf.yarn1.rgb) - lumaOf(field)) > 0.25) {
+        ink = ubuf.yarn1.rgb;
+    }
+    return mix(ground, ink, ubuf.contrast);
 }
 
 void main()
@@ -78,7 +116,9 @@ void main()
     float wool = texture(woolTexture, woolPos).r - 0.5;
 
     // Yarn bulges over the edge of its cell where the weave does.
-    p += vec2(0.22, 0.14) * wool;
+    vec2 bulge = vec2(0.22, 0.14) * wool;
+    vec2 clockPos = (p + bulge * min(ubuf.clockPitch, 1.0)) / ubuf.clockPitch - ubuf.clockArea.xy;
+    p += bulge;
     vec2 cellIndex = clamp(floor(p), vec2(0.0), ubuf.texSize - vec2(1.0));
     vec4 cell = texture(stateTexture, (cellIndex + vec2(0.5)) / ubuf.texSize);
     float ease = ubuf.phase * ubuf.phase * (3.0 - 2.0 * ubuf.phase);
@@ -108,15 +148,22 @@ void main()
     vec3 ground = ubuf.groundColor.rgb;
     ground *= 1.0 + (0.3 - 0.48 * ground.g) * motif;
     vec3 yarn = mix(ground, yarnColor(cell.b), ubuf.contrast);
+    if (cell.r > 0.5 && cell.r < 0.9) {
+        // The stitch still shows the family it had before, see life_step.frag.
+        float before = (floor((cell.r - 0.58) * 10.0) + 0.5) / 3.0;
+        vec3 old = mix(ground, yarnColor((floor(before * 254.0) + 1.0) / 255.0), ubuf.contrast);
+        yarn = sqrt(mix(old * old, yarn * yarn, ease));
+    }
     // Mixed as light, not as sRGB values: half-faded yarn stays a clear color.
     vec3 color = sqrt(mix(ground * ground, yarn * yarn, cover));
 
-    if (ubuf.clockTurn.z > 0.5) {
-        vec2 roles = floor(texture(clockTexture, (cellIndex + vec2(0.5)) / ubuf.texSize).rg * 15.0 + 0.5);
+    if (ubuf.clockTurn.z > 0.5 && all(greaterThanEqual(clockPos, vec2(0.0))) && all(lessThan(clockPos, ubuf.clockArea.zw))) {
+        vec2 clockCell = floor(clockPos);
+        vec2 roles = floor(texture(clockTexture, (clockCell + vec2(0.5)) / ubuf.clockArea.zw).rg * 15.0 + 0.5);
         if (roles.x + roles.y > 0.5) {
             // A new time is woven in from the bottom up, weft by weft, as on a loom.
             vec2 change = ubuf.clockTurn.y > 0.5 ? roles : roles.yx;
-            float height = 1.0 - (cellIndex.y + 0.5 - ubuf.clockRows.x) / max(ubuf.clockRows.y, 1.0);
+            float height = 1.0 - (clockCell.y + 0.5) / ubuf.clockArea.w;
             float woven = clamp(ubuf.clockTurn.x * 1.15 - height, 0.0, 0.15) / 0.15;
             vec3 before = clockColor(change.x, color);
             vec3 after = clockColor(change.y, color);

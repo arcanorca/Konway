@@ -16,6 +16,9 @@ layout(std140, binding = 0) uniform buf {
     vec2 texSize;
     float cellShapeMode;
     float goBoardGrid;
+    // The clock, see ../ui/components/ClockTexture.qml.
+    vec4 clockArea;
+    float clockPitch;
     vec3 clockTurn;
     // Rules that track cells, see life_step.frag: rival families, length of the trails or 0.
     vec2 tracked;
@@ -55,20 +58,23 @@ void main()
     float dying = max(dyingTrail, instantDying) * clamp(ubuf.dyingPower, 0.0, 1.0);
     float activity = max(alive, dying);
 
-    if (ubuf.clockTurn.z > 0.5) {
-        vec2 roles = floor(texture(clockTexture, qt_TexCoord0).rg * 15.0 + 0.5);
+    vec2 cellUv = fract(qt_TexCoord0 * ubuf.texSize);
+
+    vec2 clockPos = qt_TexCoord0 * ubuf.texSize / ubuf.clockPitch - ubuf.clockArea.xy;
+    if (ubuf.clockTurn.z > 0.5 && all(greaterThanEqual(clockPos, vec2(0.0))) && all(lessThan(clockPos, ubuf.clockArea.zw))) {
+        vec2 cellIndex = floor(clockPos);
+        vec2 roles = floor(texture(clockTexture, (cellIndex + vec2(0.5)) / ubuf.clockArea.zw).rg * 15.0 + 0.5);
         if (roles.x + roles.y > 0.5) {
             // The digits are living cells, see ../ui/lib/clockFace.js. A new time flips each
             // cell in its own moment.
             vec2 change = ubuf.clockTurn.y > 0.5 ? roles : roles.yx;
-            vec2 cellIndex = floor(qt_TexCoord0 * ubuf.texSize);
             float moment = fract(52.9829189 * fract(dot(cellIndex, vec2(0.06711056, 0.00583715))));
             activity = step(7.5, ubuf.clockTurn.x > moment ? change.y : change.x);
             aliveColor = ubuf.aliveColor.rgb;
+            cellUv = clockPos - cellIndex;
         }
     }
 
-    vec2 cellUv = fract(qt_TexCoord0 * ubuf.texSize);
     vec2 centeredUv = cellUv - vec2(0.5);
     float dist2 = dot(centeredUv, centeredUv);
     float circleMask = 1.0 - smoothstep(0.20, 0.26, dist2);
