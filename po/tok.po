@@ -702,18 +702,6 @@ msgctxt "multiplier"
 msgid "%1×"
 msgstr "%1×"
 
-msgid "Wake up only as often as needed"
-msgstr "wile la taso o pali"
-
-msgid "Matches Konway's internal timer to the speed you chose. Best left on."
-msgstr "ni li sama e ilo tenpo insa tawa wawa tawa sina. o awen e ni."
-
-msgid "Timer rate"
-msgstr "wawa pi ilo tenpo"
-
-msgid "How many times per second Konway checks whether a step is due."
-msgstr "tenpo lili la ilo Konway li lukin mute seme e ni: tenpo tawa li kama anu seme."
-
 msgid "Show technical details on the desktop"
 msgstr "o lukin e sona ilo lon supa"
 

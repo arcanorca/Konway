@@ -279,14 +279,6 @@
       <label>Simulation downscale multiplier</label>
       <default>1</default>
     </entry>
-    <entry name="syncFpsWithTps" type="Bool">
-      <label>Sync internal driver rate with TPS</label>
-      <default>true</default>
-    </entry>
-    <entry name="maxFps" type="Int">
-      <label>Manual internal driver rate cap (Hz) when TPS sync is disabled</label>
-      <default>60</default>
-    </entry>
     <entry name="pauseWhenHidden" type="Bool">
       <label>Pause whenever no Plasma window has focus</label>
       <default>false</default>

@@ -36,12 +36,14 @@ Item {
 
     // Kilim changes slowly over the whole generation, Flow quickly and then rests.
     readonly property bool slowChange: style === "Kilim"
-    readonly property int frameMs: slowChange ? 66 : 50
+    readonly property int usualFrameMs: slowChange ? 66 : 50
     readonly property real easeMs: slowChange
         ? Math.min(600, 1000 / Math.max(0.1, stepsPerSecond))
         : Math.min(260, 800 / Math.max(0.1, stepsPerSecond))
+    // Whole frames fill the change, so that the last one is not drawn just before the next generation.
+    readonly property int frameMs: Math.ceil(easeMs / Math.max(1, Math.round(easeMs / usualFrameMs)))
     // Above about eight generations a second there is no room left for a transition.
-    readonly property bool easing: smoothMotion && visible && style !== "Classic" && easeMs >= 2 * frameMs
+    readonly property bool easing: smoothMotion && visible && style !== "Classic" && easeMs >= 2 * usualFrameMs
     readonly property real cellPx: width * Screen.devicePixelRatio / Math.max(1, gridSize.x)
     readonly property var dyes: Looks.dyeSet(dye)
     readonly property bool rivals: familyColors.length === 3
@@ -91,7 +93,8 @@ Item {
             surface.advanceFlow(now);
             // A clock set backwards must not leave the transition hanging.
             const progress = now < surface.easeStart ? 1.0 : (now - surface.easeStart) / surface.easeMs;
-            surface.phase = Math.min(1.0, progress);
+            // Timers may be a little early, which is no reason for one more frame.
+            surface.phase = progress > 0.97 ? 1.0 : progress;
             if (surface.phase >= 1.0) {
                 stop();
             }

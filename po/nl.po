@@ -704,18 +704,6 @@ msgctxt "multiplier"
 msgid "%1×"
 msgstr "%1×"
 
-msgid "Wake up only as often as needed"
-msgstr "Alleen zo vaak als nodig wakker worden"
-
-msgid "Matches Konway's internal timer to the speed you chose. Best left on."
-msgstr "Stemt de interne tijdklok van Konway af op de gekozen snelheid. U kunt dit het best aan laten."
-
-msgid "Timer rate"
-msgstr "Frequentie van de tijdklok"
-
-msgid "How many times per second Konway checks whether a step is due."
-msgstr "Hoe vaak per seconde Konway controleert of het tijd is voor een stap."
-
 msgid "Show technical details on the desktop"
 msgstr "Technische details op het bureaublad tonen"
 

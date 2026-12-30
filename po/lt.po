@@ -706,18 +706,6 @@ msgctxt "multiplier"
 msgid "%1×"
 msgstr "%1×"
 
-msgid "Wake up only as often as needed"
-msgstr "Pabusti tik tada, kai reikia"
-
-msgid "Matches Konway's internal timer to the speed you chose. Best left on."
-msgstr "Suderina vidinį „Konway“ laikmatį su pasirinktu greičiu. Geriausia palikti įjungtą."
-
-msgid "Timer rate"
-msgstr "Laikmačio dažnis"
-
-msgid "How many times per second Konway checks whether a step is due."
-msgstr "Kiek kartų per sekundę „Konway“ tikrina, ar laikas žengti žingsnį."
-
 msgid "Show technical details on the desktop"
 msgstr "Rodyti technines detales darbalaukyje"
 

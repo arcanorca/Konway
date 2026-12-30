@@ -820,7 +820,7 @@ def test_clock_keeps_time_while_paused():
     world = Wallpaper(pauseWhenHidden=True, **CLOCK)
     world.wait("worldSettled && !renderRunning && clockArea")
     generation = world.js("generation")
-    world.js("clockLastMinuteToken = -1")
+    world.js("[clockLastMinuteToken = -1, clockTimer.interval = 50]")
     world.wait("clockLastMinuteToken !== -1")
     world.spin(0.3)
     assert world.js("generation") == generation and world.js("clockTurnProgress") == 1
@@ -996,12 +996,101 @@ def test_slow_pace_needs_no_other_setting():
     world = Wallpaper(tps=20, slowPace=True, slowStepSeconds=2.5)
     world.wait("simulationInitialized")
     assert abs(world.js("effectiveTps") - 0.4) < 1e-6
-    assert world.js("effectiveStepRate") == 2
+    assert world.js("stepTimer.interval") == 2500
     generation = world.js("generation")
     world.spin(5.2)
     assert 1 <= world.js("generation") - generation <= 3
     world.set(slowPace=False)
     assert world.js("effectiveTps") == 20
+
+
+def count_timers(world, seconds):
+    """How often each timer of the wallpaper fires, by its id."""
+    from PySide6.QtCore import QObject
+    from PySide6.QtQml import qmlContext
+    fired, listening = Counter(), []
+    for timer in world.root.findChildren(QObject):
+        if timer.metaObject().className() == "QQmlTimer":
+            name = qmlContext(timer).nameForObject(timer) or "unnamed"
+            timer.triggered.connect(lambda name=name: fired.update([name]))
+            listening.append(timer)
+    assert listening
+    world.spin(seconds)
+    return fired
+
+
+def test_checks_share_the_wake_up_of_a_generation():
+    world = Wallpaper(tps=4, autoInject=True, injectionStyle="Adaptive", chillMode=True, chillBreathing=0.0,
+                      chillDimEnabled=True, **CLOCK)
+    world.wait("activityState && activityState.probes >= 2 && clockTurnProgress === 1")
+    generation, probes = world.js("generation"), world.js("activityState.probes")
+    world.js("clockLastMinuteToken = -1")
+    fired = count_timers(world, 3)
+    assert set(fired) <= {"stepTimer", "clockTurnAnimation"}, fired
+    assert abs(fired["stepTimer"] - 12) <= 1, fired
+    assert abs(world.js("generation") - generation - 12) <= 1
+    assert 3 <= world.js("activityState.probes") - probes <= 6
+    assert world.js("clockLastMinuteToken") >= 0
+    assert not world.warnings, world.warnings
+
+
+def test_a_shorter_injection_interval_applies_at_once():
+    world = Wallpaper(tps=4, autoInject=True, injectionStyle="Classic", injectIntervalMs=120000)
+    world.wait("worldSettled")
+    assert world.js("injectWait") > 60000
+    world.set(injectIntervalMs=500)
+    world.spin(0.6)
+    assert world.js("injectWait") <= 500
+
+
+def test_evening_dimming_starts_and_ends():
+    from datetime import datetime, timedelta
+    now = datetime.now()
+    # Long past both ramps, whatever the time.
+    hours = {"chillDimStart": (now - timedelta(hours=6)).hour, "chillDimEnd": (now + timedelta(hours=6)).hour}
+    world = Wallpaper(slowPace=True, slowStepSeconds=10.0, chillMode=True, chillDimEnabled=True,
+                      chillDimLevel=0.5, **hours)
+    world.wait("chillDimOverlay.opacity === 0.5", timeout=3)
+    world.set(chillDimEnabled=False)
+    world.spin(0.3)
+    assert 0 < world.js("chillDimOverlay.opacity") < 0.5 and world.js("chillDimOverlay.visible")
+    world.wait("!chillDimOverlay.visible", timeout=3)
+
+
+def test_a_late_frame_costs_no_generation():
+    world = Wallpaper(tps=5)
+    world.wait("worldSettled && !framePending")
+    world.js("windowEvents.enabled = false")
+    world.wait("stepOverdue")
+    generation = world.js("generation")
+    world.js("windowEvents.enabled = true")
+    world.js("root.Window.window.update()")
+    world.wait(f"generation === {int(generation)} + 1", timeout=0.15)
+
+
+def test_nothing_wakes_up_while_paused():
+    world = Wallpaper(pauseWhenHidden=True, autoInject=True, chillMode=True)
+    world.wait("worldSettled && !renderRunning && !framePending")
+    world.spin(1)
+    assert not count_timers(world, 2)
+
+
+def test_time_is_right_when_the_screen_comes_back():
+    world = Wallpaper(tps=3, **CLOCK)
+    world.wait("worldSettled && clockTurnProgress === 1")
+    world.js("windowEvents.enabled = false")
+    world.wait("frameStalled")
+    world.js("clockLastMinuteToken = -1")
+    world.wait("clockLastMinuteToken >= 0", timeout=3)
+    assert world.js("clockTurnProgress") == 1
+
+
+def test_slow_worlds_keep_the_minute():
+    world = Wallpaper(slowPace=True, slowStepSeconds=10.0, **CLOCK)
+    world.wait("simulationInitialized && !framePending")
+    assert world.js("clockTimer.running") and 0 < world.js("clockTimer.interval") <= 10000
+    world.set(slowPace=False)
+    assert not world.js("clockTimer.running")
 
 
 def test_software_rendering_explains_itself():

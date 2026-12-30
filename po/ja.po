@@ -702,18 +702,6 @@ msgctxt "multiplier"
 msgid "%1×"
 msgstr "%1×"
 
-msgid "Wake up only as often as needed"
-msgstr "必要なときだけ起動する"
-
-msgid "Matches Konway's internal timer to the speed you chose. Best left on."
-msgstr "Konway の内部タイマーを選んだ速さに合わせます。オンのままにするのがおすすめです。"
-
-msgid "Timer rate"
-msgstr "タイマーの頻度"
-
-msgid "How many times per second Konway checks whether a step is due."
-msgstr "次のステップの時間かどうかを Konway が毎秒何回確認するか。"
-
 msgid "Show technical details on the desktop"
 msgstr "デスクトップに技術情報を表示"
 

@@ -55,8 +55,6 @@ var defaults = {
     safeContrast: 0.50,
     safeSaturation: 0.90,
     simDownscale: 1,
-    syncFpsWithTps: true,
-    maxFps: 60,
     pauseWhenHidden: false,
     pauseWhenCovered: true,
     pauseCoverPercent: 90,
@@ -88,8 +86,6 @@ var practicalPresets = {
         liveliness: 0.30,
         chillMode: true,
         simDownscale: 1,
-        syncFpsWithTps: true,
-        maxFps: 30,
         clockScale: 0.75
     },
     "Balanced": {
@@ -105,8 +101,6 @@ var practicalPresets = {
         rarePatternChance: 0.10,
         forcedInjectChance: 0.10,
         simDownscale: 1,
-        syncFpsWithTps: true,
-        maxFps: 60,
         clockScale: 1.00
     },
     "Lively": {
@@ -122,8 +116,6 @@ var practicalPresets = {
         rarePatternChance: 0.12,
         forcedInjectChance: 0.12,
         simDownscale: 1,
-        syncFpsWithTps: true,
-        maxFps: 75,
         clockScale: 1.25
     }
 };

@@ -702,18 +702,6 @@ msgctxt "multiplier"
 msgid "%1×"
 msgstr "%1×"
 
-msgid "Wake up only as often as needed"
-msgstr "Chỉ thức dậy khi cần"
-
-msgid "Matches Konway's internal timer to the speed you chose. Best left on."
-msgstr "Khớp bộ hẹn giờ bên trong Konway với tốc độ bạn chọn. Nên để bật."
-
-msgid "Timer rate"
-msgstr "Tần suất bộ hẹn giờ"
-
-msgid "How many times per second Konway checks whether a step is due."
-msgstr "Mỗi giây Konway kiểm tra bao nhiêu lần xem đã đến lúc tiến một bước chưa."
-
 msgid "Show technical details on the desktop"
 msgstr "Hiện chi tiết kỹ thuật trên bàn làm việc"
 

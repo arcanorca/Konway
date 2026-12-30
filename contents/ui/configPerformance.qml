@@ -112,36 +112,7 @@ PageScroll {
         }
 
         SwitchRow {
-            title: L10n.tr("Wake up only as often as needed")
-            controlWidth: timerRow.contentWidth
-            description: L10n.tr("Matches Konway's internal timer to the speed you chose. Best left on.")
-            checked: page.cfg.cfg_syncFpsWithTps
-            onToggled: on => page.cfg.cfg_syncFpsWithTps = on
-        }
-
-        SettingRow {
-            id: timerRow
-            visible: !page.cfg.cfg_syncFpsWithTps
-            title: L10n.tr("Timer rate")
-            description: L10n.tr("How many times per second Konway checks whether a step is due.")
-
-            QQC2.SpinBox {
-                wheelEnabled: false
-                from: 10
-                to: 240
-                editable: true
-                value: page.cfg.cfg_maxFps
-                Accessible.name: L10n.tr("Timer rate")
-                onValueModified: {
-                    page.cfg.cfg_maxFps = value;
-                    value = Qt.binding(() => page.cfg.cfg_maxFps);
-                }
-            }
-        }
-
-        SwitchRow {
             title: L10n.tr("Show technical details on the desktop")
-            controlWidth: timerRow.contentWidth
             description: L10n.tr("Adds an overlay and writes to the system log. Useful when you report a problem.")
             checked: page.cfg.cfg_debugLogging
             onToggled: on => page.cfg.cfg_debugLogging = on

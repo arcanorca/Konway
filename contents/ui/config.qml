@@ -91,8 +91,6 @@ Item {
     property double cfg_safeSaturation
 
     property int cfg_simDownscale
-    property bool cfg_syncFpsWithTps
-    property int cfg_maxFps
     property bool cfg_pauseWhenHidden
     property bool cfg_pauseWhenCovered
     property int cfg_pauseCoverPercent
@@ -140,7 +138,7 @@ Item {
         { source: "configRules.qml", icon: "view-grid", advanced: true, keys: ["ruleString"] },
         { source: "configActivity.qml", icon: "media-playback-start", advanced: true, keys: ["tps", "slowPace", "slowStepSeconds", "wrapEdges", "initialDensity", "autoInject", "injectionStyle", "liveliness", "injectIntervalMs", "minAliveRatio", "rarePatternChance", "forcedInjectChance", "injectorMode", "categoryWeights", "enabledCategories", "maxPatternSize", "allowLargePatterns", "previewPatternId", "cursorDrawEnabled", "cursorBrushSize"] },
         { source: "configComfort.qml", icon: "weather-clear-night", keys: ["chillMode", "chillBreathing", "chillSoftFade", "chillGentleInjection", "chillDimEnabled", "chillDimLevel", "chillDimStart", "chillDimEnd", "photosensitiveSafe", "safeContrast", "safeSaturation"] },
-        { source: "configPerformance.qml", icon: "battery-profile-powersave", advanced: true, keys: ["pauseWhenCovered", "pauseCoverPercent", "pauseWhenHidden", "simDownscale", "syncFpsWithTps", "maxFps", "debugLogging"] }
+        { source: "configPerformance.qml", icon: "battery-profile-powersave", advanced: true, keys: ["pauseWhenCovered", "pauseCoverPercent", "pauseWhenHidden", "simDownscale", "debugLogging"] }
     ]
     // Apart from `tabs`, so that another language does not rebuild the tab bar.
     readonly property var tabLabels: [
@@ -206,7 +204,7 @@ Item {
     // Everything a profile decides. Safety and pause settings are the user's own.
     readonly property var profileKeys: [
         "cellSize", "tps", "slowPace", "slowStepSeconds", "initialDensity", "injectIntervalMs", "minAliveRatio", "rarePatternChance",
-        "forcedInjectChance", "liveliness", "chillMode", "simDownscale", "syncFpsWithTps", "maxFps", "clockScale"
+        "forcedInjectChance", "liveliness", "chillMode", "simDownscale", "clockScale"
     ]
 
     function applyPracticalPreset(name) {

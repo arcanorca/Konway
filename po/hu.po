@@ -704,18 +704,6 @@ msgctxt "multiplier"
 msgid "%1×"
 msgstr "%1×"
 
-msgid "Wake up only as often as needed"
-msgstr "Ébredés csak szükség szerint"
-
-msgid "Matches Konway's internal timer to the speed you chose. Best left on."
-msgstr "A Konway belső időzítőjét a választott sebességhez igazítja. Érdemes bekapcsolva hagyni."
-
-msgid "Timer rate"
-msgstr "Időzítő gyakorisága"
-
-msgid "How many times per second Konway checks whether a step is due."
-msgstr "Másodpercenként hányszor ellenőrzi a Konway, hogy ideje-e lépni."
-
 msgid "Show technical details on the desktop"
 msgstr "Műszaki részletek megjelenítése az asztalon"
 

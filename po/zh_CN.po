@@ -702,18 +702,6 @@ msgctxt "multiplier"
 msgid "%1×"
 msgstr "%1×"
 
-msgid "Wake up only as often as needed"
-msgstr "仅在需要时唤醒"
-
-msgid "Matches Konway's internal timer to the speed you chose. Best left on."
-msgstr "使 Konway 的内部定时器与您选择的速度一致。建议保持开启。"
-
-msgid "Timer rate"
-msgstr "定时器频率"
-
-msgid "How many times per second Konway checks whether a step is due."
-msgstr "Konway 每秒检查多少次是否该走下一步。"
-
 msgid "Show technical details on the desktop"
 msgstr "在桌面上显示技术细节"
 

@@ -708,18 +708,6 @@ msgctxt "multiplier"
 msgid "%1×"
 msgstr "%1×"
 
-msgid "Wake up only as often as needed"
-msgstr "Zbudi se le tako pogosto, kot je treba"
-
-msgid "Matches Konway's internal timer to the speed you chose. Best left on."
-msgstr "Prilagodi notranji časovnik Konwaya izbrani hitrosti. Najbolje je pustiti vklopljeno."
-
-msgid "Timer rate"
-msgstr "Frekvenca časovnika"
-
-msgid "How many times per second Konway checks whether a step is due."
-msgstr "Kolikokrat na sekundo Konway preveri, ali je čas za korak."
-
 msgid "Show technical details on the desktop"
 msgstr "Pokaži tehnične podrobnosti na namizju"
 

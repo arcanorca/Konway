@@ -704,18 +704,6 @@ msgctxt "multiplier"
 msgid "%1×"
 msgstr "%1×"
 
-msgid "Wake up only as often as needed"
-msgstr "Esnatu behar denean soilik"
-
-msgid "Matches Konway's internal timer to the speed you chose. Best left on."
-msgstr "Konway-ren barneko tenporizadorea aukeratutako abiadurara egokitzen du. Hobe piztuta uztea."
-
-msgid "Timer rate"
-msgstr "Tenporizadorearen maiztasuna"
-
-msgid "How many times per second Konway checks whether a step is due."
-msgstr "Segundoko zenbat aldiz egiaztatzen duen Konway-k urrats baten ordua den."
-
 msgid "Show technical details on the desktop"
 msgstr "Erakutsi xehetasun teknikoak mahaigainean"
 

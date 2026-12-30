@@ -704,18 +704,6 @@ msgctxt "multiplier"
 msgid "%1×"
 msgstr "%1×"
 
-msgid "Wake up only as often as needed"
-msgstr "Vakna aðeins eins oft og þarf"
-
-msgid "Matches Konway's internal timer to the speed you chose. Best left on."
-msgstr "Lagar innri tímamæli Konway að hraðanum sem þú valdir. Best að hafa kveikt á þessu."
-
-msgid "Timer rate"
-msgstr "Tíðni tímamælis"
-
-msgid "How many times per second Konway checks whether a step is due."
-msgstr "Hversu oft á sekúndu Konway athugar hvort komið sé að skrefi."
-
 msgid "Show technical details on the desktop"
 msgstr "Sýna tæknilegar upplýsingar á skjáborðinu"
 
