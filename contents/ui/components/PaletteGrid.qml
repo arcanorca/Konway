@@ -24,12 +24,14 @@ ColumnLayout {
 
     readonly property bool kilim: look === "Kilim"
     readonly property var order: kilim ? Looks.kilimDyes : Looks.flowPalettes
+    // Two rows, less the places of the system and of the user's own colors.
+    readonly property int places: cells.columns * 2 - 2
     // The first rows, always including the palette in use.
     readonly property var shown: {
         if (showAll) {
             return order;
         }
-        const first = order.slice(0, cells.columns * 2 - 2);
+        const first = order.slice(0, places);
         if (order.indexOf(current) >= first.length) {
             first[first.length - 1] = current;
         }
@@ -90,6 +92,7 @@ ColumnLayout {
     }
 
     QQC2.Button {
+        visible: grid.order.length > grid.places
         Layout.alignment: Qt.AlignHCenter
         flat: true
         text: grid.showAll ? L10n.tr("Show Fewer") : L10n.tr("Show All %1 Palettes", grid.order.length + 1)
