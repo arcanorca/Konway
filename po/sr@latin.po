@@ -17,17 +17,27 @@ msgstr "Kliknite na boju ili upišite njen heksadekadni kôd."
 msgid "The three families take colors that fit the look."
 msgstr "Tri porodice dobijaju boje koje odgovaraju izgledu."
 
+msgid "Family %1"
+msgstr "Porodica %1"
+
 msgid "Automatic"
 msgstr "Automatski"
 
 msgid "Custom"
 msgstr "Prilagođeno"
 
-msgid "Family %1"
-msgstr "Porodica %1"
-
 msgid "Konway needs hardware-accelerated graphics (OpenGL or Vulkan), but Plasma is using software rendering on this system."
 msgstr "Konwayu treba hardverski ubrzana grafika (OpenGL ili Vulkan), ali Plasma na ovom sistemu koristi softversko iscrtavanje."
+
+msgctxt "palette that follows the colors of the desktop"
+msgid "System"
+msgstr "Sistem"
+
+msgid "Show All %1 Palettes"
+msgstr "Prikaži sve palete (%1)"
+
+msgid "Show Fewer"
+msgstr "Prikaži manje"
 
 msgid "Hide Live Preview"
 msgstr "Sakrij pregled"
@@ -381,12 +391,6 @@ msgstr "Izgled"
 
 msgid "Colors"
 msgstr "Boje"
-
-msgid "Show All %1 Palettes"
-msgstr "Prikaži sve palete (%1)"
-
-msgid "Show Fewer"
-msgstr "Prikaži manje"
 
 msgid "Your own colors"
 msgstr "Vaše boje"

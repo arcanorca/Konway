@@ -17,17 +17,27 @@ msgstr "Klik sebuah warna atau ketik kode heksnya."
 msgid "The three families take colors that fit the look."
 msgstr "Ketiga keluarga memakai warna yang cocok dengan tampilan."
 
+msgid "Family %1"
+msgstr "Keluarga %1"
+
 msgid "Automatic"
 msgstr "Otomatis"
 
 msgid "Custom"
 msgstr "Khusus"
 
-msgid "Family %1"
-msgstr "Keluarga %1"
-
 msgid "Konway needs hardware-accelerated graphics (OpenGL or Vulkan), but Plasma is using software rendering on this system."
 msgstr "Konway memerlukan grafis dengan akselerasi perangkat keras (OpenGL atau Vulkan), tetapi Plasma memakai perenderan perangkat lunak di sistem ini."
+
+msgctxt "palette that follows the colors of the desktop"
+msgid "System"
+msgstr "Sistem"
+
+msgid "Show All %1 Palettes"
+msgstr "Tampilkan Semua %1 Palet"
+
+msgid "Show Fewer"
+msgstr "Tampilkan Lebih Sedikit"
 
 msgid "Hide Live Preview"
 msgstr "Sembunyikan Pratinjau"
@@ -381,12 +391,6 @@ msgstr "Tampilan"
 
 msgid "Colors"
 msgstr "Warna"
-
-msgid "Show All %1 Palettes"
-msgstr "Tampilkan Semua %1 Palet"
-
-msgid "Show Fewer"
-msgstr "Tampilkan Lebih Sedikit"
 
 msgid "Your own colors"
 msgstr "Warna Anda sendiri"

@@ -17,17 +17,27 @@ msgstr "किसी रंग पर क्लिक करें या उस
 msgid "The three families take colors that fit the look."
 msgstr "तीनों परिवार रूप से मेल खाते रंग लेते हैं।"
 
+msgid "Family %1"
+msgstr "परिवार %1"
+
 msgid "Automatic"
 msgstr "स्वचालित"
 
 msgid "Custom"
 msgstr "कस्टम"
 
-msgid "Family %1"
-msgstr "परिवार %1"
-
 msgid "Konway needs hardware-accelerated graphics (OpenGL or Vulkan), but Plasma is using software rendering on this system."
 msgstr "Konway को हार्डवेयर-त्वरित ग्राफ़िक्स (OpenGL या Vulkan) चाहिए, लेकिन इस सिस्टम पर प्लाज़्मा सॉफ़्टवेयर रेंडरिंग इस्तेमाल कर रहा है।"
+
+msgctxt "palette that follows the colors of the desktop"
+msgid "System"
+msgstr "सिस्टम"
+
+msgid "Show All %1 Palettes"
+msgstr "सभी %1 पैलेट दिखाएँ"
+
+msgid "Show Fewer"
+msgstr "कम दिखाएँ"
 
 msgid "Hide Live Preview"
 msgstr "पूर्वावलोकन छिपाएँ"
@@ -381,12 +391,6 @@ msgstr "रूप"
 
 msgid "Colors"
 msgstr "रंग"
-
-msgid "Show All %1 Palettes"
-msgstr "सभी %1 पैलेट दिखाएँ"
-
-msgid "Show Fewer"
-msgstr "कम दिखाएँ"
 
 msgid "Your own colors"
 msgstr "आपके अपने रंग"

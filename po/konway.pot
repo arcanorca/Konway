@@ -26,16 +26,26 @@ msgstr ""
 msgid "The three families take colors that fit the look."
 msgstr ""
 
+msgid "Family %1"
+msgstr ""
+
 msgid "Automatic"
 msgstr ""
 
 msgid "Custom"
 msgstr ""
 
-msgid "Family %1"
+msgid "Konway needs hardware-accelerated graphics (OpenGL or Vulkan), but Plasma is using software rendering on this system."
 msgstr ""
 
-msgid "Konway needs hardware-accelerated graphics (OpenGL or Vulkan), but Plasma is using software rendering on this system."
+msgctxt "palette that follows the colors of the desktop"
+msgid "System"
+msgstr ""
+
+msgid "Show All %1 Palettes"
+msgstr ""
+
+msgid "Show Fewer"
 msgstr ""
 
 msgid "Hide Live Preview"
@@ -389,12 +399,6 @@ msgid "Look"
 msgstr ""
 
 msgid "Colors"
-msgstr ""
-
-msgid "Show All %1 Palettes"
-msgstr ""
-
-msgid "Show Fewer"
 msgstr ""
 
 msgid "Your own colors"

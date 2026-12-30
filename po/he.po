@@ -17,17 +17,27 @@ msgstr "לחצו על צבע או הקלידו את הקוד ההקסדצימל�
 msgid "The three families take colors that fit the look."
 msgstr "שלוש המשפחות מקבלות צבעים שמתאימים למראה."
 
+msgid "Family %1"
+msgstr "משפחה %1"
+
 msgid "Automatic"
 msgstr "אוטומטי"
 
 msgid "Custom"
 msgstr "מותאם אישית"
 
-msgid "Family %1"
-msgstr "משפחה %1"
-
 msgid "Konway needs hardware-accelerated graphics (OpenGL or Vulkan), but Plasma is using software rendering on this system."
 msgstr "ל־Konway דרושה גרפיקה עם האצת חומרה (OpenGL או Vulkan), אבל פלזמה משתמשת בעיבוד תוכנה במערכת הזאת."
+
+msgctxt "palette that follows the colors of the desktop"
+msgid "System"
+msgstr "מערכת"
+
+msgid "Show All %1 Palettes"
+msgstr "הצגת כל %1 ערכות הצבעים"
+
+msgid "Show Fewer"
+msgstr "הצגת פחות"
 
 msgid "Hide Live Preview"
 msgstr "הסתרת התצוגה המקדימה"
@@ -381,12 +391,6 @@ msgstr "מראה"
 
 msgid "Colors"
 msgstr "צבעים"
-
-msgid "Show All %1 Palettes"
-msgstr "הצגת כל %1 ערכות הצבעים"
-
-msgid "Show Fewer"
-msgstr "הצגת פחות"
 
 msgid "Your own colors"
 msgstr "צבעים משלך"

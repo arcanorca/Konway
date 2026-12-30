@@ -17,17 +17,27 @@ msgstr "Klikoni një ngjyrë ose shkruani kodin e saj heksadecimal."
 msgid "The three families take colors that fit the look."
 msgstr "Tri familjet marrin ngjyra që i shkojnë pamjes."
 
+msgid "Family %1"
+msgstr "Familja %1"
+
 msgid "Automatic"
 msgstr "Automatike"
 
 msgid "Custom"
 msgstr "Vetjake"
 
-msgid "Family %1"
-msgstr "Familja %1"
-
 msgid "Konway needs hardware-accelerated graphics (OpenGL or Vulkan), but Plasma is using software rendering on this system."
 msgstr "Konway-t i duhet grafikë e përshpejtuar nga hardueri (OpenGL ose Vulkan), por Plasma në këtë sistem po përdor vizatim me softuer."
+
+msgctxt "palette that follows the colors of the desktop"
+msgid "System"
+msgstr "Sistemi"
+
+msgid "Show All %1 Palettes"
+msgstr "Shfaqi të %1 paletat"
+
+msgid "Show Fewer"
+msgstr "Shfaq më pak"
 
 msgid "Hide Live Preview"
 msgstr "Fshihe paraparjen"
@@ -381,12 +391,6 @@ msgstr "Pamja"
 
 msgid "Colors"
 msgstr "Ngjyrat"
-
-msgid "Show All %1 Palettes"
-msgstr "Shfaqi të %1 paletat"
-
-msgid "Show Fewer"
-msgstr "Shfaq më pak"
 
 msgid "Your own colors"
 msgstr "Ngjyrat tuaja"

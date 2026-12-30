@@ -17,17 +17,27 @@ msgstr "Klik op een kleur of typ de hexcode."
 msgid "The three families take colors that fit the look."
 msgstr "De drie families krijgen kleuren die bij het uiterlijk passen."
 
+msgid "Family %1"
+msgstr "Familie %1"
+
 msgid "Automatic"
 msgstr "Automatisch"
 
 msgid "Custom"
 msgstr "Aangepast"
 
-msgid "Family %1"
-msgstr "Familie %1"
-
 msgid "Konway needs hardware-accelerated graphics (OpenGL or Vulkan), but Plasma is using software rendering on this system."
 msgstr "Konway heeft hardwareversnelde weergave nodig (OpenGL of Vulkan), maar Plasma gebruikt op dit systeem softwarerendering."
+
+msgctxt "palette that follows the colors of the desktop"
+msgid "System"
+msgstr "Systeem"
+
+msgid "Show All %1 Palettes"
+msgstr "Alle %1 paletten tonen"
+
+msgid "Show Fewer"
+msgstr "Minder tonen"
 
 msgid "Hide Live Preview"
 msgstr "Voorbeeld verbergen"
@@ -381,12 +391,6 @@ msgstr "Uiterlijk"
 
 msgid "Colors"
 msgstr "Kleuren"
-
-msgid "Show All %1 Palettes"
-msgstr "Alle %1 paletten tonen"
-
-msgid "Show Fewer"
-msgstr "Minder tonen"
 
 msgid "Your own colors"
 msgstr "Uw eigen kleuren"

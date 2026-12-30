@@ -17,17 +17,27 @@ msgstr "Faceți clic pe o culoare sau scrieți codul ei hexazecimal."
 msgid "The three families take colors that fit the look."
 msgstr "Cele trei familii primesc culori potrivite cu aspectul."
 
+msgid "Family %1"
+msgstr "Familia %1"
+
 msgid "Automatic"
 msgstr "Automat"
 
 msgid "Custom"
 msgstr "Personalizat"
 
-msgid "Family %1"
-msgstr "Familia %1"
-
 msgid "Konway needs hardware-accelerated graphics (OpenGL or Vulkan), but Plasma is using software rendering on this system."
 msgstr "Konway are nevoie de grafică accelerată hardware (OpenGL sau Vulkan), dar pe acest sistem Plasma folosește randarea software."
+
+msgctxt "palette that follows the colors of the desktop"
+msgid "System"
+msgstr "Sistem"
+
+msgid "Show All %1 Palettes"
+msgstr "Arată toate cele %1 palete"
+
+msgid "Show Fewer"
+msgstr "Arată mai puține"
 
 msgid "Hide Live Preview"
 msgstr "Ascunde previzualizarea"
@@ -381,12 +391,6 @@ msgstr "Aspect"
 
 msgid "Colors"
 msgstr "Culori"
-
-msgid "Show All %1 Palettes"
-msgstr "Arată toate cele %1 palete"
-
-msgid "Show Fewer"
-msgstr "Arată mai puține"
 
 msgid "Your own colors"
 msgstr "Culorile dumneavoastră"

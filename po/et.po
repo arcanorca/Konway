@@ -17,17 +17,27 @@ msgstr "Klõpsa värvil või kirjuta selle kuueteistkümnendkood."
 msgid "The three families take colors that fit the look."
 msgstr "Kolm peret saavad värvid, mis sobivad välimusega."
 
+msgid "Family %1"
+msgstr "Pere %1"
+
 msgid "Automatic"
 msgstr "Automaatne"
 
 msgid "Custom"
 msgstr "Kohandatud"
 
-msgid "Family %1"
-msgstr "Pere %1"
-
 msgid "Konway needs hardware-accelerated graphics (OpenGL or Vulkan), but Plasma is using software rendering on this system."
 msgstr "Konway vajab riistvaraliselt kiirendatud graafikat (OpenGL või Vulkan), aga Plasma kasutab selles süsteemis tarkvaralist renderdamist."
+
+msgctxt "palette that follows the colors of the desktop"
+msgid "System"
+msgstr "Süsteem"
+
+msgid "Show All %1 Palettes"
+msgstr "Näita kõiki %1 paletti"
+
+msgid "Show Fewer"
+msgstr "Näita vähem"
 
 msgid "Hide Live Preview"
 msgstr "Peida eelvaatlus"
@@ -381,12 +391,6 @@ msgstr "Välimus"
 
 msgid "Colors"
 msgstr "Värvid"
-
-msgid "Show All %1 Palettes"
-msgstr "Näita kõiki %1 paletti"
-
-msgid "Show Fewer"
-msgstr "Näita vähem"
 
 msgid "Your own colors"
 msgstr "Sinu enda värvid"

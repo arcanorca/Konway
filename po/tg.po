@@ -17,17 +17,27 @@ msgstr "Ба ранг пахш кунед ё рамзи шонздаҳии он�
 msgid "The three families take colors that fit the look."
 msgstr "Се оила рангҳои ба намуд мувофиқро мегиранд."
 
+msgid "Family %1"
+msgstr "Оилаи %1"
+
 msgid "Automatic"
 msgstr "Худкор"
 
 msgid "Custom"
 msgstr "Фармоишӣ"
 
-msgid "Family %1"
-msgstr "Оилаи %1"
-
 msgid "Konway needs hardware-accelerated graphics (OpenGL or Vulkan), but Plasma is using software rendering on this system."
 msgstr "Konway графикаи шитобонидашудаи сахтафзорӣ (OpenGL ё Vulkan)-ро талаб мекунад, аммо Plasma дар ин система тасвири нармафзориро истифода мебарад."
+
+msgctxt "palette that follows the colors of the desktop"
+msgid "System"
+msgstr "Система"
+
+msgid "Show All %1 Palettes"
+msgstr "Нишон додани ҳамаи %1 палитра"
+
+msgid "Show Fewer"
+msgstr "Камтар нишон додан"
 
 msgid "Hide Live Preview"
 msgstr "Пинҳон кардани пешнамоиш"
@@ -381,12 +391,6 @@ msgstr "Намуд"
 
 msgid "Colors"
 msgstr "Рангҳо"
-
-msgid "Show All %1 Palettes"
-msgstr "Нишон додани ҳамаи %1 палитра"
-
-msgid "Show Fewer"
-msgstr "Камтар нишон додан"
 
 msgid "Your own colors"
 msgstr "Рангҳои худи шумо"

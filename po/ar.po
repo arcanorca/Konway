@@ -17,17 +17,27 @@ msgstr "انقر على لون أو اكتب رمزه السداسي العشر�
 msgid "The three families take colors that fit the look."
 msgstr "تأخذ العائلات الثلاث ألوانًا تناسب المظهر."
 
+msgid "Family %1"
+msgstr "العائلة %1"
+
 msgid "Automatic"
 msgstr "تلقائي"
 
 msgid "Custom"
 msgstr "مخصص"
 
-msgid "Family %1"
-msgstr "العائلة %1"
-
 msgid "Konway needs hardware-accelerated graphics (OpenGL or Vulkan), but Plasma is using software rendering on this system."
 msgstr "يحتاج Konway إلى رسوميات مسرَّعة عتاديًا (OpenGL أو Vulkan)، لكن بلازما يستخدم التصيير البرمجي على هذا النظام."
+
+msgctxt "palette that follows the colors of the desktop"
+msgid "System"
+msgstr "النظام"
+
+msgid "Show All %1 Palettes"
+msgstr "أظهر كل اللوحات (%1)"
+
+msgid "Show Fewer"
+msgstr "أظهر أقل"
 
 msgid "Hide Live Preview"
 msgstr "أخفِ المعاينة"
@@ -381,12 +391,6 @@ msgstr "المظهر"
 
 msgid "Colors"
 msgstr "الألوان"
-
-msgid "Show All %1 Palettes"
-msgstr "أظهر كل اللوحات (%1)"
-
-msgid "Show Fewer"
-msgstr "أظهر أقل"
 
 msgid "Your own colors"
 msgstr "ألوانك الخاصة"

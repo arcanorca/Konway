@@ -17,17 +17,27 @@ msgstr "Кликните на боју или упишите њен хексад
 msgid "The three families take colors that fit the look."
 msgstr "Три породице добијају боје које одговарају изгледу."
 
+msgid "Family %1"
+msgstr "Породица %1"
+
 msgid "Automatic"
 msgstr "Аутоматски"
 
 msgid "Custom"
 msgstr "Прилагођено"
 
-msgid "Family %1"
-msgstr "Породица %1"
-
 msgid "Konway needs hardware-accelerated graphics (OpenGL or Vulkan), but Plasma is using software rendering on this system."
 msgstr "Konway-у треба хардверски убрзана графика (OpenGL или Vulkan), али Plasma на овом систему користи софтверско исцртавање."
+
+msgctxt "palette that follows the colors of the desktop"
+msgid "System"
+msgstr "Систем"
+
+msgid "Show All %1 Palettes"
+msgstr "Прикажи све палете (%1)"
+
+msgid "Show Fewer"
+msgstr "Прикажи мање"
 
 msgid "Hide Live Preview"
 msgstr "Сакриј преглед"
@@ -381,12 +391,6 @@ msgstr "Изглед"
 
 msgid "Colors"
 msgstr "Боје"
-
-msgid "Show All %1 Palettes"
-msgstr "Прикажи све палете (%1)"
-
-msgid "Show Fewer"
-msgstr "Прикажи мање"
 
 msgid "Your own colors"
 msgstr "Ваше боје"

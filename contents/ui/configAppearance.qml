@@ -191,66 +191,28 @@ PageScroll {
             onClicked: page.showAllPalettes = !page.showAllPalettes
         }
 
-        GridLayout {
+        PaletteGrid {
             visible: page.look === "Flow"
-            Layout.fillWidth: true
-            columns: page.narrow ? 3 : 6
-            columnSpacing: Kirigami.Units.smallSpacing
-            rowSpacing: Kirigami.Units.smallSpacing
-
-            Repeater {
-                model: Object.keys(Looks.flowPalettes)
-                delegate: PaletteSwatch {
-                    required property string modelData
-                    readonly property var set: Looks.flowPalettes[modelData] || Looks.aurora
-                    text: modelData
-                    bgColor: set.ground
-                    colors: set.lights
-                    selected: page.cfg.cfg_flowPalette === modelData
-                    onClicked: page.cfg.cfg_flowPalette = modelData
-                }
-            }
-
-            PaletteSwatch {
-                readonly property var own: Looks.colorList(page.cfg.cfg_flowColors, page.flowColors.length) || page.flowColors
-                text: L10n.tr("Custom")
-                bgColor: own[0]
-                colors: own.slice(1)
-                selected: page.cfg.cfg_flowPalette === Looks.CUSTOM
-                onClicked: page.useOwn("cfg_flowPalette", "cfg_flowColors", page.flowColors)
-            }
+            look: "Flow"
+            narrow: page.narrow
+            names: page.dyeNames
+            systemColors: page.cfg.systemColors
+            current: page.cfg.cfg_flowPalette
+            ownColors: Looks.colorList(page.cfg.cfg_flowColors, page.flowColors.length) || page.flowColors
+            onPicked: name => page.cfg.cfg_flowPalette = name
+            onOwnPicked: page.useOwn("cfg_flowPalette", "cfg_flowColors", page.flowColors)
         }
 
-        GridLayout {
+        PaletteGrid {
             visible: page.look === "Kilim"
-            Layout.fillWidth: true
-            columns: page.narrow ? 2 : 4
-            columnSpacing: Kirigami.Units.smallSpacing
-            rowSpacing: Kirigami.Units.smallSpacing
-
-            Repeater {
-                model: Object.keys(Looks.kilimDyes)
-                delegate: PaletteSwatch {
-                    required property string modelData
-                    readonly property var set: Looks.kilimDyes[modelData]
-                    text: page.dyeNames[modelData] || modelData
-                    bgColor: set.ground
-                    colors: set.yarns
-                    dots: false
-                    selected: page.cfg.cfg_kilimDye === modelData
-                    onClicked: page.cfg.cfg_kilimDye = modelData
-                }
-            }
-
-            PaletteSwatch {
-                readonly property var own: Looks.colorList(page.cfg.cfg_kilimColors, page.kilimColors.length) || page.kilimColors
-                text: L10n.tr("Custom")
-                bgColor: own[0]
-                colors: own.slice(1)
-                dots: false
-                selected: page.cfg.cfg_kilimDye === Looks.CUSTOM
-                onClicked: page.useOwn("cfg_kilimDye", "cfg_kilimColors", page.kilimColors)
-            }
+            look: "Kilim"
+            narrow: page.narrow
+            names: page.dyeNames
+            systemColors: page.cfg.systemColors
+            current: page.cfg.cfg_kilimDye
+            ownColors: Looks.colorList(page.cfg.cfg_kilimColors, page.kilimColors.length) || page.kilimColors
+            onPicked: name => page.cfg.cfg_kilimDye = name
+            onOwnPicked: page.useOwn("cfg_kilimDye", "cfg_kilimColors", page.kilimColors)
         }
 
         SettingRow {

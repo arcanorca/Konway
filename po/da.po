@@ -17,17 +17,27 @@ msgstr "Klik på en farve, eller skriv dens hexkode."
 msgid "The three families take colors that fit the look."
 msgstr "De tre familier får farver, der passer til udseendet."
 
+msgid "Family %1"
+msgstr "Familie %1"
+
 msgid "Automatic"
 msgstr "Automatisk"
 
 msgid "Custom"
 msgstr "Tilpasset"
 
-msgid "Family %1"
-msgstr "Familie %1"
-
 msgid "Konway needs hardware-accelerated graphics (OpenGL or Vulkan), but Plasma is using software rendering on this system."
 msgstr "Konway kræver hardwareaccelereret grafik (OpenGL eller Vulkan), men Plasma bruger softwarerendering på dette system."
+
+msgctxt "palette that follows the colors of the desktop"
+msgid "System"
+msgstr "System"
+
+msgid "Show All %1 Palettes"
+msgstr "Vis alle %1 paletter"
+
+msgid "Show Fewer"
+msgstr "Vis færre"
 
 msgid "Hide Live Preview"
 msgstr "Skjul forhåndsvisning"
@@ -381,12 +391,6 @@ msgstr "Udseende"
 
 msgid "Colors"
 msgstr "Farver"
-
-msgid "Show All %1 Palettes"
-msgstr "Vis alle %1 paletter"
-
-msgid "Show Fewer"
-msgstr "Vis færre"
 
 msgid "Your own colors"
 msgstr "Dine egne farver"

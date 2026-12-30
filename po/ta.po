@@ -17,17 +17,27 @@ msgstr "ஒரு நிறத்தைச் சொடுக்கவும் 
 msgid "The three families take colors that fit the look."
 msgstr "மூன்று குடும்பங்களும் தோற்றத்துக்குப் பொருந்தும் நிறங்களைப் பெறும்."
 
+msgid "Family %1"
+msgstr "குடும்பம் %1"
+
 msgid "Automatic"
 msgstr "தானியங்கி"
 
 msgid "Custom"
 msgstr "தனிப்பயன்"
 
-msgid "Family %1"
-msgstr "குடும்பம் %1"
-
 msgid "Konway needs hardware-accelerated graphics (OpenGL or Vulkan), but Plasma is using software rendering on this system."
 msgstr "Konway-க்கு வன்பொருள் முடுக்கம் உள்ள வரைகலை (OpenGL அல்லது Vulkan) தேவை, ஆனால் இந்தக் கணினியில் பிளாஸ்மா மென்பொருள் வரைதலைப் பயன்படுத்துகிறது."
+
+msgctxt "palette that follows the colors of the desktop"
+msgid "System"
+msgstr "கணினி"
+
+msgid "Show All %1 Palettes"
+msgstr "அனைத்து %1 நிறத்தட்டுகளையும் காட்டு"
+
+msgid "Show Fewer"
+msgstr "குறைவாகக் காட்டு"
 
 msgid "Hide Live Preview"
 msgstr "முன்தோற்றத்தை மறை"
@@ -381,12 +391,6 @@ msgstr "பாணி"
 
 msgid "Colors"
 msgstr "நிறங்கள்"
-
-msgid "Show All %1 Palettes"
-msgstr "அனைத்து %1 நிறத்தட்டுகளையும் காட்டு"
-
-msgid "Show Fewer"
-msgstr "குறைவாகக் காட்டு"
 
 msgid "Your own colors"
 msgstr "உங்கள் சொந்த நிறங்கள்"

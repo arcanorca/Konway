@@ -17,17 +17,27 @@ msgstr "Smelltu á lit eða sláðu inn sextándakóða hans."
 msgid "The three families take colors that fit the look."
 msgstr "Fjölskyldurnar þrjár fá liti sem passa við útlitið."
 
+msgid "Family %1"
+msgstr "Fjölskylda %1"
+
 msgid "Automatic"
 msgstr "Sjálfvirkt"
 
 msgid "Custom"
 msgstr "Sérsniðið"
 
-msgid "Family %1"
-msgstr "Fjölskylda %1"
-
 msgid "Konway needs hardware-accelerated graphics (OpenGL or Vulkan), but Plasma is using software rendering on this system."
 msgstr "Konway þarf vélbúnaðarhraðaða grafík (OpenGL eða Vulkan), en Plasma notar hugbúnaðarmyndgerð á þessu kerfi."
+
+msgctxt "palette that follows the colors of the desktop"
+msgid "System"
+msgstr "Kerfi"
+
+msgid "Show All %1 Palettes"
+msgstr "Sýna öll %1 litaspjöldin"
+
+msgid "Show Fewer"
+msgstr "Sýna færri"
 
 msgid "Hide Live Preview"
 msgstr "Fela forskoðun"
@@ -381,12 +391,6 @@ msgstr "Útlit"
 
 msgid "Colors"
 msgstr "Litir"
-
-msgid "Show All %1 Palettes"
-msgstr "Sýna öll %1 litaspjöldin"
-
-msgid "Show Fewer"
-msgstr "Sýna færri"
 
 msgid "Your own colors"
 msgstr "Þínir eigin litir"

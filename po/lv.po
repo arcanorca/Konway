@@ -17,17 +17,27 @@ msgstr "Noklikšķiniet uz krāsas vai ierakstiet tās heksadecimālo kodu."
 msgid "The three families take colors that fit the look."
 msgstr "Trīs ģimenes iegūst izskatam piemērotas krāsas."
 
+msgid "Family %1"
+msgstr "%1. ģimene"
+
 msgid "Automatic"
 msgstr "Automātiski"
 
 msgid "Custom"
 msgstr "Pielāgots"
 
-msgid "Family %1"
-msgstr "%1. ģimene"
-
 msgid "Konway needs hardware-accelerated graphics (OpenGL or Vulkan), but Plasma is using software rendering on this system."
 msgstr "Konway nepieciešama aparatūras paātrināta grafika (OpenGL vai Vulkan), bet Plasma šajā sistēmā izmanto programmatūras renderēšanu."
+
+msgctxt "palette that follows the colors of the desktop"
+msgid "System"
+msgstr "Sistēma"
+
+msgid "Show All %1 Palettes"
+msgstr "Rādīt visas paletes (%1)"
+
+msgid "Show Fewer"
+msgstr "Rādīt mazāk"
 
 msgid "Hide Live Preview"
 msgstr "Paslēpt priekšskatījumu"
@@ -381,12 +391,6 @@ msgstr "Izskats"
 
 msgid "Colors"
 msgstr "Krāsas"
-
-msgid "Show All %1 Palettes"
-msgstr "Rādīt visas paletes (%1)"
-
-msgid "Show Fewer"
-msgstr "Rādīt mazāk"
 
 msgid "Your own colors"
 msgstr "Jūsu krāsas"
