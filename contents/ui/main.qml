@@ -47,8 +47,6 @@ WallpaperItem {
 
     property real randomSeed: 0.0
     property int generation: 0
-    // Drifts through the hues so that seeds planted at the same spot differ over time.
-    readonly property real lineageEpoch: (generation * 0.0137) % 1.0
     property int inactivityCounter: 0
     property int stepsSincePatternInjection: 0
     property int rescueCooldownSteps: 0
@@ -64,8 +62,9 @@ WallpaperItem {
     property int clockRegionW: 0
     property int clockRegionH: 0
     property int clockLastMinuteToken: -1
-    // The clock is a block of cells, see lib/clockFace.js. Its texture holds two times. A new one is painted over the one that is out of
-    // sight, then the looks change from side to side.
+    // The clock is a block of cells, see lib/clockFace.js. Its texture holds two
+    // times: a new one is painted over the one that is out of sight, then the looks change
+    // from side to side.
     property var clockSides: [null, null]
     property int clockSide: 0
     property bool clockTurnPending: false
@@ -210,8 +209,6 @@ WallpaperItem {
     property var activeRule: Rules.parseRule(cfgRuleString)
     property bool lifeRuleActive: activeRule.normalized === Rules.LIFE
     readonly property bool gliderFlies: MiniLife.carriesGlider(activeRule)
-    readonly property vector2d ruleAging: Rules.aging(activeRule)
-    readonly property vector4d ruleFamilies: Rules.families(activeRule)
     // The age and family of cells, for looks and rules that need them.
     readonly property bool trackLineage: livingLook || activeRule.tracked
 
@@ -228,7 +225,6 @@ WallpaperItem {
     property bool tileProbeHealthy: tileProbeFailureStreak < 5
     property bool adaptiveWanted: cfgAutoInject && cfgInjectionStyle !== "Classic"
     property bool adaptiveInjectionActive: adaptiveWanted && tileProbeHealthy
-    property bool classicInjectionActive: cfgAutoInject && !adaptiveInjectionActive
     property real effectiveLiveliness: cfgPhotoSafe ? Math.min(cfgLiveliness, 0.45) : cfgLiveliness
     property int adaptiveTickMs: Math.max(700, Math.min(4000, Math.round(6000 / Math.max(0.5, effectiveTps))))
     property int tileProbeIntervalMs: Math.max(600, Math.min(3000, Math.round(2400 / Math.max(0.5, effectiveTps))))
@@ -378,28 +374,6 @@ WallpaperItem {
             return null;
         }
         return { x: x, y: y };
-    }
-
-    function uniqueCells(cells) {
-        if (!cells || cells.length === 0) {
-            return [];
-        }
-
-        const seen = {};
-        const out = [];
-        for (let i = 0; i < cells.length; ++i) {
-            const mapped = projectCellToGrid(cells[i].x, cells[i].y, "round", "discard");
-            if (!mapped) {
-                continue;
-            }
-            const key = cellKey(mapped.x, mapped.y);
-            if (seen[key]) {
-                continue;
-            }
-            seen[key] = true;
-            out.push(mapped);
-        }
-        return out;
     }
 
     function setClockRegion(x, y, w, h) {
@@ -573,7 +547,7 @@ WallpaperItem {
             if (!allowLarge && Math.max(entry.bboxW || 0, entry.bboxH || 0) > maxSize) {
                 return false;
             }
-            if (Rules.parseRule(entry.rule).normalized !== activeRule.normalized) {
+            if (entry.rule !== activeRule.normalized) {
                 return false;
             }
             return true;
@@ -712,7 +686,7 @@ WallpaperItem {
         for (let i = 0; i < stampCanvas.pendingCells.length; ++i) {
             waiting[cellKey(stampCanvas.pendingCells[i].x, stampCanvas.pendingCells[i].y)] = true;
         }
-        const fresh = uniqueCells(filtered).filter(cell => !waiting[cellKey(cell.x, cell.y)]);
+        const fresh = filtered.filter(cell => !waiting[cellKey(cell.x, cell.y)]);
         stampCanvas.pendingCells = stampCanvas.pendingCells.concat(
             fresh.map(cell => ({ x: cell.x, y: cell.y, seq: stampQueuedSeq })));
         if (clearArea) {
@@ -1245,8 +1219,9 @@ WallpaperItem {
         pendingResetRequested = true;
         pendingResetReason = reason;
         // Let the new world draw itself even while paused.
+        // Counted from here, or an old world would settle, and pause, before the reset.
         worldSettled = false;
-        settleAt = settleGenerations;
+        settleAt = generation + settleGenerations;
         if (canResetNow()) {
             resetTimer.reason = reason;
             resetTimer.restart();
@@ -1275,6 +1250,7 @@ WallpaperItem {
         resetClockState();
 
         generation = 0;
+        settleAt = settleGenerations;
         inactivityCounter = 0;
         stepsSincePatternInjection = 0;
         rescueCooldownSteps = 0;
@@ -1351,32 +1327,25 @@ WallpaperItem {
         color: worldGroundColor
     }
 
-    ShaderEffect {
+    WorldStep {
         id: statePassA
-        visible: false
         width: simGridWidth
         height: simGridHeight
 
-        property variant prevState: stateBTexture
-        property variant stampTexture: stampTexture
-        property vector2d texSize: Qt.vector2d(simGridWidth, simGridHeight)
-        property real density: root.startupCoverage
-        property real randomSeed: root.randomSeed
-        property real wrapEdges: cfgWrapEdges ? 1.0 : 0.0
-        property real seedMode: root.seedModeA ? 1.0 : 0.0
-        property real applyStamp: root.applyStampA ? 1.0 : 0.0
-        property real bornMask: root.activeRule.born
-        property real surviveMask: root.activeRule.survive
-        property vector4d clockRect: Qt.vector4d(clockRegionX, clockRegionY, clockRegionW, clockRegionH)
-        property real clockEnabled: clockModeEnabled && clockRegionValid ? 1.0 : 0.0
-        property real clockPad: clockBarrierPadding
-        property real dyingDecayStep: 1.0 / Math.max(1, effectiveDyingFadeTicks)
-        property real lineage: trackLineage ? 1.0 : 0.0
-        property real lineageEpoch: root.lineageEpoch
-        property vector2d aging: root.ruleAging
-        property vector4d families: root.ruleFamilies
-
-        fragmentShader: Qt.resolvedUrl("../shaders/life_step.frag.qsb")
+        prevState: stateBTexture
+        stampTexture: stampCells
+        seeding: root.seedModeA
+        stamping: root.applyStampA
+        rule: root.activeRule
+        wrap: cfgWrapEdges
+        tracking: trackLineage
+        fadeTicks: effectiveDyingFadeTicks
+        generation: root.generation
+        density: startupCoverage
+        randomSeed: root.randomSeed
+        clockRect: Qt.vector4d(clockRegionX, clockRegionY, clockRegionW, clockRegionH)
+        clockEnabled: clockModeEnabled && clockRegionValid ? 1.0 : 0.0
+        clockPad: clockBarrierPadding
     }
 
     ShaderEffectSource {
@@ -1390,32 +1359,25 @@ WallpaperItem {
         textureSize: Qt.size(simGridWidth, simGridHeight)
     }
 
-    ShaderEffect {
+    WorldStep {
         id: statePassB
-        visible: false
         width: simGridWidth
         height: simGridHeight
 
-        property variant prevState: stateATexture
-        property variant stampTexture: stampTexture
-        property vector2d texSize: Qt.vector2d(simGridWidth, simGridHeight)
-        property real density: root.startupCoverage
-        property real randomSeed: root.randomSeed
-        property real wrapEdges: cfgWrapEdges ? 1.0 : 0.0
-        property real seedMode: root.seedModeB ? 1.0 : 0.0
-        property real applyStamp: root.applyStampB ? 1.0 : 0.0
-        property real bornMask: root.activeRule.born
-        property real surviveMask: root.activeRule.survive
-        property vector4d clockRect: Qt.vector4d(clockRegionX, clockRegionY, clockRegionW, clockRegionH)
-        property real clockEnabled: clockModeEnabled && clockRegionValid ? 1.0 : 0.0
-        property real clockPad: clockBarrierPadding
-        property real dyingDecayStep: 1.0 / Math.max(1, effectiveDyingFadeTicks)
-        property real lineage: trackLineage ? 1.0 : 0.0
-        property real lineageEpoch: root.lineageEpoch
-        property vector2d aging: root.ruleAging
-        property vector4d families: root.ruleFamilies
-
-        fragmentShader: Qt.resolvedUrl("../shaders/life_step.frag.qsb")
+        prevState: stateATexture
+        stampTexture: stampCells
+        seeding: root.seedModeB
+        stamping: root.applyStampB
+        rule: root.activeRule
+        wrap: cfgWrapEdges
+        tracking: trackLineage
+        fadeTicks: effectiveDyingFadeTicks
+        generation: root.generation
+        density: startupCoverage
+        randomSeed: root.randomSeed
+        clockRect: Qt.vector4d(clockRegionX, clockRegionY, clockRegionW, clockRegionH)
+        clockEnabled: clockModeEnabled && clockRegionValid ? 1.0 : 0.0
+        clockPad: clockBarrierPadding
     }
 
     ShaderEffectSource {
@@ -1462,13 +1424,13 @@ WallpaperItem {
         }
 
         onPainted: {
-            stampTexture.scheduleUpdate();
+            stampCells.scheduleUpdate();
             root.stampPaintedSeq = Math.max(root.stampPaintedSeq, drawnSeq);
         }
     }
 
     ShaderEffectSource {
-        id: stampTexture
+        id: stampCells
         visible: false
         sourceItem: stampCanvas
         hideSource: true
@@ -1581,28 +1543,26 @@ WallpaperItem {
         }
     }
 
-    ShaderEffect {
-        id: visualizePass
+    ClassicSurface {
+        id: classicSurface
         visible: !livingLook && worldVisible
         anchors.fill: parent
 
-        property variant stateTexture: currentStateIsA ? stateATexture : stateBTexture
-        property variant prevStateTexture: currentStateIsA ? stateBTexture : stateATexture
-        property color aliveColor: cfgAliveColor
-        property color deadColor: cfgDeadColor
-        property color backgroundColor: cfgBackgroundColor
-        property real contrast: cfgPhotoSafe ? cfgSafeContrast : 1.0
-        property real safeMode: cfgPhotoSafe ? 1.0 : 0.0
-        property real safeSaturation: cfgSafeSaturation
-        property real dyingPower: effectiveDyingFadeEnabled ? 0.5 : 0.0
-        property vector2d texSize: Qt.vector2d(simGridWidth, simGridHeight)
-        property real cellShapeMode: cfgCellShape === "Go Board" ? 2.0 : (cfgCellShape === "Circle" ? 1.0 : 0.0)
-        property real goBoardGrid: cfgCellShape === "Go Board" ? 1.0 : 0.0
-        property variant clockTexture: clockCells.texture
-        property vector3d clockTurn: root.clockTurn
-        property vector2d tracked: Rules.drawing(activeRule, effectiveDyingFadeTicks)
-
-        fragmentShader: Qt.resolvedUrl("../shaders/visualize.frag.qsb")
+        stateTexture: currentStateIsA ? stateATexture : stateBTexture
+        prevStateTexture: currentStateIsA ? stateBTexture : stateATexture
+        gridSize: Qt.vector2d(simGridWidth, simGridHeight)
+        rule: activeRule
+        aliveColor: cfgAliveColor
+        deadColor: cfgDeadColor
+        backgroundColor: cfgBackgroundColor
+        cellShape: cfgCellShape
+        fading: effectiveDyingFadeEnabled
+        fadeTicks: effectiveDyingFadeTicks
+        safe: cfgPhotoSafe
+        safeContrast: cfgSafeContrast
+        safeSaturation: cfgSafeSaturation
+        clockTexture: clockCells.texture
+        clockTurn: root.clockTurn
     }
 
     LivingSurface {

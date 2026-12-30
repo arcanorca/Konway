@@ -216,7 +216,9 @@ Bug reports, ideas and patches are welcome in the [issues](https://github.com/ar
 
 - Fixed: drawing with the mouse did nothing on Plasma 6.8.3 and newer. It no longer depends on which clicks the desktop passes on to the wallpaper.
 - Fixed: cells could appear late, or get lost, while the mouse was still moving.
+- Fixed: a paused wallpaper could miss a change of rule or cell size until it ran again.
 - Drawing works on touchscreens ([#5](https://github.com/arcanorca/Konway/issues/5)).
+- The clock is drawn with the cells of each look: woven into the cloth in Kilim, points of light in Flow. Its digits are redrawn in all seven sizes.
 - New rules that never come to rest: Restless Life, Endless Maze, Comets, Waves, and three with rival families, Rival Mazes, Tribes and Ram's Horns. Day & Night, Maze, Lace and Sparks left the cards, because they fill up and freeze or flicker strongly. Their codes still work.
 
 ### 0.3.0

@@ -24,14 +24,16 @@ Rectangle {
 
     property var world: null
     property int generation: 0
-    readonly property int rows: Math.max(1, Math.round(columns * height / Math.max(1, width)))
+    readonly property int rows: Math.max(1, Math.min(columns, Math.round(columns * height / Math.max(1, width))))
 
     color: "#1A1A1A"
     radius: 5
     clip: true
 
     function restart() {
-        if (width < 8 || height < 8) {
+        // While a page is laid out, cards are a few pixels wide for a moment. A world that narrow
+        // would be hundreds of rows tall, and running it ahead stopped the desktop for seconds.
+        if (width < 32 || height < 8) {
             return;
         }
         world = MiniLife.createWorld(columns, rows);
@@ -47,13 +49,14 @@ Rectangle {
         canvas.requestPaint();
     }
 
-    onRowsChanged: restart()
-    onColumnsChanged: restart()
-    onRuleChanged: restart()
-    onPointsChanged: restart()
+    // Several of these change together while a page is laid out. One new world is enough.
+    onRowsChanged: Qt.callLater(restart)
+    onColumnsChanged: Qt.callLater(restart)
+    onRuleChanged: Qt.callLater(restart)
+    onPointsChanged: Qt.callLater(restart)
     onAliveColorChanged: canvas.requestPaint()
     onFamilyColorsChanged: canvas.requestPaint()
-    Component.onCompleted: restart()
+    Component.onCompleted: Qt.callLater(restart)
 
     Timer {
         interval: 1000 / Math.max(0.5, thumb.stepsPerSecond)

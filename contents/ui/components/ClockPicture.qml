@@ -50,28 +50,18 @@ ScreenPicture {
         textureSize: Qt.size(1, 1)
     }
 
-    ShaderEffect {
+    // Its cells are one or two pixels here: too small for round shapes and board lines.
+    ClassicSurface {
         anchors.fill: parent
         visible: picture.look === "Classic"
 
-        property var stateTexture: emptyWorld
-        property var prevStateTexture: emptyWorld
-        property var clockTexture: clockCells.texture
-        property vector3d clockTurn: picture.shown
-        property color aliveColor: picture.inkColor
-        property color deadColor: picture.deadColor
-        property color backgroundColor: picture.screenColor
-        property real contrast: 1.0
-        property real safeMode: 0.0
-        property real safeSaturation: 1.0
-        property real dyingPower: 0.0
-        property vector2d texSize: Qt.vector2d(picture.columns, picture.rows)
-        // Cells are one or two pixels here: too small for round shapes and board lines.
-        property real cellShapeMode: 0.0
-        property real goBoardGrid: 0.0
-        property vector2d tracked: Qt.vector2d(0, 0)
-
-        fragmentShader: Qt.resolvedUrl("../../shaders/visualize.frag.qsb")
+        stateTexture: emptyWorld
+        gridSize: Qt.vector2d(picture.columns, picture.rows)
+        aliveColor: picture.inkColor
+        deadColor: picture.deadColor
+        backgroundColor: picture.screenColor
+        clockTexture: clockCells.texture
+        clockTurn: picture.shown
     }
 
     LivingSurface {

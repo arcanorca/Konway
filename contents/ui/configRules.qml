@@ -328,13 +328,27 @@ PageScroll {
                 font.family: "monospace"
                 text: page.cfg.cfg_ruleString
                 Accessible.name: codeRow.title
+                // The text stays as typed until the user is done: a tidied "/C2" would be gone
+                // before it could become "/C20".
                 onTextEdited: {
                     const parsed = Rules.parseRule(text);
                     if (parsed.valid) {
-                        const cursor = cursorPosition;
                         page.cfg.cfg_ruleString = parsed.normalized;
-                        text = Qt.binding(() => page.cfg.cfg_ruleString);
-                        cursorPosition = Math.min(cursor, text.length);
+                    }
+                }
+                onEditingFinished: {
+                    if (codeRow.valid) {
+                        text = page.cfg.cfg_ruleString;
+                    }
+                }
+
+                Connections {
+                    target: page.cfg
+                    function onCfg_ruleStringChanged() {
+                        const typed = Rules.parseRule(codeField.text);
+                        if (!typed.valid || typed.normalized !== Rules.parseRule(page.cfg.cfg_ruleString).normalized) {
+                            codeField.text = page.cfg.cfg_ruleString;
+                        }
                     }
                 }
             }

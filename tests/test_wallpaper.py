@@ -659,7 +659,8 @@ def test_touch_draws_too():
 
 
 def test_clicks_release_gliders_only_where_they_fly():
-    for rule, cells in (("B3/S23", 5), ("B36/S23", 5), ("B3678/S34678", 1)):
+    for rule, cells in (("B3/S23", 5), ("B36/S23", 5), ("B3678/S34678", 1),
+                        ("B3/S23/F3", 5), ("B2/S/C3", 1), ("B3/S023/F3/T1", 5)):
         world = Wallpaper(ruleString=rule, cursorBrushSize=1)
         world.wait("simulationInitialized && stampApplied")
         world.js("stampClickAt(200, 200)")
@@ -736,6 +737,20 @@ def test_clock_keeps_time_while_paused():
     assert not in_clock(world, world.cells())
 
 
+def test_clock_keeps_its_color_among_families():
+    # The spots below the digits still belong to families, whose colors must not show.
+    world = Wallpaper(ruleString="B3/S1234/C6/L60/F3", dyingFadeEnabled=True,
+                      **{**CLOCK, "aliveColor": FAMILY_RED})
+    world.wait("worldSettled && !clockTurnPending && clockSides[clockSide]")
+    world.hold()
+    world.spin(0.2)
+    ink = clock_cells(world)["ink"]
+    shown = families_and_cells(world)
+    assert {c: 0 for c in ink} == {c: shown[c] for c in in_clock(world, shown)}
+    assert set(shown.values()) == {0, 1, 2}, "the world around the clock lost a family"
+    assert not world.warnings, world.warnings
+
+
 def test_kilim_weaves_the_clock():
     # The digits get the wool relief of the cells around them instead of one flat colour.
     world = Wallpaper(visualStyle="Kilim", smoothMotion=False, **CLOCK)
@@ -749,6 +764,15 @@ def test_kilim_weaves_the_clock():
     assert len(set(shades)) > 30, f"only {len(set(shades))} shades"
     assert sum(shades) / len(shades) > 150, "the digits should be pale yarn"
     assert not world.warnings, world.warnings
+
+
+def test_a_paused_world_can_still_start_over():
+    world = Wallpaper(pauseWhenHidden=True)
+    world.wait("worldSettled && !renderRunning && !framePending")
+    # A generation of the old world, just before the reset, must not count as the new one.
+    assert world.js("[requestReset('test'), runOneStep(), renderRunning][2]")
+    world.wait("!pendingResetRequested && generation < 12")
+    world.wait("worldSettled && !renderRunning")
 
 
 def test_no_categories_means_none():

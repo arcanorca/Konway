@@ -16,10 +16,6 @@ Item {
 
     visible: false
 
-    function repaint() {
-        canvas.requestPaint();
-    }
-
     onSidesChanged: canvas.requestPaint()
 
     Canvas {
