@@ -320,6 +320,61 @@ def test_families_keep_different_colours():
     assert len(hues) >= 3, f"all cells share a yarn: {hues}"
 
 
+def cell_colours(world):
+    from PySide6.QtCore import Qt
+    image = world.image().scaled(COLS, ROWS, mode=Qt.TransformationMode.SmoothTransformation)
+    return [image.pixelColor(x, y) for x in range(COLS) for y in range(ROWS)]
+
+
+def near(colour, code, tolerance):
+    wanted = [int(code[i:i + 2], 16) for i in (1, 3, 5)]
+    return all(abs(a - b) <= tolerance for a, b in zip((colour.red(), colour.green(), colour.blue()), wanted))
+
+
+def test_rival_families_wear_the_chosen_colours_in_every_look():
+    own = ["#ff2020", "#20ff20", "#2020ff"]
+    world = Wallpaper(ruleString="B35678/S012345678/C4/F3/E2/K10", initialDensity=0.8, smoothMotion=False,
+                      familyColors=",".join(own))
+    world.wait("generation > 25")
+    world.hold()
+    for look in ("Classic", "Flow", "Kilim"):
+        world.set(visualStyle=look)
+        world.spin(0.3)
+        image = world.image()
+        middles = [image.pixelColor(x * CELL + 5, y * CELL + 5) for x in range(COLS) for y in range(ROWS)]
+        # Classic mixes in a tenth of the ground, and wool has light and shade.
+        found = [sum(near(c, code, 90 if look == "Kilim" else 30) for c in middles) for code in own]
+        assert min(found) > 60, f"{look}: {found}"
+    assert not world.warnings, world.warnings
+
+
+def test_own_flow_and_kilim_colours_are_drawn():
+    flow = ["#300000", "#00ff00", "#00ff00", "#00ff00", "#00ff00"]
+    for source in ("Place", "Family"):
+        world = Wallpaper(visualStyle="Flow", flowPalette="Custom", flowColors=",".join(flow), smoothMotion=False,
+                          flowColorSource=source, initialDensity=0.7)
+        world.wait("generation > 5")
+        world.hold()
+        image = world.image()
+        middles = [image.pixelColor(x * CELL + 5, y * CELL + 5) for x in range(COLS) for y in range(ROWS)]
+        lit = [c for c in middles if max(c.red(), c.green(), c.blue()) > 200]
+        assert len(lit) > 30 and all(near(c, "#00ff00", 4) for c in lit), source
+        assert sum(near(c, "#300000", 12) for c in middles) > 500, source
+        world.view.close()
+    world = Wallpaper(visualStyle="Kilim", kilimDye="Custom", kilimPattern="Plain", smoothMotion=False, initialDensity=0.7,
+                      kilimColors="#004000" + ",#d020d0" * 5)
+    world.wait("generation > 5")
+    world.hold()
+    colours = cell_colours(world)
+    assert sum(near(c, "#d020d0", 60) for c in colours) > 30
+    assert sum(near(c, "#004000", 30) for c in colours) > 500
+    # Broken lists fall back to the first dye instead of drawing black.
+    world.set(kilimColors="#004000,oops")
+    world.spin(0.3)
+    assert sum(near(c, "#5a1f1b", 30) for c in cell_colours(world)) > 500
+    assert not world.warnings, world.warnings
+
+
 def test_kilim_blinkers_stay_on_the_cloth():
     from PySide6.QtCore import Qt
 

@@ -123,45 +123,6 @@ PageScroll {
     }
 
     SettingGroup {
-        title: L10n.tr("How the world works")
-
-        GridLayout {
-            Layout.fillWidth: true
-            columns: page.narrow ? 1 : 3
-            columnSpacing: Kirigami.Units.largeSpacing * 2
-            rowSpacing: Kirigami.Units.largeSpacing
-
-            RuleScene {
-                Layout.alignment: Qt.AlignTop
-                before: [0, 1, 0, 0, 0, 1, 0, 1, 0]
-                after: 1
-                title: L10n.tr("Birth")
-                text: L10n.tr("The right number of neighbors brings an empty spot to life.")
-            }
-            RuleScene {
-                Layout.alignment: Qt.AlignTop
-                before: [0, 1, 0, 0, 1, 1, 0, 0, 0]
-                after: 1
-                title: L10n.tr("Staying alive")
-                text: L10n.tr("With enough company, a cell lives on.")
-            }
-            RuleScene {
-                Layout.alignment: Qt.AlignTop
-                before: [1, 1, 0, 1, 1, 1, 0, 1, 0]
-                after: 0
-                title: L10n.tr("Dying")
-                text: L10n.tr("Too lonely or too crowded, and it dies.")
-            }
-        }
-
-        QQC2.Label {
-            Layout.fillWidth: true
-            text: L10n.tr("In every step, each cell counts how many of the 8 cells around it are alive. A rule is simply a list of which numbers mean birth and which mean staying alive. The pictures show Classic Life.")
-            wrapMode: Text.WordWrap
-        }
-    }
-
-    SettingGroup {
         title: L10n.tr("Choose a rule")
 
         GridLayout {
@@ -199,6 +160,11 @@ PageScroll {
             }
         }
 
+        FamilyColors {
+            visible: page.rule.families
+            cfg: page.cfg
+        }
+
         Kirigami.Separator {
             Layout.fillWidth: true
         }
@@ -227,6 +193,45 @@ PageScroll {
                 color: page.verdict === "flicker" ? Kirigami.Theme.negativeTextColor : Kirigami.Theme.textColor
                 wrapMode: Text.WordWrap
             }
+        }
+    }
+
+    SettingGroup {
+        title: L10n.tr("How the world works")
+
+        GridLayout {
+            Layout.fillWidth: true
+            columns: page.narrow ? 1 : 3
+            columnSpacing: Kirigami.Units.largeSpacing * 2
+            rowSpacing: Kirigami.Units.largeSpacing
+
+            RuleScene {
+                Layout.alignment: Qt.AlignTop
+                before: [0, 1, 0, 0, 0, 1, 0, 1, 0]
+                after: 1
+                title: L10n.tr("Birth")
+                text: L10n.tr("The right number of neighbors brings an empty spot to life.")
+            }
+            RuleScene {
+                Layout.alignment: Qt.AlignTop
+                before: [0, 1, 0, 0, 1, 1, 0, 0, 0]
+                after: 1
+                title: L10n.tr("Staying alive")
+                text: L10n.tr("With enough company, a cell lives on.")
+            }
+            RuleScene {
+                Layout.alignment: Qt.AlignTop
+                before: [1, 1, 0, 1, 1, 1, 0, 1, 0]
+                after: 0
+                title: L10n.tr("Dying")
+                text: L10n.tr("Too lonely or too crowded, and it dies.")
+            }
+        }
+
+        QQC2.Label {
+            Layout.fillWidth: true
+            text: L10n.tr("In every step, each cell counts how many of the 8 cells around it are alive. A rule is simply a list of which numbers mean birth and which mean staying alive. The pictures show Classic Life.")
+            wrapMode: Text.WordWrap
         }
     }
 

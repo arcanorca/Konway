@@ -8,6 +8,24 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
+msgid "Family colors"
+msgstr "परिवारों के रंग"
+
+msgid "Click a color, or type its hex code."
+msgstr "किसी रंग पर क्लिक करें या उसका हेक्स कोड लिखें।"
+
+msgid "The three families take colors that fit the look."
+msgstr "तीनों परिवार रूप से मेल खाते रंग लेते हैं।"
+
+msgid "Automatic"
+msgstr "स्वचालित"
+
+msgid "Custom"
+msgstr "कस्टम"
+
+msgid "Family %1"
+msgstr "परिवार %1"
+
 msgid "Konway needs hardware-accelerated graphics (OpenGL or Vulkan), but Plasma is using software rendering on this system."
 msgstr "Konway को हार्डवेयर-त्वरित ग्राफ़िक्स (OpenGL या Vulkan) चाहिए, लेकिन इस सिस्टम पर प्लाज़्मा सॉफ़्टवेयर रेंडरिंग इस्तेमाल कर रहा है।"
 
@@ -30,12 +48,12 @@ msgid "Look"
 msgstr "रूप"
 
 msgctxt "@title:tab"
-msgid "Life"
-msgstr "जीवन"
-
-msgctxt "@title:tab"
 msgid "Rules"
 msgstr "नियम"
+
+msgctxt "@title:tab"
+msgid "Life"
+msgstr "जीवन"
 
 msgctxt "@title:tab"
 msgid "Comfort"
@@ -355,8 +373,32 @@ msgctxt "woven pattern"
 msgid "Plain"
 msgstr "सादा"
 
+msgid "Ground"
+msgstr "ज़मीन"
+
 msgid "Look"
 msgstr "रूप"
+
+msgid "Colors"
+msgstr "रंग"
+
+msgid "Show All %1 Palettes"
+msgstr "सभी %1 पैलेट दिखाएँ"
+
+msgid "Show Fewer"
+msgstr "कम दिखाएँ"
+
+msgid "Your own colors"
+msgstr "आपके अपने रंग"
+
+msgid "Empty"
+msgstr "खाली"
+
+msgid "Living"
+msgstr "जीवित"
+
+msgid "Color %1"
+msgstr "रंग %1"
 
 msgid "Color comes from"
 msgstr "रंग कहाँ से आए"
@@ -375,59 +417,11 @@ msgctxt "color comes from"
 msgid "Family"
 msgstr "परिवार"
 
-msgid "Dye"
-msgstr "रंजक"
-
-msgid "The natural dye that sets the ground and yarn colors."
-msgstr "प्राकृतिक रंजक, जो ज़मीन और धागों के रंग तय करता है।"
-
 msgid "Pattern"
 msgstr "नमूना"
 
 msgid "The motif woven into the ground. It stays still while the cells live on top of it."
 msgstr "ज़मीन में बुना हुआ नमूना। यह स्थिर रहता है और कोशिकाएँ इसके ऊपर जीती हैं।"
-
-msgid "Smooth changes"
-msgstr "सहज बदलाव"
-
-msgid "Cells grow and fade instead of switching at once. Turn it off to save power."
-msgstr "कोशिकाएँ एकदम बदलने के बजाय बढ़ती और धुँधली होती हैं। ऊर्जा बचाने के लिए इसे बंद करें।"
-
-msgid "Colors"
-msgstr "रंग"
-
-msgid "Show All %1 Palettes"
-msgstr "सभी %1 पैलेट दिखाएँ"
-
-msgid "Show Fewer"
-msgstr "कम दिखाएँ"
-
-msgid "Your own colors"
-msgstr "आपके अपने रंग"
-
-msgid "Change any of the three to make your own palette."
-msgstr "अपना पैलेट बनाने के लिए तीनों में से कोई भी बदलें।"
-
-msgid "You are using your own palette."
-msgstr "आप अपना पैलेट इस्तेमाल कर रहे हैं।"
-
-msgid "Color of living cells"
-msgstr "जीवित कोशिकाओं का रंग"
-
-msgid "Living"
-msgstr "जीवित"
-
-msgid "Color of empty cells"
-msgstr "खाली कोशिकाओं का रंग"
-
-msgid "Empty"
-msgstr "खाली"
-
-msgid "Color behind the cells"
-msgstr "कोशिकाओं के पीछे का रंग"
-
-msgid "Ground"
-msgstr "ज़मीन"
 
 msgid "Cells"
 msgstr "कोशिकाएँ"
@@ -475,6 +469,12 @@ msgid "%1 step"
 msgid_plural "%1 steps"
 msgstr[0] "%1 कदम"
 msgstr[1] "%1 कदम"
+
+msgid "Smooth changes"
+msgstr "सहज बदलाव"
+
+msgid "Cells grow and fade instead of switching at once. Turn it off to save power."
+msgstr "कोशिकाएँ एकदम बदलने के बजाय बढ़ती और धुँधली होती हैं। ऊर्जा बचाने के लिए इसे बंद करें।"
 
 msgid "Off"
 msgstr "बंद"
@@ -817,6 +817,20 @@ msgstr "शिकारियों से छुई गई कोशिका �
 msgid "New cells on the border between two families join the hunters."
 msgstr "दो परिवारों की सीमा पर जन्मी नई कोशिकाएँ शिकारियों में शामिल हो जाती हैं।"
 
+msgid "Choose a rule"
+msgstr "नियम चुनें"
+
+msgctxt "%1 is the name of a rule"
+msgid "%1 in words"
+msgstr "%1, शब्दों में"
+
+msgid "Your own rule in words"
+msgstr "आपका अपना नियम, शब्दों में"
+
+msgctxt "%1 is a sentence about how a rule behaves"
+msgid "What to expect: %1"
+msgstr "क्या उम्मीद करें: %1"
+
 msgid "How the world works"
 msgstr "दुनिया कैसे चलती है"
 
@@ -840,20 +854,6 @@ msgstr "बहुत अकेली या बहुत भीड़ में 
 
 msgid "In every step, each cell counts how many of the 8 cells around it are alive. A rule is simply a list of which numbers mean birth and which mean staying alive. The pictures show Classic Life."
 msgstr "हर कदम पर हर कोशिका गिनती है कि उसके आसपास की 8 कोशिकाओं में से कितनी जीवित हैं। नियम बस एक सूची है कि कौन-सी संख्याएँ जन्म और कौन-सी जीवित रहना बताती हैं। तस्वीरें क्लासिक जीवन दिखाती हैं।"
-
-msgid "Choose a rule"
-msgstr "नियम चुनें"
-
-msgctxt "%1 is the name of a rule"
-msgid "%1 in words"
-msgstr "%1, शब्दों में"
-
-msgid "Your own rule in words"
-msgstr "आपका अपना नियम, शब्दों में"
-
-msgctxt "%1 is a sentence about how a rule behaves"
-msgid "What to expect: %1"
-msgstr "क्या उम्मीद करें: %1"
 
 msgid "Make your own rule"
 msgstr "अपना नियम बनाएँ"

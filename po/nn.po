@@ -8,6 +8,24 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
+msgid "Family colors"
+msgstr "Fargane til familiane"
+
+msgid "Click a color, or type its hex code."
+msgstr "Klikk på ein farge, eller skriv heksadesimalkoden."
+
+msgid "The three families take colors that fit the look."
+msgstr "Dei tre familiane får fargar som passar til utsjånaden."
+
+msgid "Automatic"
+msgstr "Automatisk"
+
+msgid "Custom"
+msgstr "Tilpassa"
+
+msgid "Family %1"
+msgstr "Familie %1"
+
 msgid "Konway needs hardware-accelerated graphics (OpenGL or Vulkan), but Plasma is using software rendering on this system."
 msgstr "Konway treng maskinvareakselerert grafikk (OpenGL eller Vulkan), men Plasma brukar programvareteikning på dette systemet."
 
@@ -30,12 +48,12 @@ msgid "Look"
 msgstr "Utsjånad"
 
 msgctxt "@title:tab"
-msgid "Life"
-msgstr "Liv"
-
-msgctxt "@title:tab"
 msgid "Rules"
 msgstr "Reglar"
+
+msgctxt "@title:tab"
+msgid "Life"
+msgstr "Liv"
 
 msgctxt "@title:tab"
 msgid "Comfort"
@@ -355,8 +373,32 @@ msgctxt "woven pattern"
 msgid "Plain"
 msgstr "Einsfarga"
 
+msgid "Ground"
+msgstr "Botn"
+
 msgid "Look"
 msgstr "Utsjånad"
+
+msgid "Colors"
+msgstr "Fargar"
+
+msgid "Show All %1 Palettes"
+msgstr "Vis alle %1 palettar"
+
+msgid "Show Fewer"
+msgstr "Vis færre"
+
+msgid "Your own colors"
+msgstr "Dine eigne fargar"
+
+msgid "Empty"
+msgstr "Tomme"
+
+msgid "Living"
+msgstr "Levande"
+
+msgid "Color %1"
+msgstr "Farge %1"
 
 msgid "Color comes from"
 msgstr "Fargen kjem frå"
@@ -375,59 +417,11 @@ msgctxt "color comes from"
 msgid "Family"
 msgstr "Familie"
 
-msgid "Dye"
-msgstr "Fargestoff"
-
-msgid "The natural dye that sets the ground and yarn colors."
-msgstr "Det naturlege fargestoffet som avgjer fargane på botnen og garnet."
-
 msgid "Pattern"
 msgstr "Mønster"
 
 msgid "The motif woven into the ground. It stays still while the cells live on top of it."
 msgstr "Motivet som er vove inn i botnen. Det ligg stille medan cellene lever oppå."
-
-msgid "Smooth changes"
-msgstr "Mjuke endringar"
-
-msgid "Cells grow and fade instead of switching at once. Turn it off to save power."
-msgstr "Celler veks og tonar ut i staden for å skifta med ein gong. Slå det av for å spara straum."
-
-msgid "Colors"
-msgstr "Fargar"
-
-msgid "Show All %1 Palettes"
-msgstr "Vis alle %1 palettar"
-
-msgid "Show Fewer"
-msgstr "Vis færre"
-
-msgid "Your own colors"
-msgstr "Dine eigne fargar"
-
-msgid "Change any of the three to make your own palette."
-msgstr "Endra ein av dei tre for å laga din eigen palett."
-
-msgid "You are using your own palette."
-msgstr "Du brukar din eigen palett."
-
-msgid "Color of living cells"
-msgstr "Farge på levande celler"
-
-msgid "Living"
-msgstr "Levande"
-
-msgid "Color of empty cells"
-msgstr "Farge på tomme celler"
-
-msgid "Empty"
-msgstr "Tomme"
-
-msgid "Color behind the cells"
-msgstr "Farge bak cellene"
-
-msgid "Ground"
-msgstr "Botn"
 
 msgid "Cells"
 msgstr "Celler"
@@ -475,6 +469,12 @@ msgid "%1 step"
 msgid_plural "%1 steps"
 msgstr[0] "%1 steg"
 msgstr[1] "%1 steg"
+
+msgid "Smooth changes"
+msgstr "Mjuke endringar"
+
+msgid "Cells grow and fade instead of switching at once. Turn it off to save power."
+msgstr "Celler veks og tonar ut i staden for å skifta med ein gong. Slå det av for å spara straum."
 
 msgid "Off"
 msgstr "Av"
@@ -817,6 +817,20 @@ msgstr "Ei celle som jegerar rører ved, går over til familien deira."
 msgid "New cells on the border between two families join the hunters."
 msgstr "Nye celler på grensa mellom to familiar sluttar seg til jegerane."
 
+msgid "Choose a rule"
+msgstr "Vel ein regel"
+
+msgctxt "%1 is the name of a rule"
+msgid "%1 in words"
+msgstr "%1 med ord"
+
+msgid "Your own rule in words"
+msgstr "Din eigen regel med ord"
+
+msgctxt "%1 is a sentence about how a rule behaves"
+msgid "What to expect: %1"
+msgstr "Kva du kan venta deg: %1"
+
 msgid "How the world works"
 msgstr "Slik verkar verda"
 
@@ -840,20 +854,6 @@ msgstr "For einsam eller for trongt, og ho døyr."
 
 msgid "In every step, each cell counts how many of the 8 cells around it are alive. A rule is simply a list of which numbers mean birth and which mean staying alive. The pictures show Classic Life."
 msgstr "I kvart steg tel kvar celle kor mange av dei 8 cellene rundt ho som lever. Ein regel er rett og slett ei liste over kva tal som tyder fødsel, og kva tal som tyder overleving. Bileta viser klassisk liv."
-
-msgid "Choose a rule"
-msgstr "Vel ein regel"
-
-msgctxt "%1 is the name of a rule"
-msgid "%1 in words"
-msgstr "%1 med ord"
-
-msgid "Your own rule in words"
-msgstr "Din eigen regel med ord"
-
-msgctxt "%1 is a sentence about how a rule behaves"
-msgid "What to expect: %1"
-msgstr "Kva du kan venta deg: %1"
 
 msgid "Make your own rule"
 msgstr "Lag din eigen regel"

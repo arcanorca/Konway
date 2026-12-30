@@ -8,6 +8,24 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=4; plural=(n%100==1 ? 0 : n%100==2 ? 1 : n%100==3 || n%100==4 ? 2 : 3);\n"
 
+msgid "Family colors"
+msgstr "Barve družin"
+
+msgid "Click a color, or type its hex code."
+msgstr "Kliknite barvo ali vpišite njeno šestnajstiško kodo."
+
+msgid "The three families take colors that fit the look."
+msgstr "Tri družine dobijo barve, ki se ujemajo z videzom."
+
+msgid "Automatic"
+msgstr "Samodejno"
+
+msgid "Custom"
+msgstr "Po meri"
+
+msgid "Family %1"
+msgstr "Družina %1"
+
 msgid "Konway needs hardware-accelerated graphics (OpenGL or Vulkan), but Plasma is using software rendering on this system."
 msgstr "Konway potrebuje strojno pospešeno grafiko (OpenGL ali Vulkan), vendar Plasma v tem sistemu uporablja programsko izrisovanje."
 
@@ -30,12 +48,12 @@ msgid "Look"
 msgstr "Videz"
 
 msgctxt "@title:tab"
-msgid "Life"
-msgstr "Življenje"
-
-msgctxt "@title:tab"
 msgid "Rules"
 msgstr "Pravila"
+
+msgctxt "@title:tab"
+msgid "Life"
+msgstr "Življenje"
 
 msgctxt "@title:tab"
 msgid "Comfort"
@@ -355,8 +373,32 @@ msgctxt "woven pattern"
 msgid "Plain"
 msgstr "Brez vzorca"
 
+msgid "Ground"
+msgstr "Podlaga"
+
 msgid "Look"
 msgstr "Videz"
+
+msgid "Colors"
+msgstr "Barve"
+
+msgid "Show All %1 Palettes"
+msgstr "Pokaži vse palete (%1)"
+
+msgid "Show Fewer"
+msgstr "Pokaži manj"
+
+msgid "Your own colors"
+msgstr "Vaše lastne barve"
+
+msgid "Empty"
+msgstr "Prazne"
+
+msgid "Living"
+msgstr "Žive"
+
+msgid "Color %1"
+msgstr "Barva %1"
 
 msgid "Color comes from"
 msgstr "Barva izvira iz"
@@ -375,59 +417,11 @@ msgctxt "color comes from"
 msgid "Family"
 msgstr "Družine"
 
-msgid "Dye"
-msgstr "Barvilo"
-
-msgid "The natural dye that sets the ground and yarn colors."
-msgstr "Naravno barvilo, ki določa barve podlage in preje."
-
 msgid "Pattern"
 msgstr "Vzorec"
 
 msgid "The motif woven into the ground. It stays still while the cells live on top of it."
 msgstr "Motiv, vtkan v podlago. Miruje, celice pa živijo na njem."
-
-msgid "Smooth changes"
-msgstr "Mehki prehodi"
-
-msgid "Cells grow and fade instead of switching at once. Turn it off to save power."
-msgstr "Celice rastejo in bledijo, namesto da bi se zamenjale naenkrat. Izklopite, da prihranite energijo."
-
-msgid "Colors"
-msgstr "Barve"
-
-msgid "Show All %1 Palettes"
-msgstr "Pokaži vse palete (%1)"
-
-msgid "Show Fewer"
-msgstr "Pokaži manj"
-
-msgid "Your own colors"
-msgstr "Vaše lastne barve"
-
-msgid "Change any of the three to make your own palette."
-msgstr "Spremenite katero koli od treh in ustvarite svojo paleto."
-
-msgid "You are using your own palette."
-msgstr "Uporabljate svojo paleto."
-
-msgid "Color of living cells"
-msgstr "Barva živih celic"
-
-msgid "Living"
-msgstr "Žive"
-
-msgid "Color of empty cells"
-msgstr "Barva praznih celic"
-
-msgid "Empty"
-msgstr "Prazne"
-
-msgid "Color behind the cells"
-msgstr "Barva za celicami"
-
-msgid "Ground"
-msgstr "Podlaga"
 
 msgid "Cells"
 msgstr "Celice"
@@ -477,6 +471,12 @@ msgstr[0] "%1 korak"
 msgstr[1] "%1 koraka"
 msgstr[2] "%1 koraki"
 msgstr[3] "%1 korakov"
+
+msgid "Smooth changes"
+msgstr "Mehki prehodi"
+
+msgid "Cells grow and fade instead of switching at once. Turn it off to save power."
+msgstr "Celice rastejo in bledijo, namesto da bi se zamenjale naenkrat. Izklopite, da prihranite energijo."
 
 msgid "Off"
 msgstr "Izklopljeno"
@@ -821,6 +821,20 @@ msgstr "Celica, ki se je dotaknejo lovci, se pridruži njihovi družini."
 msgid "New cells on the border between two families join the hunters."
 msgstr "Nove celice na meji dveh družin se pridružijo lovcem."
 
+msgid "Choose a rule"
+msgstr "Izberite pravilo"
+
+msgctxt "%1 is the name of a rule"
+msgid "%1 in words"
+msgstr "%1 z besedami"
+
+msgid "Your own rule in words"
+msgstr "Vaše lastno pravilo z besedami"
+
+msgctxt "%1 is a sentence about how a rule behaves"
+msgid "What to expect: %1"
+msgstr "Kaj pričakovati: %1"
+
 msgid "How the world works"
 msgstr "Kako deluje svet"
 
@@ -844,20 +858,6 @@ msgstr "Preveč osamljena ali preveč stisnjena celica umre."
 
 msgid "In every step, each cell counts how many of the 8 cells around it are alive. A rule is simply a list of which numbers mean birth and which mean staying alive. The pictures show Classic Life."
 msgstr "V vsakem koraku vsaka celica prešteje, koliko od 8 celic okoli nje je živih. Pravilo je preprosto seznam, katera števila pomenijo rojstvo in katera preživetje. Slike kažejo klasično življenje."
-
-msgid "Choose a rule"
-msgstr "Izberite pravilo"
-
-msgctxt "%1 is the name of a rule"
-msgid "%1 in words"
-msgstr "%1 z besedami"
-
-msgid "Your own rule in words"
-msgstr "Vaše lastno pravilo z besedami"
-
-msgctxt "%1 is a sentence about how a rule behaves"
-msgid "What to expect: %1"
-msgstr "Kaj pričakovati: %1"
 
 msgid "Make your own rule"
 msgstr "Naredite svoje pravilo"

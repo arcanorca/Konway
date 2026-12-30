@@ -8,6 +8,24 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5);\n"
 
+msgid "Family colors"
+msgstr "ألوان العائلات"
+
+msgid "Click a color, or type its hex code."
+msgstr "انقر على لون أو اكتب رمزه السداسي العشري."
+
+msgid "The three families take colors that fit the look."
+msgstr "تأخذ العائلات الثلاث ألوانًا تناسب المظهر."
+
+msgid "Automatic"
+msgstr "تلقائي"
+
+msgid "Custom"
+msgstr "مخصص"
+
+msgid "Family %1"
+msgstr "العائلة %1"
+
 msgid "Konway needs hardware-accelerated graphics (OpenGL or Vulkan), but Plasma is using software rendering on this system."
 msgstr "يحتاج Konway إلى رسوميات مسرَّعة عتاديًا (OpenGL أو Vulkan)، لكن بلازما يستخدم التصيير البرمجي على هذا النظام."
 
@@ -30,12 +48,12 @@ msgid "Look"
 msgstr "المظهر"
 
 msgctxt "@title:tab"
-msgid "Life"
-msgstr "الحياة"
-
-msgctxt "@title:tab"
 msgid "Rules"
 msgstr "القواعد"
+
+msgctxt "@title:tab"
+msgid "Life"
+msgstr "الحياة"
 
 msgctxt "@title:tab"
 msgid "Comfort"
@@ -355,8 +373,32 @@ msgctxt "woven pattern"
 msgid "Plain"
 msgstr "سادة"
 
+msgid "Ground"
+msgstr "الأرضية"
+
 msgid "Look"
 msgstr "المظهر"
+
+msgid "Colors"
+msgstr "الألوان"
+
+msgid "Show All %1 Palettes"
+msgstr "أظهر كل اللوحات (%1)"
+
+msgid "Show Fewer"
+msgstr "أظهر أقل"
+
+msgid "Your own colors"
+msgstr "ألوانك الخاصة"
+
+msgid "Empty"
+msgstr "فارغة"
+
+msgid "Living"
+msgstr "حية"
+
+msgid "Color %1"
+msgstr "اللون %1"
 
 msgid "Color comes from"
 msgstr "مصدر اللون"
@@ -375,59 +417,11 @@ msgctxt "color comes from"
 msgid "Family"
 msgstr "العائلة"
 
-msgid "Dye"
-msgstr "الصبغة"
-
-msgid "The natural dye that sets the ground and yarn colors."
-msgstr "الصبغة الطبيعية التي تحدد لوني الأرضية والخيوط."
-
 msgid "Pattern"
 msgstr "النقش"
 
 msgid "The motif woven into the ground. It stays still while the cells live on top of it."
 msgstr "الزخرفة المنسوجة في الأرضية. تبقى ساكنة بينما تعيش الخلايا فوقها."
-
-msgid "Smooth changes"
-msgstr "تغيّرات سلسة"
-
-msgid "Cells grow and fade instead of switching at once. Turn it off to save power."
-msgstr "تنمو الخلايا وتتلاشى بدلًا من أن تتبدل دفعة واحدة. عطّله لتوفير الطاقة."
-
-msgid "Colors"
-msgstr "الألوان"
-
-msgid "Show All %1 Palettes"
-msgstr "أظهر كل اللوحات (%1)"
-
-msgid "Show Fewer"
-msgstr "أظهر أقل"
-
-msgid "Your own colors"
-msgstr "ألوانك الخاصة"
-
-msgid "Change any of the three to make your own palette."
-msgstr "غيّر أيًا من الثلاثة لتصنع لوحتك الخاصة."
-
-msgid "You are using your own palette."
-msgstr "أنت تستخدم لوحتك الخاصة."
-
-msgid "Color of living cells"
-msgstr "لون الخلايا الحية"
-
-msgid "Living"
-msgstr "حية"
-
-msgid "Color of empty cells"
-msgstr "لون الخلايا الفارغة"
-
-msgid "Empty"
-msgstr "فارغة"
-
-msgid "Color behind the cells"
-msgstr "اللون خلف الخلايا"
-
-msgid "Ground"
-msgstr "الأرضية"
 
 msgid "Cells"
 msgstr "الخلايا"
@@ -479,6 +473,12 @@ msgstr[2] "خطوتان (%1)"
 msgstr[3] "%1 خطوات"
 msgstr[4] "%1 خطوة"
 msgstr[5] "%1 خطوة"
+
+msgid "Smooth changes"
+msgstr "تغيّرات سلسة"
+
+msgid "Cells grow and fade instead of switching at once. Turn it off to save power."
+msgstr "تنمو الخلايا وتتلاشى بدلًا من أن تتبدل دفعة واحدة. عطّله لتوفير الطاقة."
 
 msgid "Off"
 msgstr "معطّل"
@@ -825,6 +825,20 @@ msgstr "الخلية التي يلمسها الصيادون تنضم إلى عا
 msgid "New cells on the border between two families join the hunters."
 msgstr "الخلايا الجديدة على الحدود بين عائلتين تنضم إلى الصيادين."
 
+msgid "Choose a rule"
+msgstr "اختر قاعدة"
+
+msgctxt "%1 is the name of a rule"
+msgid "%1 in words"
+msgstr "%1 بالكلمات"
+
+msgid "Your own rule in words"
+msgstr "قاعدتك الخاصة بالكلمات"
+
+msgctxt "%1 is a sentence about how a rule behaves"
+msgid "What to expect: %1"
+msgstr "ما المتوقع: %1"
+
 msgid "How the world works"
 msgstr "كيف يعمل العالم"
 
@@ -848,20 +862,6 @@ msgstr "إذا اشتدت وحدتها أو اشتد الزحام حولها ف�
 
 msgid "In every step, each cell counts how many of the 8 cells around it are alive. A rule is simply a list of which numbers mean birth and which mean staying alive. The pictures show Classic Life."
 msgstr "في كل خطوة تعد كل خلية كم من الخلايا الثماني (8) المحيطة بها حية. والقاعدة ليست إلا قائمة بالأعداد التي تعني الولادة والأعداد التي تعني البقاء. تعرض الصور الحياة الكلاسيكية."
-
-msgid "Choose a rule"
-msgstr "اختر قاعدة"
-
-msgctxt "%1 is the name of a rule"
-msgid "%1 in words"
-msgstr "%1 بالكلمات"
-
-msgid "Your own rule in words"
-msgstr "قاعدتك الخاصة بالكلمات"
-
-msgctxt "%1 is a sentence about how a rule behaves"
-msgid "What to expect: %1"
-msgstr "ما المتوقع: %1"
 
 msgid "Make your own rule"
 msgstr "اصنع قاعدتك الخاصة"

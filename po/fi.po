@@ -8,6 +8,24 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
+msgid "Family colors"
+msgstr "Sukujen värit"
+
+msgid "Click a color, or type its hex code."
+msgstr "Napsauta väriä tai kirjoita sen heksakoodi."
+
+msgid "The three families take colors that fit the look."
+msgstr "Kolme sukua saavat ulkoasuun sopivat värit."
+
+msgid "Automatic"
+msgstr "Automaattinen"
+
+msgid "Custom"
+msgstr "Mukautettu"
+
+msgid "Family %1"
+msgstr "Suku %1"
+
 msgid "Konway needs hardware-accelerated graphics (OpenGL or Vulkan), but Plasma is using software rendering on this system."
 msgstr "Konway tarvitsee laitteistokiihdytetyn grafiikan (OpenGL tai Vulkan), mutta Plasma käyttää tässä järjestelmässä ohjelmistopiirtoa."
 
@@ -30,12 +48,12 @@ msgid "Look"
 msgstr "Ulkoasu"
 
 msgctxt "@title:tab"
-msgid "Life"
-msgstr "Elämä"
-
-msgctxt "@title:tab"
 msgid "Rules"
 msgstr "Säännöt"
+
+msgctxt "@title:tab"
+msgid "Life"
+msgstr "Elämä"
 
 msgctxt "@title:tab"
 msgid "Comfort"
@@ -355,8 +373,32 @@ msgctxt "woven pattern"
 msgid "Plain"
 msgstr "Yksivärinen"
 
+msgid "Ground"
+msgstr "Pohja"
+
 msgid "Look"
 msgstr "Ulkoasu"
+
+msgid "Colors"
+msgstr "Värit"
+
+msgid "Show All %1 Palettes"
+msgstr "Näytä kaikki %1 palettia"
+
+msgid "Show Fewer"
+msgstr "Näytä vähemmän"
+
+msgid "Your own colors"
+msgstr "Omat värisi"
+
+msgid "Empty"
+msgstr "Tyhjä"
+
+msgid "Living"
+msgstr "Elävä"
+
+msgid "Color %1"
+msgstr "Väri %1"
 
 msgid "Color comes from"
 msgstr "Väri tulee"
@@ -375,59 +417,11 @@ msgctxt "color comes from"
 msgid "Family"
 msgstr "Suvusta"
 
-msgid "Dye"
-msgstr "Väriaine"
-
-msgid "The natural dye that sets the ground and yarn colors."
-msgstr "Luonnonväri, joka määrää pohjan ja lankojen värit."
-
 msgid "Pattern"
 msgstr "Kuvio"
 
 msgid "The motif woven into the ground. It stays still while the cells live on top of it."
 msgstr "Pohjaan kudottu kuvio. Se pysyy paikallaan, ja solut elävät sen päällä."
-
-msgid "Smooth changes"
-msgstr "Pehmeät muutokset"
-
-msgid "Cells grow and fade instead of switching at once. Turn it off to save power."
-msgstr "Solut kasvavat ja haalistuvat eivätkä vaihdu kerralla. Säästä virtaa poistamalla käytöstä."
-
-msgid "Colors"
-msgstr "Värit"
-
-msgid "Show All %1 Palettes"
-msgstr "Näytä kaikki %1 palettia"
-
-msgid "Show Fewer"
-msgstr "Näytä vähemmän"
-
-msgid "Your own colors"
-msgstr "Omat värisi"
-
-msgid "Change any of the three to make your own palette."
-msgstr "Luo oma paletti muuttamalla mitä tahansa kolmesta."
-
-msgid "You are using your own palette."
-msgstr "Käytät omaa palettiasi."
-
-msgid "Color of living cells"
-msgstr "Elävien solujen väri"
-
-msgid "Living"
-msgstr "Elävä"
-
-msgid "Color of empty cells"
-msgstr "Tyhjien solujen väri"
-
-msgid "Empty"
-msgstr "Tyhjä"
-
-msgid "Color behind the cells"
-msgstr "Solujen takana oleva väri"
-
-msgid "Ground"
-msgstr "Pohja"
 
 msgid "Cells"
 msgstr "Solut"
@@ -475,6 +469,12 @@ msgid "%1 step"
 msgid_plural "%1 steps"
 msgstr[0] "%1 askel"
 msgstr[1] "%1 askelta"
+
+msgid "Smooth changes"
+msgstr "Pehmeät muutokset"
+
+msgid "Cells grow and fade instead of switching at once. Turn it off to save power."
+msgstr "Solut kasvavat ja haalistuvat eivätkä vaihdu kerralla. Säästä virtaa poistamalla käytöstä."
 
 msgid "Off"
 msgstr "Ei käytössä"
@@ -817,6 +817,20 @@ msgstr "Solu, johon metsästäjät koskevat, liittyy niiden sukuun."
 msgid "New cells on the border between two families join the hunters."
 msgstr "Kahden suvun rajalle syntyvät uudet solut liittyvät metsästäjiin."
 
+msgid "Choose a rule"
+msgstr "Valitse sääntö"
+
+msgctxt "%1 is the name of a rule"
+msgid "%1 in words"
+msgstr "%1 sanoin"
+
+msgid "Your own rule in words"
+msgstr "Oma sääntösi sanoin"
+
+msgctxt "%1 is a sentence about how a rule behaves"
+msgid "What to expect: %1"
+msgstr "Mitä odottaa: %1"
+
 msgid "How the world works"
 msgstr "Miten maailma toimii"
 
@@ -840,20 +854,6 @@ msgstr "Liian yksin tai liian ahtaalla solu kuolee."
 
 msgid "In every step, each cell counts how many of the 8 cells around it are alive. A rule is simply a list of which numbers mean birth and which mean staying alive. The pictures show Classic Life."
 msgstr "Joka askeleella jokainen solu laskee, kuinka moni sen 8 ympäröivästä solusta on elossa. Sääntö on vain luettelo siitä, mitkä luvut merkitsevät syntymää ja mitkä eloonjäämistä. Kuvat esittävät perinteistä elämää."
-
-msgid "Choose a rule"
-msgstr "Valitse sääntö"
-
-msgctxt "%1 is the name of a rule"
-msgid "%1 in words"
-msgstr "%1 sanoin"
-
-msgid "Your own rule in words"
-msgstr "Oma sääntösi sanoin"
-
-msgctxt "%1 is a sentence about how a rule behaves"
-msgid "What to expect: %1"
-msgstr "Mitä odottaa: %1"
 
 msgid "Make your own rule"
 msgstr "Tee oma sääntö"

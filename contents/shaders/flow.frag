@@ -16,6 +16,13 @@ layout(std140, binding = 0) uniform buf {
     float contrast;
     float saturation;
     vec3 clockTurn;
+    // Own colors: how many of the tints count, 0 for all hues. A ground with alpha 0 is not used.
+    float tints;
+    vec4 tint0;
+    vec4 tint1;
+    vec4 tint2;
+    vec4 tint3;
+    vec4 ownGround;
 } ubuf;
 
 layout(binding = 1) uniform sampler2D stateTexture;
@@ -31,10 +38,30 @@ float cellSize(vec4 cell, float ease)
     return cell.g > 0.998 ? 1.0 - ease : 0.0;
 }
 
+vec3 tintAt(float i)
+{
+    float k = mod(i + ubuf.tints, ubuf.tints);
+    return k < 0.5 ? ubuf.tint0.rgb : (k < 1.5 ? ubuf.tint1.rgb : (k < 2.5 ? ubuf.tint2.rgb : ubuf.tint3.rgb));
+}
+
+// The tints in a circle, each pure in the middle of its share. Mixed as light, so that the
+// colors in between stay clear. Same in flow.vert.
+vec3 tintColor(float turns)
+{
+    float x = fract(turns) * ubuf.tints - 0.5;
+    vec3 a = tintAt(floor(x));
+    vec3 b = tintAt(floor(x) + 1.0);
+    return sqrt(mix(a * a, b * b, smoothstep(0.0, 1.0, fract(x))));
+}
+
 // Fourier fit of oklch(0.83, 0.125, hue): same lightness and chroma as the light field.
 vec3 kinColor(float stored)
 {
-    float angle = max(stored * 255.0 - 1.0, 0.0) / 254.0 * 6.2831853;
+    float turns = max(stored * 255.0 - 1.0, 0.0) / 254.0;
+    if (ubuf.tints > 0.5) {
+        return tintColor(turns);
+    }
+    float angle = turns * 6.2831853;
     float c = cos(angle);
     float s = sin(angle);
     return vec3(0.7252, 0.7602, 0.7416)

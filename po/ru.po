@@ -8,6 +8,24 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
 
+msgid "Family colors"
+msgstr "Цвета семей"
+
+msgid "Click a color, or type its hex code."
+msgstr "Нажмите на цвет или введите его шестнадцатеричный код."
+
+msgid "The three families take colors that fit the look."
+msgstr "Три семьи получают цвета, подходящие к облику."
+
+msgid "Automatic"
+msgstr "Автоматически"
+
+msgid "Custom"
+msgstr "Свои"
+
+msgid "Family %1"
+msgstr "Семья %1"
+
 msgid "Konway needs hardware-accelerated graphics (OpenGL or Vulkan), but Plasma is using software rendering on this system."
 msgstr "Для Konway нужна графика с аппаратным ускорением (OpenGL или Vulkan), но Plasma использует в этой системе программную отрисовку."
 
@@ -30,12 +48,12 @@ msgid "Look"
 msgstr "Вид"
 
 msgctxt "@title:tab"
-msgid "Life"
-msgstr "Жизнь"
-
-msgctxt "@title:tab"
 msgid "Rules"
 msgstr "Правила"
+
+msgctxt "@title:tab"
+msgid "Life"
+msgstr "Жизнь"
 
 msgctxt "@title:tab"
 msgid "Comfort"
@@ -355,8 +373,32 @@ msgctxt "woven pattern"
 msgid "Plain"
 msgstr "Без узора"
 
+msgid "Ground"
+msgstr "Основа"
+
 msgid "Look"
 msgstr "Вид"
+
+msgid "Colors"
+msgstr "Цвета"
+
+msgid "Show All %1 Palettes"
+msgstr "Показать все палитры (%1)"
+
+msgid "Show Fewer"
+msgstr "Показать меньше"
+
+msgid "Your own colors"
+msgstr "Ваши собственные цвета"
+
+msgid "Empty"
+msgstr "Пустые"
+
+msgid "Living"
+msgstr "Живые"
+
+msgid "Color %1"
+msgstr "Цвет %1"
 
 msgid "Color comes from"
 msgstr "Цвет определяется"
@@ -375,59 +417,11 @@ msgctxt "color comes from"
 msgid "Family"
 msgstr "Семьёй"
 
-msgid "Dye"
-msgstr "Краситель"
-
-msgid "The natural dye that sets the ground and yarn colors."
-msgstr "Природный краситель, задающий цвета основы и пряжи."
-
 msgid "Pattern"
 msgstr "Узор"
 
 msgid "The motif woven into the ground. It stays still while the cells live on top of it."
 msgstr "Мотив, вытканный на фоне. Он неподвижен, а клетки живут поверх него."
-
-msgid "Smooth changes"
-msgstr "Плавные изменения"
-
-msgid "Cells grow and fade instead of switching at once. Turn it off to save power."
-msgstr "Клетки растут и угасают, а не переключаются сразу. Отключите, чтобы сберечь энергию."
-
-msgid "Colors"
-msgstr "Цвета"
-
-msgid "Show All %1 Palettes"
-msgstr "Показать все палитры (%1)"
-
-msgid "Show Fewer"
-msgstr "Показать меньше"
-
-msgid "Your own colors"
-msgstr "Ваши собственные цвета"
-
-msgid "Change any of the three to make your own palette."
-msgstr "Измените любой из трёх, чтобы создать собственную палитру."
-
-msgid "You are using your own palette."
-msgstr "Вы используете собственную палитру."
-
-msgid "Color of living cells"
-msgstr "Цвет живых клеток"
-
-msgid "Living"
-msgstr "Живые"
-
-msgid "Color of empty cells"
-msgstr "Цвет пустых клеток"
-
-msgid "Empty"
-msgstr "Пустые"
-
-msgid "Color behind the cells"
-msgstr "Цвет позади клеток"
-
-msgid "Ground"
-msgstr "Основа"
 
 msgid "Cells"
 msgstr "Клетки"
@@ -476,6 +470,12 @@ msgid_plural "%1 steps"
 msgstr[0] "%1 шаг"
 msgstr[1] "%1 шага"
 msgstr[2] "%1 шагов"
+
+msgid "Smooth changes"
+msgstr "Плавные изменения"
+
+msgid "Cells grow and fade instead of switching at once. Turn it off to save power."
+msgstr "Клетки растут и угасают, а не переключаются сразу. Отключите, чтобы сберечь энергию."
 
 msgid "Off"
 msgstr "Отключено"
@@ -819,6 +819,20 @@ msgstr "Клетка, которой коснулись охотники, пер
 msgid "New cells on the border between two families join the hunters."
 msgstr "Новые клетки на границе двух семей переходят к охотникам."
 
+msgid "Choose a rule"
+msgstr "Выберите правило"
+
+msgctxt "%1 is the name of a rule"
+msgid "%1 in words"
+msgstr "%1 словами"
+
+msgid "Your own rule in words"
+msgstr "Ваше правило словами"
+
+msgctxt "%1 is a sentence about how a rule behaves"
+msgid "What to expect: %1"
+msgstr "Чего ожидать: %1"
+
 msgid "How the world works"
 msgstr "Как устроен мир"
 
@@ -842,20 +856,6 @@ msgstr "Слишком одиноко или слишком тесно — и к
 
 msgid "In every step, each cell counts how many of the 8 cells around it are alive. A rule is simply a list of which numbers mean birth and which mean staying alive. The pictures show Classic Life."
 msgstr "На каждом шаге каждая клетка считает, сколько из 8 клеток вокруг неё живы. Правило — это просто список чисел, означающих рождение, и чисел, означающих выживание. На картинках показана классическая жизнь."
-
-msgid "Choose a rule"
-msgstr "Выберите правило"
-
-msgctxt "%1 is the name of a rule"
-msgid "%1 in words"
-msgstr "%1 словами"
-
-msgid "Your own rule in words"
-msgstr "Ваше правило словами"
-
-msgctxt "%1 is a sentence about how a rule behaves"
-msgid "What to expect: %1"
-msgstr "Чего ожидать: %1"
 
 msgid "Make your own rule"
 msgstr "Создайте своё правило"

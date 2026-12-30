@@ -8,6 +8,24 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=5; plural=(n==1 ? 0 : n==2 ? 1 : n<7 ? 2 : n<11 ? 3 : 4);\n"
 
+msgid "Family colors"
+msgstr "Dathanna na dteaghlach"
+
+msgid "Click a color, or type its hex code."
+msgstr "Cliceáil ar dhath, nó clóscríobh a chód heicsidheachúlach."
+
+msgid "The three families take colors that fit the look."
+msgstr "Glacann na trí theaghlach dathanna a oireann don chuma."
+
+msgid "Automatic"
+msgstr "Uathoibríoch"
+
+msgid "Custom"
+msgstr "Saincheaptha"
+
+msgid "Family %1"
+msgstr "Teaghlach %1"
+
 msgid "Konway needs hardware-accelerated graphics (OpenGL or Vulkan), but Plasma is using software rendering on this system."
 msgstr "Teastaíonn grafaic luasghéaraithe ag crua-earraí (OpenGL nó Vulkan) ó Konway, ach tá Plasma ag úsáid rindreáil bogearraí ar an gcóras seo."
 
@@ -30,12 +48,12 @@ msgid "Look"
 msgstr "Cuma"
 
 msgctxt "@title:tab"
-msgid "Life"
-msgstr "Beatha"
-
-msgctxt "@title:tab"
 msgid "Rules"
 msgstr "Rialacha"
+
+msgctxt "@title:tab"
+msgid "Life"
+msgstr "Beatha"
 
 msgctxt "@title:tab"
 msgid "Comfort"
@@ -355,8 +373,32 @@ msgctxt "woven pattern"
 msgid "Plain"
 msgstr "Simplí"
 
+msgid "Ground"
+msgstr "Cúlra"
+
 msgid "Look"
 msgstr "Stíl"
+
+msgid "Colors"
+msgstr "Dathanna"
+
+msgid "Show All %1 Palettes"
+msgstr "Taispeáin gach ceann den %1 pailéad"
+
+msgid "Show Fewer"
+msgstr "Taispeáin níos lú"
+
+msgid "Your own colors"
+msgstr "Do dhathanna féin"
+
+msgid "Empty"
+msgstr "Folamh"
+
+msgid "Living"
+msgstr "Beo"
+
+msgid "Color %1"
+msgstr "Dath %1"
 
 msgid "Color comes from"
 msgstr "Foinse an datha"
@@ -375,59 +417,11 @@ msgctxt "color comes from"
 msgid "Family"
 msgstr "Teaghlach"
 
-msgid "Dye"
-msgstr "Ruaim"
-
-msgid "The natural dye that sets the ground and yarn colors."
-msgstr "An ruaim nádúrtha a shocraíonn dathanna an chúlra agus na snáithí."
-
 msgid "Pattern"
 msgstr "Patrún"
 
 msgid "The motif woven into the ground. It stays still while the cells live on top of it."
 msgstr "An móitíf atá fite sa chúlra. Fanann sé socair agus maireann na cealla os a chionn."
-
-msgid "Smooth changes"
-msgstr "Athruithe míne"
-
-msgid "Cells grow and fade instead of switching at once. Turn it off to save power."
-msgstr "Fásann agus céimníonn cealla seachas athrú de phreab. Múch é seo chun cumhacht a shábháil."
-
-msgid "Colors"
-msgstr "Dathanna"
-
-msgid "Show All %1 Palettes"
-msgstr "Taispeáin gach ceann den %1 pailéad"
-
-msgid "Show Fewer"
-msgstr "Taispeáin níos lú"
-
-msgid "Your own colors"
-msgstr "Do dhathanna féin"
-
-msgid "Change any of the three to make your own palette."
-msgstr "Athraigh aon cheann den trí cinn chun do phailéad féin a dhéanamh."
-
-msgid "You are using your own palette."
-msgstr "Tá do phailéad féin in úsáid agat."
-
-msgid "Color of living cells"
-msgstr "Dath na gceall beo"
-
-msgid "Living"
-msgstr "Beo"
-
-msgid "Color of empty cells"
-msgstr "Dath na gceall folamh"
-
-msgid "Empty"
-msgstr "Folamh"
-
-msgid "Color behind the cells"
-msgstr "Dath taobh thiar de na cealla"
-
-msgid "Ground"
-msgstr "Cúlra"
 
 msgid "Cells"
 msgstr "Cealla"
@@ -478,6 +472,12 @@ msgstr[1] "%1 chéim"
 msgstr[2] "%1 chéim"
 msgstr[3] "%1 gcéim"
 msgstr[4] "%1 céim"
+
+msgid "Smooth changes"
+msgstr "Athruithe míne"
+
+msgid "Cells grow and fade instead of switching at once. Turn it off to save power."
+msgstr "Fásann agus céimníonn cealla seachas athrú de phreab. Múch é seo chun cumhacht a shábháil."
 
 msgid "Off"
 msgstr "As"
@@ -823,6 +823,20 @@ msgstr "Téann cill a dteagmhaíonn sealgairí léi isteach ina dteaghlach."
 msgid "New cells on the border between two families join the hunters."
 msgstr "Téann cealla nua ar an teorainn idir dhá theaghlach leis na sealgairí."
 
+msgid "Choose a rule"
+msgstr "Roghnaigh riail"
+
+msgctxt "%1 is the name of a rule"
+msgid "%1 in words"
+msgstr "%1, i bhfocail"
+
+msgid "Your own rule in words"
+msgstr "Do riail féin, i bhfocail"
+
+msgctxt "%1 is a sentence about how a rule behaves"
+msgid "What to expect: %1"
+msgstr "Lena bhfuil súil: %1"
+
 msgid "How the world works"
 msgstr "Conas a oibríonn an domhan"
 
@@ -846,20 +860,6 @@ msgstr "Má tá sí ró-uaigneach nó róphlódaithe, faigheann sí bás."
 
 msgid "In every step, each cell counts how many of the 8 cells around it are alive. A rule is simply a list of which numbers mean birth and which mean staying alive. The pictures show Classic Life."
 msgstr "Ag gach céim, comhaireann gach cill cé mhéad de na 8 gcill timpeall uirthi atá beo. Níl i riail ach an liosta de na líonta a chiallaíonn breith agus na líonta a chiallaíonn marthanas. Taispeánann na pictiúir Beatha chlasaiceach."
-
-msgid "Choose a rule"
-msgstr "Roghnaigh riail"
-
-msgctxt "%1 is the name of a rule"
-msgid "%1 in words"
-msgstr "%1, i bhfocail"
-
-msgid "Your own rule in words"
-msgstr "Do riail féin, i bhfocail"
-
-msgctxt "%1 is a sentence about how a rule behaves"
-msgid "What to expect: %1"
-msgstr "Lena bhfuil súil: %1"
 
 msgid "Make your own rule"
 msgstr "Cum do riail féin"

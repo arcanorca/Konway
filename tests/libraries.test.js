@@ -31,6 +31,7 @@ const miniLife = load("contents/ui/lib/miniLife.js", ["createWorld", "sprinkle",
 const ruleBook = load("contents/ui/lib/ruleBook.js", ["presets", "presetFor"]);
 const presets = load("contents/ui/lib/presets.js", ["defaults", "practicalPresets", "practicalPresetOrder"]);
 const languages = load("contents/ui/lib/languages.js", ["list", "rightToLeft", "codeFor", "systemLanguage"]);
+const looks = load("contents/ui/lib/looks.js", ["hexCode", "colorList", "joinColors", "dyeSet", "flowSet", "chosen", "familyColors", "kilimDyes", "flowPalettes"]);
 const clock = load("contents/ui/lib/clockFace.js", ["sizes", "digitRows", "build", "faceFor", "LINE", "TOOTH", "GAP", "KNOT"]);
 const patterns = load("contents/patterns/patternData.js", ["patternIndex", "patternCellsById"]);
 
@@ -64,6 +65,36 @@ test("rules: invalid text falls back to Life and says so", () => {
         assert.strictEqual(rule.valid, false, String(text));
         assert.strictEqual(rule.normalized, rules.LIFE);
         assert.deepStrictEqual([rule.born, rule.survive], [8, 12]);
+    }
+});
+
+test("looks: own colors are read, tidied and never half used", () => {
+    for (const text of ["#ff8800", "FF8800", " #f80 ", "f80"]) {
+        assert.strictEqual(looks.hexCode(text), "#FF8800", text);
+    }
+    for (const text of ["", "#", "#ff88", "#gg8800", "red", "#ff880000", null, undefined]) {
+        assert.strictEqual(looks.hexCode(text), "", String(text));
+    }
+    const six = "#000001,#000002,#000003,#000004,#000005,#000006";
+    assert.strictEqual(looks.joinColors(looks.colorList(six, 6)), six);
+    assert.strictEqual(looks.colorList(six, 5), null);
+    assert.strictEqual(looks.colorList("#000001,red,#000003", 3), null);
+    assert.deepStrictEqual(looks.dyeSet(looks.chosen("Custom", six)), { ground: "#000001", yarns: six.split(",").slice(1) });
+    assert.strictEqual(looks.dyeSet(looks.chosen("Indigo", six)), looks.kilimDyes.Indigo);
+    assert.strictEqual(looks.dyeSet(looks.chosen("Custom", "broken")), looks.kilimDyes.Madder);
+    assert.deepStrictEqual(looks.flowSet("#000001,#000002,#000003,#000004,#000005"), { ground: "#000001", lights: ["#000002", "#000003", "#000004", "#000005"] });
+    for (const palette of ["Aurora", "", "no such palette"]) {
+        assert.strictEqual(looks.flowSet(palette), null);
+    }
+    for (const style of ["Classic", "Flow", "Kilim"]) {
+        assert.deepStrictEqual(looks.familyColors("#000001,#000002,#000003", style, "Madder", "Aurora", null, null), ["#000001", "#000002", "#000003"]);
+    }
+    // Rival families must be easy to tell apart in every ready-made palette.
+    for (const palette of Object.keys(looks.flowPalettes)) {
+        const channels = looks.familyColors("", "Flow", "Madder", palette, null, null).map((code) => [1, 3, 5].map((i) => parseInt(code.slice(i, i + 2), 16)));
+        for (const [a, b] of [[0, 1], [1, 2], [2, 0]]) {
+            assert.ok(Math.hypot(...channels[a].map((v, i) => v - channels[b][i])) > 70, palette + ": families " + a + " and " + b);
+        }
     }
 });
 

@@ -8,6 +8,24 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
+msgid "Family colors"
+msgstr "家族の色"
+
+msgid "Click a color, or type its hex code."
+msgstr "色をクリックするか、16進コードを入力してください。"
+
+msgid "The three families take colors that fit the look."
+msgstr "三つの家族は外観に合った色になります。"
+
+msgid "Automatic"
+msgstr "自動"
+
+msgid "Custom"
+msgstr "カスタム"
+
+msgid "Family %1"
+msgstr "家族 %1"
+
 msgid "Konway needs hardware-accelerated graphics (OpenGL or Vulkan), but Plasma is using software rendering on this system."
 msgstr "Konway にはハードウェアアクセラレーション対応のグラフィックス (OpenGL または Vulkan) が必要ですが、このシステムの Plasma はソフトウェアレンダリングを使用しています。"
 
@@ -30,12 +48,12 @@ msgid "Look"
 msgstr "外観"
 
 msgctxt "@title:tab"
-msgid "Life"
-msgstr "生命"
-
-msgctxt "@title:tab"
 msgid "Rules"
 msgstr "ルール"
+
+msgctxt "@title:tab"
+msgid "Life"
+msgstr "生命"
 
 msgctxt "@title:tab"
 msgid "Comfort"
@@ -355,8 +373,32 @@ msgctxt "woven pattern"
 msgid "Plain"
 msgstr "無地"
 
+msgid "Ground"
+msgstr "地"
+
 msgid "Look"
 msgstr "外観"
+
+msgid "Colors"
+msgstr "色"
+
+msgid "Show All %1 Palettes"
+msgstr "%1 個のパレットをすべて表示"
+
+msgid "Show Fewer"
+msgstr "表示を減らす"
+
+msgid "Your own colors"
+msgstr "自分の色"
+
+msgid "Empty"
+msgstr "空"
+
+msgid "Living"
+msgstr "生"
+
+msgid "Color %1"
+msgstr "色 %1"
 
 msgid "Color comes from"
 msgstr "色の由来"
@@ -375,59 +417,11 @@ msgctxt "color comes from"
 msgid "Family"
 msgstr "家族"
 
-msgid "Dye"
-msgstr "染料"
-
-msgid "The natural dye that sets the ground and yarn colors."
-msgstr "地と糸の色を決める天然の染料です。"
-
 msgid "Pattern"
 msgstr "模様"
 
 msgid "The motif woven into the ground. It stays still while the cells live on top of it."
 msgstr "地に織り込まれた模様です。模様は動かず、セルはその上で生きます。"
-
-msgid "Smooth changes"
-msgstr "なめらかな変化"
-
-msgid "Cells grow and fade instead of switching at once. Turn it off to save power."
-msgstr "セルは一瞬で切り替わらず、育ったり薄れたりします。オフにすると電力を節約できます。"
-
-msgid "Colors"
-msgstr "色"
-
-msgid "Show All %1 Palettes"
-msgstr "%1 個のパレットをすべて表示"
-
-msgid "Show Fewer"
-msgstr "表示を減らす"
-
-msgid "Your own colors"
-msgstr "自分の色"
-
-msgid "Change any of the three to make your own palette."
-msgstr "3 つのうちどれかを変えると、自分だけのパレットになります。"
-
-msgid "You are using your own palette."
-msgstr "自分のパレットを使用中です。"
-
-msgid "Color of living cells"
-msgstr "生きたセルの色"
-
-msgid "Living"
-msgstr "生"
-
-msgid "Color of empty cells"
-msgstr "空のセルの色"
-
-msgid "Empty"
-msgstr "空"
-
-msgid "Color behind the cells"
-msgstr "セルの後ろの色"
-
-msgid "Ground"
-msgstr "地"
 
 msgid "Cells"
 msgstr "セル"
@@ -474,6 +468,12 @@ msgstr "跡の長さ"
 msgid "%1 step"
 msgid_plural "%1 steps"
 msgstr[0] "%1 ステップ"
+
+msgid "Smooth changes"
+msgstr "なめらかな変化"
+
+msgid "Cells grow and fade instead of switching at once. Turn it off to save power."
+msgstr "セルは一瞬で切り替わらず、育ったり薄れたりします。オフにすると電力を節約できます。"
 
 msgid "Off"
 msgstr "オフ"
@@ -815,6 +815,20 @@ msgstr "狩人に触れられたセルは、狩人の家族になります。"
 msgid "New cells on the border between two families join the hunters."
 msgstr "二つの家族の境目に生まれる新しいセルは、狩人の側に加わります。"
 
+msgid "Choose a rule"
+msgstr "ルールを選ぶ"
+
+msgctxt "%1 is the name of a rule"
+msgid "%1 in words"
+msgstr "言葉で説明: %1"
+
+msgid "Your own rule in words"
+msgstr "あなたのルールを言葉で説明"
+
+msgctxt "%1 is a sentence about how a rule behaves"
+msgid "What to expect: %1"
+msgstr "予想される動き: %1"
+
 msgid "How the world works"
 msgstr "世界のしくみ"
 
@@ -838,20 +852,6 @@ msgstr "孤独すぎても混みすぎても、セルは死にます。"
 
 msgid "In every step, each cell counts how many of the 8 cells around it are alive. A rule is simply a list of which numbers mean birth and which mean staying alive. The pictures show Classic Life."
 msgstr "各ステップで、それぞれのセルが周囲の 8 つのセルのうち生きている数を数えます。ルールとは、どの数が誕生を、どの数が生存を意味するかの一覧にすぎません。絵はクラシックライフの例です。"
-
-msgid "Choose a rule"
-msgstr "ルールを選ぶ"
-
-msgctxt "%1 is the name of a rule"
-msgid "%1 in words"
-msgstr "言葉で説明: %1"
-
-msgid "Your own rule in words"
-msgstr "あなたのルールを言葉で説明"
-
-msgctxt "%1 is a sentence about how a rule behaves"
-msgid "What to expect: %1"
-msgstr "予想される動き: %1"
 
 msgid "Make your own rule"
 msgstr "自分のルールを作る"

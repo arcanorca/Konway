@@ -8,6 +8,24 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
+msgid "Family colors"
+msgstr "Perede värvid"
+
+msgid "Click a color, or type its hex code."
+msgstr "Klõpsa värvil või kirjuta selle kuueteistkümnendkood."
+
+msgid "The three families take colors that fit the look."
+msgstr "Kolm peret saavad värvid, mis sobivad välimusega."
+
+msgid "Automatic"
+msgstr "Automaatne"
+
+msgid "Custom"
+msgstr "Kohandatud"
+
+msgid "Family %1"
+msgstr "Pere %1"
+
 msgid "Konway needs hardware-accelerated graphics (OpenGL or Vulkan), but Plasma is using software rendering on this system."
 msgstr "Konway vajab riistvaraliselt kiirendatud graafikat (OpenGL või Vulkan), aga Plasma kasutab selles süsteemis tarkvaralist renderdamist."
 
@@ -30,12 +48,12 @@ msgid "Look"
 msgstr "Välimus"
 
 msgctxt "@title:tab"
-msgid "Life"
-msgstr "Elu"
-
-msgctxt "@title:tab"
 msgid "Rules"
 msgstr "Reeglid"
+
+msgctxt "@title:tab"
+msgid "Life"
+msgstr "Elu"
 
 msgctxt "@title:tab"
 msgid "Comfort"
@@ -355,8 +373,32 @@ msgctxt "woven pattern"
 msgid "Plain"
 msgstr "Ühevärviline"
 
+msgid "Ground"
+msgstr "Põhi"
+
 msgid "Look"
 msgstr "Välimus"
+
+msgid "Colors"
+msgstr "Värvid"
+
+msgid "Show All %1 Palettes"
+msgstr "Näita kõiki %1 paletti"
+
+msgid "Show Fewer"
+msgstr "Näita vähem"
+
+msgid "Your own colors"
+msgstr "Sinu enda värvid"
+
+msgid "Empty"
+msgstr "Tühi"
+
+msgid "Living"
+msgstr "Elus"
+
+msgid "Color %1"
+msgstr "Värv %1"
 
 msgid "Color comes from"
 msgstr "Värvi allikas"
@@ -375,59 +417,11 @@ msgctxt "color comes from"
 msgid "Family"
 msgstr "Pere"
 
-msgid "Dye"
-msgstr "Värvaine"
-
-msgid "The natural dye that sets the ground and yarn colors."
-msgstr "Looduslik värvaine, mis määrab põhja ja lõngade värvid."
-
 msgid "Pattern"
 msgstr "Muster"
 
 msgid "The motif woven into the ground. It stays still while the cells live on top of it."
 msgstr "Põhja kootud motiiv. See püsib paigal, rakud elavad selle peal."
-
-msgid "Smooth changes"
-msgstr "Sujuvad muutused"
-
-msgid "Cells grow and fade instead of switching at once. Turn it off to save power."
-msgstr "Rakud kasvavad ja hajuvad, selle asemel et korraga vahetuda. Energia säästmiseks lülita välja."
-
-msgid "Colors"
-msgstr "Värvid"
-
-msgid "Show All %1 Palettes"
-msgstr "Näita kõiki %1 paletti"
-
-msgid "Show Fewer"
-msgstr "Näita vähem"
-
-msgid "Your own colors"
-msgstr "Sinu enda värvid"
-
-msgid "Change any of the three to make your own palette."
-msgstr "Muuda mõnda kolmest ja loo oma palett."
-
-msgid "You are using your own palette."
-msgstr "Sa kasutad oma paletti."
-
-msgid "Color of living cells"
-msgstr "Elusate rakkude värv"
-
-msgid "Living"
-msgstr "Elus"
-
-msgid "Color of empty cells"
-msgstr "Tühjade rakkude värv"
-
-msgid "Empty"
-msgstr "Tühi"
-
-msgid "Color behind the cells"
-msgstr "Rakkude taga olev värv"
-
-msgid "Ground"
-msgstr "Põhi"
 
 msgid "Cells"
 msgstr "Rakud"
@@ -475,6 +469,12 @@ msgid "%1 step"
 msgid_plural "%1 steps"
 msgstr[0] "%1 samm"
 msgstr[1] "%1 sammu"
+
+msgid "Smooth changes"
+msgstr "Sujuvad muutused"
+
+msgid "Cells grow and fade instead of switching at once. Turn it off to save power."
+msgstr "Rakud kasvavad ja hajuvad, selle asemel et korraga vahetuda. Energia säästmiseks lülita välja."
 
 msgid "Off"
 msgstr "Väljas"
@@ -817,6 +817,20 @@ msgstr "Küttide puudutatud rakk liitub nende perega."
 msgid "New cells on the border between two families join the hunters."
 msgstr "Kahe pere piiril sündivad uued rakud liituvad küttidega."
 
+msgid "Choose a rule"
+msgstr "Vali reegel"
+
+msgctxt "%1 is the name of a rule"
+msgid "%1 in words"
+msgstr "%1 sõnadega"
+
+msgid "Your own rule in words"
+msgstr "Sinu enda reegel sõnadega"
+
+msgctxt "%1 is a sentence about how a rule behaves"
+msgid "What to expect: %1"
+msgstr "Mida oodata: %1"
+
 msgid "How the world works"
 msgstr "Kuidas maailm toimib"
 
@@ -840,20 +854,6 @@ msgstr "Liiga üksi või liiga kitsas, ja rakk sureb."
 
 msgid "In every step, each cell counts how many of the 8 cells around it are alive. A rule is simply a list of which numbers mean birth and which mean staying alive. The pictures show Classic Life."
 msgstr "Igal sammul loeb iga rakk, mitu teda ümbritsevast 8 rakust on elus. Reegel on lihtsalt loend sellest, millised arvud tähendavad sündi ja millised ellujäämist. Pildid näitavad klassikalist elu."
-
-msgid "Choose a rule"
-msgstr "Vali reegel"
-
-msgctxt "%1 is the name of a rule"
-msgid "%1 in words"
-msgstr "%1 sõnadega"
-
-msgid "Your own rule in words"
-msgstr "Sinu enda reegel sõnadega"
-
-msgctxt "%1 is a sentence about how a rule behaves"
-msgid "What to expect: %1"
-msgstr "Mida oodata: %1"
 
 msgid "Make your own rule"
 msgstr "Tee oma reegel"

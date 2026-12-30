@@ -8,6 +8,24 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
+msgid "Family colors"
+msgstr "குடும்பங்களின் நிறங்கள்"
+
+msgid "Click a color, or type its hex code."
+msgstr "ஒரு நிறத்தைச் சொடுக்கவும் அல்லது அதன் ஹெக்ஸ் குறியீட்டை எழுதவும்."
+
+msgid "The three families take colors that fit the look."
+msgstr "மூன்று குடும்பங்களும் தோற்றத்துக்குப் பொருந்தும் நிறங்களைப் பெறும்."
+
+msgid "Automatic"
+msgstr "தானியங்கி"
+
+msgid "Custom"
+msgstr "தனிப்பயன்"
+
+msgid "Family %1"
+msgstr "குடும்பம் %1"
+
 msgid "Konway needs hardware-accelerated graphics (OpenGL or Vulkan), but Plasma is using software rendering on this system."
 msgstr "Konway-க்கு வன்பொருள் முடுக்கம் உள்ள வரைகலை (OpenGL அல்லது Vulkan) தேவை, ஆனால் இந்தக் கணினியில் பிளாஸ்மா மென்பொருள் வரைதலைப் பயன்படுத்துகிறது."
 
@@ -30,12 +48,12 @@ msgid "Look"
 msgstr "தோற்றம்"
 
 msgctxt "@title:tab"
-msgid "Life"
-msgstr "வாழ்வு"
-
-msgctxt "@title:tab"
 msgid "Rules"
 msgstr "விதிகள்"
+
+msgctxt "@title:tab"
+msgid "Life"
+msgstr "வாழ்வு"
 
 msgctxt "@title:tab"
 msgid "Comfort"
@@ -355,8 +373,32 @@ msgctxt "woven pattern"
 msgid "Plain"
 msgstr "வெறுமை"
 
+msgid "Ground"
+msgstr "தரை"
+
 msgid "Look"
 msgstr "பாணி"
+
+msgid "Colors"
+msgstr "நிறங்கள்"
+
+msgid "Show All %1 Palettes"
+msgstr "அனைத்து %1 நிறத்தட்டுகளையும் காட்டு"
+
+msgid "Show Fewer"
+msgstr "குறைவாகக் காட்டு"
+
+msgid "Your own colors"
+msgstr "உங்கள் சொந்த நிறங்கள்"
+
+msgid "Empty"
+msgstr "காலி"
+
+msgid "Living"
+msgstr "உயிருள்ளவை"
+
+msgid "Color %1"
+msgstr "நிறம் %1"
 
 msgid "Color comes from"
 msgstr "நிறம் எங்கிருந்து"
@@ -375,59 +417,11 @@ msgctxt "color comes from"
 msgid "Family"
 msgstr "குடும்பம்"
 
-msgid "Dye"
-msgstr "சாயம்"
-
-msgid "The natural dye that sets the ground and yarn colors."
-msgstr "தரை, நூல்களின் நிறங்களைத் தீர்மானிக்கும் இயற்கைச் சாயம்."
-
 msgid "Pattern"
 msgstr "கோலம்"
 
 msgid "The motif woven into the ground. It stays still while the cells live on top of it."
 msgstr "தரையில் நெய்யப்பட்ட வடிவம். அது அசையாமல் இருக்கும், செல்கள் அதன் மேல் வாழும்."
-
-msgid "Smooth changes"
-msgstr "மென்மையான மாற்றங்கள்"
-
-msgid "Cells grow and fade instead of switching at once. Turn it off to save power."
-msgstr "செல்கள் சட்டென மாறாமல் வளர்ந்து மங்கும். மின்சாரத்தைச் சேமிக்க இதை அணைக்கவும்."
-
-msgid "Colors"
-msgstr "நிறங்கள்"
-
-msgid "Show All %1 Palettes"
-msgstr "அனைத்து %1 நிறத்தட்டுகளையும் காட்டு"
-
-msgid "Show Fewer"
-msgstr "குறைவாகக் காட்டு"
-
-msgid "Your own colors"
-msgstr "உங்கள் சொந்த நிறங்கள்"
-
-msgid "Change any of the three to make your own palette."
-msgstr "உங்கள் சொந்த நிறத்தட்டை உருவாக்க மூன்றில் எதையும் மாற்றவும்."
-
-msgid "You are using your own palette."
-msgstr "உங்கள் சொந்த நிறத்தட்டைப் பயன்படுத்துகிறீர்கள்."
-
-msgid "Color of living cells"
-msgstr "உயிருள்ள செல்களின் நிறம்"
-
-msgid "Living"
-msgstr "உயிருள்ளவை"
-
-msgid "Color of empty cells"
-msgstr "காலி செல்களின் நிறம்"
-
-msgid "Empty"
-msgstr "காலி"
-
-msgid "Color behind the cells"
-msgstr "செல்களுக்குப் பின்னால் உள்ள நிறம்"
-
-msgid "Ground"
-msgstr "தரை"
 
 msgid "Cells"
 msgstr "செல்கள்"
@@ -475,6 +469,12 @@ msgid "%1 step"
 msgid_plural "%1 steps"
 msgstr[0] "%1 படி"
 msgstr[1] "%1 படிகள்"
+
+msgid "Smooth changes"
+msgstr "மென்மையான மாற்றங்கள்"
+
+msgid "Cells grow and fade instead of switching at once. Turn it off to save power."
+msgstr "செல்கள் சட்டென மாறாமல் வளர்ந்து மங்கும். மின்சாரத்தைச் சேமிக்க இதை அணைக்கவும்."
 
 msgid "Off"
 msgstr "அணை"
@@ -817,6 +817,20 @@ msgstr "வேட்டைக்காரர்கள் தொட்ட செ�
 msgid "New cells on the border between two families join the hunters."
 msgstr "இரு குடும்பங்களின் எல்லையில் பிறக்கும் புதிய செல்கள் வேட்டைக்காரர்களுடன் சேரும்."
 
+msgid "Choose a rule"
+msgstr "விதியைத் தேர்ந்தெடு"
+
+msgctxt "%1 is the name of a rule"
+msgid "%1 in words"
+msgstr "%1, சொற்களில்"
+
+msgid "Your own rule in words"
+msgstr "உங்கள் சொந்த விதி, சொற்களில்"
+
+msgctxt "%1 is a sentence about how a rule behaves"
+msgid "What to expect: %1"
+msgstr "எதிர்பார்க்க வேண்டியது: %1"
+
 msgid "How the world works"
 msgstr "உலகம் எப்படி இயங்குகிறது"
 
@@ -840,20 +854,6 @@ msgstr "மிகத் தனிமையிலோ மிக நெரிசல
 
 msgid "In every step, each cell counts how many of the 8 cells around it are alive. A rule is simply a list of which numbers mean birth and which mean staying alive. The pictures show Classic Life."
 msgstr "ஒவ்வொரு படியிலும், ஒவ்வொரு செல்லும் தன்னைச் சுற்றியுள்ள 8 செல்களில் எத்தனை உயிருடன் உள்ளன என்று எண்ணும். எந்த எண்ணிக்கைகள் பிறப்பு, எவை பிழைத்தல் என்ற பட்டியலே விதி. படங்கள் செம்மை வாழ்வைக் காட்டுகின்றன."
-
-msgid "Choose a rule"
-msgstr "விதியைத் தேர்ந்தெடு"
-
-msgctxt "%1 is the name of a rule"
-msgid "%1 in words"
-msgstr "%1, சொற்களில்"
-
-msgid "Your own rule in words"
-msgstr "உங்கள் சொந்த விதி, சொற்களில்"
-
-msgctxt "%1 is a sentence about how a rule behaves"
-msgid "What to expect: %1"
-msgstr "எதிர்பார்க்க வேண்டியது: %1"
 
 msgid "Make your own rule"
 msgstr "உங்கள் சொந்த விதியை உருவாக்குங்கள்"

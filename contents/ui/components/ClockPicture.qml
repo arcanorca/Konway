@@ -13,7 +13,10 @@ ScreenPicture {
     property int cellSize: 10
     property string look: "Classic"
     property bool colorFromKin: false
+    property string flowPalette: "Aurora"
     property string dye: "Madder"
+    // As in LivingSurface.
+    property var familyColors: []
     property string pattern: "Diamond"
     property color inkColor: "#50C878"
     property color deadColor: screenColor
@@ -71,7 +74,9 @@ ScreenPicture {
         stateTexture: emptyWorld
         gridSize: Qt.vector2d(picture.columns, picture.rows)
         colorFromKin: picture.colorFromKin
+        flowPalette: picture.flowPalette
         dye: picture.dye
+        familyColors: picture.familyColors
         pattern: picture.pattern
         smoothMotion: false
         clockTexture: clockCells.texture

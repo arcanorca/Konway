@@ -8,6 +8,24 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
+msgid "Family colors"
+msgstr "Warna keluarga"
+
+msgid "Click a color, or type its hex code."
+msgstr "Klik sebuah warna atau ketik kode heksnya."
+
+msgid "The three families take colors that fit the look."
+msgstr "Ketiga keluarga memakai warna yang cocok dengan tampilan."
+
+msgid "Automatic"
+msgstr "Otomatis"
+
+msgid "Custom"
+msgstr "Khusus"
+
+msgid "Family %1"
+msgstr "Keluarga %1"
+
 msgid "Konway needs hardware-accelerated graphics (OpenGL or Vulkan), but Plasma is using software rendering on this system."
 msgstr "Konway memerlukan grafis dengan akselerasi perangkat keras (OpenGL atau Vulkan), tetapi Plasma memakai perenderan perangkat lunak di sistem ini."
 
@@ -30,12 +48,12 @@ msgid "Look"
 msgstr "Tampilan"
 
 msgctxt "@title:tab"
-msgid "Life"
-msgstr "Kehidupan"
-
-msgctxt "@title:tab"
 msgid "Rules"
 msgstr "Aturan"
+
+msgctxt "@title:tab"
+msgid "Life"
+msgstr "Kehidupan"
 
 msgctxt "@title:tab"
 msgid "Comfort"
@@ -355,8 +373,32 @@ msgctxt "woven pattern"
 msgid "Plain"
 msgstr "Polos"
 
+msgid "Ground"
+msgstr "Dasar"
+
 msgid "Look"
 msgstr "Tampilan"
+
+msgid "Colors"
+msgstr "Warna"
+
+msgid "Show All %1 Palettes"
+msgstr "Tampilkan Semua %1 Palet"
+
+msgid "Show Fewer"
+msgstr "Tampilkan Lebih Sedikit"
+
+msgid "Your own colors"
+msgstr "Warna Anda sendiri"
+
+msgid "Empty"
+msgstr "Kosong"
+
+msgid "Living"
+msgstr "Hidup"
+
+msgid "Color %1"
+msgstr "Warna %1"
 
 msgid "Color comes from"
 msgstr "Warna berasal dari"
@@ -375,59 +417,11 @@ msgctxt "color comes from"
 msgid "Family"
 msgstr "Keluarga"
 
-msgid "Dye"
-msgstr "Pewarna"
-
-msgid "The natural dye that sets the ground and yarn colors."
-msgstr "Pewarna alami yang menentukan warna dasar dan benang."
-
 msgid "Pattern"
 msgstr "Pola"
 
 msgid "The motif woven into the ground. It stays still while the cells live on top of it."
 msgstr "Motif yang ditenun pada dasar. Motif ini diam, sementara sel hidup di atasnya."
-
-msgid "Smooth changes"
-msgstr "Perubahan halus"
-
-msgid "Cells grow and fade instead of switching at once. Turn it off to save power."
-msgstr "Sel tumbuh dan memudar alih-alih berganti seketika. Matikan untuk menghemat daya."
-
-msgid "Colors"
-msgstr "Warna"
-
-msgid "Show All %1 Palettes"
-msgstr "Tampilkan Semua %1 Palet"
-
-msgid "Show Fewer"
-msgstr "Tampilkan Lebih Sedikit"
-
-msgid "Your own colors"
-msgstr "Warna Anda sendiri"
-
-msgid "Change any of the three to make your own palette."
-msgstr "Ubah salah satu dari ketiganya untuk membuat palet sendiri."
-
-msgid "You are using your own palette."
-msgstr "Anda memakai palet sendiri."
-
-msgid "Color of living cells"
-msgstr "Warna sel hidup"
-
-msgid "Living"
-msgstr "Hidup"
-
-msgid "Color of empty cells"
-msgstr "Warna sel kosong"
-
-msgid "Empty"
-msgstr "Kosong"
-
-msgid "Color behind the cells"
-msgstr "Warna di belakang sel"
-
-msgid "Ground"
-msgstr "Dasar"
 
 msgid "Cells"
 msgstr "Sel"
@@ -474,6 +468,12 @@ msgstr "Panjang jejak"
 msgid "%1 step"
 msgid_plural "%1 steps"
 msgstr[0] "%1 langkah"
+
+msgid "Smooth changes"
+msgstr "Perubahan halus"
+
+msgid "Cells grow and fade instead of switching at once. Turn it off to save power."
+msgstr "Sel tumbuh dan memudar alih-alih berganti seketika. Matikan untuk menghemat daya."
 
 msgid "Off"
 msgstr "Mati"
@@ -815,6 +815,20 @@ msgstr "Sel yang disentuh pemburu bergabung dengan keluarga mereka."
 msgid "New cells on the border between two families join the hunters."
 msgstr "Sel baru di perbatasan dua keluarga bergabung dengan pemburu."
 
+msgid "Choose a rule"
+msgstr "Pilih aturan"
+
+msgctxt "%1 is the name of a rule"
+msgid "%1 in words"
+msgstr "%1 dalam kata-kata"
+
+msgid "Your own rule in words"
+msgstr "Aturan Anda dalam kata-kata"
+
+msgctxt "%1 is a sentence about how a rule behaves"
+msgid "What to expect: %1"
+msgstr "Yang akan terjadi: %1"
+
 msgid "How the world works"
 msgstr "Cara kerja dunia"
 
@@ -838,20 +852,6 @@ msgstr "Terlalu sepi atau terlalu sesak, sel pun mati."
 
 msgid "In every step, each cell counts how many of the 8 cells around it are alive. A rule is simply a list of which numbers mean birth and which mean staying alive. The pictures show Classic Life."
 msgstr "Pada setiap langkah, setiap sel menghitung berapa dari 8 sel di sekelilingnya yang hidup. Aturan hanyalah daftar angka mana yang berarti lahir dan mana yang berarti bertahan hidup. Gambar ini menunjukkan Kehidupan Klasik."
-
-msgid "Choose a rule"
-msgstr "Pilih aturan"
-
-msgctxt "%1 is the name of a rule"
-msgid "%1 in words"
-msgstr "%1 dalam kata-kata"
-
-msgid "Your own rule in words"
-msgstr "Aturan Anda dalam kata-kata"
-
-msgctxt "%1 is a sentence about how a rule behaves"
-msgid "What to expect: %1"
-msgstr "Yang akan terjadi: %1"
 
 msgid "Make your own rule"
 msgstr "Buat aturan sendiri"

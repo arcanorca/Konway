@@ -17,6 +17,24 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
 
+msgid "Family colors"
+msgstr ""
+
+msgid "Click a color, or type its hex code."
+msgstr ""
+
+msgid "The three families take colors that fit the look."
+msgstr ""
+
+msgid "Automatic"
+msgstr ""
+
+msgid "Custom"
+msgstr ""
+
+msgid "Family %1"
+msgstr ""
+
 msgid "Konway needs hardware-accelerated graphics (OpenGL or Vulkan), but Plasma is using software rendering on this system."
 msgstr ""
 
@@ -39,11 +57,11 @@ msgid "Look"
 msgstr ""
 
 msgctxt "@title:tab"
-msgid "Life"
+msgid "Rules"
 msgstr ""
 
 msgctxt "@title:tab"
-msgid "Rules"
+msgid "Life"
 msgstr ""
 
 msgctxt "@title:tab"
@@ -364,7 +382,31 @@ msgctxt "woven pattern"
 msgid "Plain"
 msgstr ""
 
+msgid "Ground"
+msgstr ""
+
 msgid "Look"
+msgstr ""
+
+msgid "Colors"
+msgstr ""
+
+msgid "Show All %1 Palettes"
+msgstr ""
+
+msgid "Show Fewer"
+msgstr ""
+
+msgid "Your own colors"
+msgstr ""
+
+msgid "Empty"
+msgstr ""
+
+msgid "Living"
+msgstr ""
+
+msgid "Color %1"
 msgstr ""
 
 msgid "Color comes from"
@@ -384,58 +426,10 @@ msgctxt "color comes from"
 msgid "Family"
 msgstr ""
 
-msgid "Dye"
-msgstr ""
-
-msgid "The natural dye that sets the ground and yarn colors."
-msgstr ""
-
 msgid "Pattern"
 msgstr ""
 
 msgid "The motif woven into the ground. It stays still while the cells live on top of it."
-msgstr ""
-
-msgid "Smooth changes"
-msgstr ""
-
-msgid "Cells grow and fade instead of switching at once. Turn it off to save power."
-msgstr ""
-
-msgid "Colors"
-msgstr ""
-
-msgid "Show All %1 Palettes"
-msgstr ""
-
-msgid "Show Fewer"
-msgstr ""
-
-msgid "Your own colors"
-msgstr ""
-
-msgid "Change any of the three to make your own palette."
-msgstr ""
-
-msgid "You are using your own palette."
-msgstr ""
-
-msgid "Color of living cells"
-msgstr ""
-
-msgid "Living"
-msgstr ""
-
-msgid "Color of empty cells"
-msgstr ""
-
-msgid "Empty"
-msgstr ""
-
-msgid "Color behind the cells"
-msgstr ""
-
-msgid "Ground"
 msgstr ""
 
 msgid "Cells"
@@ -484,6 +478,12 @@ msgid "%1 step"
 msgid_plural "%1 steps"
 msgstr[0] ""
 msgstr[1] ""
+
+msgid "Smooth changes"
+msgstr ""
+
+msgid "Cells grow and fade instead of switching at once. Turn it off to save power."
+msgstr ""
 
 msgid "Off"
 msgstr ""
@@ -826,6 +826,20 @@ msgstr ""
 msgid "New cells on the border between two families join the hunters."
 msgstr ""
 
+msgid "Choose a rule"
+msgstr ""
+
+msgctxt "%1 is the name of a rule"
+msgid "%1 in words"
+msgstr ""
+
+msgid "Your own rule in words"
+msgstr ""
+
+msgctxt "%1 is a sentence about how a rule behaves"
+msgid "What to expect: %1"
+msgstr ""
+
 msgid "How the world works"
 msgstr ""
 
@@ -848,20 +862,6 @@ msgid "Too lonely or too crowded, and it dies."
 msgstr ""
 
 msgid "In every step, each cell counts how many of the 8 cells around it are alive. A rule is simply a list of which numbers mean birth and which mean staying alive. The pictures show Classic Life."
-msgstr ""
-
-msgid "Choose a rule"
-msgstr ""
-
-msgctxt "%1 is the name of a rule"
-msgid "%1 in words"
-msgstr ""
-
-msgid "Your own rule in words"
-msgstr ""
-
-msgctxt "%1 is a sentence about how a rule behaves"
-msgid "What to expect: %1"
 msgstr ""
 
 msgid "Make your own rule"

@@ -8,6 +8,24 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
+msgid "Family colors"
+msgstr "കുടുംബങ്ങളുടെ നിറങ്ങൾ"
+
+msgid "Click a color, or type its hex code."
+msgstr "ഒരു നിറത്തിൽ ക്ലിക്ക് ചെയ്യുക, അല്ലെങ്കിൽ അതിന്റെ ഹെക്സ് കോഡ് ടൈപ്പ് ചെയ്യുക."
+
+msgid "The three families take colors that fit the look."
+msgstr "മൂന്ന് കുടുംബങ്ങളും രൂപത്തിന് ചേരുന്ന നിറങ്ങൾ എടുക്കുന്നു."
+
+msgid "Automatic"
+msgstr "സ്വയമേവ"
+
+msgid "Custom"
+msgstr "ഇഷ്ടാനുസൃതം"
+
+msgid "Family %1"
+msgstr "കുടുംബം %1"
+
 msgid "Konway needs hardware-accelerated graphics (OpenGL or Vulkan), but Plasma is using software rendering on this system."
 msgstr "Konway-ക്ക് ഹാർഡ്‌വെയർ ത്വരണമുള്ള ഗ്രാഫിക്സ് (OpenGL അല്ലെങ്കിൽ Vulkan) വേണം, പക്ഷേ ഈ സിസ്റ്റത്തിൽ പ്ലാസ്മ സോഫ്റ്റ്‌വെയർ റെൻഡറിങ് ആണ് ഉപയോഗിക്കുന്നത്."
 
@@ -30,12 +48,12 @@ msgid "Look"
 msgstr "രൂപഭാവം"
 
 msgctxt "@title:tab"
-msgid "Life"
-msgstr "ജീവൻ"
-
-msgctxt "@title:tab"
 msgid "Rules"
 msgstr "നിയമങ്ങൾ"
+
+msgctxt "@title:tab"
+msgid "Life"
+msgstr "ജീവൻ"
 
 msgctxt "@title:tab"
 msgid "Comfort"
@@ -355,8 +373,32 @@ msgctxt "woven pattern"
 msgid "Plain"
 msgstr "ലളിതം"
 
+msgid "Ground"
+msgstr "നിലം"
+
 msgid "Look"
 msgstr "ശൈലി"
+
+msgid "Colors"
+msgstr "നിറങ്ങൾ"
+
+msgid "Show All %1 Palettes"
+msgstr "എല്ലാ %1 പാലറ്റുകളും കാണിക്കുക"
+
+msgid "Show Fewer"
+msgstr "കുറച്ചു കാണിക്കുക"
+
+msgid "Your own colors"
+msgstr "നിങ്ങളുടെ സ്വന്തം നിറങ്ങൾ"
+
+msgid "Empty"
+msgstr "ഒഴിഞ്ഞവ"
+
+msgid "Living"
+msgstr "ജീവനുള്ളവ"
+
+msgid "Color %1"
+msgstr "നിറം %1"
 
 msgid "Color comes from"
 msgstr "നിറം എവിടെനിന്ന്"
@@ -375,59 +417,11 @@ msgctxt "color comes from"
 msgid "Family"
 msgstr "കുടുംബം"
 
-msgid "Dye"
-msgstr "ചായം"
-
-msgid "The natural dye that sets the ground and yarn colors."
-msgstr "നിലത്തിന്റെയും നൂലുകളുടെയും നിറം നിശ്ചയിക്കുന്ന പ്രകൃതിദത്ത ചായം."
-
 msgid "Pattern"
 msgstr "ചിത്രപ്പണി"
 
 msgid "The motif woven into the ground. It stays still while the cells live on top of it."
 msgstr "നിലത്തിൽ നെയ്തുചേർത്ത രൂപം. അത് അനങ്ങാതെ നിൽക്കുന്നു, കോശങ്ങൾ അതിനു മുകളിൽ ജീവിക്കുന്നു."
-
-msgid "Smooth changes"
-msgstr "മൃദുവായ മാറ്റങ്ങൾ"
-
-msgid "Cells grow and fade instead of switching at once. Turn it off to save power."
-msgstr "കോശങ്ങൾ പെട്ടെന്നു മാറാതെ വളരുകയും മങ്ങുകയും ചെയ്യുന്നു. ഊർജം ലാഭിക്കാൻ ഇത് ഓഫാക്കുക."
-
-msgid "Colors"
-msgstr "നിറങ്ങൾ"
-
-msgid "Show All %1 Palettes"
-msgstr "എല്ലാ %1 പാലറ്റുകളും കാണിക്കുക"
-
-msgid "Show Fewer"
-msgstr "കുറച്ചു കാണിക്കുക"
-
-msgid "Your own colors"
-msgstr "നിങ്ങളുടെ സ്വന്തം നിറങ്ങൾ"
-
-msgid "Change any of the three to make your own palette."
-msgstr "സ്വന്തം പാലറ്റ് ഉണ്ടാക്കാൻ മൂന്നിൽ ഏതെങ്കിലും മാറ്റുക."
-
-msgid "You are using your own palette."
-msgstr "നിങ്ങൾ സ്വന്തം പാലറ്റ് ഉപയോഗിക്കുന്നു."
-
-msgid "Color of living cells"
-msgstr "ജീവനുള്ള കോശങ്ങളുടെ നിറം"
-
-msgid "Living"
-msgstr "ജീവനുള്ളവ"
-
-msgid "Color of empty cells"
-msgstr "ഒഴിഞ്ഞ കോശങ്ങളുടെ നിറം"
-
-msgid "Empty"
-msgstr "ഒഴിഞ്ഞവ"
-
-msgid "Color behind the cells"
-msgstr "കോശങ്ങൾക്കു പിന്നിലെ നിറം"
-
-msgid "Ground"
-msgstr "നിലം"
 
 msgid "Cells"
 msgstr "കോശങ്ങൾ"
@@ -475,6 +469,12 @@ msgid "%1 step"
 msgid_plural "%1 steps"
 msgstr[0] "%1 ചുവട്"
 msgstr[1] "%1 ചുവടുകൾ"
+
+msgid "Smooth changes"
+msgstr "മൃദുവായ മാറ്റങ്ങൾ"
+
+msgid "Cells grow and fade instead of switching at once. Turn it off to save power."
+msgstr "കോശങ്ങൾ പെട്ടെന്നു മാറാതെ വളരുകയും മങ്ങുകയും ചെയ്യുന്നു. ഊർജം ലാഭിക്കാൻ ഇത് ഓഫാക്കുക."
 
 msgid "Off"
 msgstr "ഓഫ്"
@@ -817,6 +817,20 @@ msgstr "വേട്ടക്കാർ തൊട്ട കോശം അവരു
 msgid "New cells on the border between two families join the hunters."
 msgstr "രണ്ട് കുടുംബങ്ങളുടെ അതിർത്തിയിൽ പിറക്കുന്ന പുതിയ കോശങ്ങൾ വേട്ടക്കാരോടൊപ്പം ചേരുന്നു."
 
+msgid "Choose a rule"
+msgstr "നിയമം തിരഞ്ഞെടുക്കുക"
+
+msgctxt "%1 is the name of a rule"
+msgid "%1 in words"
+msgstr "%1, വാക്കുകളിൽ"
+
+msgid "Your own rule in words"
+msgstr "നിങ്ങളുടെ സ്വന്തം നിയമം, വാക്കുകളിൽ"
+
+msgctxt "%1 is a sentence about how a rule behaves"
+msgid "What to expect: %1"
+msgstr "എന്തു പ്രതീക്ഷിക്കാം: %1"
+
 msgid "How the world works"
 msgstr "ലോകം പ്രവർത്തിക്കുന്നത് എങ്ങനെ"
 
@@ -840,20 +854,6 @@ msgstr "ഒറ്റപ്പെട്ടാലോ തിരക്കേറി�
 
 msgid "In every step, each cell counts how many of the 8 cells around it are alive. A rule is simply a list of which numbers mean birth and which mean staying alive. The pictures show Classic Life."
 msgstr "ഓരോ ചുവടിലും, ഓരോ കോശവും ചുറ്റുമുള്ള 8 കോശങ്ങളിൽ എത്രയെണ്ണം ജീവനോടെയുണ്ടെന്ന് എണ്ണുന്നു. ഏത് എണ്ണങ്ങൾ ജനനം, ഏത് അതിജീവനം എന്ന പട്ടിക മാത്രമാണ് നിയമം. ചിത്രങ്ങൾ ക്ലാസിക് ജീവൻ കാണിക്കുന്നു."
-
-msgid "Choose a rule"
-msgstr "നിയമം തിരഞ്ഞെടുക്കുക"
-
-msgctxt "%1 is the name of a rule"
-msgid "%1 in words"
-msgstr "%1, വാക്കുകളിൽ"
-
-msgid "Your own rule in words"
-msgstr "നിങ്ങളുടെ സ്വന്തം നിയമം, വാക്കുകളിൽ"
-
-msgctxt "%1 is a sentence about how a rule behaves"
-msgid "What to expect: %1"
-msgstr "എന്തു പ്രതീക്ഷിക്കാം: %1"
 
 msgid "Make your own rule"
 msgstr "സ്വന്തം നിയമം ഉണ്ടാക്കുക"

@@ -100,7 +100,9 @@ PageScroll {
                 deadColor: page.cfg.cfg_deadColor
                 look: page.cfg.classicLook ? "Classic" : page.cfg.cfg_visualStyle
                 colorFromKin: page.cfg.cfg_flowColorSource === "Family" || page.cfg.rule.families
-                dye: page.cfg.cfg_kilimDye
+                flowPalette: page.cfg.flowPalette
+                dye: page.cfg.kilimDye
+                familyColors: page.cfg.rule.families ? page.cfg.familyColors : []
                 pattern: page.cfg.cfg_kilimPattern
                 clockScale: page.cfg.cfg_clockScale
                 cellSize: page.cfg.cfg_cellSize * page.cfg.cfg_simDownscale

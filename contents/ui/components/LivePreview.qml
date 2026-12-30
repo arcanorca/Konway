@@ -11,7 +11,9 @@ Rectangle {
 
     property string look: "Classic"
     property bool colorFromKin: false
+    property string flowPalette: "Aurora"
     property string dye: "Madder"
+    property string ownFamilyColors: ""
     property string pattern: "Diamond"
     property bool smoothMotion: true
     property color aliveColor: "#50C878"
@@ -32,7 +34,8 @@ Rectangle {
     property real dim: 0.0
 
     readonly property bool living: look !== "Classic"
-    readonly property var lookColors: Looks.overlayColors(look, dye)
+    readonly property var lookColors: Looks.overlayColors(look, dye, flowPalette)
+    readonly property var familyColors: Looks.familyColors(ownFamilyColors, look, dye, flowPalette, aliveColor, deadColor)
     readonly property bool windowOpen: Window.visibility !== Window.Hidden
     readonly property bool canDraw: GraphicsInfo.api !== GraphicsInfo.Software
     // Tall cells would leave only a few rows, too few for anything to live in, so the
@@ -178,6 +181,7 @@ Rectangle {
             gridSize: Qt.vector2d(preview.gridW, preview.gridH)
             rule: preview.rule
             aliveColor: preview.aliveColor
+            familyColors: preview.familyColors
             deadColor: preview.deadColor
             backgroundColor: preview.groundColor
             cellShape: preview.cellShape
@@ -196,7 +200,9 @@ Rectangle {
             stateTexture: world
             gridSize: Qt.vector2d(preview.gridW, preview.gridH)
             colorFromKin: preview.colorFromKin || preview.rule.families
+            flowPalette: preview.flowPalette
             dye: preview.dye
+            familyColors: preview.rule.families ? preview.familyColors : []
             pattern: preview.pattern
             smoothMotion: preview.smoothMotion
             stepsPerSecond: preview.stepsPerSecond

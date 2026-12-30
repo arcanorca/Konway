@@ -8,6 +8,24 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
+msgid "Family colors"
+msgstr "कुलानां वर्णाः"
+
+msgid "Click a color, or type its hex code."
+msgstr "वर्णं नुदतु अथवा तस्य षोडशाधारसङ्केतं लिखतु।"
+
+msgid "The three families take colors that fit the look."
+msgstr "त्रीणि कुलानि रूपस्य अनुरूपान् वर्णान् गृह्णन्ति।"
+
+msgid "Automatic"
+msgstr "स्वयञ्चालितम्"
+
+msgid "Custom"
+msgstr "स्वेच्छम्"
+
+msgid "Family %1"
+msgstr "कुलम् %1"
+
 msgid "Konway needs hardware-accelerated graphics (OpenGL or Vulkan), but Plasma is using software rendering on this system."
 msgstr "Konway इत्यस्मै यन्त्रांशत्वरितं चित्रणम् (OpenGL वा Vulkan) आवश्यकं, किन्तु अस्मिन् तन्त्रे प्लाज्मा तन्त्रांशचित्रणं प्रयुङ्क्ते।"
 
@@ -30,12 +48,12 @@ msgid "Look"
 msgstr "रूपम्"
 
 msgctxt "@title:tab"
-msgid "Life"
-msgstr "जीवनम्"
-
-msgctxt "@title:tab"
 msgid "Rules"
 msgstr "नियमाः"
+
+msgctxt "@title:tab"
+msgid "Life"
+msgstr "जीवनम्"
 
 msgctxt "@title:tab"
 msgid "Comfort"
@@ -355,8 +373,32 @@ msgctxt "woven pattern"
 msgid "Plain"
 msgstr "सरलम्"
 
+msgid "Ground"
+msgstr "भूमिः"
+
 msgid "Look"
 msgstr "शैली"
+
+msgid "Colors"
+msgstr "वर्णाः"
+
+msgid "Show All %1 Palettes"
+msgstr "सर्वाः %1 वर्णमालाः दर्शयतु"
+
+msgid "Show Fewer"
+msgstr "न्यूनं दर्शयतु"
+
+msgid "Your own colors"
+msgstr "भवतः स्वकीयाः वर्णाः"
+
+msgid "Empty"
+msgstr "रिक्ताः"
+
+msgid "Living"
+msgstr "सजीवाः"
+
+msgid "Color %1"
+msgstr "वर्णः %1"
 
 msgid "Color comes from"
 msgstr "वर्णः कुतः"
@@ -375,59 +417,11 @@ msgctxt "color comes from"
 msgid "Family"
 msgstr "कुलम्"
 
-msgid "Dye"
-msgstr "रञ्जकम्"
-
-msgid "The natural dye that sets the ground and yarn colors."
-msgstr "प्राकृतिकं रञ्जकं यत् भूमेः सूत्राणां च वर्णान् निश्चिनोति।"
-
 msgid "Pattern"
 msgstr "अलङ्करणम्"
 
 msgid "The motif woven into the ground. It stays still while the cells live on top of it."
 msgstr "भूमौ ऊतम् अलङ्करणम्। तत् स्थिरं तिष्ठति, कोशिकाः तस्य उपरि जीवन्ति।"
-
-msgid "Smooth changes"
-msgstr "मृदुपरिवर्तनानि"
-
-msgid "Cells grow and fade instead of switching at once. Turn it off to save power."
-msgstr "कोशिकाः सहसा न परिवर्त्य वर्धन्ते म्लायन्ति च। ऊर्जारक्षणाय इदं निष्क्रियं करोतु।"
-
-msgid "Colors"
-msgstr "वर्णाः"
-
-msgid "Show All %1 Palettes"
-msgstr "सर्वाः %1 वर्णमालाः दर्शयतु"
-
-msgid "Show Fewer"
-msgstr "न्यूनं दर्शयतु"
-
-msgid "Your own colors"
-msgstr "भवतः स्वकीयाः वर्णाः"
-
-msgid "Change any of the three to make your own palette."
-msgstr "स्वकीयां वर्णमालां रचयितुं त्रिषु कमपि परिवर्तयतु।"
-
-msgid "You are using your own palette."
-msgstr "भवान् स्वकीयां वर्णमालां प्रयुङ्क्ते।"
-
-msgid "Color of living cells"
-msgstr "सजीवकोशिकानां वर्णः"
-
-msgid "Living"
-msgstr "सजीवाः"
-
-msgid "Color of empty cells"
-msgstr "रिक्तकोशिकानां वर्णः"
-
-msgid "Empty"
-msgstr "रिक्ताः"
-
-msgid "Color behind the cells"
-msgstr "कोशिकानां पृष्ठतः वर्णः"
-
-msgid "Ground"
-msgstr "भूमिः"
 
 msgid "Cells"
 msgstr "कोशिकाः"
@@ -475,6 +469,12 @@ msgid "%1 step"
 msgid_plural "%1 steps"
 msgstr[0] "%1 पदम्"
 msgstr[1] "%1 पदानि"
+
+msgid "Smooth changes"
+msgstr "मृदुपरिवर्तनानि"
+
+msgid "Cells grow and fade instead of switching at once. Turn it off to save power."
+msgstr "कोशिकाः सहसा न परिवर्त्य वर्धन्ते म्लायन्ति च। ऊर्जारक्षणाय इदं निष्क्रियं करोतु।"
 
 msgid "Off"
 msgstr "निष्क्रियम्"
@@ -817,6 +817,20 @@ msgstr "व्याधैः स्पृष्टा कोशिका ते
 msgid "New cells on the border between two families join the hunters."
 msgstr "द्वयोः कुलयोः सीमायां जाताः नवाः कोशिकाः व्याधेषु मिलन्ति।"
 
+msgid "Choose a rule"
+msgstr "नियमं चिनोतु"
+
+msgctxt "%1 is the name of a rule"
+msgid "%1 in words"
+msgstr "%1 शब्दैः"
+
+msgid "Your own rule in words"
+msgstr "भवतः स्वकीयः नियमः शब्दैः"
+
+msgctxt "%1 is a sentence about how a rule behaves"
+msgid "What to expect: %1"
+msgstr "किम् अपेक्षणीयम्: %1"
+
 msgid "How the world works"
 msgstr "लोकः कथं चलति"
 
@@ -840,20 +854,6 @@ msgstr "अत्येकाकिनी अतिसम्मर्दे व�
 
 msgid "In every step, each cell counts how many of the 8 cells around it are alive. A rule is simply a list of which numbers mean birth and which mean staying alive. The pictures show Classic Life."
 msgstr "प्रतिपदं प्रत्येकं कोशिका गणयति यत् तां परितः 8 कोशिकासु कति सजीवाः सन्ति। काः सङ्ख्याः जन्म काः च अतिजीवनं सूचयन्ति इति सूचिः एव नियमः। चित्राणि पारम्परिकजीवनं दर्शयन्ति।"
-
-msgid "Choose a rule"
-msgstr "नियमं चिनोतु"
-
-msgctxt "%1 is the name of a rule"
-msgid "%1 in words"
-msgstr "%1 शब्दैः"
-
-msgid "Your own rule in words"
-msgstr "भवतः स्वकीयः नियमः शब्दैः"
-
-msgctxt "%1 is a sentence about how a rule behaves"
-msgid "What to expect: %1"
-msgstr "किम् अपेक्षणीयम्: %1"
 
 msgid "Make your own rule"
 msgstr "स्वकीयं नियमं रचयतु"

@@ -8,6 +8,24 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
+msgid "Family colors"
+msgstr "Cores das famílias"
+
+msgid "Click a color, or type its hex code."
+msgstr "Clique em uma cor ou digite seu código hexadecimal."
+
+msgid "The three families take colors that fit the look."
+msgstr "As três famílias usam cores que combinam com o visual."
+
+msgid "Automatic"
+msgstr "Automático"
+
+msgid "Custom"
+msgstr "Personalizado"
+
+msgid "Family %1"
+msgstr "Família %1"
+
 msgid "Konway needs hardware-accelerated graphics (OpenGL or Vulkan), but Plasma is using software rendering on this system."
 msgstr "O Konway precisa de gráficos com aceleração por hardware (OpenGL ou Vulkan), mas o Plasma está usando renderização por software neste sistema."
 
@@ -30,12 +48,12 @@ msgid "Look"
 msgstr "Aparência"
 
 msgctxt "@title:tab"
-msgid "Life"
-msgstr "Vida"
-
-msgctxt "@title:tab"
 msgid "Rules"
 msgstr "Regras"
+
+msgctxt "@title:tab"
+msgid "Life"
+msgstr "Vida"
 
 msgctxt "@title:tab"
 msgid "Comfort"
@@ -355,8 +373,32 @@ msgctxt "woven pattern"
 msgid "Plain"
 msgstr "Liso"
 
+msgid "Ground"
+msgstr "Fundo"
+
 msgid "Look"
 msgstr "Aparência"
+
+msgid "Colors"
+msgstr "Cores"
+
+msgid "Show All %1 Palettes"
+msgstr "Mostrar todas as %1 paletas"
+
+msgid "Show Fewer"
+msgstr "Mostrar menos"
+
+msgid "Your own colors"
+msgstr "Suas próprias cores"
+
+msgid "Empty"
+msgstr "Vazias"
+
+msgid "Living"
+msgstr "Vivas"
+
+msgid "Color %1"
+msgstr "Cor %1"
 
 msgid "Color comes from"
 msgstr "A cor vem de"
@@ -375,59 +417,11 @@ msgctxt "color comes from"
 msgid "Family"
 msgstr "Família"
 
-msgid "Dye"
-msgstr "Tingimento"
-
-msgid "The natural dye that sets the ground and yarn colors."
-msgstr "O corante natural que define as cores do fundo e dos fios."
-
 msgid "Pattern"
 msgstr "Padrão"
 
 msgid "The motif woven into the ground. It stays still while the cells live on top of it."
 msgstr "O motivo tecido no fundo. Ele fica parado enquanto as células vivem sobre ele."
-
-msgid "Smooth changes"
-msgstr "Mudanças suaves"
-
-msgid "Cells grow and fade instead of switching at once. Turn it off to save power."
-msgstr "As células crescem e desbotam em vez de mudar de uma vez. Desative para economizar energia."
-
-msgid "Colors"
-msgstr "Cores"
-
-msgid "Show All %1 Palettes"
-msgstr "Mostrar todas as %1 paletas"
-
-msgid "Show Fewer"
-msgstr "Mostrar menos"
-
-msgid "Your own colors"
-msgstr "Suas próprias cores"
-
-msgid "Change any of the three to make your own palette."
-msgstr "Mude qualquer uma das três para criar sua própria paleta."
-
-msgid "You are using your own palette."
-msgstr "Você está usando sua própria paleta."
-
-msgid "Color of living cells"
-msgstr "Cor das células vivas"
-
-msgid "Living"
-msgstr "Vivas"
-
-msgid "Color of empty cells"
-msgstr "Cor das células vazias"
-
-msgid "Empty"
-msgstr "Vazias"
-
-msgid "Color behind the cells"
-msgstr "Cor atrás das células"
-
-msgid "Ground"
-msgstr "Fundo"
 
 msgid "Cells"
 msgstr "Células"
@@ -475,6 +469,12 @@ msgid "%1 step"
 msgid_plural "%1 steps"
 msgstr[0] "%1 passo"
 msgstr[1] "%1 passos"
+
+msgid "Smooth changes"
+msgstr "Mudanças suaves"
+
+msgid "Cells grow and fade instead of switching at once. Turn it off to save power."
+msgstr "As células crescem e desbotam em vez de mudar de uma vez. Desative para economizar energia."
 
 msgid "Off"
 msgstr "Desativado"
@@ -817,6 +817,20 @@ msgstr "Uma célula tocada por caçadores entra para a família deles."
 msgid "New cells on the border between two families join the hunters."
 msgstr "Células novas na fronteira entre duas famílias se juntam aos caçadores."
 
+msgid "Choose a rule"
+msgstr "Escolha uma regra"
+
+msgctxt "%1 is the name of a rule"
+msgid "%1 in words"
+msgstr "%1 em palavras"
+
+msgid "Your own rule in words"
+msgstr "Sua própria regra em palavras"
+
+msgctxt "%1 is a sentence about how a rule behaves"
+msgid "What to expect: %1"
+msgstr "O que esperar: %1"
+
 msgid "How the world works"
 msgstr "Como o mundo funciona"
 
@@ -840,20 +854,6 @@ msgstr "Sozinha demais ou apertada demais, ela morre."
 
 msgid "In every step, each cell counts how many of the 8 cells around it are alive. A rule is simply a list of which numbers mean birth and which mean staying alive. The pictures show Classic Life."
 msgstr "A cada passo, cada célula conta quantas das 8 células ao redor estão vivas. Uma regra é só uma lista de quais números significam nascer e quais significam continuar viva. As imagens mostram a vida clássica."
-
-msgid "Choose a rule"
-msgstr "Escolha uma regra"
-
-msgctxt "%1 is the name of a rule"
-msgid "%1 in words"
-msgstr "%1 em palavras"
-
-msgid "Your own rule in words"
-msgstr "Sua própria regra em palavras"
-
-msgctxt "%1 is a sentence about how a rule behaves"
-msgid "What to expect: %1"
-msgstr "O que esperar: %1"
 
 msgid "Make your own rule"
 msgstr "Crie sua própria regra"

@@ -67,7 +67,11 @@ Item {
     property int cfg_dyingFadeTicks
     property string cfg_visualStyle
     property string cfg_flowColorSource
+    property string cfg_flowPalette
+    property string cfg_flowColors
     property string cfg_kilimDye
+    property string cfg_kilimColors
+    property string cfg_familyColors
     property string cfg_kilimPattern
     property bool cfg_smoothMotion
 
@@ -113,27 +117,35 @@ Item {
     readonly property var practicalPresets: Presets.practicalPresets
 
     readonly property var rule: Rules.parseRule(cfg_ruleString)
+    // Names, or the user's own colors where those are chosen.
+    readonly property string kilimDye: Looks.chosen(cfg_kilimDye, cfg_kilimColors)
+    readonly property string flowPalette: Looks.chosen(cfg_flowPalette, cfg_flowColors)
+    // Own family colors stay at hand while the window is open, even when they are switched off.
+    property string lastFamilyColors: ""
+    // Classic's own colors were asked for, although they still are those of a palette.
+    property bool ownPaletteOpen: false
     // Classic's colors do not apply to the other looks; pictures use these two instead.
     readonly property bool classicLook: Looks.normalizeStyle(cfg_visualStyle) === "Classic"
-    readonly property var lookColors: Looks.overlayColors(cfg_visualStyle, cfg_kilimDye)
+    readonly property var lookColors: Looks.overlayColors(cfg_visualStyle, kilimDye, flowPalette)
     readonly property color inkColor: classicLook ? cfg_aliveColor : lookColors.ink
-    readonly property var familyColors: Looks.familyColors(Looks.normalizeStyle(cfg_visualStyle), cfg_kilimDye, cfg_aliveColor, cfg_deadColor)
+    readonly property var familyColors: Looks.familyColors(cfg_familyColors, Looks.normalizeStyle(cfg_visualStyle), kilimDye, flowPalette, cfg_aliveColor, cfg_deadColor)
     readonly property color groundColor: classicLook ? cfg_backgroundColor : lookColors.ground
 
+    // `advanced` marks the tabs on which "Show advanced settings" reveals something.
     readonly property var tabs: [
         { source: "configGeneral.qml", icon: "go-home", keys: ["reseedRequest", "clockMode", "clockHourFormat", "clockShowAmPm", "clockLeadingZero", "clockWhilePaused", "clockScale", "language"] },
-        { source: "configAppearance.qml", icon: "preferences-desktop-color", keys: ["visualStyle", "flowColorSource", "kilimDye", "kilimPattern", "smoothMotion", "palette", "aliveColor", "deadColor", "backgroundColor", "cellShape", "cellSize", "dyingFadeEnabled", "dyingFadeTicks"] },
-        { source: "configActivity.qml", icon: "media-playback-start", keys: ["tps", "wrapEdges", "initialDensity", "autoInject", "injectionStyle", "liveliness", "injectIntervalMs", "minAliveRatio", "rarePatternChance", "forcedInjectChance", "injectorMode", "categoryWeights", "enabledCategories", "maxPatternSize", "allowLargePatterns", "previewPatternId", "cursorDrawEnabled", "cursorBrushSize"] },
-        { source: "configRules.qml", icon: "view-grid", keys: ["ruleString"] },
+        { source: "configAppearance.qml", icon: "preferences-desktop-color", keys: ["visualStyle", "flowColorSource", "flowPalette", "flowColors", "kilimDye", "kilimColors", "kilimPattern", "familyColors", "smoothMotion", "palette", "aliveColor", "deadColor", "backgroundColor", "cellShape", "cellSize", "dyingFadeEnabled", "dyingFadeTicks"] },
+        { source: "configRules.qml", icon: "view-grid", advanced: true, keys: ["ruleString"] },
+        { source: "configActivity.qml", icon: "media-playback-start", advanced: true, keys: ["tps", "wrapEdges", "initialDensity", "autoInject", "injectionStyle", "liveliness", "injectIntervalMs", "minAliveRatio", "rarePatternChance", "forcedInjectChance", "injectorMode", "categoryWeights", "enabledCategories", "maxPatternSize", "allowLargePatterns", "previewPatternId", "cursorDrawEnabled", "cursorBrushSize"] },
         { source: "configComfort.qml", icon: "weather-clear-night", keys: ["chillMode", "chillBreathing", "chillSoftFade", "chillGentleInjection", "chillDimEnabled", "chillDimLevel", "chillDimStart", "chillDimEnd", "photosensitiveSafe", "safeContrast", "safeSaturation", "safeUltraLowTpsEnabled", "safeUltraLowTps"] },
-        { source: "configPerformance.qml", icon: "battery-profile-powersave", keys: ["pauseWhenCovered", "pauseCoverPercent", "pauseWhenHidden", "simDownscale", "syncFpsWithTps", "maxFps", "debugLogging"] }
+        { source: "configPerformance.qml", icon: "battery-profile-powersave", advanced: true, keys: ["pauseWhenCovered", "pauseCoverPercent", "pauseWhenHidden", "simDownscale", "syncFpsWithTps", "maxFps", "debugLogging"] }
     ]
     // Apart from `tabs`, so that another language does not rebuild the tab bar.
     readonly property var tabLabels: [
         L10n.trc("@title:tab", "Start"),
         L10n.trc("@title:tab", "Look"),
-        L10n.trc("@title:tab", "Life"),
         L10n.trc("@title:tab", "Rules"),
+        L10n.trc("@title:tab", "Life"),
         L10n.trc("@title:tab", "Comfort"),
         L10n.trc("@title:tab", "Power")
     ]
@@ -218,6 +230,9 @@ Item {
     }
 
     function resetKeys(keys) {
+        if (keys.includes("palette")) {
+            ownPaletteOpen = false;
+        }
         for (const key of keys) {
             if (defaults[key] !== undefined) {
                 root["cfg_" + key] = defaults[key];
@@ -291,7 +306,9 @@ Item {
 
             look: Looks.normalizeStyle(root.cfg_visualStyle)
             colorFromKin: root.cfg_flowColorSource === "Family"
-            dye: root.cfg_kilimDye
+            flowPalette: root.flowPalette
+            dye: root.kilimDye
+            ownFamilyColors: root.cfg_familyColors
             pattern: root.cfg_kilimPattern
             smoothMotion: root.cfg_smoothMotion
             aliveColor: root.cfg_aliveColor
@@ -364,6 +381,7 @@ Item {
 
             QQC2.Switch {
                 id: advancedSwitch
+                visible: root.currentTab.advanced === true
                 text: L10n.tr("Show advanced settings")
                 checked: root.showAdvanced
                 onToggled: root.showAdvanced = checked

@@ -8,6 +8,24 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1 ? 0 : (n==0 || (n%100 > 0 && n%100 < 20)) ? 1 : 2);\n"
 
+msgid "Family colors"
+msgstr "Culorile familiilor"
+
+msgid "Click a color, or type its hex code."
+msgstr "Faceți clic pe o culoare sau scrieți codul ei hexazecimal."
+
+msgid "The three families take colors that fit the look."
+msgstr "Cele trei familii primesc culori potrivite cu aspectul."
+
+msgid "Automatic"
+msgstr "Automat"
+
+msgid "Custom"
+msgstr "Personalizat"
+
+msgid "Family %1"
+msgstr "Familia %1"
+
 msgid "Konway needs hardware-accelerated graphics (OpenGL or Vulkan), but Plasma is using software rendering on this system."
 msgstr "Konway are nevoie de grafică accelerată hardware (OpenGL sau Vulkan), dar pe acest sistem Plasma folosește randarea software."
 
@@ -30,12 +48,12 @@ msgid "Look"
 msgstr "Aspect"
 
 msgctxt "@title:tab"
-msgid "Life"
-msgstr "Viață"
-
-msgctxt "@title:tab"
 msgid "Rules"
 msgstr "Reguli"
+
+msgctxt "@title:tab"
+msgid "Life"
+msgstr "Viață"
 
 msgctxt "@title:tab"
 msgid "Comfort"
@@ -355,8 +373,32 @@ msgctxt "woven pattern"
 msgid "Plain"
 msgstr "Simplu"
 
+msgid "Ground"
+msgstr "Fond"
+
 msgid "Look"
 msgstr "Aspect"
+
+msgid "Colors"
+msgstr "Culori"
+
+msgid "Show All %1 Palettes"
+msgstr "Arată toate cele %1 palete"
+
+msgid "Show Fewer"
+msgstr "Arată mai puține"
+
+msgid "Your own colors"
+msgstr "Culorile dumneavoastră"
+
+msgid "Empty"
+msgstr "Goale"
+
+msgid "Living"
+msgstr "Vii"
+
+msgid "Color %1"
+msgstr "Culoarea %1"
 
 msgid "Color comes from"
 msgstr "Culoarea vine din"
@@ -375,59 +417,11 @@ msgctxt "color comes from"
 msgid "Family"
 msgstr "Familie"
 
-msgid "Dye"
-msgstr "Vopsea"
-
-msgid "The natural dye that sets the ground and yarn colors."
-msgstr "Vopseaua naturală care stabilește culorile fondului și ale firelor."
-
 msgid "Pattern"
 msgstr "Model"
 
 msgid "The motif woven into the ground. It stays still while the cells live on top of it."
 msgstr "Motivul țesut în fundal. Rămâne nemișcat în timp ce celulele trăiesc deasupra lui."
-
-msgid "Smooth changes"
-msgstr "Schimbări line"
-
-msgid "Cells grow and fade instead of switching at once. Turn it off to save power."
-msgstr "Celulele cresc și se estompează în loc să se schimbe dintr-odată. Dezactivați pentru a economisi energie."
-
-msgid "Colors"
-msgstr "Culori"
-
-msgid "Show All %1 Palettes"
-msgstr "Arată toate cele %1 palete"
-
-msgid "Show Fewer"
-msgstr "Arată mai puține"
-
-msgid "Your own colors"
-msgstr "Culorile dumneavoastră"
-
-msgid "Change any of the three to make your own palette."
-msgstr "Schimbați oricare dintre cele trei pentru a crea propria paletă."
-
-msgid "You are using your own palette."
-msgstr "Folosiți propria paletă."
-
-msgid "Color of living cells"
-msgstr "Culoarea celulelor vii"
-
-msgid "Living"
-msgstr "Vii"
-
-msgid "Color of empty cells"
-msgstr "Culoarea celulelor goale"
-
-msgid "Empty"
-msgstr "Goale"
-
-msgid "Color behind the cells"
-msgstr "Culoarea din spatele celulelor"
-
-msgid "Ground"
-msgstr "Fond"
 
 msgid "Cells"
 msgstr "Celule"
@@ -476,6 +470,12 @@ msgid_plural "%1 steps"
 msgstr[0] "%1 pas"
 msgstr[1] "%1 pași"
 msgstr[2] "%1 de pași"
+
+msgid "Smooth changes"
+msgstr "Schimbări line"
+
+msgid "Cells grow and fade instead of switching at once. Turn it off to save power."
+msgstr "Celulele cresc și se estompează în loc să se schimbe dintr-odată. Dezactivați pentru a economisi energie."
 
 msgid "Off"
 msgstr "Oprit"
@@ -819,6 +819,20 @@ msgstr "O celulă atinsă de vânători trece în familia lor."
 msgid "New cells on the border between two families join the hunters."
 msgstr "Celulele noi de la granița dintre două familii trec la vânători."
 
+msgid "Choose a rule"
+msgstr "Alegeți o regulă"
+
+msgctxt "%1 is the name of a rule"
+msgid "%1 in words"
+msgstr "%1 în cuvinte"
+
+msgid "Your own rule in words"
+msgstr "Propria regulă în cuvinte"
+
+msgctxt "%1 is a sentence about how a rule behaves"
+msgid "What to expect: %1"
+msgstr "La ce să vă așteptați: %1"
+
 msgid "How the world works"
 msgstr "Cum funcționează lumea"
 
@@ -842,20 +856,6 @@ msgstr "Prea singură sau prea înghesuită, moare."
 
 msgid "In every step, each cell counts how many of the 8 cells around it are alive. A rule is simply a list of which numbers mean birth and which mean staying alive. The pictures show Classic Life."
 msgstr "La fiecare pas, fiecare celulă numără câte dintre cele 8 celule din jur sunt vii. O regulă e doar o listă cu numerele care înseamnă naștere și cele care înseamnă supraviețuire. Imaginile arată viața clasică."
-
-msgid "Choose a rule"
-msgstr "Alegeți o regulă"
-
-msgctxt "%1 is the name of a rule"
-msgid "%1 in words"
-msgstr "%1 în cuvinte"
-
-msgid "Your own rule in words"
-msgstr "Propria regulă în cuvinte"
-
-msgctxt "%1 is a sentence about how a rule behaves"
-msgid "What to expect: %1"
-msgstr "La ce să vă așteptați: %1"
 
 msgid "Make your own rule"
 msgstr "Creați propria regulă"

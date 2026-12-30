@@ -123,12 +123,15 @@ WallpaperItem {
     property int cfgDyingFadeTicks: cfgInt("dyingFadeTicks", 1, 1, 8)
     property string cfgVisualStyle: Looks.normalizeStyle(cfgString("visualStyle", "Classic"))
     property string cfgFlowColorSource: cfgString("flowColorSource", "Place")
-    property string cfgKilimDye: cfgString("kilimDye", "Madder")
+    property string cfgFlowPalette: Looks.chosen(cfgString("flowPalette", "Aurora"), cfgString("flowColors", ""))
+    property string cfgKilimDye: Looks.chosen(cfgString("kilimDye", "Madder"), cfgString("kilimColors", ""))
+    property string cfgFamilyColors: cfgString("familyColors", "")
     property string cfgKilimPattern: cfgString("kilimPattern", "Diamond")
     property bool cfgSmoothMotion: cfgBool("smoothMotion", true)
     // Flow and Kilim colour cells by lineage, which the step shader only tracks on request.
     property bool livingLook: cfgVisualStyle !== "Classic"
-    property var livingLookColors: Looks.overlayColors(cfgVisualStyle, cfgKilimDye)
+    property var livingLookColors: Looks.overlayColors(cfgVisualStyle, cfgKilimDye, cfgFlowPalette)
+    readonly property var familyColors: Looks.familyColors(cfgFamilyColors, cfgVisualStyle, cfgKilimDye, cfgFlowPalette, cfgAliveColor, cfgDeadColor)
     property color worldGroundColor: livingLook ? livingLookColors.ground : cfgBackgroundColor
 
     property bool cfgPhotoSafe: cfgBool("photosensitiveSafe", false)
@@ -1553,6 +1556,7 @@ WallpaperItem {
         gridSize: Qt.vector2d(simGridWidth, simGridHeight)
         rule: activeRule
         aliveColor: cfgAliveColor
+        familyColors: root.familyColors
         deadColor: cfgDeadColor
         backgroundColor: cfgBackgroundColor
         cellShape: cfgCellShape
@@ -1574,7 +1578,9 @@ WallpaperItem {
         stateTexture: currentStateIsA ? stateATexture : stateBTexture
         gridSize: Qt.vector2d(simGridWidth, simGridHeight)
         colorFromKin: cfgFlowColorSource === "Family" || activeRule.families
+        flowPalette: cfgFlowPalette
         dye: cfgKilimDye
+        familyColors: activeRule.families ? root.familyColors : []
         pattern: cfgKilimPattern
         smoothMotion: cfgSmoothMotion
         stepsPerSecond: effectiveTps

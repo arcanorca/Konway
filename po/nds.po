@@ -8,6 +8,24 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
+msgid "Family colors"
+msgstr "Klören vun de Familien"
+
+msgid "Click a color, or type its hex code."
+msgstr "Klick op en Klöör oder schriev ehr Hexkood."
+
+msgid "The three families take colors that fit the look."
+msgstr "De dree Familien kriegt Klören, de to dat Utsehn passt."
+
+msgid "Automatic"
+msgstr "Automaatsch"
+
+msgid "Custom"
+msgstr "Egen"
+
+msgid "Family %1"
+msgstr "Familie %1"
+
 msgid "Konway needs hardware-accelerated graphics (OpenGL or Vulkan), but Plasma is using software rendering on this system."
 msgstr "Konway bruukt Grafik mit Hardware-Bistand (OpenGL oder Vulkan), man Plasma maalt op dit Systeem mit Software."
 
@@ -30,12 +48,12 @@ msgid "Look"
 msgstr "Utsehn"
 
 msgctxt "@title:tab"
-msgid "Life"
-msgstr "Leven"
-
-msgctxt "@title:tab"
 msgid "Rules"
 msgstr "Regeln"
+
+msgctxt "@title:tab"
+msgid "Life"
+msgstr "Leven"
 
 msgctxt "@title:tab"
 msgid "Comfort"
@@ -355,8 +373,32 @@ msgctxt "woven pattern"
 msgid "Plain"
 msgstr "Slicht"
 
+msgid "Ground"
+msgstr "Grund"
+
 msgid "Look"
 msgstr "Stil"
+
+msgid "Colors"
+msgstr "Klören"
+
+msgid "Show All %1 Palettes"
+msgstr "All %1 Paletten wiesen"
+
+msgid "Show Fewer"
+msgstr "Weniger wiesen"
+
+msgid "Your own colors"
+msgstr "Dien egen Klören"
+
+msgid "Empty"
+msgstr "Leddig"
+
+msgid "Living"
+msgstr "Levennig"
+
+msgid "Color %1"
+msgstr "Klöör %1"
 
 msgid "Color comes from"
 msgstr "Woneem de Klöör herkummt"
@@ -375,59 +417,11 @@ msgctxt "color comes from"
 msgid "Family"
 msgstr "Familie"
 
-msgid "Dye"
-msgstr "Farvstoff"
-
-msgid "The natural dye that sets the ground and yarn colors."
-msgstr "De natürliche Farvstoff, de de Klören vun Grund un Fadens vörgifft."
-
 msgid "Pattern"
 msgstr "Munster"
 
 msgid "The motif woven into the ground. It stays still while the cells live on top of it."
 msgstr "Dat Motiv, dat in den Grund inweevt is. Dat blifft still, un de Zellen leevt dorop."
-
-msgid "Smooth changes"
-msgstr "Week Övergäng"
-
-msgid "Cells grow and fade instead of switching at once. Turn it off to save power."
-msgstr "Zellen wasst un bleekt ut, un wesselt nich mit’n Mal. Maak dat ut, wenn Du Stroom sporen wullt."
-
-msgid "Colors"
-msgstr "Klören"
-
-msgid "Show All %1 Palettes"
-msgstr "All %1 Paletten wiesen"
-
-msgid "Show Fewer"
-msgstr "Weniger wiesen"
-
-msgid "Your own colors"
-msgstr "Dien egen Klören"
-
-msgid "Change any of the three to make your own palette."
-msgstr "Änner een vun de dree, denn hest Du Dien egen Palett."
-
-msgid "You are using your own palette."
-msgstr "Du bruukst Dien egen Palett."
-
-msgid "Color of living cells"
-msgstr "Klöör vun de levennigen Zellen"
-
-msgid "Living"
-msgstr "Levennig"
-
-msgid "Color of empty cells"
-msgstr "Klöör vun de leddigen Zellen"
-
-msgid "Empty"
-msgstr "Leddig"
-
-msgid "Color behind the cells"
-msgstr "Klöör achter de Zellen"
-
-msgid "Ground"
-msgstr "Grund"
 
 msgid "Cells"
 msgstr "Zellen"
@@ -475,6 +469,12 @@ msgid "%1 step"
 msgid_plural "%1 steps"
 msgstr[0] "%1 Schritt"
 msgstr[1] "%1 Schreed"
+
+msgid "Smooth changes"
+msgstr "Week Övergäng"
+
+msgid "Cells grow and fade instead of switching at once. Turn it off to save power."
+msgstr "Zellen wasst un bleekt ut, un wesselt nich mit’n Mal. Maak dat ut, wenn Du Stroom sporen wullt."
 
 msgid "Off"
 msgstr "Ut"
@@ -817,6 +817,20 @@ msgstr "En Zell, de vun Jägers anröhrt warrt, geiht in jem ehr Familie."
 msgid "New cells on the border between two families join the hunters."
 msgstr "Nee Zellen an de Grenz twischen twee Familien höört to de Jägers."
 
+msgid "Choose a rule"
+msgstr "Söök en Regel ut"
+
+msgctxt "%1 is the name of a rule"
+msgid "%1 in words"
+msgstr "%1 in Wöör"
+
+msgid "Your own rule in words"
+msgstr "Dien egen Regel in Wöör"
+
+msgctxt "%1 is a sentence about how a rule behaves"
+msgid "What to expect: %1"
+msgstr "Wat to verwachten is: %1"
+
 msgid "How the world works"
 msgstr "Wo de Welt löppt"
 
@@ -840,20 +854,6 @@ msgstr "To alleen oder to eng, un se starvt."
 
 msgid "In every step, each cell counts how many of the 8 cells around it are alive. A rule is simply a list of which numbers mean birth and which mean staying alive. The pictures show Classic Life."
 msgstr "Bi jeden Schritt tellt jede Zell, wo veel vun de 8 Zellen üm ehr rüm levennig sünd. En Regel is bloots de List, welk Tallen Boren un welk Överleven bedüüdt. De Biller wiest klass’sch Leven."
-
-msgid "Choose a rule"
-msgstr "Söök en Regel ut"
-
-msgctxt "%1 is the name of a rule"
-msgid "%1 in words"
-msgstr "%1 in Wöör"
-
-msgid "Your own rule in words"
-msgstr "Dien egen Regel in Wöör"
-
-msgctxt "%1 is a sentence about how a rule behaves"
-msgid "What to expect: %1"
-msgstr "Wat to verwachten is: %1"
 
 msgid "Make your own rule"
 msgstr "Buu Dien egen Regel"

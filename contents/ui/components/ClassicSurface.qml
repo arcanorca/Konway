@@ -20,6 +20,11 @@ ShaderEffect {
     // As in LivingSurface.
     property vector3d clockTurn: Qt.vector3d(1, 0, 0)
     property color aliveColor: "#50C878"
+    // Of rival families, for rules that have them.
+    property var familyColors: []
+    readonly property color family0: familyColors.length === 3 ? familyColors[0] : aliveColor
+    readonly property color family1: familyColors.length === 3 ? familyColors[1] : aliveColor
+    readonly property color family2: familyColors.length === 3 ? familyColors[2] : aliveColor
     property color deadColor: "#1A1A1A"
     property color backgroundColor: "#1A1A1A"
     readonly property vector2d texSize: gridSize

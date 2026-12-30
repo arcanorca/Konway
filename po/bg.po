@@ -8,6 +8,24 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
+msgid "Family colors"
+msgstr "Цветове на семействата"
+
+msgid "Click a color, or type its hex code."
+msgstr "Щракнете върху цвят или въведете шестнадесетичния му код."
+
+msgid "The three families take colors that fit the look."
+msgstr "Трите семейства получават цветове, подходящи за облика."
+
+msgid "Automatic"
+msgstr "Автоматично"
+
+msgid "Custom"
+msgstr "По избор"
+
+msgid "Family %1"
+msgstr "Семейство %1"
+
 msgid "Konway needs hardware-accelerated graphics (OpenGL or Vulkan), but Plasma is using software rendering on this system."
 msgstr "Konway се нуждае от хардуерно ускорена графика (OpenGL или Vulkan), но Plasma използва софтуерно изобразяване в тази система."
 
@@ -30,12 +48,12 @@ msgid "Look"
 msgstr "Изглед"
 
 msgctxt "@title:tab"
-msgid "Life"
-msgstr "Живот"
-
-msgctxt "@title:tab"
 msgid "Rules"
 msgstr "Правила"
+
+msgctxt "@title:tab"
+msgid "Life"
+msgstr "Живот"
 
 msgctxt "@title:tab"
 msgid "Comfort"
@@ -355,8 +373,32 @@ msgctxt "woven pattern"
 msgid "Plain"
 msgstr "Без шарка"
 
+msgid "Ground"
+msgstr "Основа"
+
 msgid "Look"
 msgstr "Изглед"
+
+msgid "Colors"
+msgstr "Цветове"
+
+msgid "Show All %1 Palettes"
+msgstr "Показване на всичките %1 палитри"
+
+msgid "Show Fewer"
+msgstr "Показване на по-малко"
+
+msgid "Your own colors"
+msgstr "Вашите собствени цветове"
+
+msgid "Empty"
+msgstr "Празни"
+
+msgid "Living"
+msgstr "Живи"
+
+msgid "Color %1"
+msgstr "Цвят %1"
 
 msgid "Color comes from"
 msgstr "Цветът идва от"
@@ -375,59 +417,11 @@ msgctxt "color comes from"
 msgid "Family"
 msgstr "Семейството"
 
-msgid "Dye"
-msgstr "Багрило"
-
-msgid "The natural dye that sets the ground and yarn colors."
-msgstr "Естественото багрило, което определя цветовете на основата и преждата."
-
 msgid "Pattern"
 msgstr "Шарка"
 
 msgid "The motif woven into the ground. It stays still while the cells live on top of it."
 msgstr "Мотивът, изтъкан в основата. Той стои неподвижен, а клетките живеят върху него."
-
-msgid "Smooth changes"
-msgstr "Плавни промени"
-
-msgid "Cells grow and fade instead of switching at once. Turn it off to save power."
-msgstr "Клетките растат и избледняват, вместо да се сменят изведнъж. Изключете, за да пестите енергия."
-
-msgid "Colors"
-msgstr "Цветове"
-
-msgid "Show All %1 Palettes"
-msgstr "Показване на всичките %1 палитри"
-
-msgid "Show Fewer"
-msgstr "Показване на по-малко"
-
-msgid "Your own colors"
-msgstr "Вашите собствени цветове"
-
-msgid "Change any of the three to make your own palette."
-msgstr "Променете някой от трите, за да създадете своя палитра."
-
-msgid "You are using your own palette."
-msgstr "Използвате своя палитра."
-
-msgid "Color of living cells"
-msgstr "Цвят на живите клетки"
-
-msgid "Living"
-msgstr "Живи"
-
-msgid "Color of empty cells"
-msgstr "Цвят на празните клетки"
-
-msgid "Empty"
-msgstr "Празни"
-
-msgid "Color behind the cells"
-msgstr "Цвят зад клетките"
-
-msgid "Ground"
-msgstr "Основа"
 
 msgid "Cells"
 msgstr "Клетки"
@@ -475,6 +469,12 @@ msgid "%1 step"
 msgid_plural "%1 steps"
 msgstr[0] "%1 стъпка"
 msgstr[1] "%1 стъпки"
+
+msgid "Smooth changes"
+msgstr "Плавни промени"
+
+msgid "Cells grow and fade instead of switching at once. Turn it off to save power."
+msgstr "Клетките растат и избледняват, вместо да се сменят изведнъж. Изключете, за да пестите енергия."
 
 msgid "Off"
 msgstr "Изключено"
@@ -817,6 +817,20 @@ msgstr "Клетка, докосната от ловци, преминава в 
 msgid "New cells on the border between two families join the hunters."
 msgstr "Новите клетки на границата между две семейства преминават към ловците."
 
+msgid "Choose a rule"
+msgstr "Изберете правило"
+
+msgctxt "%1 is the name of a rule"
+msgid "%1 in words"
+msgstr "%1 с думи"
+
+msgid "Your own rule in words"
+msgstr "Вашето правило с думи"
+
+msgctxt "%1 is a sentence about how a rule behaves"
+msgid "What to expect: %1"
+msgstr "Какво да очаквате: %1"
+
 msgid "How the world works"
 msgstr "Как работи светът"
 
@@ -840,20 +854,6 @@ msgstr "Твърде самотна или твърде притисната, т
 
 msgid "In every step, each cell counts how many of the 8 cells around it are alive. A rule is simply a list of which numbers mean birth and which mean staying alive. The pictures show Classic Life."
 msgstr "При всяка стъпка всяка клетка брои колко от 8-те клетки около нея са живи. Правилото е просто списък кои числа означават раждане и кои – оцеляване. Картинките показват класическия живот."
-
-msgid "Choose a rule"
-msgstr "Изберете правило"
-
-msgctxt "%1 is the name of a rule"
-msgid "%1 in words"
-msgstr "%1 с думи"
-
-msgid "Your own rule in words"
-msgstr "Вашето правило с думи"
-
-msgctxt "%1 is a sentence about how a rule behaves"
-msgid "What to expect: %1"
-msgstr "Какво да очаквате: %1"
 
 msgid "Make your own rule"
 msgstr "Създайте свое правило"
