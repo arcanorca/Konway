@@ -256,7 +256,6 @@ PageScroll {
         SettingRow {
             visible: page.look === "Classic" ? page.ownPalette
                 : (page.look === "Flow" ? page.cfg.cfg_flowPalette : page.cfg.cfg_kilimDye) === Looks.CUSTOM
-            stacked: true
             title: L10n.tr("Your own colors")
             description: L10n.tr("Click a color, or type its hex code.")
 
