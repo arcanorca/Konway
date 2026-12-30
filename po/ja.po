@@ -715,32 +715,50 @@ msgstr "ハイライフ"
 msgid "Like Classic Life, but a little more fertile. Some shapes copy themselves."
 msgstr "クラシックライフに似ていますが、少し増えやすくなっています。自分を複製する形もあります。"
 
-msgid "Day & Night"
-msgstr "昼と夜"
+msgid "Restless Life"
+msgstr "落ち着かない生命"
 
-msgid "Cells gather into large islands with restless shores."
-msgstr "セルが集まって、岸辺のざわめく大きな島になります。"
+msgid "Crowds like in Classic Life, but they never calm down."
+msgstr "クラシックライフのような群れですが、決して静まりません。"
 
-msgid "Maze"
-msgstr "迷路"
+msgid "Endless Maze"
+msgstr "終わりなき迷路"
 
-msgid "Corridors grow until they fill the screen, then almost everything stands still."
-msgstr "通路が画面を埋めるまで伸び、その後ほとんどすべてが止まります。"
+msgid "Old walls crumble and new ones grow in the gaps, so the maze never stops redrawing itself."
+msgstr "古い壁が崩れ、隙間に新しい壁が育つので、迷路はいつまでも自分を描き直します。"
 
-msgid "Lace"
-msgstr "レース"
+msgid "Comets"
+msgstr "彗星"
 
-msgid "Cells never die. A lace pattern spreads until there is no room left."
-msgstr "セルは決して死にません。レース模様が、場所がなくなるまで広がります。"
+msgid "Bright heads race across the screen, each with a tail behind it."
+msgstr "明るい頭が尾を引きながら画面を駆け抜けます。"
 
-msgid "Sparks"
-msgstr "火花"
+msgid "Waves"
+msgstr "波"
 
-msgid "Every cell lives for a single step, so the screen keeps bursting."
-msgstr "どのセルも 1 ステップしか生きないので、画面がはじけ続けます。"
+msgid "Waves roll over the screen, collide and start again."
+msgstr "波が画面を進み、ぶつかり、また始まります。"
 
-msgid "Flickers strongly"
-msgstr "激しくちらつきます"
+msgid "Rival Mazes"
+msgstr "競い合う迷路"
+
+msgid "Three families build mazes and keep taking ground from each other."
+msgstr "三つの家族が迷路を築き、互いの土地を奪い合い続けます。"
+
+msgid "Families compete"
+msgstr "家族が競う"
+
+msgid "Tribes"
+msgstr "部族"
+
+msgid "Three restless families. Each hunts one of the others and flees from the third."
+msgstr "落ち着かない三つの家族。どれも別の一つを狩り、残りの一つから逃げます。"
+
+msgid "Ram's Horns"
+msgstr "雄羊の角"
+
+msgid "Three families chase each other in endless spirals, like the ram's horns on a kilim."
+msgstr "三つの家族が、キリムの雄羊の角のような終わりのない渦を描いて追いかけ合います。"
 
 msgid "Everything dies out. Only the new cells Konway adds will show up briefly."
 msgstr "すべてが死に絶えます。Konway が加える新しいセルだけが少しの間見えます。"
@@ -778,6 +796,24 @@ msgstr "生きたセルは決して死にません。"
 
 msgid "A living cell stays alive with %1 living neighbors. Otherwise it dies."
 msgstr "生きたセルは、生きた隣が %1 個なら生き続けます。それ以外なら死にます。"
+
+msgid "Cells die of old age. Steps they live at most: %1"
+msgstr "セルは老いて死にます。生きられる最大ステップ数: %1"
+
+msgid "After a death the spot rests before a new cell can be born there. Steps of rest: %1"
+msgstr "死のあと、その場所は新しいセルが生まれるまで休みます。休みのステップ数: %1"
+
+msgid "There are three families, and each one is hunted by the next, in a circle."
+msgstr "家族は三つあり、それぞれ次の家族に狩られて、輪になっています。"
+
+msgid "Hunters kill the cells they touch."
+msgstr "狩人は触れたセルを殺します。"
+
+msgid "A cell touched by hunters joins their family."
+msgstr "狩人に触れられたセルは、狩人の家族になります。"
+
+msgid "New cells on the border between two families join the hunters."
+msgstr "二つの家族の境目に生まれる新しいセルは、狩人の側に加わります。"
 
 msgid "How the world works"
 msgstr "世界のしくみ"
@@ -836,6 +872,24 @@ msgstr "生きた隣がこの数のとき、生きたセルは生き続けます
 msgid "Stays alive with %1 living neighbor"
 msgid_plural "Stays alive with %1 living neighbors"
 msgstr[0] "生きた隣が %1 個で生存"
+
+msgid "Three rival families"
+msgstr "競い合う三つの家族"
+
+msgid "Each family has its own color, hunts another and is hunted by the third."
+msgstr "どの家族にも自分の色があり、一つを狩り、残りの一つに狩られます。"
+
+msgid "Old age"
+msgstr "老い"
+
+msgid "Steps after which a cell dies in any case. This keeps rules that fill the screen in motion."
+msgstr "セルが必ず死ぬまでのステップ数。画面を埋めるルールも動き続けます。"
+
+msgid "Rest after a death"
+msgstr "死後の休み"
+
+msgid "Steps before a new cell can be born on the same spot. Moving shapes leave tails."
+msgstr "同じ場所に新しいセルが生まれるまでのステップ数。動く形は尾を引きます。"
 
 msgid "Good to know"
 msgstr "知っておくと便利"

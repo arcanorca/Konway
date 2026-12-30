@@ -715,32 +715,50 @@ msgstr "ไฮไลฟ์"
 msgid "Like Classic Life, but a little more fertile. Some shapes copy themselves."
 msgstr "คล้ายชีวิตคลาสสิกแต่ขยายพันธุ์ได้ดีกว่าเล็กน้อย บางรูปทรงคัดลอกตัวเองได้"
 
-msgid "Day & Night"
-msgstr "กลางวันและกลางคืน"
+msgid "Restless Life"
+msgstr "ชีวิตไม่อยู่นิ่ง"
 
-msgid "Cells gather into large islands with restless shores."
-msgstr "เซลล์รวมตัวเป็นเกาะใหญ่ที่มีชายฝั่งไม่หยุดนิ่ง"
+msgid "Crowds like in Classic Life, but they never calm down."
+msgstr "ฝูงชนแบบในชีวิตคลาสสิก แต่ไม่มีวันสงบลง"
 
-msgid "Maze"
-msgstr "เขาวงกต"
+msgid "Endless Maze"
+msgstr "เขาวงกตไม่สิ้นสุด"
 
-msgid "Corridors grow until they fill the screen, then almost everything stands still."
-msgstr "ทางเดินเติบโตจนเต็มจอภาพ จากนั้นเกือบทุกอย่างจะหยุดนิ่ง"
+msgid "Old walls crumble and new ones grow in the gaps, so the maze never stops redrawing itself."
+msgstr "กำแพงเก่าพังลงและกำแพงใหม่งอกขึ้นในช่องว่าง เขาวงกตจึงวาดตัวเองใหม่ไม่หยุด"
 
-msgid "Lace"
-msgstr "ลูกไม้"
+msgid "Comets"
+msgstr "ดาวหาง"
 
-msgid "Cells never die. A lace pattern spreads until there is no room left."
-msgstr "เซลล์ไม่มีวันตาย ลายลูกไม้แผ่ออกไปจนไม่มีที่เหลือ"
+msgid "Bright heads race across the screen, each with a tail behind it."
+msgstr "หัวสว่างพุ่งข้ามจอภาพ แต่ละหัวมีหางตามหลัง"
 
-msgid "Sparks"
-msgstr "ประกายไฟ"
+msgid "Waves"
+msgstr "คลื่น"
 
-msgid "Every cell lives for a single step, so the screen keeps bursting."
-msgstr "ทุกเซลล์มีชีวิตเพียงก้าวเดียว จอภาพจึงแตกประกายไม่หยุด"
+msgid "Waves roll over the screen, collide and start again."
+msgstr "คลื่นม้วนตัวข้ามจอภาพ ชนกัน แล้วเริ่มใหม่อีกครั้ง"
 
-msgid "Flickers strongly"
-msgstr "กะพริบรุนแรง"
+msgid "Rival Mazes"
+msgstr "เขาวงกตคู่แข่ง"
+
+msgid "Three families build mazes and keep taking ground from each other."
+msgstr "สามครอบครัวสร้างเขาวงกตและแย่งพื้นที่กันไม่หยุด"
+
+msgid "Families compete"
+msgstr "ครอบครัวแข่งกัน"
+
+msgid "Tribes"
+msgstr "เผ่า"
+
+msgid "Three restless families. Each hunts one of the others and flees from the third."
+msgstr "สามครอบครัวที่ไม่อยู่นิ่ง แต่ละครอบครัวล่าอีกครอบครัวหนึ่งและหนีจากครอบครัวที่สาม"
+
+msgid "Ram's Horns"
+msgstr "เขาแกะ"
+
+msgid "Three families chase each other in endless spirals, like the ram's horns on a kilim."
+msgstr "สามครอบครัวไล่ตามกันเป็นเกลียวไม่รู้จบ เหมือนลายเขาแกะบนคิลิม"
 
 msgid "Everything dies out. Only the new cells Konway adds will show up briefly."
 msgstr "ทุกอย่างตายหมด จะเห็นเพียงเซลล์ใหม่ที่ Konway เพิ่มเป็นช่วงสั้น ๆ"
@@ -778,6 +796,24 @@ msgstr "เซลล์มีชีวิตไม่มีวันตาย"
 
 msgid "A living cell stays alive with %1 living neighbors. Otherwise it dies."
 msgstr "เซลล์มีชีวิตจะอยู่ต่อเมื่อมีเพื่อนบ้านที่มีชีวิต %1 เซลล์ มิฉะนั้นจะตาย"
+
+msgid "Cells die of old age. Steps they live at most: %1"
+msgstr "เซลล์ตายเพราะความชรา จำนวนก้าวสูงสุดที่มีชีวิตอยู่: %1"
+
+msgid "After a death the spot rests before a new cell can be born there. Steps of rest: %1"
+msgstr "หลังการตาย ที่ตรงนั้นจะพักก่อนที่เซลล์ใหม่จะเกิดได้ จำนวนก้าวที่พัก: %1"
+
+msgid "There are three families, and each one is hunted by the next, in a circle."
+msgstr "มีสามครอบครัว แต่ละครอบครัวถูกครอบครัวถัดไปล่า วนเป็นวงกลม"
+
+msgid "Hunters kill the cells they touch."
+msgstr "นักล่าฆ่าเซลล์ที่พวกมันสัมผัส"
+
+msgid "A cell touched by hunters joins their family."
+msgstr "เซลล์ที่นักล่าสัมผัสจะเข้าร่วมครอบครัวของนักล่า"
+
+msgid "New cells on the border between two families join the hunters."
+msgstr "เซลล์ใหม่ที่เกิดตรงแนวเขตของสองครอบครัวจะเข้าร่วมกับนักล่า"
 
 msgid "How the world works"
 msgstr "โลกทำงานอย่างไร"
@@ -836,6 +872,24 @@ msgstr "เซลล์มีชีวิตจะอยู่ต่อเมื
 msgid "Stays alive with %1 living neighbor"
 msgid_plural "Stays alive with %1 living neighbors"
 msgstr[0] "อยู่รอดเมื่อมีเพื่อนบ้านที่มีชีวิต %1 เซลล์"
+
+msgid "Three rival families"
+msgstr "สามครอบครัวคู่แข่ง"
+
+msgid "Each family has its own color, hunts another and is hunted by the third."
+msgstr "แต่ละครอบครัวมีสีของตัวเอง ล่าครอบครัวหนึ่งและถูกครอบครัวที่สามล่า"
+
+msgid "Old age"
+msgstr "ความชรา"
+
+msgid "Steps after which a cell dies in any case. This keeps rules that fill the screen in motion."
+msgstr "จำนวนก้าวที่เซลล์จะต้องตายไม่ว่ากรณีใด ช่วยให้กฎที่เติมเต็มจอภาพยังเคลื่อนไหวอยู่"
+
+msgid "Rest after a death"
+msgstr "พักหลังการตาย"
+
+msgid "Steps before a new cell can be born on the same spot. Moving shapes leave tails."
+msgstr "จำนวนก้าวก่อนที่เซลล์ใหม่จะเกิดที่เดิมได้ รูปทรงที่เคลื่อนที่จะทิ้งหางไว้"
 
 msgid "Good to know"
 msgstr "ควรรู้"

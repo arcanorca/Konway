@@ -717,32 +717,50 @@ msgstr "High Life"
 msgid "Like Classic Life, but a little more fertile. Some shapes copy themselves."
 msgstr "Zoals klassiek leven, maar iets vruchtbaarder. Sommige vormen kopiëren zichzelf."
 
-msgid "Day & Night"
-msgstr "Dag en nacht"
+msgid "Restless Life"
+msgstr "Rusteloos leven"
 
-msgid "Cells gather into large islands with restless shores."
-msgstr "Cellen verzamelen zich in grote eilanden met rusteloze kusten."
+msgid "Crowds like in Classic Life, but they never calm down."
+msgstr "Menigtes zoals in Klassiek leven, maar ze komen nooit tot rust."
 
-msgid "Maze"
-msgstr "Doolhof"
+msgid "Endless Maze"
+msgstr "Eindeloos doolhof"
 
-msgid "Corridors grow until they fill the screen, then almost everything stands still."
-msgstr "Gangen groeien tot ze het scherm vullen, daarna staat bijna alles stil."
+msgid "Old walls crumble and new ones grow in the gaps, so the maze never stops redrawing itself."
+msgstr "Oude muren brokkelen af en in de gaten groeien nieuwe, zodat het doolhof zichzelf steeds opnieuw tekent."
 
-msgid "Lace"
-msgstr "Kant"
+msgid "Comets"
+msgstr "Kometen"
 
-msgid "Cells never die. A lace pattern spreads until there is no room left."
-msgstr "Cellen sterven nooit. Een kantpatroon breidt zich uit tot er geen plaats meer is."
+msgid "Bright heads race across the screen, each with a tail behind it."
+msgstr "Heldere koppen razen over het scherm, elk met een staart erachter."
 
-msgid "Sparks"
-msgstr "Vonken"
+msgid "Waves"
+msgstr "Golven"
 
-msgid "Every cell lives for a single step, so the screen keeps bursting."
-msgstr "Elke cel leeft maar één stap, dus het scherm blijft vonken."
+msgid "Waves roll over the screen, collide and start again."
+msgstr "Golven rollen over het scherm, botsen en beginnen opnieuw."
 
-msgid "Flickers strongly"
-msgstr "Flikkert sterk"
+msgid "Rival Mazes"
+msgstr "Rivaliserende doolhoven"
+
+msgid "Three families build mazes and keep taking ground from each other."
+msgstr "Drie families bouwen doolhoven en pakken steeds land van elkaar af."
+
+msgid "Families compete"
+msgstr "Families strijden"
+
+msgid "Tribes"
+msgstr "Stammen"
+
+msgid "Three restless families. Each hunts one of the others and flees from the third."
+msgstr "Drie rusteloze families. Elke jaagt op een andere en vlucht voor de derde."
+
+msgid "Ram's Horns"
+msgstr "Ramshoorns"
+
+msgid "Three families chase each other in endless spirals, like the ram's horns on a kilim."
+msgstr "Drie families jagen elkaar na in eindeloze spiralen, als de ramshoorns op een kelim."
 
 msgid "Everything dies out. Only the new cells Konway adds will show up briefly."
 msgstr "Alles sterft uit. Alleen de nieuwe cellen die Konway toevoegt, zijn even te zien."
@@ -780,6 +798,24 @@ msgstr "Een levende cel sterft nooit."
 
 msgid "A living cell stays alive with %1 living neighbors. Otherwise it dies."
 msgstr "Een levende cel blijft in leven met %1 levende buren. Anders sterft hij."
+
+msgid "Cells die of old age. Steps they live at most: %1"
+msgstr "Cellen sterven van ouderdom. Zoveel stappen leven ze hooguit: %1"
+
+msgid "After a death the spot rests before a new cell can be born there. Steps of rest: %1"
+msgstr "Na een dood rust de plek voordat daar een nieuwe cel geboren kan worden. Stappen rust: %1"
+
+msgid "There are three families, and each one is hunted by the next, in a circle."
+msgstr "Er zijn drie families, en op elke wordt door de volgende gejaagd, in een kring."
+
+msgid "Hunters kill the cells they touch."
+msgstr "Jagers doden de cellen die ze aanraken."
+
+msgid "A cell touched by hunters joins their family."
+msgstr "Een cel die door jagers wordt aangeraakt, gaat bij hun familie."
+
+msgid "New cells on the border between two families join the hunters."
+msgstr "Nieuwe cellen op de grens tussen twee families sluiten zich aan bij de jagers."
 
 msgid "How the world works"
 msgstr "Hoe de wereld werkt"
@@ -840,6 +876,24 @@ msgid "Stays alive with %1 living neighbor"
 msgid_plural "Stays alive with %1 living neighbors"
 msgstr[0] "Blijft leven bij %1 levende buur"
 msgstr[1] "Blijft leven bij %1 levende buren"
+
+msgid "Three rival families"
+msgstr "Drie rivaliserende families"
+
+msgid "Each family has its own color, hunts another and is hunted by the third."
+msgstr "Elke familie heeft een eigen kleur, jaagt op een andere en wordt door de derde opgejaagd."
+
+msgid "Old age"
+msgstr "Ouderdom"
+
+msgid "Steps after which a cell dies in any case. This keeps rules that fill the screen in motion."
+msgstr "Aantal stappen waarna een cel hoe dan ook sterft. Zo blijven regels die het scherm vullen in beweging."
+
+msgid "Rest after a death"
+msgstr "Rust na een dood"
+
+msgid "Steps before a new cell can be born on the same spot. Moving shapes leave tails."
+msgstr "Stappen voordat op dezelfde plek een nieuwe cel geboren kan worden. Bewegende vormen laten staarten achter."
 
 msgid "Good to know"
 msgstr "Goed om te weten"

@@ -717,32 +717,50 @@ msgstr "های‌لایف"
 msgid "Like Classic Life, but a little more fertile. Some shapes copy themselves."
 msgstr "مثل زندگی کلاسیک اما کمی بارورتر. بعضی شکل‌ها خودشان را کپی می‌کنند."
 
-msgid "Day & Night"
-msgstr "روز و شب"
+msgid "Restless Life"
+msgstr "زندگی بی‌قرار"
 
-msgid "Cells gather into large islands with restless shores."
-msgstr "یاخته‌ها در جزیره‌های بزرگی با ساحل‌های بی‌قرار جمع می‌شوند."
+msgid "Crowds like in Classic Life, but they never calm down."
+msgstr "انبوهی مثل زندگی کلاسیک، اما هرگز آرام نمی‌گیرند."
 
-msgid "Maze"
-msgstr "هزارتو"
+msgid "Endless Maze"
+msgstr "هزارتوی بی‌پایان"
 
-msgid "Corridors grow until they fill the screen, then almost everything stands still."
-msgstr "راهروها رشد می‌کنند تا صفحه را پر کنند، بعد تقریباً همه‌چیز از حرکت می‌ایستد."
+msgid "Old walls crumble and new ones grow in the gaps, so the maze never stops redrawing itself."
+msgstr "دیوارهای کهنه فرو می‌ریزند و دیوارهای تازه در شکاف‌ها می‌رویند، پس هزارتو هرگز از دوباره کشیدن خود بازنمی‌ایستد."
 
-msgid "Lace"
-msgstr "تور"
+msgid "Comets"
+msgstr "دنباله‌دارها"
 
-msgid "Cells never die. A lace pattern spreads until there is no room left."
-msgstr "یاخته‌ها هرگز نمی‌میرند. نقش توری آن‌قدر پخش می‌شود تا جایی نماند."
+msgid "Bright heads race across the screen, each with a tail behind it."
+msgstr "سرهای درخشان در صفحه می‌تازند و هر کدام دنباله‌ای پشت سر دارد."
 
-msgid "Sparks"
-msgstr "جرقه‌ها"
+msgid "Waves"
+msgstr "موج‌ها"
 
-msgid "Every cell lives for a single step, so the screen keeps bursting."
-msgstr "هر یاخته فقط یک گام زنده است، پس صفحه پیوسته جرقه می‌زند."
+msgid "Waves roll over the screen, collide and start again."
+msgstr "موج‌ها روی صفحه می‌غلتند، به هم می‌خورند و از نو آغاز می‌شوند."
 
-msgid "Flickers strongly"
-msgstr "به‌شدت سوسو می‌زند"
+msgid "Rival Mazes"
+msgstr "هزارتوهای رقیب"
+
+msgid "Three families build mazes and keep taking ground from each other."
+msgstr "سه خانواده هزارتو می‌سازند و پیوسته زمین را از هم می‌گیرند."
+
+msgid "Families compete"
+msgstr "خانواده‌ها رقابت می‌کنند"
+
+msgid "Tribes"
+msgstr "قبیله‌ها"
+
+msgid "Three restless families. Each hunts one of the others and flees from the third."
+msgstr "سه خانوادهٔ بی‌قرار. هر کدام یکی از دیگران را شکار می‌کند و از سومی می‌گریزد."
+
+msgid "Ram's Horns"
+msgstr "شاخ قوچ"
+
+msgid "Three families chase each other in endless spirals, like the ram's horns on a kilim."
+msgstr "سه خانواده در مارپیچ‌های بی‌پایان دنبال هم می‌کنند، مانند شاخ قوچ روی گلیم."
 
 msgid "Everything dies out. Only the new cells Konway adds will show up briefly."
 msgstr "همه‌چیز از بین می‌رود. فقط یاخته‌های تازه‌ای که Konway می‌افزاید کوتاه دیده می‌شوند."
@@ -780,6 +798,24 @@ msgstr "یاختهٔ زنده هرگز نمی‌میرد."
 
 msgid "A living cell stays alive with %1 living neighbors. Otherwise it dies."
 msgstr "یاختهٔ زنده با %1 همسایهٔ زنده، زنده می‌ماند. وگرنه می‌میرد."
+
+msgid "Cells die of old age. Steps they live at most: %1"
+msgstr "یاخته‌ها از پیری می‌میرند. بیشترین گام‌هایی که زنده می‌مانند: %1"
+
+msgid "After a death the spot rests before a new cell can be born there. Steps of rest: %1"
+msgstr "پس از هر مرگ، آن جا پیش از زاده شدن یاختهٔ تازه استراحت می‌کند. گام‌های استراحت: %1"
+
+msgid "There are three families, and each one is hunted by the next, in a circle."
+msgstr "سه خانواده هست و هر کدام را بعدی شکار می‌کند، در یک چرخه."
+
+msgid "Hunters kill the cells they touch."
+msgstr "شکارچی‌ها یاخته‌هایی را که لمس می‌کنند می‌کشند."
+
+msgid "A cell touched by hunters joins their family."
+msgstr "یاخته‌ای که شکارچی‌ها لمسش کنند به خانوادهٔ آن‌ها می‌پیوندد."
+
+msgid "New cells on the border between two families join the hunters."
+msgstr "یاخته‌های تازه در مرز دو خانواده به شکارچی‌ها می‌پیوندند."
 
 msgid "How the world works"
 msgstr "جهان چگونه کار می‌کند"
@@ -840,6 +876,24 @@ msgid "Stays alive with %1 living neighbor"
 msgid_plural "Stays alive with %1 living neighbors"
 msgstr[0] "بقا با %1 همسایهٔ زنده"
 msgstr[1] "بقا با %1 همسایهٔ زنده"
+
+msgid "Three rival families"
+msgstr "سه خانوادهٔ رقیب"
+
+msgid "Each family has its own color, hunts another and is hunted by the third."
+msgstr "هر خانواده رنگ خودش را دارد، یکی را شکار می‌کند و سومی شکارش می‌کند."
+
+msgid "Old age"
+msgstr "پیری"
+
+msgid "Steps after which a cell dies in any case. This keeps rules that fill the screen in motion."
+msgstr "شمار گام‌هایی که پس از آن یاخته در هر حال می‌میرد. این کار قاعده‌هایی را که صفحه را پر می‌کنند در حرکت نگه می‌دارد."
+
+msgid "Rest after a death"
+msgstr "استراحت پس از مرگ"
+
+msgid "Steps before a new cell can be born on the same spot. Moving shapes leave tails."
+msgstr "گام‌های پیش از آن‌که یاختهٔ تازه‌ای در همان جا زاده شود. شکل‌های متحرک دنباله به جا می‌گذارند."
 
 msgid "Good to know"
 msgstr "خوب است بدانید"

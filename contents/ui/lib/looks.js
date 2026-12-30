@@ -36,3 +36,31 @@ function overlayColors(style, dye) {
     }
     return { "ground": "#111A24", "ink": "#C3D3EE" };
 }
+
+function lumaOf(r, g, b) {
+    return 0.2126 * r + 0.7152 * g + 0.0722 * b;
+}
+
+// The colors of three rival families, for pictures drawn by QML. The shaders have their own:
+// familyColor() in visualize.frag, kinColor() in flow.frag and yarnColor() in kilim.frag.
+function familyColors(style, dye, alive, dead) {
+    if (style === "Kilim") {
+        const yarns = dyeSet(dye).yarns;
+        return [yarns[0], yarns[2], yarns[4]];
+    }
+    if (style === "Flow") {
+        return ["#FDB26E", "#58E1CB", "#D7B3FE"];
+    }
+    const luma = lumaOf(alive.r, alive.g, alive.b);
+    const chroma = Math.max(Math.abs(alive.r - luma), Math.abs(alive.g - luma), Math.abs(alive.b - luma));
+    const t = Math.max(0, Math.min(1, (chroma - 0.02) / 0.18));
+    const vivid = t * t * (3 - 2 * t);
+    return [[alive.r, alive.g, alive.b], [alive.b, alive.r, alive.g], [alive.g, alive.b, alive.r]].map((turned, k) => {
+        const turnedLuma = Math.max(lumaOf(turned[0], turned[1], turned[2]), 0.001);
+        const even = turned.map(v => turnedLuma > luma ? v * luma / turnedLuma
+            : v + (1 - v) * (luma - turnedLuma) / Math.max(1 - turnedLuma, 0.001));
+        const deep = [[alive.r, dead.r], [alive.g, dead.g], [alive.b, dead.b]].map(pair => pair[0] + (pair[1] - pair[0]) * k * 0.3);
+        const mixed = even.map((v, i) => deep[i] + (v - deep[i]) * vivid);
+        return Qt.rgba(mixed[0], mixed[1], mixed[2], 1);
+    });
+}

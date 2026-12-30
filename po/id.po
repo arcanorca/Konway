@@ -715,32 +715,50 @@ msgstr "High Life"
 msgid "Like Classic Life, but a little more fertile. Some shapes copy themselves."
 msgstr "Seperti Kehidupan Klasik, tetapi sedikit lebih subur. Beberapa bentuk menyalin dirinya sendiri."
 
-msgid "Day & Night"
-msgstr "Siang & Malam"
+msgid "Restless Life"
+msgstr "Kehidupan Gelisah"
 
-msgid "Cells gather into large islands with restless shores."
-msgstr "Sel berkumpul menjadi pulau besar dengan pantai yang gelisah."
+msgid "Crowds like in Classic Life, but they never calm down."
+msgstr "Kerumunan seperti di Kehidupan Klasik, tetapi tidak pernah tenang."
 
-msgid "Maze"
-msgstr "Labirin"
+msgid "Endless Maze"
+msgstr "Labirin Tanpa Akhir"
 
-msgid "Corridors grow until they fill the screen, then almost everything stands still."
-msgstr "Lorong tumbuh sampai memenuhi layar, lalu hampir semuanya diam."
+msgid "Old walls crumble and new ones grow in the gaps, so the maze never stops redrawing itself."
+msgstr "Dinding lama runtuh dan yang baru tumbuh di celahnya, sehingga labirin tak henti menggambar ulang dirinya."
 
-msgid "Lace"
-msgstr "Renda"
+msgid "Comets"
+msgstr "Komet"
 
-msgid "Cells never die. A lace pattern spreads until there is no room left."
-msgstr "Sel tidak pernah mati. Pola renda menyebar sampai tidak ada tempat tersisa."
+msgid "Bright heads race across the screen, each with a tail behind it."
+msgstr "Kepala terang melesat melintasi layar, masing-masing berekor di belakangnya."
 
-msgid "Sparks"
-msgstr "Percikan"
+msgid "Waves"
+msgstr "Gelombang"
 
-msgid "Every cell lives for a single step, so the screen keeps bursting."
-msgstr "Setiap sel hanya hidup satu langkah, jadi layar terus memercik."
+msgid "Waves roll over the screen, collide and start again."
+msgstr "Gelombang bergulung di layar, bertabrakan, lalu mulai lagi."
 
-msgid "Flickers strongly"
-msgstr "Berkedip kuat"
+msgid "Rival Mazes"
+msgstr "Labirin Saingan"
+
+msgid "Three families build mazes and keep taking ground from each other."
+msgstr "Tiga keluarga membangun labirin dan terus saling merebut wilayah."
+
+msgid "Families compete"
+msgstr "Keluarga bersaing"
+
+msgid "Tribes"
+msgstr "Suku"
+
+msgid "Three restless families. Each hunts one of the others and flees from the third."
+msgstr "Tiga keluarga yang gelisah. Masing-masing memburu satu keluarga lain dan lari dari yang ketiga."
+
+msgid "Ram's Horns"
+msgstr "Tanduk Domba Jantan"
+
+msgid "Three families chase each other in endless spirals, like the ram's horns on a kilim."
+msgstr "Tiga keluarga saling mengejar dalam pusaran tanpa akhir, seperti tanduk domba jantan pada kilim."
 
 msgid "Everything dies out. Only the new cells Konway adds will show up briefly."
 msgstr "Semuanya mati. Hanya sel baru yang ditambahkan Konway yang tampak sebentar."
@@ -778,6 +796,24 @@ msgstr "Sel hidup tidak pernah mati."
 
 msgid "A living cell stays alive with %1 living neighbors. Otherwise it dies."
 msgstr "Sel hidup tetap hidup dengan %1 tetangga hidup. Jika tidak, sel itu mati."
+
+msgid "Cells die of old age. Steps they live at most: %1"
+msgstr "Sel mati karena usia tua. Langkah hidup paling lama: %1"
+
+msgid "After a death the spot rests before a new cell can be born there. Steps of rest: %1"
+msgstr "Setelah ada kematian, tempat itu beristirahat sebelum sel baru bisa lahir di sana. Langkah istirahat: %1"
+
+msgid "There are three families, and each one is hunted by the next, in a circle."
+msgstr "Ada tiga keluarga, dan masing-masing diburu oleh yang berikutnya, secara melingkar."
+
+msgid "Hunters kill the cells they touch."
+msgstr "Pemburu membunuh sel yang mereka sentuh."
+
+msgid "A cell touched by hunters joins their family."
+msgstr "Sel yang disentuh pemburu bergabung dengan keluarga mereka."
+
+msgid "New cells on the border between two families join the hunters."
+msgstr "Sel baru di perbatasan dua keluarga bergabung dengan pemburu."
 
 msgid "How the world works"
 msgstr "Cara kerja dunia"
@@ -836,6 +872,24 @@ msgstr "Sel hidup tetap hidup jika tetangga hidupnya sebanyak ini:"
 msgid "Stays alive with %1 living neighbor"
 msgid_plural "Stays alive with %1 living neighbors"
 msgstr[0] "Bertahan dengan %1 tetangga hidup"
+
+msgid "Three rival families"
+msgstr "Tiga keluarga saingan"
+
+msgid "Each family has its own color, hunts another and is hunted by the third."
+msgstr "Setiap keluarga punya warna sendiri, memburu satu keluarga, dan diburu oleh yang ketiga."
+
+msgid "Old age"
+msgstr "Usia tua"
+
+msgid "Steps after which a cell dies in any case. This keeps rules that fill the screen in motion."
+msgstr "Jumlah langkah sampai sel pasti mati. Ini menjaga aturan yang memenuhi layar tetap bergerak."
+
+msgid "Rest after a death"
+msgstr "Istirahat setelah kematian"
+
+msgid "Steps before a new cell can be born on the same spot. Moving shapes leave tails."
+msgstr "Langkah sebelum sel baru bisa lahir di tempat yang sama. Bentuk yang bergerak meninggalkan ekor."
 
 msgid "Good to know"
 msgstr "Perlu diketahui"

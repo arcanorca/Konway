@@ -717,32 +717,50 @@ msgstr "High Life"
 msgid "Like Classic Life, but a little more fertile. Some shapes copy themselves."
 msgstr "ക്ലാസിക് ജീവൻ പോലെ, പക്ഷേ അല്പം കൂടുതൽ ഫലഭൂയിഷ്ഠം. ചില രൂപങ്ങൾ സ്വയം പകർത്തുന്നു."
 
-msgid "Day & Night"
-msgstr "പകലും രാത്രിയും"
+msgid "Restless Life"
+msgstr "അടങ്ങാത്ത ജീവൻ"
 
-msgid "Cells gather into large islands with restless shores."
-msgstr "കോശങ്ങൾ അസ്വസ്ഥമായ തീരങ്ങളുള്ള വലിയ ദ്വീപുകളായി ചേരുന്നു."
+msgid "Crowds like in Classic Life, but they never calm down."
+msgstr "ക്ലാസിക് ജീവനിലെപ്പോലെ ആൾക്കൂട്ടങ്ങൾ, പക്ഷേ അവ ഒരിക്കലും അടങ്ങുന്നില്ല."
 
-msgid "Maze"
-msgstr "നൂലാമാല"
+msgid "Endless Maze"
+msgstr "അനന്തമായ രാവണൻകോട്ട"
 
-msgid "Corridors grow until they fill the screen, then almost everything stands still."
-msgstr "ഇടനാഴികൾ സ്ക്രീൻ നിറയുംവരെ വളരുന്നു, പിന്നെ മിക്കവാറും എല്ലാം നിൽക്കുന്നു."
+msgid "Old walls crumble and new ones grow in the gaps, so the maze never stops redrawing itself."
+msgstr "പഴയ ചുവരുകൾ ഇടിയുന്നു, വിടവുകളിൽ പുതിയവ വളരുന്നു; അങ്ങനെ രാവണൻകോട്ട സ്വയം വീണ്ടും വരച്ചുകൊണ്ടേയിരിക്കുന്നു."
 
-msgid "Lace"
-msgstr "ലേസ്"
+msgid "Comets"
+msgstr "ധൂമകേതുക്കൾ"
 
-msgid "Cells never die. A lace pattern spreads until there is no room left."
-msgstr "കോശങ്ങൾ ഒരിക്കലും മരിക്കുന്നില്ല. ഇടം തീരുംവരെ ലേസ് പാറ്റേൺ പടരുന്നു."
+msgid "Bright heads race across the screen, each with a tail behind it."
+msgstr "തിളങ്ങുന്ന തലകൾ സ്ക്രീനിലൂടെ പായുന്നു, ഓരോന്നിനും പിന്നിൽ ഒരു വാൽ."
 
-msgid "Sparks"
-msgstr "തീപ്പൊരികൾ"
+msgid "Waves"
+msgstr "തിരമാലകൾ"
 
-msgid "Every cell lives for a single step, so the screen keeps bursting."
-msgstr "ഓരോ കോശവും ഒരു ചുവട് മാത്രം ജീവിക്കുന്നു, അതിനാൽ സ്ക്രീൻ നിർത്താതെ പൊരി ചിതറുന്നു."
+msgid "Waves roll over the screen, collide and start again."
+msgstr "തിരമാലകൾ സ്ക്രീനിലൂടെ ഉരുണ്ടുനീങ്ങി, കൂട്ടിയിടിച്ച്, വീണ്ടും തുടങ്ങുന്നു."
 
-msgid "Flickers strongly"
-msgstr "ശക്തമായി മിന്നുന്നു"
+msgid "Rival Mazes"
+msgstr "എതിരാളി രാവണൻകോട്ടകൾ"
+
+msgid "Three families build mazes and keep taking ground from each other."
+msgstr "മൂന്ന് കുടുംബങ്ങൾ രാവണൻകോട്ടകൾ പണിയുകയും പരസ്പരം നിലം പിടിച്ചെടുക്കുകയും ചെയ്തുകൊണ്ടിരിക്കുന്നു."
+
+msgid "Families compete"
+msgstr "കുടുംബങ്ങൾ മത്സരിക്കുന്നു"
+
+msgid "Tribes"
+msgstr "ഗോത്രങ്ങൾ"
+
+msgid "Three restless families. Each hunts one of the others and flees from the third."
+msgstr "അടങ്ങാത്ത മൂന്ന് കുടുംബങ്ങൾ. ഓരോന്നും മറ്റൊന്നിനെ വേട്ടയാടുകയും മൂന്നാമത്തേതിൽനിന്ന് ഓടിമാറുകയും ചെയ്യുന്നു."
+
+msgid "Ram's Horns"
+msgstr "ആട്ടുകൊറ്റന്റെ കൊമ്പുകൾ"
+
+msgid "Three families chase each other in endless spirals, like the ram's horns on a kilim."
+msgstr "കിലിമിലെ ആട്ടുകൊറ്റന്റെ കൊമ്പുകൾപോലെ, മൂന്ന് കുടുംബങ്ങൾ അവസാനമില്ലാത്ത ചുഴികളായി പരസ്പരം പിന്തുടരുന്നു."
 
 msgid "Everything dies out. Only the new cells Konway adds will show up briefly."
 msgstr "എല്ലാം മരിച്ചുപോകും. Konway ചേർക്കുന്ന പുതിയ കോശങ്ങൾ മാത്രം അല്പനേരം കാണാം."
@@ -780,6 +798,24 @@ msgstr "ജീവനുള്ള കോശം ഒരിക്കലും മര
 
 msgid "A living cell stays alive with %1 living neighbors. Otherwise it dies."
 msgstr "ജീവനുള്ള %1 അയൽക്കാരുണ്ടെങ്കിൽ ജീവനുള്ള കോശം അതിജീവിക്കും. ഇല്ലെങ്കിൽ മരിക്കും."
+
+msgid "Cells die of old age. Steps they live at most: %1"
+msgstr "കോശങ്ങൾ വാർധക്യത്താൽ മരിക്കുന്നു. പരമാവധി ജീവിക്കുന്ന ചുവടുകൾ: %1"
+
+msgid "After a death the spot rests before a new cell can be born there. Steps of rest: %1"
+msgstr "ഒരു മരണത്തിനു ശേഷം, അവിടെ പുതിയ കോശം പിറക്കുന്നതിനു മുമ്പ് ആ ഇടം വിശ്രമിക്കുന്നു. വിശ്രമ ചുവടുകൾ: %1"
+
+msgid "There are three families, and each one is hunted by the next, in a circle."
+msgstr "മൂന്ന് കുടുംബങ്ങളുണ്ട്, ഓരോന്നിനെയും അടുത്തത് വേട്ടയാടുന്നു, ഒരു വട്ടമായി."
+
+msgid "Hunters kill the cells they touch."
+msgstr "വേട്ടക്കാർ തൊടുന്ന കോശങ്ങളെ കൊല്ലുന്നു."
+
+msgid "A cell touched by hunters joins their family."
+msgstr "വേട്ടക്കാർ തൊട്ട കോശം അവരുടെ കുടുംബത്തിൽ ചേരുന്നു."
+
+msgid "New cells on the border between two families join the hunters."
+msgstr "രണ്ട് കുടുംബങ്ങളുടെ അതിർത്തിയിൽ പിറക്കുന്ന പുതിയ കോശങ്ങൾ വേട്ടക്കാരോടൊപ്പം ചേരുന്നു."
 
 msgid "How the world works"
 msgstr "ലോകം പ്രവർത്തിക്കുന്നത് എങ്ങനെ"
@@ -840,6 +876,24 @@ msgid "Stays alive with %1 living neighbor"
 msgid_plural "Stays alive with %1 living neighbors"
 msgstr[0] "ജീവനുള്ള %1 അയൽക്കാരനോടെ അതിജീവിക്കുന്നു"
 msgstr[1] "ജീവനുള്ള %1 അയൽക്കാരോടെ അതിജീവിക്കുന്നു"
+
+msgid "Three rival families"
+msgstr "മൂന്ന് എതിരാളി കുടുംബങ്ങൾ"
+
+msgid "Each family has its own color, hunts another and is hunted by the third."
+msgstr "ഓരോ കുടുംബത്തിനും സ്വന്തം നിറമുണ്ട്; അത് ഒന്നിനെ വേട്ടയാടുന്നു, മൂന്നാമത്തേത് അതിനെ വേട്ടയാടുന്നു."
+
+msgid "Old age"
+msgstr "വാർധക്യം"
+
+msgid "Steps after which a cell dies in any case. This keeps rules that fill the screen in motion."
+msgstr "ഇത്ര ചുവടുകൾ കഴിഞ്ഞാൽ കോശം എന്തായാലും മരിക്കും. ഇത് സ്ക്രീൻ നിറയ്ക്കുന്ന നിയമങ്ങളെ ചലനത്തിൽ നിർത്തുന്നു."
+
+msgid "Rest after a death"
+msgstr "മരണശേഷം വിശ്രമം"
+
+msgid "Steps before a new cell can be born on the same spot. Moving shapes leave tails."
+msgstr "അതേ ഇടത്ത് പുതിയ കോശം പിറക്കുന്നതിനു മുമ്പുള്ള ചുവടുകൾ. ചലിക്കുന്ന രൂപങ്ങൾ വാലുകൾ അവശേഷിപ്പിക്കുന്നു."
 
 msgid "Good to know"
 msgstr "അറിഞ്ഞിരിക്കാൻ"

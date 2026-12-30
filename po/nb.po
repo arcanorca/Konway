@@ -717,32 +717,50 @@ msgstr "High Life"
 msgid "Like Classic Life, but a little more fertile. Some shapes copy themselves."
 msgstr "Som klassisk liv, men litt mer fruktbart. Noen former kopierer seg selv."
 
-msgid "Day & Night"
-msgstr "Dag og natt"
+msgid "Restless Life"
+msgstr "Rastløst liv"
 
-msgid "Cells gather into large islands with restless shores."
-msgstr "Celler samler seg i store øyer med rastløse strender."
+msgid "Crowds like in Classic Life, but they never calm down."
+msgstr "Folkemengder som i Klassisk liv, men de faller aldri til ro."
 
-msgid "Maze"
-msgstr "Labyrint"
+msgid "Endless Maze"
+msgstr "Endeløs labyrint"
 
-msgid "Corridors grow until they fill the screen, then almost everything stands still."
-msgstr "Ganger vokser til de fyller skjermen, så står nesten alt stille."
+msgid "Old walls crumble and new ones grow in the gaps, so the maze never stops redrawing itself."
+msgstr "Gamle vegger smuldrer, og nye vokser i hullene, så labyrinten tegner seg selv på nytt hele tiden."
 
-msgid "Lace"
-msgstr "Blonde"
+msgid "Comets"
+msgstr "Kometer"
 
-msgid "Cells never die. A lace pattern spreads until there is no room left."
-msgstr "Celler dør aldri. Et blondemønster brer seg til det ikke er mer plass."
+msgid "Bright heads race across the screen, each with a tail behind it."
+msgstr "Lyse hoder raser over skjermen, hvert med en hale etter seg."
 
-msgid "Sparks"
-msgstr "Gnister"
+msgid "Waves"
+msgstr "Bølger"
 
-msgid "Every cell lives for a single step, so the screen keeps bursting."
-msgstr "Hver celle lever bare ett steg, så skjermen gnistrer hele tiden."
+msgid "Waves roll over the screen, collide and start again."
+msgstr "Bølger ruller over skjermen, kolliderer og begynner på nytt."
 
-msgid "Flickers strongly"
-msgstr "Flimrer kraftig"
+msgid "Rival Mazes"
+msgstr "Rivaliserende labyrinter"
+
+msgid "Three families build mazes and keep taking ground from each other."
+msgstr "Tre familier bygger labyrinter og tar stadig land fra hverandre."
+
+msgid "Families compete"
+msgstr "Familier kappes"
+
+msgid "Tribes"
+msgstr "Stammer"
+
+msgid "Three restless families. Each hunts one of the others and flees from the third."
+msgstr "Tre rastløse familier. Hver jakter på en av de andre og flykter fra den tredje."
+
+msgid "Ram's Horns"
+msgstr "Værhorn"
+
+msgid "Three families chase each other in endless spirals, like the ram's horns on a kilim."
+msgstr "Tre familier jager hverandre i endeløse spiraler, som værhornene på en kelim."
 
 msgid "Everything dies out. Only the new cells Konway adds will show up briefly."
 msgstr "Alt dør ut. Bare de nye cellene Konway legger til, vises en kort stund."
@@ -780,6 +798,24 @@ msgstr "En levende celle dør aldri."
 
 msgid "A living cell stays alive with %1 living neighbors. Otherwise it dies."
 msgstr "En levende celle holder seg i live med %1 levende naboer. Ellers dør den."
+
+msgid "Cells die of old age. Steps they live at most: %1"
+msgstr "Celler dør av alderdom. Antall steg de høyst lever: %1"
+
+msgid "After a death the spot rests before a new cell can be born there. Steps of rest: %1"
+msgstr "Etter et dødsfall hviler plassen før en ny celle kan fødes der. Steg med hvile: %1"
+
+msgid "There are three families, and each one is hunted by the next, in a circle."
+msgstr "Det finnes tre familier, og hver blir jaktet på av den neste, i ring."
+
+msgid "Hunters kill the cells they touch."
+msgstr "Jegere dreper cellene de berører."
+
+msgid "A cell touched by hunters joins their family."
+msgstr "En celle som jegere berører, går over til familien deres."
+
+msgid "New cells on the border between two families join the hunters."
+msgstr "Nye celler på grensen mellom to familier slutter seg til jegerne."
 
 msgid "How the world works"
 msgstr "Slik fungerer verden"
@@ -840,6 +876,24 @@ msgid "Stays alive with %1 living neighbor"
 msgid_plural "Stays alive with %1 living neighbors"
 msgstr[0] "Overlever med %1 levende nabo"
 msgstr[1] "Overlever med %1 levende naboer"
+
+msgid "Three rival families"
+msgstr "Tre rivaliserende familier"
+
+msgid "Each family has its own color, hunts another and is hunted by the third."
+msgstr "Hver familie har sin egen farge, jakter på en annen og blir jaktet på av den tredje."
+
+msgid "Old age"
+msgstr "Alderdom"
+
+msgid "Steps after which a cell dies in any case. This keeps rules that fill the screen in motion."
+msgstr "Antall steg før en celle dør uansett. Dette holder regler som fyller skjermen, i bevegelse."
+
+msgid "Rest after a death"
+msgstr "Hvile etter et dødsfall"
+
+msgid "Steps before a new cell can be born on the same spot. Moving shapes leave tails."
+msgstr "Steg før en ny celle kan fødes på samme plass. Former i bevegelse får haler."
 
 msgid "Good to know"
 msgstr "Greit å vite"

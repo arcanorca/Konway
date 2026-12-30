@@ -112,11 +112,12 @@ Item {
     readonly property var practicalPresetOrder: Presets.practicalPresetOrder
     readonly property var practicalPresets: Presets.practicalPresets
 
-    readonly property var ruleMasks: Rules.parseRule(cfg_ruleString)
+    readonly property var rule: Rules.parseRule(cfg_ruleString)
     // Classic's colors do not apply to the other looks; pictures use these two instead.
     readonly property bool classicLook: Looks.normalizeStyle(cfg_visualStyle) === "Classic"
     readonly property var lookColors: Looks.overlayColors(cfg_visualStyle, cfg_kilimDye)
     readonly property color inkColor: classicLook ? cfg_aliveColor : lookColors.ink
+    readonly property var familyColors: Looks.familyColors(Looks.normalizeStyle(cfg_visualStyle), cfg_kilimDye, cfg_aliveColor, cfg_deadColor)
     readonly property color groundColor: classicLook ? cfg_backgroundColor : lookColors.ground
 
     readonly property var tabs: [
@@ -306,8 +307,7 @@ Item {
             stepsPerSecond: root.cfg_photosensitiveSafe
                 ? Math.min(12, root.cfg_tps * (root.cfg_safeUltraLowTpsEnabled ? root.cfg_safeUltraLowTps : 1))
                 : root.cfg_tps
-            bornMask: root.ruleMasks.born
-            surviveMask: root.ruleMasks.survive
+            rule: root.rule
             wrap: root.cfg_wrapEdges
             liveliness: !root.cfg_autoInject ? -1 : (root.cfg_photosensitiveSafe ? Math.min(0.45, root.cfg_liveliness) : root.cfg_liveliness)
             // The dimming shows while its page is open, whatever the time.
