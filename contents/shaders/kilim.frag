@@ -21,6 +21,7 @@ layout(std140, binding = 0) uniform buf {
     vec4 yarn3;
     vec4 yarn4;
     vec2 motifSize;
+    float motifMirrored;
     // The clock, see ../ui/components/ClockTexture.qml.
     vec4 clockArea;
     float clockPitch;
@@ -149,7 +150,10 @@ void main()
     // drawing, 0 the plain ground and below 0 the filling. A zero size means no pattern.
     float motif = 0.0;
     if (ubuf.motifSize.x > 0.5) {
-        vec2 stitch = mod(cellIndex - floor(ubuf.texSize * 0.5), ubuf.motifSize);
+        vec2 stitch = cellIndex - floor(ubuf.texSize * 0.5);
+        // A mirrored pattern turns its left half towards the left.
+        if (ubuf.motifMirrored > 0.5) stitch.x = abs(stitch.x);
+        stitch = mod(stitch, ubuf.motifSize);
         motif = (texture(motifTexture, (stitch + vec2(0.5)) / ubuf.motifSize).r * 255.0 - 128.0) / 127.0;
     }
     // The pattern is lighter than a dark ground and a little darker than a pale one.

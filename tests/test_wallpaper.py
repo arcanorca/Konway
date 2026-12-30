@@ -492,6 +492,23 @@ def test_kilim_patterns_differ_and_unknown_ones_fall_back():
     assert len({drawn[name] for name in names}) == len(names), "two patterns look the same"
 
 
+def test_kilim_dancers_lean_away_from_the_middle():
+    from PySide6.QtCore import QSize, Qt
+
+    # Nothing lives under this rule for long, so only the cloth is left.
+    world = Wallpaper(visualStyle="Kilim", kilimPattern="Dancers", ruleString="B8/S8", initialDensity=0.0)
+    world.wait("simulationInitialized && stampApplied && worldSettled")
+    world.spin(3)
+    # The mean of each cell, because single threads of the wool vary a lot.
+    image = world.image().scaled(QSize(COLS, ROWS), mode=Qt.SmoothTransformation)
+
+    def hair(center, lean):
+        return sum(image.pixelColor(COLS // 2 + center + lean * i, ROWS // 2 + 8).red() for i in (3, 4, 5)) / 3
+
+    for center, lean in ((-14, -1), (14, 1)):
+        assert hair(center, lean) > hair(center, -lean) + 10, (center, hair(center, lean), hair(center, -lean))
+
+
 def test_startup_draws_a_world_at_every_intensity():
     for intensity, low, high in ((0.05, 0.005, 0.12), (0.5, 0.04, 0.20), (0.8, 0.3, 0.9)):
         world = Wallpaper(initialDensity=intensity)

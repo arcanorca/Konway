@@ -133,6 +133,11 @@ function patternFile(pattern) {
     return "motif-" + known.toLowerCase() + ".png";
 }
 
+// The dancers lean away from the middle of the screen, as on the original.
+function patternMirrored(pattern) {
+    return pattern === "Dancers";
+}
+
 // Two plain colors for the things QML draws itself: backdrop, evening dim, little pictures.
 function overlayColors(style, dye, palette) {
     if (style === "Kilim") {
