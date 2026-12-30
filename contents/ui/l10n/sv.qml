@@ -172,7 +172,7 @@ QtObject {
         "Gentle new life": "Varsamt nytt liv",
         "Mostly drifting gliders instead of sudden crowds.": "Mest drivande glidare i stället för plötsliga folkmassor.",
         "Dim in the evening": "Dämpa på kvällen",
-        "Darkens the wallpaper during the hours you choose.": "Gör skrivbordsunderlägget mörkare under timmarna du väljer.",
+        "Darkens the wallpaper during the hours you choose. The change is gradual and takes 45 minutes.": "Gör skrivbordsunderlägget mörkare under timmarna du väljer. Ändringen sker gradvis och tar 45 minuter.",
         "How dark": "Hur mörkt",
         "The preview above shows it now, whatever the time.": "Förhandsvisningen ovan visar det nu, oavsett tid på dygnet.",
         "Hours": "Timmar",

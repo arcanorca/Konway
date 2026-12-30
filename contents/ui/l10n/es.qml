@@ -172,7 +172,7 @@ QtObject {
         "Gentle new life": "Vida nueva delicada",
         "Mostly drifting gliders instead of sudden crowds.": "Sobre todo planeadores a la deriva en vez de multitudes repentinas.",
         "Dim in the evening": "Atenuar por la noche",
-        "Darkens the wallpaper during the hours you choose.": "Oscurece el fondo del escritorio durante las horas que elija.",
+        "Darkens the wallpaper during the hours you choose. The change is gradual and takes 45 minutes.": "Oscurece el fondo del escritorio durante las horas que elija. El cambio es gradual y dura 45 minutos.",
         "How dark": "Oscuridad",
         "The preview above shows it now, whatever the time.": "La vista previa de arriba lo muestra ahora, sea la hora que sea.",
         "Hours": "Horas",

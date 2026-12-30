@@ -541,8 +541,8 @@ msgstr "Soprattutto alianti alla deriva invece di folle improvvise."
 msgid "Dim in the evening"
 msgstr "Attenua di sera"
 
-msgid "Darkens the wallpaper during the hours you choose."
-msgstr "Scurisce lo sfondo nelle ore che scegli."
+msgid "Darkens the wallpaper during the hours you choose. The change is gradual and takes 45 minutes."
+msgstr "Scurisce lo sfondo nelle ore che scegli. Il cambiamento è graduale e dura 45 minuti."
 
 msgid "How dark"
 msgstr "Quanto scuro"

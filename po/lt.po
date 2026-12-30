@@ -542,8 +542,8 @@ msgstr "Dažniausiai sklendžiantys sklandytuvai vietoj staigių minių."
 msgid "Dim in the evening"
 msgstr "Vakare pritemdyti"
 
-msgid "Darkens the wallpaper during the hours you choose."
-msgstr "Pritemdo darbalaukio foną jūsų pasirinktomis valandomis."
+msgid "Darkens the wallpaper during the hours you choose. The change is gradual and takes 45 minutes."
+msgstr "Pritemdo darbalaukio foną jūsų pasirinktomis valandomis. Pokytis vyksta palaipsniui ir trunka 45 minutes."
 
 msgid "How dark"
 msgstr "Kiek tamsiai"

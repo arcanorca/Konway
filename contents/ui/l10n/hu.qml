@@ -172,7 +172,7 @@ QtObject {
         "Gentle new life": "Gyengéd új élet",
         "Mostly drifting gliders instead of sudden crowds.": "Főleg sodródó siklók a hirtelen tömegek helyett.",
         "Dim in the evening": "Halványítás este",
-        "Darkens the wallpaper during the hours you choose.": "Sötétebbé teszi a háttérképet a kiválasztott órákban.",
+        "Darkens the wallpaper during the hours you choose. The change is gradual and takes 45 minutes.": "Sötétebbé teszi a háttérképet a kiválasztott órákban. A változás fokozatos, és 45 percig tart.",
         "How dark": "Mennyire sötét",
         "The preview above shows it now, whatever the time.": "A fenti előnézet most mutatja, bármennyi is az idő.",
         "Hours": "Órák",

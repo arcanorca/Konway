@@ -172,7 +172,7 @@ QtObject {
         "Gentle new life": "Gentle new life",
         "Mostly drifting gliders instead of sudden crowds.": "Mostly drifting gliders instead of sudden crowds.",
         "Dim in the evening": "Dim in the evening",
-        "Darkens the wallpaper during the hours you choose.": "Darkens the wallpaper during the hours you choose.",
+        "Darkens the wallpaper during the hours you choose. The change is gradual and takes 45 minutes.": "Darkens the wallpaper during the hours you choose. The change is gradual and takes 45 minutes.",
         "How dark": "How dark",
         "The preview above shows it now, whatever the time.": "The preview above shows it now, whatever the time.",
         "Hours": "Hours",

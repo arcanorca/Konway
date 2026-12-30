@@ -550,7 +550,7 @@ msgstr ""
 msgid "Dim in the evening"
 msgstr ""
 
-msgid "Darkens the wallpaper during the hours you choose."
+msgid "Darkens the wallpaper during the hours you choose. The change is gradual and takes 45 minutes."
 msgstr ""
 
 msgid "How dark"

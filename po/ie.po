@@ -541,8 +541,8 @@ msgstr "Principalmen flottant planatores vice subit turbas."
 msgid "Dim in the evening"
 msgstr "Obscurar in li véspere"
 
-msgid "Darkens the wallpaper during the hours you choose."
-msgstr "Obscura li tapete durant li hores quel vu selecte."
+msgid "Darkens the wallpaper during the hours you choose. The change is gradual and takes 45 minutes."
+msgstr "Obscura li tapete durant li hores quel vu selecte. Li change es gradual e dura 45 minutes."
 
 msgid "How dark"
 msgstr "Quam obscur"

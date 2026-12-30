@@ -172,7 +172,7 @@ QtObject {
         "Gentle new life": "Dulci nov vive",
         "Mostly drifting gliders instead of sudden crowds.": "Principalmen flottant planatores vice subit turbas.",
         "Dim in the evening": "Obscurar in li véspere",
-        "Darkens the wallpaper during the hours you choose.": "Obscura li tapete durant li hores quel vu selecte.",
+        "Darkens the wallpaper during the hours you choose. The change is gradual and takes 45 minutes.": "Obscura li tapete durant li hores quel vu selecte. Li change es gradual e dura 45 minutes.",
         "How dark": "Quam obscur",
         "The preview above shows it now, whatever the time.": "Li previsión supra monstra to nu, quel hor it mey esser.",
         "Hours": "Hores",

@@ -171,7 +171,7 @@ QtObject {
         "Gentle new life": "温和的新生命",
         "Mostly drifting gliders instead of sudden crowds.": "主要是飘过的滑翔机，而不是突然出现的群体。",
         "Dim in the evening": "夜间变暗",
-        "Darkens the wallpaper during the hours you choose.": "在您选择的时段内调暗壁纸。",
+        "Darkens the wallpaper during the hours you choose. The change is gradual and takes 45 minutes.": "在您选择的时段内调暗壁纸。变化是渐进的，需要 45 分钟。",
         "How dark": "变暗程度",
         "The preview above shows it now, whatever the time.": "无论现在几点，上方的预览都会显示效果。",
         "Hours": "时段",

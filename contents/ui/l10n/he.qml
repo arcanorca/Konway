@@ -173,7 +173,7 @@ QtObject {
         "Gentle new life": "חיים חדשים עדינים",
         "Mostly drifting gliders instead of sudden crowds.": "בעיקר גלשנים נסחפים במקום המונים פתאומיים.",
         "Dim in the evening": "עמעום בערב",
-        "Darkens the wallpaper during the hours you choose.": "מכהה את הטפט בשעות שבחרת.",
+        "Darkens the wallpaper during the hours you choose. The change is gradual and takes 45 minutes.": "מכהה את הטפט בשעות שבחרת. השינוי הדרגתי ונמשך 45 דקות.",
         "How dark": "כמה כהה",
         "The preview above shows it now, whatever the time.": "התצוגה המקדימה למעלה מראה את זה עכשיו, בכל שעה שהיא.",
         "Hours": "שעות",

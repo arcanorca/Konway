@@ -171,7 +171,7 @@ QtObject {
         "Gentle new life": "穏やかな新しい生命",
         "Mostly drifting gliders instead of sudden crowds.": "突然の群れではなく、主に漂うグライダーが現れます。",
         "Dim in the evening": "夜は暗くする",
-        "Darkens the wallpaper during the hours you choose.": "選んだ時間帯に壁紙を暗くします。",
+        "Darkens the wallpaper during the hours you choose. The change is gradual and takes 45 minutes.": "選んだ時間帯に壁紙を暗くします。45 分かけて少しずつ変わります。",
         "How dark": "暗さ",
         "The preview above shows it now, whatever the time.": "時刻に関係なく、上のプレビューに今すぐ表示されます。",
         "Hours": "時間帯",

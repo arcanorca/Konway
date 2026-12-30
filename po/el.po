@@ -541,8 +541,8 @@ msgstr "Κυρίως ανεμόπτερα που πλέουν αντί για ξ
 msgid "Dim in the evening"
 msgstr "Σκοτείνιασμα το βράδυ"
 
-msgid "Darkens the wallpaper during the hours you choose."
-msgstr "Σκοτεινιάζει την ταπετσαρία τις ώρες που επιλέγετε."
+msgid "Darkens the wallpaper during the hours you choose. The change is gradual and takes 45 minutes."
+msgstr "Σκοτεινιάζει την ταπετσαρία τις ώρες που επιλέγετε. Η αλλαγή είναι σταδιακή και διαρκεί 45 λεπτά."
 
 msgid "How dark"
 msgstr "Πόσο σκοτεινά"

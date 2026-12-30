@@ -541,8 +541,8 @@ msgstr "بیشتر گلایدرهای شناور به‌جای جمعیت‌ها
 msgid "Dim in the evening"
 msgstr "تاریک کردن در شب"
 
-msgid "Darkens the wallpaper during the hours you choose."
-msgstr "در ساعت‌هایی که انتخاب می‌کنید کاغذدیواری را تیره می‌کند."
+msgid "Darkens the wallpaper during the hours you choose. The change is gradual and takes 45 minutes."
+msgstr "در ساعت‌هایی که انتخاب می‌کنید کاغذدیواری را تیره می‌کند. این تغییر تدریجی است و ۴۵ دقیقه طول می‌کشد."
 
 msgid "How dark"
 msgstr "چه‌قدر تاریک"

@@ -541,8 +541,8 @@ msgstr "திடீர்க் கூட்டங்களுக்குப�
 msgid "Dim in the evening"
 msgstr "மாலையில் மங்கலாக்கு"
 
-msgid "Darkens the wallpaper during the hours you choose."
-msgstr "நீங்கள் தேர்ந்தெடுக்கும் நேரங்களில் பின்புலப்படத்தை இருட்டாக்கும்."
+msgid "Darkens the wallpaper during the hours you choose. The change is gradual and takes 45 minutes."
+msgstr "நீங்கள் தேர்ந்தெடுக்கும் நேரங்களில் பின்புலப்படத்தை இருட்டாக்கும். மாற்றம் படிப்படியாக நிகழ்ந்து 45 நிமிடங்கள் எடுக்கும்."
 
 msgid "How dark"
 msgstr "எவ்வளவு இருட்டு"

@@ -173,7 +173,7 @@ QtObject {
         "Gentle new life": "Viață nouă blândă",
         "Mostly drifting gliders instead of sudden crowds.": "Mai ales planoare în derivă în loc de mulțimi bruște.",
         "Dim in the evening": "Întunecă seara",
-        "Darkens the wallpaper during the hours you choose.": "Întunecă fundalul în orele alese de dumneavoastră.",
+        "Darkens the wallpaper during the hours you choose. The change is gradual and takes 45 minutes.": "Întunecă fundalul în orele alese de dumneavoastră. Schimbarea este treptată și durează 45 de minute.",
         "How dark": "Cât de întunecat",
         "The preview above shows it now, whatever the time.": "Previzualizarea de sus arată acum efectul, indiferent de oră.",
         "Hours": "Ore",

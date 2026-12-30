@@ -542,8 +542,8 @@ msgstr "Пераважна планёры, якія плывуць, замест
 msgid "Dim in the evening"
 msgstr "Зацямняць увечары"
 
-msgid "Darkens the wallpaper during the hours you choose."
-msgstr "Зацямняе шпалеры ў выбраныя гадзіны."
+msgid "Darkens the wallpaper during the hours you choose. The change is gradual and takes 45 minutes."
+msgstr "Зацямняе шпалеры ў выбраныя гадзіны. Змена адбываецца паступова і займае 45 хвілін."
 
 msgid "How dark"
 msgstr "Наколькі цёмна"

@@ -541,8 +541,8 @@ msgstr "Mest drivende svævere i stedet for pludselige mængder."
 msgid "Dim in the evening"
 msgstr "Dæmp om aftenen"
 
-msgid "Darkens the wallpaper during the hours you choose."
-msgstr "Gør tapetet mørkere i de timer, du vælger."
+msgid "Darkens the wallpaper during the hours you choose. The change is gradual and takes 45 minutes."
+msgstr "Gør tapetet mørkere i de timer, du vælger. Ændringen sker gradvist og tager 45 minutter."
 
 msgid "How dark"
 msgstr "Hvor mørkt"

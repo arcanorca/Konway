@@ -541,8 +541,8 @@ msgstr "Enimmäkseen ajelehtivia liitäjiä äkillisten väkijoukkojen sijaan."
 msgid "Dim in the evening"
 msgstr "Himmennä illalla"
 
-msgid "Darkens the wallpaper during the hours you choose."
-msgstr "Tummentaa taustakuvaa valitsemiesi tuntien ajan."
+msgid "Darkens the wallpaper during the hours you choose. The change is gradual and takes 45 minutes."
+msgstr "Tummentaa taustakuvaa valitsemiesi tuntien ajan. Muutos on vähittäinen ja kestää 45 minuuttia."
 
 msgid "How dark"
 msgstr "Kuinka tumma"

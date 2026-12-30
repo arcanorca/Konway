@@ -541,8 +541,8 @@ msgstr "Mostly drifting gliders instead of sudden crowds."
 msgid "Dim in the evening"
 msgstr "Dim in the evening"
 
-msgid "Darkens the wallpaper during the hours you choose."
-msgstr "Darkens the wallpaper during the hours you choose."
+msgid "Darkens the wallpaper during the hours you choose. The change is gradual and takes 45 minutes."
+msgstr "Darkens the wallpaper during the hours you choose. The change is gradual and takes 45 minutes."
 
 msgid "How dark"
 msgstr "How dark"

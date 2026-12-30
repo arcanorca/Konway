@@ -172,7 +172,7 @@ QtObject {
         "Gentle new life": "زندگی تازهٔ ملایم",
         "Mostly drifting gliders instead of sudden crowds.": "بیشتر گلایدرهای شناور به‌جای جمعیت‌های ناگهانی.",
         "Dim in the evening": "تاریک کردن در شب",
-        "Darkens the wallpaper during the hours you choose.": "در ساعت‌هایی که انتخاب می‌کنید کاغذدیواری را تیره می‌کند.",
+        "Darkens the wallpaper during the hours you choose. The change is gradual and takes 45 minutes.": "در ساعت‌هایی که انتخاب می‌کنید کاغذدیواری را تیره می‌کند. این تغییر تدریجی است و ۴۵ دقیقه طول می‌کشد.",
         "How dark": "چه‌قدر تاریک",
         "The preview above shows it now, whatever the time.": "پیش‌نمایش بالا آن را همین حالا نشان می‌دهد، هر ساعتی که باشد.",
         "Hours": "ساعت‌ها",

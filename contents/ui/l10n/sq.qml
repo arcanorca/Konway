@@ -172,7 +172,7 @@ QtObject {
         "Gentle new life": "Jetë e re e butë",
         "Mostly drifting gliders instead of sudden crowds.": "Kryesisht avionë që rrëshqasin, në vend të turmave të papritura.",
         "Dim in the evening": "Errëso në mbrëmje",
-        "Darkens the wallpaper during the hours you choose.": "E errëson sfondin gjatë orëve që zgjidhni.",
+        "Darkens the wallpaper during the hours you choose. The change is gradual and takes 45 minutes.": "E errëson sfondin gjatë orëve që zgjidhni. Ndryshimi është gradual dhe zgjat 45 minuta.",
         "How dark": "Sa errët",
         "The preview above shows it now, whatever the time.": "Paraparja më sipër e tregon tani, sado të jetë ora.",
         "Hours": "Orët",

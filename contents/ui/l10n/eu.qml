@@ -172,7 +172,7 @@ QtObject {
         "Gentle new life": "Bizitza berri samurra",
         "Mostly drifting gliders instead of sudden crowds.": "Batez ere noraezean dabiltzan planeatzaileak, bat-bateko jendetzen ordez.",
         "Dim in the evening": "Ilundu arratsean",
-        "Darkens the wallpaper during the hours you choose.": "Horma-papera iluntzen du zuk aukeratutako orduetan.",
+        "Darkens the wallpaper during the hours you choose. The change is gradual and takes 45 minutes.": "Horma-papera iluntzen du zuk aukeratutako orduetan. Aldaketa mailakakoa da eta 45 minutu irauten du.",
         "How dark": "Zenbat ilundu",
         "The preview above shows it now, whatever the time.": "Goiko aurreikuspegiak orain erakusten du, edozein ordu dela ere.",
         "Hours": "Orduak",

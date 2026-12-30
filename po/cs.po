@@ -542,8 +542,8 @@ msgstr "Převážně plující kluzáky místo náhlých davů."
 msgid "Dim in the evening"
 msgstr "Večer ztlumit"
 
-msgid "Darkens the wallpaper during the hours you choose."
-msgstr "Ve zvolených hodinách ztmaví tapetu."
+msgid "Darkens the wallpaper during the hours you choose. The change is gradual and takes 45 minutes."
+msgstr "Ve zvolených hodinách ztmaví tapetu. Změna je pozvolná a trvá 45 minut."
 
 msgid "How dark"
 msgstr "Jak tmavé"

@@ -173,7 +173,7 @@ QtObject {
         "Gentle new life": "Бережная новая жизнь",
         "Mostly drifting gliders instead of sudden crowds.": "В основном плывущие планеры вместо внезапных толп.",
         "Dim in the evening": "Затемнять вечером",
-        "Darkens the wallpaper during the hours you choose.": "Затемняет обои в выбранные часы.",
+        "Darkens the wallpaper during the hours you choose. The change is gradual and takes 45 minutes.": "Затемняет обои в выбранные часы. Переход плавный и занимает 45 минут.",
         "How dark": "Насколько темно",
         "The preview above shows it now, whatever the time.": "Просмотр выше показывает это сейчас, независимо от времени.",
         "Hours": "Часы",

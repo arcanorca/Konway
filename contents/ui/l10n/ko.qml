@@ -171,7 +171,7 @@ QtObject {
         "Gentle new life": "잔잔한 새 생명",
         "Mostly drifting gliders instead of sudden crowds.": "갑작스러운 무리 대신 주로 떠다니는 글라이더가 나타납니다.",
         "Dim in the evening": "저녁에 어둡게",
-        "Darkens the wallpaper during the hours you choose.": "선택한 시간 동안 배경 화면을 어둡게 합니다.",
+        "Darkens the wallpaper during the hours you choose. The change is gradual and takes 45 minutes.": "선택한 시간 동안 배경 화면을 어둡게 합니다. 45분에 걸쳐 서서히 바뀝니다.",
         "How dark": "어두운 정도",
         "The preview above shows it now, whatever the time.": "지금 시각과 상관없이 위의 미리 보기에 바로 나타납니다.",
         "Hours": "시간",

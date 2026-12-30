@@ -176,7 +176,7 @@ QtObject {
         "Gentle new life": "حياة جديدة لطيفة",
         "Mostly drifting gliders instead of sudden crowds.": "غالبًا طائرات شراعية هائمة بدلًا من حشود مفاجئة.",
         "Dim in the evening": "التعتيم مساءً",
-        "Darkens the wallpaper during the hours you choose.": "يعتّم الخلفية خلال الساعات التي تختارها.",
+        "Darkens the wallpaper during the hours you choose. The change is gradual and takes 45 minutes.": "يعتّم الخلفية خلال الساعات التي تختارها. التغيير تدريجي ويستغرق 45 دقيقة.",
         "How dark": "درجة التعتيم",
         "The preview above shows it now, whatever the time.": "تعرضه المعاينة أعلاه الآن مهما كان الوقت.",
         "Hours": "الساعات",

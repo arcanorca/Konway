@@ -541,8 +541,8 @@ msgstr "Főleg sodródó siklók a hirtelen tömegek helyett."
 msgid "Dim in the evening"
 msgstr "Halványítás este"
 
-msgid "Darkens the wallpaper during the hours you choose."
-msgstr "Sötétebbé teszi a háttérképet a kiválasztott órákban."
+msgid "Darkens the wallpaper during the hours you choose. The change is gradual and takes 45 minutes."
+msgstr "Sötétebbé teszi a háttérképet a kiválasztott órákban. A változás fokozatos, és 45 percig tart."
 
 msgid "How dark"
 msgstr "Mennyire sötét"

@@ -541,8 +541,8 @@ msgstr "Sobre too planeadores a la deriva en cuenta de multitúes de sópitu."
 msgid "Dim in the evening"
 msgstr "Atenuar pela nueche"
 
-msgid "Darkens the wallpaper during the hours you choose."
-msgstr "Escurez el fondu del escritoriu nes hores qu'escueyas."
+msgid "Darkens the wallpaper during the hours you choose. The change is gradual and takes 45 minutes."
+msgstr "Escurez el fondu del escritoriu nes hores qu'escueyas. El cambéu ye gradual y dura 45 minutos."
 
 msgid "How dark"
 msgstr "Escuridá"

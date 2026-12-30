@@ -541,8 +541,8 @@ msgstr "Mest drivande glidarar i staden for brå mengder."
 msgid "Dim in the evening"
 msgstr "Demp om kvelden"
 
-msgid "Darkens the wallpaper during the hours you choose."
-msgstr "Gjer bakgrunnsbiletet mørkare i timane du vel."
+msgid "Darkens the wallpaper during the hours you choose. The change is gradual and takes 45 minutes."
+msgstr "Gjer bakgrunnsbiletet mørkare i timane du vel. Endringa skjer gradvis og tek 45 minutt."
 
 msgid "How dark"
 msgstr "Kor mørkt"

@@ -540,8 +540,8 @@ msgstr "ส่วนใหญ่เป็นเครื่องร่อนท
 msgid "Dim in the evening"
 msgstr "หรี่แสงตอนเย็น"
 
-msgid "Darkens the wallpaper during the hours you choose."
-msgstr "ทำให้ภาพพื้นหลังมืดลงในช่วงเวลาที่คุณเลือก"
+msgid "Darkens the wallpaper during the hours you choose. The change is gradual and takes 45 minutes."
+msgstr "ทำให้ภาพพื้นหลังมืดลงในช่วงเวลาที่คุณเลือก การเปลี่ยนจะค่อยเป็นค่อยไปและใช้เวลา 45 นาที"
 
 msgid "How dark"
 msgstr "มืดแค่ไหน"

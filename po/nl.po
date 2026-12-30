@@ -541,8 +541,8 @@ msgstr "Vooral drijvende zwevers in plaats van plotselinge menigten."
 msgid "Dim in the evening"
 msgstr "'s Avonds dimmen"
 
-msgid "Darkens the wallpaper during the hours you choose."
-msgstr "Maakt de achtergrond donkerder tijdens de uren die u kiest."
+msgid "Darkens the wallpaper during the hours you choose. The change is gradual and takes 45 minutes."
+msgstr "Maakt de achtergrond donkerder tijdens de uren die u kiest. De overgang verloopt geleidelijk en duurt 45 minuten."
 
 msgid "How dark"
 msgstr "Hoe donker"

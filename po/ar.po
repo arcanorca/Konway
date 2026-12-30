@@ -545,8 +545,8 @@ msgstr "غالبًا طائرات شراعية هائمة بدلًا من حشو
 msgid "Dim in the evening"
 msgstr "التعتيم مساءً"
 
-msgid "Darkens the wallpaper during the hours you choose."
-msgstr "يعتّم الخلفية خلال الساعات التي تختارها."
+msgid "Darkens the wallpaper during the hours you choose. The change is gradual and takes 45 minutes."
+msgstr "يعتّم الخلفية خلال الساعات التي تختارها. التغيير تدريجي ويستغرق 45 دقيقة."
 
 msgid "How dark"
 msgstr "درجة التعتيم"

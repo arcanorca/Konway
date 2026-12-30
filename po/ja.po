@@ -540,8 +540,8 @@ msgstr "突然の群れではなく、主に漂うグライダーが現れます
 msgid "Dim in the evening"
 msgstr "夜は暗くする"
 
-msgid "Darkens the wallpaper during the hours you choose."
-msgstr "選んだ時間帯に壁紙を暗くします。"
+msgid "Darkens the wallpaper during the hours you choose. The change is gradual and takes 45 minutes."
+msgstr "選んだ時間帯に壁紙を暗くします。45 分かけて少しずつ変わります。"
 
 msgid "How dark"
 msgstr "暗さ"

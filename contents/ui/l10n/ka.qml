@@ -172,7 +172,7 @@ QtObject {
         "Gentle new life": "ნაზი ახალი სიცოცხლე",
         "Mostly drifting gliders instead of sudden crowds.": "ძირითადად მოლივლივე პლანერები უეცარი ბრბოების ნაცვლად.",
         "Dim in the evening": "საღამოობით ჩაბნელება",
-        "Darkens the wallpaper during the hours you choose.": "აბნელებს ფონის სურათს თქვენს მიერ არჩეულ საათებში.",
+        "Darkens the wallpaper during the hours you choose. The change is gradual and takes 45 minutes.": "აბნელებს ფონის სურათს თქვენს მიერ არჩეულ საათებში. ცვლილება თანდათანობითია და 45 წუთს გრძელდება.",
         "How dark": "რამდენად ბნელი",
         "The preview above shows it now, whatever the time.": "ზედა ესკიზი ამას ახლავე აჩვენებს, რა დროც არ უნდა იყოს.",
         "Hours": "საათები",

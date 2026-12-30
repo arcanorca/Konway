@@ -172,7 +172,7 @@ QtObject {
         "Gentle new life": "Ήπια νέα ζωή",
         "Mostly drifting gliders instead of sudden crowds.": "Κυρίως ανεμόπτερα που πλέουν αντί για ξαφνικά πλήθη.",
         "Dim in the evening": "Σκοτείνιασμα το βράδυ",
-        "Darkens the wallpaper during the hours you choose.": "Σκοτεινιάζει την ταπετσαρία τις ώρες που επιλέγετε.",
+        "Darkens the wallpaper during the hours you choose. The change is gradual and takes 45 minutes.": "Σκοτεινιάζει την ταπετσαρία τις ώρες που επιλέγετε. Η αλλαγή είναι σταδιακή και διαρκεί 45 λεπτά.",
         "How dark": "Πόσο σκοτεινά",
         "The preview above shows it now, whatever the time.": "Η παραπάνω προεπισκόπηση το δείχνει τώρα, ό,τι ώρα κι αν είναι.",
         "Hours": "Ώρες",

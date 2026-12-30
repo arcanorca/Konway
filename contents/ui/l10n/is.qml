@@ -172,7 +172,7 @@ QtObject {
         "Gentle new life": "Milt nýtt líf",
         "Mostly drifting gliders instead of sudden crowds.": "Aðallega svífandi svifflugur í stað skyndilegra hópa.",
         "Dim in the evening": "Dimma á kvöldin",
-        "Darkens the wallpaper during the hours you choose.": "Dekkir veggfóðrið á þeim tímum sem þú velur.",
+        "Darkens the wallpaper during the hours you choose. The change is gradual and takes 45 minutes.": "Dekkir veggfóðrið á þeim tímum sem þú velur. Breytingin er hægfara og tekur 45 mínútur.",
         "How dark": "Hversu dimmt",
         "The preview above shows it now, whatever the time.": "Forskoðunin fyrir ofan sýnir þetta núna, hvað sem klukkan er.",
         "Hours": "Klukkustundir",

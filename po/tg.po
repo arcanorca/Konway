@@ -541,8 +541,8 @@ msgstr "Бештар глайдерҳои шинокунанда ба ҷойи �
 msgid "Dim in the evening"
 msgstr "Бегоҳӣ хира кардан"
 
-msgid "Darkens the wallpaper during the hours you choose."
-msgstr "Дар соатҳои интихобкардаи шумо тасвири заминаро тира мекунад."
+msgid "Darkens the wallpaper during the hours you choose. The change is gradual and takes 45 minutes."
+msgstr "Дар соатҳои интихобкардаи шумо тасвири заминаро тира мекунад. Тағйирот тадриҷан мешавад ва 45 дақиқа давом мекунад."
 
 msgid "How dark"
 msgstr "Чӣ қадар тира"

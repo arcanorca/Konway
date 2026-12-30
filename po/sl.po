@@ -543,8 +543,8 @@ msgstr "Večinoma drseči jadralci namesto nenadnih množic."
 msgid "Dim in the evening"
 msgstr "Zatemni zvečer"
 
-msgid "Darkens the wallpaper during the hours you choose."
-msgstr "V izbranih urah potemni ozadje."
+msgid "Darkens the wallpaper during the hours you choose. The change is gradual and takes 45 minutes."
+msgstr "V izbranih urah potemni ozadje. Sprememba je postopna in traja 45 minut."
 
 msgid "How dark"
 msgstr "Kako temno"

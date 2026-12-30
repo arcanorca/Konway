@@ -171,7 +171,7 @@ QtObject {
         "Gentle new life": "Sự sống mới nhẹ nhàng",
         "Mostly drifting gliders instead of sudden crowds.": "Chủ yếu là tàu lượn trôi qua thay vì những đám đông bất ngờ.",
         "Dim in the evening": "Tối dần vào buổi tối",
-        "Darkens the wallpaper during the hours you choose.": "Làm tối ảnh nền trong những giờ bạn chọn.",
+        "Darkens the wallpaper during the hours you choose. The change is gradual and takes 45 minutes.": "Làm tối ảnh nền trong những giờ bạn chọn. Quá trình thay đổi diễn ra từ từ và mất 45 phút.",
         "How dark": "Tối đến mức nào",
         "The preview above shows it now, whatever the time.": "Phần xem thử ở trên hiển thị ngay bây giờ, bất kể mấy giờ.",
         "Hours": "Giờ",

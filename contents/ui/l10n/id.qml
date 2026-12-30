@@ -171,7 +171,7 @@ QtObject {
         "Gentle new life": "Kehidupan baru yang lembut",
         "Mostly drifting gliders instead of sudden crowds.": "Terutama pesawat luncur yang hanyut, bukan kerumunan mendadak.",
         "Dim in the evening": "Redupkan di malam hari",
-        "Darkens the wallpaper during the hours you choose.": "Menggelapkan wallpaper pada jam yang Anda pilih.",
+        "Darkens the wallpaper during the hours you choose. The change is gradual and takes 45 minutes.": "Menggelapkan wallpaper pada jam yang Anda pilih. Perubahannya bertahap dan memakan waktu 45 menit.",
         "How dark": "Seberapa gelap",
         "The preview above shows it now, whatever the time.": "Pratinjau di atas menampilkannya sekarang, pukul berapa pun.",
         "Hours": "Jam",

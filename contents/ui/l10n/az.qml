@@ -172,7 +172,7 @@ QtObject {
         "Gentle new life": "Mülayim yeni həyat",
         "Mostly drifting gliders instead of sudden crowds.": "Qəfil izdihamlar əvəzinə əsasən süzən planerlər.",
         "Dim in the evening": "Axşamlar qaralt",
-        "Darkens the wallpaper during the hours you choose.": "Seçdiyiniz saatlarda divar kağızını qaraldır.",
+        "Darkens the wallpaper during the hours you choose. The change is gradual and takes 45 minutes.": "Seçdiyiniz saatlarda divar kağızını qaraldır. Dəyişiklik tədricən olur və 45 dəqiqə çəkir.",
         "How dark": "Nə qədər qaranlıq",
         "The preview above shows it now, whatever the time.": "Yuxarıdakı önbaxış saatdan asılı olmayaraq bunu indi göstərir.",
         "Hours": "Saatlar",

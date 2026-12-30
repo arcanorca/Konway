@@ -540,8 +540,8 @@ msgstr "waso lili li kama mute. kulupu suli li kama ala lon tenpo wan."
 msgid "Dim in the evening"
 msgstr "o pimeja lon tenpo pimeja"
 
-msgid "Darkens the wallpaper during the hours you choose."
-msgstr "sina anu e tenpo la sitelen supa li kama pimeja."
+msgid "Darkens the wallpaper during the hours you choose. The change is gradual and takes 45 minutes."
+msgstr "sina anu e tenpo la sitelen supa li kama pimeja. ante li kama lon tenpo lili 45."
 
 msgid "How dark"
 msgstr "pimeja seme"

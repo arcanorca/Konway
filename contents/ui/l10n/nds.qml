@@ -172,7 +172,7 @@ QtObject {
         "Gentle new life": "Sacht nee Leven",
         "Mostly drifting gliders instead of sudden crowds.": "Tomehrst drieven Seilers un keen gaue Swarms.",
         "Dim in the evening": "Avends düüsterer maken",
-        "Darkens the wallpaper during the hours you choose.": "Maakt dat Achtergrundbild in de Stünnen düüsterer, de Du utsöchst.",
+        "Darkens the wallpaper during the hours you choose. The change is gradual and takes 45 minutes.": "Maakt dat Achtergrundbild in de Stünnen düüsterer, de Du utsöchst. De Ännern geiht sinnig vör sik un duert 45 Minuten.",
         "How dark": "Wo düüster",
         "The preview above shows it now, whatever the time.": "De Vöransicht baven wiest dat nu, liekers wo laat dat is.",
         "Hours": "Stünnen",

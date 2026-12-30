@@ -541,8 +541,8 @@ msgstr "Em geral planadores à deriva em vez de multidões repentinas."
 msgid "Dim in the evening"
 msgstr "Escurecer à noite"
 
-msgid "Darkens the wallpaper during the hours you choose."
-msgstr "Escurece o papel de parede durante as horas que você escolher."
+msgid "Darkens the wallpaper during the hours you choose. The change is gradual and takes 45 minutes."
+msgstr "Escurece o papel de parede durante as horas que você escolher. A mudança é gradual e leva 45 minutos."
 
 msgid "How dark"
 msgstr "Quanto escurecer"

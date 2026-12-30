@@ -172,7 +172,7 @@ QtObject {
         "Gentle new life": "Milda nova vivo",
         "Mostly drifting gliders instead of sudden crowds.": "Plejparte drivantaj glisiloj anstataŭ subitaj amasoj.",
         "Dim in the evening": "Malheligi vespere",
-        "Darkens the wallpaper during the hours you choose.": "Malheligas la fonbildon dum la horoj, kiujn vi elektas.",
+        "Darkens the wallpaper during the hours you choose. The change is gradual and takes 45 minutes.": "Malheligas la fonbildon dum la horoj, kiujn vi elektas. La ŝanĝo estas iom-post-ioma kaj daŭras 45 minutojn.",
         "How dark": "Kiom malhele",
         "The preview above shows it now, whatever the time.": "La supra antaŭrigardo montras ĝin nun, sendepende de la horo.",
         "Hours": "Horoj",

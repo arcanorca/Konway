@@ -171,7 +171,7 @@ QtObject {
         "Gentle new life": "ali sin suwi",
         "Mostly drifting gliders instead of sudden crowds.": "waso lili li kama mute. kulupu suli li kama ala lon tenpo wan.",
         "Dim in the evening": "o pimeja lon tenpo pimeja",
-        "Darkens the wallpaper during the hours you choose.": "sina anu e tenpo la sitelen supa li kama pimeja.",
+        "Darkens the wallpaper during the hours you choose. The change is gradual and takes 45 minutes.": "sina anu e tenpo la sitelen supa li kama pimeja. ante li kama lon tenpo lili 45.",
         "How dark": "pimeja seme",
         "The preview above shows it now, whatever the time.": "sitelen sewi li pana e ni lon tenpo ni. tenpo ale li pona.",
         "Hours": "tenpo",

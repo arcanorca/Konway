@@ -541,8 +541,8 @@ msgstr "ძირითადად მოლივლივე პლანე�
 msgid "Dim in the evening"
 msgstr "საღამოობით ჩაბნელება"
 
-msgid "Darkens the wallpaper during the hours you choose."
-msgstr "აბნელებს ფონის სურათს თქვენს მიერ არჩეულ საათებში."
+msgid "Darkens the wallpaper during the hours you choose. The change is gradual and takes 45 minutes."
+msgstr "აბნელებს ფონის სურათს თქვენს მიერ არჩეულ საათებში. ცვლილება თანდათანობითია და 45 წუთს გრძელდება."
 
 msgid "How dark"
 msgstr "რამდენად ბნელი"

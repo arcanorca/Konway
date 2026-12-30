@@ -541,8 +541,8 @@ msgstr "Enamasti triivivad liuglejad äkiliste rahvahulkade asemel."
 msgid "Dim in the evening"
 msgstr "Õhtul tuhmimaks"
 
-msgid "Darkens the wallpaper during the hours you choose."
-msgstr "Muudab taustapildi valitud tundidel tumedamaks."
+msgid "Darkens the wallpaper during the hours you choose. The change is gradual and takes 45 minutes."
+msgstr "Muudab taustapildi valitud tundidel tumedamaks. Muutus on sujuv ja kestab 45 minutit."
 
 msgid "How dark"
 msgstr "Kui tume"

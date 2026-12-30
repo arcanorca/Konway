@@ -173,7 +173,7 @@ QtObject {
         "Gentle new life": "Švelni nauja gyvybė",
         "Mostly drifting gliders instead of sudden crowds.": "Dažniausiai sklendžiantys sklandytuvai vietoj staigių minių.",
         "Dim in the evening": "Vakare pritemdyti",
-        "Darkens the wallpaper during the hours you choose.": "Pritemdo darbalaukio foną jūsų pasirinktomis valandomis.",
+        "Darkens the wallpaper during the hours you choose. The change is gradual and takes 45 minutes.": "Pritemdo darbalaukio foną jūsų pasirinktomis valandomis. Pokytis vyksta palaipsniui ir trunka 45 minutes.",
         "How dark": "Kiek tamsiai",
         "The preview above shows it now, whatever the time.": "Peržiūra viršuje tai rodo dabar, nesvarbu, kiek valandų.",
         "Hours": "Valandos",

@@ -542,8 +542,8 @@ msgstr "Ani kalabalıklar yerine çoğunlukla süzülen planörler gelir."
 msgid "Dim in the evening"
 msgstr "Akşamları karart"
 
-msgid "Darkens the wallpaper during the hours you choose."
-msgstr "Seçtiğin saatlerde duvar kağıdını karartır."
+msgid "Darkens the wallpaper during the hours you choose. The change is gradual and takes 45 minutes."
+msgstr "Seçtiğin saatlerde duvar kağıdını karartır. Geçiş yavaş yavaş olur ve 45 dakika sürer."
 
 msgid "How dark"
 msgstr "Ne kadar karanlık"

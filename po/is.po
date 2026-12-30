@@ -541,8 +541,8 @@ msgstr "Aðallega svífandi svifflugur í stað skyndilegra hópa."
 msgid "Dim in the evening"
 msgstr "Dimma á kvöldin"
 
-msgid "Darkens the wallpaper during the hours you choose."
-msgstr "Dekkir veggfóðrið á þeim tímum sem þú velur."
+msgid "Darkens the wallpaper during the hours you choose. The change is gradual and takes 45 minutes."
+msgstr "Dekkir veggfóðrið á þeim tímum sem þú velur. Breytingin er hægfara og tekur 45 mínútur."
 
 msgid "How dark"
 msgstr "Hversu dimmt"

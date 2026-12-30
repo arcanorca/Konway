@@ -541,8 +541,8 @@ msgstr "अचानक भीड़ की जगह ज़्यादात�
 msgid "Dim in the evening"
 msgstr "शाम को मंद करें"
 
-msgid "Darkens the wallpaper during the hours you choose."
-msgstr "आपके चुने घंटों में वॉलपेपर को गहरा कर देता है।"
+msgid "Darkens the wallpaper during the hours you choose. The change is gradual and takes 45 minutes."
+msgstr "आपके चुने घंटों में वॉलपेपर को गहरा कर देता है। यह बदलाव धीरे-धीरे होता है और 45 मिनट लेता है।"
 
 msgid "How dark"
 msgstr "कितना अँधेरा"

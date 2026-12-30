@@ -540,8 +540,8 @@ msgstr "Terutama pesawat luncur yang hanyut, bukan kerumunan mendadak."
 msgid "Dim in the evening"
 msgstr "Redupkan di malam hari"
 
-msgid "Darkens the wallpaper during the hours you choose."
-msgstr "Menggelapkan wallpaper pada jam yang Anda pilih."
+msgid "Darkens the wallpaper during the hours you choose. The change is gradual and takes 45 minutes."
+msgstr "Menggelapkan wallpaper pada jam yang Anda pilih. Perubahannya bertahap dan memakan waktu 45 menit."
 
 msgid "How dark"
 msgstr "Seberapa gelap"

@@ -173,7 +173,7 @@ QtObject {
         "Gentle new life": "Maiga jauna dzīvība",
         "Mostly drifting gliders instead of sudden crowds.": "Pārsvarā slīdoši planieri pēkšņu pūļu vietā.",
         "Dim in the evening": "Vakarā aptumšot",
-        "Darkens the wallpaper during the hours you choose.": "Aptumšo ekrāntapeti jūsu izvēlētajās stundās.",
+        "Darkens the wallpaper during the hours you choose. The change is gradual and takes 45 minutes.": "Aptumšo ekrāntapeti jūsu izvēlētajās stundās. Pāreja ir pakāpeniska un ilgst 45 minūtes.",
         "How dark": "Cik tumši",
         "The preview above shows it now, whatever the time.": "Priekšskatījums augšā to rāda tagad, neatkarīgi no laika.",
         "Hours": "Stundas",

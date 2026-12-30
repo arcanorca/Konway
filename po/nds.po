@@ -541,8 +541,8 @@ msgstr "Tomehrst drieven Seilers un keen gaue Swarms."
 msgid "Dim in the evening"
 msgstr "Avends düüsterer maken"
 
-msgid "Darkens the wallpaper during the hours you choose."
-msgstr "Maakt dat Achtergrundbild in de Stünnen düüsterer, de Du utsöchst."
+msgid "Darkens the wallpaper during the hours you choose. The change is gradual and takes 45 minutes."
+msgstr "Maakt dat Achtergrundbild in de Stünnen düüsterer, de Du utsöchst. De Ännern geiht sinnig vör sik un duert 45 Minuten."
 
 msgid "How dark"
 msgstr "Wo düüster"

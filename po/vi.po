@@ -540,8 +540,8 @@ msgstr "Chủ yếu là tàu lượn trôi qua thay vì những đám đông b�
 msgid "Dim in the evening"
 msgstr "Tối dần vào buổi tối"
 
-msgid "Darkens the wallpaper during the hours you choose."
-msgstr "Làm tối ảnh nền trong những giờ bạn chọn."
+msgid "Darkens the wallpaper during the hours you choose. The change is gradual and takes 45 minutes."
+msgstr "Làm tối ảnh nền trong những giờ bạn chọn. Quá trình thay đổi diễn ra từ từ và mất 45 phút."
 
 msgid "How dark"
 msgstr "Tối đến mức nào"

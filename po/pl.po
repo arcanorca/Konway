@@ -542,8 +542,8 @@ msgstr "Przeważnie płynące szybowce zamiast nagłych tłumów."
 msgid "Dim in the evening"
 msgstr "Przyciemniaj wieczorem"
 
-msgid "Darkens the wallpaper during the hours you choose."
-msgstr "Przyciemnia tapetę w wybranych godzinach."
+msgid "Darkens the wallpaper during the hours you choose. The change is gradual and takes 45 minutes."
+msgstr "Przyciemnia tapetę w wybranych godzinach. Zmiana jest stopniowa i trwa 45 minut."
 
 msgid "How dark"
 msgstr "Jak ciemno"

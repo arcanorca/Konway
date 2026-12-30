@@ -542,8 +542,8 @@ msgstr "Uglavnom jedrilice koje klize, umesto naglih gomila."
 msgid "Dim in the evening"
 msgstr "Zatamni uveče"
 
-msgid "Darkens the wallpaper during the hours you choose."
-msgstr "Zatamnjuje pozadinu tokom sati koje izaberete."
+msgid "Darkens the wallpaper during the hours you choose. The change is gradual and takes 45 minutes."
+msgstr "Zatamnjuje pozadinu tokom sati koje izaberete. Promena je postepena i traje 45 minuta."
 
 msgid "How dark"
 msgstr "Koliko tamno"

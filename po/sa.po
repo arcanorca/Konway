@@ -541,8 +541,8 @@ msgstr "सहसा समूहानां स्थाने प्राय
 msgid "Dim in the evening"
 msgstr "सायङ्काले मन्दयतु"
 
-msgid "Darkens the wallpaper during the hours you choose."
-msgstr "भवता चितासु होरासु भित्तिचित्रं श्यामं करोति।"
+msgid "Darkens the wallpaper during the hours you choose. The change is gradual and takes 45 minutes."
+msgstr "भवता चितासु होरासु भित्तिचित्रं श्यामं करोति। परिवर्तनं क्रमशः भवति, ४५ निमेषान् च गृह्णाति।"
 
 msgid "How dark"
 msgstr "कियत् अन्धकारः"

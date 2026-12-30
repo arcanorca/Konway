@@ -541,8 +541,8 @@ msgstr "Batez ere noraezean dabiltzan planeatzaileak, bat-bateko jendetzen ordez
 msgid "Dim in the evening"
 msgstr "Ilundu arratsean"
 
-msgid "Darkens the wallpaper during the hours you choose."
-msgstr "Horma-papera iluntzen du zuk aukeratutako orduetan."
+msgid "Darkens the wallpaper during the hours you choose. The change is gradual and takes 45 minutes."
+msgstr "Horma-papera iluntzen du zuk aukeratutako orduetan. Aldaketa mailakakoa da eta 45 minutu irauten du."
 
 msgid "How dark"
 msgstr "Zenbat ilundu"

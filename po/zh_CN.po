@@ -540,8 +540,8 @@ msgstr "主要是飘过的滑翔机，而不是突然出现的群体。"
 msgid "Dim in the evening"
 msgstr "夜间变暗"
 
-msgid "Darkens the wallpaper during the hours you choose."
-msgstr "在您选择的时段内调暗壁纸。"
+msgid "Darkens the wallpaper during the hours you choose. The change is gradual and takes 45 minutes."
+msgstr "在您选择的时段内调暗壁纸。变化是渐进的，需要 45 分钟。"
 
 msgid "How dark"
 msgstr "变暗程度"

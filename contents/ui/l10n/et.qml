@@ -172,7 +172,7 @@ QtObject {
         "Gentle new life": "Õrn uus elu",
         "Mostly drifting gliders instead of sudden crowds.": "Enamasti triivivad liuglejad äkiliste rahvahulkade asemel.",
         "Dim in the evening": "Õhtul tuhmimaks",
-        "Darkens the wallpaper during the hours you choose.": "Muudab taustapildi valitud tundidel tumedamaks.",
+        "Darkens the wallpaper during the hours you choose. The change is gradual and takes 45 minutes.": "Muudab taustapildi valitud tundidel tumedamaks. Muutus on sujuv ja kestab 45 minutit.",
         "How dark": "Kui tume",
         "The preview above shows it now, whatever the time.": "Ülal olev eelvaatlus näitab seda kohe, olenemata kellaajast.",
         "Hours": "Tunnid",

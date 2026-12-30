@@ -175,7 +175,7 @@ QtObject {
         "Gentle new life": "Beatha nua shéimh",
         "Mostly drifting gliders instead of sudden crowds.": "Faoileoirí ar foluain den chuid is mó, seachas sluaite tobanna.",
         "Dim in the evening": "Maolaigh sa tráthnóna",
-        "Darkens the wallpaper during the hours you choose.": "Dorchaíonn sé seo an cúlbhrat le linn na n-uaireanta a roghnaíonn tú.",
+        "Darkens the wallpaper during the hours you choose. The change is gradual and takes 45 minutes.": "Dorchaíonn sé seo an cúlbhrat le linn na n-uaireanta a roghnaíonn tú. Tarlaíonn an t-athrú de réir a chéile agus tógann sé 45 nóiméad.",
         "How dark": "Cé chomh dorcha",
         "The preview above shows it now, whatever the time.": "Taispeánann an réamhamharc thuas é seo anois, is cuma cén t-am é.",
         "Hours": "Uaireanta",

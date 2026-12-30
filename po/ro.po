@@ -542,8 +542,8 @@ msgstr "Mai ales planoare în derivă în loc de mulțimi bruște."
 msgid "Dim in the evening"
 msgstr "Întunecă seara"
 
-msgid "Darkens the wallpaper during the hours you choose."
-msgstr "Întunecă fundalul în orele alese de dumneavoastră."
+msgid "Darkens the wallpaper during the hours you choose. The change is gradual and takes 45 minutes."
+msgstr "Întunecă fundalul în orele alese de dumneavoastră. Schimbarea este treptată și durează 45 de minute."
 
 msgid "How dark"
 msgstr "Cât de întunecat"

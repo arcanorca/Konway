@@ -541,8 +541,8 @@ msgstr "Sobretot planadors a la deriva en lloc de multituds sobtades."
 msgid "Dim in the evening"
 msgstr "Atenua al vespre"
 
-msgid "Darkens the wallpaper during the hours you choose."
-msgstr "Enfosqueix el fons durant les hores que trieu."
+msgid "Darkens the wallpaper during the hours you choose. The change is gradual and takes 45 minutes."
+msgstr "Enfosqueix el fons durant les hores que trieu. El canvi és gradual i dura 45 minuts."
 
 msgid "How dark"
 msgstr "Foscor"

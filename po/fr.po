@@ -541,8 +541,8 @@ msgstr "Surtout des planeurs qui dérivent, au lieu de foules soudaines."
 msgid "Dim in the evening"
 msgstr "Assombrir le soir"
 
-msgid "Darkens the wallpaper during the hours you choose."
-msgstr "Assombrit le fond d'écran pendant les heures choisies."
+msgid "Darkens the wallpaper during the hours you choose. The change is gradual and takes 45 minutes."
+msgstr "Assombrit le fond d'écran pendant les heures choisies. Le changement est progressif et prend 45 minutes."
 
 msgid "How dark"
 msgstr "Obscurité"

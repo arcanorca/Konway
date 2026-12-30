@@ -173,7 +173,7 @@ QtObject {
         "Gentle new life": "Jemný nový život",
         "Mostly drifting gliders instead of sudden crowds.": "Väčšinou plávajúce klzáky namiesto náhlych davov.",
         "Dim in the evening": "Večer stlmiť",
-        "Darkens the wallpaper during the hours you choose.": "V zvolených hodinách stmaví tapetu.",
+        "Darkens the wallpaper during the hours you choose. The change is gradual and takes 45 minutes.": "V zvolených hodinách stmaví tapetu. Zmena je pozvoľná a trvá 45 minút.",
         "How dark": "Ako tmavé",
         "The preview above shows it now, whatever the time.": "Náhľad hore to ukazuje hneď, bez ohľadu na čas.",
         "Hours": "Hodiny",

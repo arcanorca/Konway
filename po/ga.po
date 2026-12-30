@@ -544,8 +544,8 @@ msgstr "Faoileoirí ar foluain den chuid is mó, seachas sluaite tobanna."
 msgid "Dim in the evening"
 msgstr "Maolaigh sa tráthnóna"
 
-msgid "Darkens the wallpaper during the hours you choose."
-msgstr "Dorchaíonn sé seo an cúlbhrat le linn na n-uaireanta a roghnaíonn tú."
+msgid "Darkens the wallpaper during the hours you choose. The change is gradual and takes 45 minutes."
+msgstr "Dorchaíonn sé seo an cúlbhrat le linn na n-uaireanta a roghnaíonn tú. Tarlaíonn an t-athrú de réir a chéile agus tógann sé 45 nóiméad."
 
 msgid "How dark"
 msgstr "Cé chomh dorcha"

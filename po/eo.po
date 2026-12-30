@@ -541,8 +541,8 @@ msgstr "Plejparte drivantaj glisiloj anstataŭ subitaj amasoj."
 msgid "Dim in the evening"
 msgstr "Malheligi vespere"
 
-msgid "Darkens the wallpaper during the hours you choose."
-msgstr "Malheligas la fonbildon dum la horoj, kiujn vi elektas."
+msgid "Darkens the wallpaper during the hours you choose. The change is gradual and takes 45 minutes."
+msgstr "Malheligas la fonbildon dum la horoj, kiujn vi elektas. La ŝanĝo estas iom-post-ioma kaj daŭras 45 minutojn."
 
 msgid "How dark"
 msgstr "Kiom malhele"

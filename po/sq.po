@@ -541,8 +541,8 @@ msgstr "Kryesisht avionë që rrëshqasin, në vend të turmave të papritura."
 msgid "Dim in the evening"
 msgstr "Errëso në mbrëmje"
 
-msgid "Darkens the wallpaper during the hours you choose."
-msgstr "E errëson sfondin gjatë orëve që zgjidhni."
+msgid "Darkens the wallpaper during the hours you choose. The change is gradual and takes 45 minutes."
+msgstr "E errëson sfondin gjatë orëve që zgjidhni. Ndryshimi është gradual dhe zgjat 45 minuta."
 
 msgid "How dark"
 msgstr "Sa errët"

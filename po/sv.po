@@ -541,8 +541,8 @@ msgstr "Mest drivande glidare i stället för plötsliga folkmassor."
 msgid "Dim in the evening"
 msgstr "Dämpa på kvällen"
 
-msgid "Darkens the wallpaper during the hours you choose."
-msgstr "Gör skrivbordsunderlägget mörkare under timmarna du väljer."
+msgid "Darkens the wallpaper during the hours you choose. The change is gradual and takes 45 minutes."
+msgstr "Gör skrivbordsunderlägget mörkare under timmarna du väljer. Ändringen sker gradvis och tar 45 minuter."
 
 msgid "How dark"
 msgstr "Hur mörkt"

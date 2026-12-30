@@ -541,8 +541,8 @@ msgstr "Meist ziehende Gleiter statt plötzlicher Mengen."
 msgid "Dim in the evening"
 msgstr "Abends abdunkeln"
 
-msgid "Darkens the wallpaper during the hours you choose."
-msgstr "Dunkelt das Hintergrundbild in den gewählten Stunden ab."
+msgid "Darkens the wallpaper during the hours you choose. The change is gradual and takes 45 minutes."
+msgstr "Dunkelt das Hintergrundbild in den gewählten Stunden ab. Der Übergang ist fließend und dauert 45 Minuten."
 
 msgid "How dark"
 msgstr "Wie dunkel"

@@ -172,7 +172,7 @@ QtObject {
         "Gentle new life": "Ҳаёти нави нарм",
         "Mostly drifting gliders instead of sudden crowds.": "Бештар глайдерҳои шинокунанда ба ҷойи издиҳомҳои ногаҳонӣ.",
         "Dim in the evening": "Бегоҳӣ хира кардан",
-        "Darkens the wallpaper during the hours you choose.": "Дар соатҳои интихобкардаи шумо тасвири заминаро тира мекунад.",
+        "Darkens the wallpaper during the hours you choose. The change is gradual and takes 45 minutes.": "Дар соатҳои интихобкардаи шумо тасвири заминаро тира мекунад. Тағйирот тадриҷан мешавад ва 45 дақиқа давом мекунад.",
         "How dark": "Чӣ қадар тира",
         "The preview above shows it now, whatever the time.": "Пешнамоиши боло инро ҳозир нишон медиҳад, соат чанд ҳам бошад.",
         "Hours": "Соатҳо",

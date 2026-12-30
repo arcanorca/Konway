@@ -542,8 +542,8 @@ msgstr "בעיקר גלשנים נסחפים במקום המונים פתאומ�
 msgid "Dim in the evening"
 msgstr "עמעום בערב"
 
-msgid "Darkens the wallpaper during the hours you choose."
-msgstr "מכהה את הטפט בשעות שבחרת."
+msgid "Darkens the wallpaper during the hours you choose. The change is gradual and takes 45 minutes."
+msgstr "מכהה את הטפט בשעות שבחרת. השינוי הדרגתי ונמשך 45 דקות."
 
 msgid "How dark"
 msgstr "כמה כהה"

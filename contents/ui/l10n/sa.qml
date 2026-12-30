@@ -172,7 +172,7 @@ QtObject {
         "Gentle new life": "कोमलं नवजीवनम्",
         "Mostly drifting gliders instead of sudden crowds.": "सहसा समूहानां स्थाने प्रायः प्लवमानाः विसर्पिणः।",
         "Dim in the evening": "सायङ्काले मन्दयतु",
-        "Darkens the wallpaper during the hours you choose.": "भवता चितासु होरासु भित्तिचित्रं श्यामं करोति।",
+        "Darkens the wallpaper during the hours you choose. The change is gradual and takes 45 minutes.": "भवता चितासु होरासु भित्तिचित्रं श्यामं करोति। परिवर्तनं क्रमशः भवति, ४५ निमेषान् च गृह्णाति।",
         "How dark": "कियत् अन्धकारः",
         "The preview above shows it now, whatever the time.": "उपरितनं पूर्वदर्शनम् इदम् अधुना एव दर्शयति, कालः यः कोऽपि भवतु।",
         "Hours": "होराः",

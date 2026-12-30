@@ -77,7 +77,7 @@ PageScroll {
         SwitchRow {
             visible: page.zen
             title: L10n.tr("Dim in the evening")
-            description: L10n.tr("Darkens the wallpaper during the hours you choose.")
+            description: L10n.tr("Darkens the wallpaper during the hours you choose. The change is gradual and takes 45 minutes.")
             checked: page.cfg.cfg_chillDimEnabled
             onToggled: on => page.cfg.cfg_chillDimEnabled = on
         }

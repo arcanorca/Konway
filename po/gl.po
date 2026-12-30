@@ -541,8 +541,8 @@ msgstr "Sobre todo planadores á deriva no canto de multitudes repentinas."
 msgid "Dim in the evening"
 msgstr "Atenuar pola noite"
 
-msgid "Darkens the wallpaper during the hours you choose."
-msgstr "Escurece o fondo do escritorio durante as horas que escolla."
+msgid "Darkens the wallpaper during the hours you choose. The change is gradual and takes 45 minutes."
+msgstr "Escurece o fondo do escritorio durante as horas que escolla. O cambio é gradual e dura 45 minutos."
 
 msgid "How dark"
 msgstr "Escuridade"

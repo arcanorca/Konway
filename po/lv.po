@@ -542,8 +542,8 @@ msgstr "Pārsvarā slīdoši planieri pēkšņu pūļu vietā."
 msgid "Dim in the evening"
 msgstr "Vakarā aptumšot"
 
-msgid "Darkens the wallpaper during the hours you choose."
-msgstr "Aptumšo ekrāntapeti jūsu izvēlētajās stundās."
+msgid "Darkens the wallpaper during the hours you choose. The change is gradual and takes 45 minutes."
+msgstr "Aptumšo ekrāntapeti jūsu izvēlētajās stundās. Pāreja ir pakāpeniska un ilgst 45 minūtes."
 
 msgid "How dark"
 msgstr "Cik tumši"
