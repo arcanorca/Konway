@@ -326,6 +326,12 @@ def cell_colours(world):
     return [image.pixelColor(x, y) for x in range(COLS) for y in range(ROWS)]
 
 
+def cell_middles(world):
+    image = world.image()
+    scale = image.width() / (COLS * CELL)
+    return [image.pixelColor(int((x + 0.5) * CELL * scale), int((y + 0.5) * CELL * scale)) for x in range(COLS) for y in range(ROWS)]
+
+
 def near(colour, code, tolerance):
     wanted = [int(code[i:i + 2], 16) for i in (1, 3, 5)]
     return all(abs(a - b) <= tolerance for a, b in zip((colour.red(), colour.green(), colour.blue()), wanted))
@@ -340,8 +346,7 @@ def test_rival_families_wear_the_chosen_colours_in_every_look():
     for look in ("Classic", "Flow", "Kilim"):
         world.set(visualStyle=look)
         world.spin(0.3)
-        image = world.image()
-        middles = [image.pixelColor(x * CELL + 5, y * CELL + 5) for x in range(COLS) for y in range(ROWS)]
+        middles = cell_middles(world)
         # Classic mixes in a tenth of the ground, and wool has light and shade.
         found = [sum(near(c, code, 90 if look == "Kilim" else 30) for c in middles) for code in own]
         assert min(found) > 60, f"{look}: {found}"
@@ -355,8 +360,7 @@ def test_own_flow_and_kilim_colours_are_drawn():
                           flowColorSource=source, initialDensity=0.7)
         world.wait("generation > 5")
         world.hold()
-        image = world.image()
-        middles = [image.pixelColor(x * CELL + 5, y * CELL + 5) for x in range(COLS) for y in range(ROWS)]
+        middles = cell_middles(world)
         lit = [c for c in middles if max(c.red(), c.green(), c.blue()) > 200]
         assert len(lit) > 30 and all(near(c, "#00ff00", 4) for c in lit), source
         assert sum(near(c, "#300000", 12) for c in middles) > 500, source
