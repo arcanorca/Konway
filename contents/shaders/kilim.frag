@@ -21,11 +21,14 @@ layout(std140, binding = 0) uniform buf {
     vec4 yarn3;
     vec4 yarn4;
     vec2 motifSize;
+    vec3 clockTurn;
+    vec2 clockRows;
 } ubuf;
 
 layout(binding = 1) uniform sampler2D stateTexture;
 layout(binding = 2) uniform sampler2D woolTexture;
 layout(binding = 3) uniform sampler2D motifTexture;
+layout(binding = 4) uniform sampler2D clockTexture;
 
 // Same as in life_step.frag.
 const float HOLD = 3.0;
@@ -41,6 +44,25 @@ vec3 yarnColor(float stored)
     if (k < 3.0) return ubuf.yarn2.rgb;
     if (k < 4.0) return ubuf.yarn3.rgb;
     return ubuf.yarn4.rgb;
+}
+
+// What the clock weaves into a cell, see ../ui/lib/clockFace.js. The panel is a rug of its
+// own: a field a shade away from the ground, a border of teeth, and the digits in the
+// palest or darkest yarn with a one-stitch outline.
+vec3 clockColor(float role, vec3 around)
+{
+    vec3 ground = ubuf.groundColor.rgb;
+    vec3 field = ground * (ground.g > 0.5 ? 1.07 : 0.74);
+    if (role < 0.5) return around;
+    if (role < 1.5) return field;
+    if (role < 2.5) return mix(ground, ubuf.yarn1.rgb, ubuf.contrast);
+    if (role < 3.5) return mix(ground, ubuf.yarn2.rgb, ubuf.contrast);
+    if (role < 4.5) return field;
+    if (role < 5.5) return mix(ground, ubuf.yarn4.rgb, ubuf.contrast);
+    if (role < 6.5) return ground * (ground.g > 0.5 ? 0.9 : 0.5);
+    if (role < 7.5) return field;
+    if (role < 13.5) return mix(ground, ubuf.yarn0.rgb, ubuf.contrast);
+    return mix(ground, ubuf.yarn1.rgb, ubuf.contrast);
 }
 
 void main()
@@ -87,7 +109,21 @@ void main()
     ground *= 1.0 + (0.3 - 0.48 * ground.g) * motif;
     vec3 yarn = mix(ground, yarnColor(cell.b), ubuf.contrast);
     // Mixed as light, not as sRGB values: half-faded yarn stays a clear color.
-    vec3 color = sqrt(mix(ground * ground, yarn * yarn, cover)) * (1.0 + 0.04 * abrash);
+    vec3 color = sqrt(mix(ground * ground, yarn * yarn, cover));
+
+    if (ubuf.clockTurn.z > 0.5) {
+        vec2 roles = floor(texture(clockTexture, (cellIndex + vec2(0.5)) / ubuf.texSize).rg * 15.0 + 0.5);
+        if (roles.x + roles.y > 0.5) {
+            // A new time is woven in from the bottom up, weft by weft, as on a loom.
+            vec2 change = ubuf.clockTurn.y > 0.5 ? roles : roles.yx;
+            float height = 1.0 - (cellIndex.y + 0.5 - ubuf.clockRows.x) / max(ubuf.clockRows.y, 1.0);
+            float woven = clamp(ubuf.clockTurn.x * 1.15 - height, 0.0, 0.15) / 0.15;
+            vec3 before = clockColor(change.x, color);
+            vec3 after = clockColor(change.y, color);
+            color = sqrt(mix(before * before, after * after, woven));
+        }
+    }
+    color *= 1.0 + 0.04 * abrash;
 
     // The same relief looks stronger on pale wool, so it is eased there.
     color *= 1.0 + (1.15 - 0.8 * ubuf.groundColor.g) * wool;

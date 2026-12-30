@@ -719,32 +719,50 @@ msgstr "High Life"
 msgid "Like Classic Life, but a little more fertile. Some shapes copy themselves."
 msgstr "Jako klasický život, ale o něco plodnější. Některé tvary se samy kopírují."
 
-msgid "Day & Night"
-msgstr "Den a noc"
+msgid "Restless Life"
+msgstr "Neklidný život"
 
-msgid "Cells gather into large islands with restless shores."
-msgstr "Buňky se shlukují do velkých ostrovů s neklidnými břehy."
+msgid "Crowds like in Classic Life, but they never calm down."
+msgstr "Davy jako v klasickém životě, ale nikdy se neuklidní."
 
-msgid "Maze"
-msgstr "Bludiště"
+msgid "Endless Maze"
+msgstr "Nekonečné bludiště"
 
-msgid "Corridors grow until they fill the screen, then almost everything stands still."
-msgstr "Chodby rostou, dokud nezaplní obrazovku, pak se téměř vše zastaví."
+msgid "Old walls crumble and new ones grow in the gaps, so the maze never stops redrawing itself."
+msgstr "Staré zdi se drolí, v mezerách rostou nové a bludiště se nepřestává překreslovat."
 
-msgid "Lace"
-msgstr "Krajka"
+msgid "Comets"
+msgstr "Komety"
 
-msgid "Cells never die. A lace pattern spreads until there is no room left."
-msgstr "Buňky nikdy neumírají. Krajka se šíří, dokud nedojde místo."
+msgid "Bright heads race across the screen, each with a tail behind it."
+msgstr "Jasné hlavy se řítí po obrazovce a každá za sebou táhne ohon."
 
-msgid "Sparks"
-msgstr "Jiskry"
+msgid "Waves"
+msgstr "Vlny"
 
-msgid "Every cell lives for a single step, so the screen keeps bursting."
-msgstr "Každá buňka žije jen jeden krok, takže obrazovka stále jiskří."
+msgid "Waves roll over the screen, collide and start again."
+msgstr "Vlny se valí po obrazovce, srážejí se a začínají znovu."
 
-msgid "Flickers strongly"
-msgstr "Silně bliká"
+msgid "Rival Mazes"
+msgstr "Soupeřící bludiště"
+
+msgid "Three families build mazes and keep taking ground from each other."
+msgstr "Tři rodiny staví bludiště a neustále si navzájem berou území."
+
+msgid "Families compete"
+msgstr "Rodiny soupeří"
+
+msgid "Tribes"
+msgstr "Kmeny"
+
+msgid "Three restless families. Each hunts one of the others and flees from the third."
+msgstr "Tři neklidné rodiny. Každá loví jednu a prchá před třetí."
+
+msgid "Ram's Horns"
+msgstr "Beraní rohy"
+
+msgid "Three families chase each other in endless spirals, like the ram's horns on a kilim."
+msgstr "Tři rodiny se honí v nekonečných spirálách jako beraní rohy na kelimu."
 
 msgid "Everything dies out. Only the new cells Konway adds will show up briefly."
 msgstr "Všechno vymře. Nakrátko se objeví jen nové buňky, které přidá Konway."
@@ -782,6 +800,24 @@ msgstr "Živá buňka nikdy nezemře."
 
 msgid "A living cell stays alive with %1 living neighbors. Otherwise it dies."
 msgstr "Živá buňka zůstává naživu, když počet živých sousedů je %1. Jinak zemře."
+
+msgid "Cells die of old age. Steps they live at most: %1"
+msgstr "Buňky umírají stářím. Nejvyšší počet kroků života: %1"
+
+msgid "After a death the spot rests before a new cell can be born there. Steps of rest: %1"
+msgstr "Po smrti místo odpočívá, než se tam může narodit nová buňka. Kroků odpočinku: %1"
+
+msgid "There are three families, and each one is hunted by the next, in a circle."
+msgstr "Rodiny jsou tři a každou v kruhu loví ta další."
+
+msgid "Hunters kill the cells they touch."
+msgstr "Lovci zabíjejí buňky, kterých se dotknou."
+
+msgid "A cell touched by hunters joins their family."
+msgstr "Buňka, které se dotknou lovci, přejde do jejich rodiny."
+
+msgid "New cells on the border between two families join the hunters."
+msgstr "Nové buňky na hranici dvou rodin přejdou k lovcům."
 
 msgid "How the world works"
 msgstr "Jak svět funguje"
@@ -844,6 +880,24 @@ msgid_plural "Stays alive with %1 living neighbors"
 msgstr[0] "Přežije s %1 živým sousedem"
 msgstr[1] "Přežije s %1 živými sousedy"
 msgstr[2] "Přežije s %1 živými sousedy"
+
+msgid "Three rival families"
+msgstr "Tři soupeřící rodiny"
+
+msgid "Each family has its own color, hunts another and is hunted by the third."
+msgstr "Každá rodina má svou barvu, loví jednu a třetí loví ji."
+
+msgid "Old age"
+msgstr "Stáří"
+
+msgid "Steps after which a cell dies in any case. This keeps rules that fill the screen in motion."
+msgstr "Počet kroků, po kterých buňka v každém případě zemře. Pravidla, která zaplňují obrazovku, tak zůstanou v pohybu."
+
+msgid "Rest after a death"
+msgstr "Odpočinek po smrti"
+
+msgid "Steps before a new cell can be born on the same spot. Moving shapes leave tails."
+msgstr "Počet kroků, než se na stejném místě může narodit nová buňka. Pohyblivé tvary nechávají stopy."
 
 msgid "Good to know"
 msgstr "Dobré vědět"

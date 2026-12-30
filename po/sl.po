@@ -721,32 +721,50 @@ msgstr "High Life"
 msgid "Like Classic Life, but a little more fertile. Some shapes copy themselves."
 msgstr "Kot klasično življenje, le malo bolj plodno. Nekatere oblike se same kopirajo."
 
-msgid "Day & Night"
-msgstr "Dan in noč"
+msgid "Restless Life"
+msgstr "Nemirno življenje"
 
-msgid "Cells gather into large islands with restless shores."
-msgstr "Celice se zbirajo v velike otoke z nemirnimi obalami."
+msgid "Crowds like in Classic Life, but they never calm down."
+msgstr "Množice kot v klasičnem življenju, le da se nikoli ne umirijo."
 
-msgid "Maze"
-msgstr "Labirint"
+msgid "Endless Maze"
+msgstr "Neskončni labirint"
 
-msgid "Corridors grow until they fill the screen, then almost everything stands still."
-msgstr "Hodniki rastejo, dokler ne napolnijo zaslona, nato skoraj vse obstane."
+msgid "Old walls crumble and new ones grow in the gaps, so the maze never stops redrawing itself."
+msgstr "Stari zidovi se rušijo, v vrzelih rastejo novi in labirint se nenehno riše na novo."
 
-msgid "Lace"
-msgstr "Čipka"
+msgid "Comets"
+msgstr "Kometi"
 
-msgid "Cells never die. A lace pattern spreads until there is no room left."
-msgstr "Celice nikoli ne umrejo. Čipkast vzorec se širi, dokler ne zmanjka prostora."
+msgid "Bright heads race across the screen, each with a tail behind it."
+msgstr "Svetle glave drvijo po zaslonu in vsaka za sabo vleče rep."
 
-msgid "Sparks"
-msgstr "Iskre"
+msgid "Waves"
+msgstr "Valovi"
 
-msgid "Every cell lives for a single step, so the screen keeps bursting."
-msgstr "Vsaka celica živi en sam korak, zato zaslon neprestano iskri."
+msgid "Waves roll over the screen, collide and start again."
+msgstr "Valovi se valijo po zaslonu, trčijo in začnejo znova."
 
-msgid "Flickers strongly"
-msgstr "Močno migeta"
+msgid "Rival Mazes"
+msgstr "Tekmeški labirinti"
+
+msgid "Three families build mazes and keep taking ground from each other."
+msgstr "Tri družine gradijo labirinte in si nenehno jemljejo ozemlje."
+
+msgid "Families compete"
+msgstr "Družine tekmujejo"
+
+msgid "Tribes"
+msgstr "Plemena"
+
+msgid "Three restless families. Each hunts one of the others and flees from the third."
+msgstr "Tri nemirne družine. Vsaka lovi eno in beži pred tretjo."
+
+msgid "Ram's Horns"
+msgstr "Ovnovi rogovi"
+
+msgid "Three families chase each other in endless spirals, like the ram's horns on a kilim."
+msgstr "Tri družine se lovijo v neskončnih spiralah, kot ovnovi rogovi na kilimu."
 
 msgid "Everything dies out. Only the new cells Konway adds will show up briefly."
 msgstr "Vse izumre. Za kratek čas se bodo pokazale samo nove celice, ki jih doda Konway."
@@ -784,6 +802,24 @@ msgstr "Živa celica nikoli ne umre."
 
 msgid "A living cell stays alive with %1 living neighbors. Otherwise it dies."
 msgstr "Živa celica ostane živa, ko je število živih sosed %1. Sicer umre."
+
+msgid "Cells die of old age. Steps they live at most: %1"
+msgstr "Celice umirajo od starosti. Največ korakov življenja: %1"
+
+msgid "After a death the spot rests before a new cell can be born there. Steps of rest: %1"
+msgstr "Po smrti mesto počiva, preden se tam lahko rodi nova celica. Koraki počitka: %1"
+
+msgid "There are three families, and each one is hunted by the next, in a circle."
+msgstr "Družine so tri in vsako v krogu lovi naslednja."
+
+msgid "Hunters kill the cells they touch."
+msgstr "Lovci ubijejo celice, ki se jih dotaknejo."
+
+msgid "A cell touched by hunters joins their family."
+msgstr "Celica, ki se je dotaknejo lovci, se pridruži njihovi družini."
+
+msgid "New cells on the border between two families join the hunters."
+msgstr "Nove celice na meji dveh družin se pridružijo lovcem."
 
 msgid "How the world works"
 msgstr "Kako deluje svet"
@@ -848,6 +884,24 @@ msgstr[0] "Preživi z %1 živo sosedo"
 msgstr[1] "Preživi z %1 živima sosedama"
 msgstr[2] "Preživi s %1 živimi sosedami"
 msgstr[3] "Preživi s %1 živimi sosedami"
+
+msgid "Three rival families"
+msgstr "Tri tekmeške družine"
+
+msgid "Each family has its own color, hunts another and is hunted by the third."
+msgstr "Vsaka družina ima svojo barvo, lovi eno, tretja pa lovi njo."
+
+msgid "Old age"
+msgstr "Starost"
+
+msgid "Steps after which a cell dies in any case. This keeps rules that fill the screen in motion."
+msgstr "Število korakov, po katerih celica v vsakem primeru umre. Tako pravila, ki zapolnijo zaslon, ostanejo v gibanju."
+
+msgid "Rest after a death"
+msgstr "Počitek po smrti"
+
+msgid "Steps before a new cell can be born on the same spot. Moving shapes leave tails."
+msgstr "Število korakov, preden se na istem mestu lahko rodi nova celica. Gibljive oblike puščajo repe."
 
 msgid "Good to know"
 msgstr "Dobro je vedeti"

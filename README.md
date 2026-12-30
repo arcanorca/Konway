@@ -75,7 +75,7 @@ The ground carries one of eight patterns, taken from an Anatolian kilim and a Cr
 
 ## Draw on it
 
-Click to place a glider, drag to paint cells.
+Click to place a glider, drag to paint cells. A touchscreen works too. Under rules that would tear a glider apart, a click paints a dot.
 
 <p align="center">
   <img src="assets/drawing.gif" alt="Painting a line of cells with the mouse and watching it come alive" width="800">
@@ -85,10 +85,11 @@ This needs the desktop layout **Desktop**. In **Folder View**, Plasma's default,
 
 ## Read the time
 
-An optional clock is drawn from cells. Life flows around it and never covers it.
+An optional clock is made of the same cells as the world around it: woven with its own border in Kilim, points of light in Flow, plain cells in Classic. Life flows around it and never covers it.
 
 <p align="center">
-  <img src="assets/flow_clock.jpg" alt="The clock in the middle of a Flow desktop" width="800">
+  <img src="assets/kilim_clock.jpg" alt="The clock woven into a Kilim desktop" width="49%">
+  <img src="assets/flow_clock.jpg" alt="The clock in the middle of a Flow desktop" width="49%">
 </p>
 
 ## Settings
@@ -106,13 +107,32 @@ A small world at the top of the window shows every change at real size before yo
   </tr>
   <tr>
     <td width="50%" align="center"><img src="assets/settings_life.png" width="400"><br><small><b>Life</b></small><br><sub>Speed, how new life arrives, mouse drawing and edges.</sub></td>
-    <td width="50%" align="center"><img src="assets/settings_rules.png" width="400"><br><small><b>Rules</b></small><br><sub>Six ready-made rules, explained in pictures.</sub></td>
+    <td width="50%" align="center"><img src="assets/settings_rules.png" width="400"><br><small><b>Rules</b></small><br><sub>Nine ready-made rules, explained in pictures.</sub></td>
   </tr>
   <tr>
-    <td width="50%" align="center"><img src="assets/settings_custom_rule.png" width="400"><br><small><b>Your own rule</b></small><br><sub>Switch the numbers on and off and read what the rule does.</sub></td>
+    <td width="50%" align="center"><img src="assets/settings_custom_rule.png" width="400"><br><small><b>Your own rule</b></small><br><sub>Choose the numbers, add old age, rest or rival families, and read what the rule does.</sub></td>
     <td width="50%" align="center"><img src="assets/settings_power.png" width="400"><br><small><b>Power</b></small><br><sub>Pause once windows cover the share of the screen you choose.</sub></td>
   </tr>
 </table>
+
+## Rules
+
+Conway's Life is the default. Six more rules are made for a wallpaper: they keep going on their own, and no part of the screen freezes. In the last three, families of different colors compete. Each hunts one family and is hunted by the other.
+
+<table>
+  <tr>
+    <td width="33%" align="center"><img src="assets/rules/maze.gif" alt="Endless Maze"><br><sub><b>Endless Maze:</b> old walls crumble, new ones grow</sub></td>
+    <td width="33%" align="center"><img src="assets/rules/comets.gif" alt="Comets"><br><sub><b>Comets:</b> bright heads with a tail</sub></td>
+    <td width="33%" align="center"><img src="assets/rules/waves.gif" alt="Waves"><br><sub><b>Waves:</b> they roll, collide and start again</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" align="center"><img src="assets/rules/mazes.gif" alt="Rival Mazes"><br><sub><b>Rival Mazes:</b> three families fight for ground</sub></td>
+    <td width="33%" align="center"><img src="assets/rules/tribes.gif" alt="Tribes"><br><sub><b>Tribes:</b> restless families on the hunt</sub></td>
+    <td width="33%" align="center"><img src="assets/rules/horns.gif" alt="Ram's Horns"><br><sub><b>Ram's Horns:</b> an endless chase, here as a kilim</sub></td>
+  </tr>
+</table>
+
+A rule code can go beyond birth and survival: `/C6` lets a spot rest after a death, `/L60` ends a life after 60 steps, and `/F3` brings the three families. Endless Maze is `B3/S1234/C6/L60`.
 
 ## Features
 
@@ -120,6 +140,7 @@ A small world at the top of the window shows every change at real size before yo
 - **Runs on the graphics card.** A shader computes every step, so there is no per-cell work on the CPU.
 - **Knows when to rest.** It pauses once windows cover most of the screen, 90% by default, and while the screen is locked. The last frame stays visible.
 - **Your own rules.** Pick a ready-made one, or build your own by clicking pictures and read in plain words what it does. Codes such as `B36/S23` work too.
+- **Rules that never settle.** Mazes that keep redrawing themselves, comets, waves, and three families that hunt each other in a circle.
 - **Zen mode.** A slower, breathing tempo, long soft trails, gentle new life and an optional evening dim.
 - **Easy on the eyes.** Fading trails, and a switch that reduces contrast and flicker.
 - **65 languages.** The settings follow your system, or the language you choose.
@@ -131,7 +152,7 @@ A small world at the top of the window shows every change at real size before yo
 | Start | Profiles, new world, clock, language |
 | Look | Look, Kilim dye and pattern, palette and own colors, cell size and shape, trails |
 | Life | Speed, new life and which patterns may appear, mouse, edges, cells at the start, pattern library |
-| Rules | When cells are born, stay alive and die |
+| Rules | When cells are born, stay alive and die, old age, rest after a death, rival families |
 | Comfort | Zen mode, evening dim, reduced contrast and flicker |
 | Power | Pausing, and fine-tuning under advanced settings |
 
@@ -190,6 +211,15 @@ Bug reports, ideas and patches are welcome in the [issues](https://github.com/ar
 - **Patterns.** Add an `.rle` file under `contents/patterns/rle/` and rebuild the index.
 
 ## Changelog
+
+### Next
+
+- Fixed: drawing with the mouse did nothing on Plasma 6.8.3 and newer. It no longer depends on which clicks the desktop passes on to the wallpaper.
+- Fixed: cells could appear late, or get lost, while the mouse was still moving.
+- Fixed: a paused wallpaper could miss a change of rule or cell size until it ran again.
+- Drawing works on touchscreens ([#5](https://github.com/arcanorca/Konway/issues/5)).
+- The clock is drawn with the cells of each look: woven into the cloth in Kilim, points of light in Flow. Its digits are redrawn in all seven sizes.
+- New rules that never come to rest: Restless Life, Endless Maze, Comets, Waves, and three with rival families, Rival Mazes, Tribes and Ram's Horns. Day & Night, Maze, Lace and Sparks left the cards, because they fill up and freeze or flicker strongly. Their codes still work.
 
 ### 0.3.0
 

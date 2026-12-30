@@ -717,32 +717,50 @@ msgstr "High Life"
 msgid "Like Classic Life, but a little more fertile. Some shapes copy themselves."
 msgstr "Como la vida clásica, pero algo más fértil. Algunas formas se copian a sí mismas."
 
-msgid "Day & Night"
-msgstr "Día y noche"
+msgid "Restless Life"
+msgstr "Vida inquieta"
 
-msgid "Cells gather into large islands with restless shores."
-msgstr "Las células se reúnen en grandes islas de orillas inquietas."
+msgid "Crowds like in Classic Life, but they never calm down."
+msgstr "Multitudes como en Vida clásica, pero que nunca se calman."
 
-msgid "Maze"
-msgstr "Laberinto"
+msgid "Endless Maze"
+msgstr "Laberinto sin fin"
 
-msgid "Corridors grow until they fill the screen, then almost everything stands still."
-msgstr "Los pasillos crecen hasta llenar la pantalla y luego casi todo se detiene."
+msgid "Old walls crumble and new ones grow in the gaps, so the maze never stops redrawing itself."
+msgstr "Los muros viejos caen y en los huecos crecen otros nuevos, así que el laberinto nunca deja de redibujarse."
 
-msgid "Lace"
-msgstr "Encaje"
+msgid "Comets"
+msgstr "Cometas"
 
-msgid "Cells never die. A lace pattern spreads until there is no room left."
-msgstr "Las células nunca mueren. Un encaje se extiende hasta que no queda sitio."
+msgid "Bright heads race across the screen, each with a tail behind it."
+msgstr "Cabezas brillantes cruzan la pantalla a toda prisa, cada una con su cola."
 
-msgid "Sparks"
-msgstr "Chispas"
+msgid "Waves"
+msgstr "Olas"
 
-msgid "Every cell lives for a single step, so the screen keeps bursting."
-msgstr "Cada célula vive un solo paso, así que la pantalla chispea sin parar."
+msgid "Waves roll over the screen, collide and start again."
+msgstr "Las olas recorren la pantalla, chocan y vuelven a empezar."
 
-msgid "Flickers strongly"
-msgstr "Parpadea mucho"
+msgid "Rival Mazes"
+msgstr "Laberintos rivales"
+
+msgid "Three families build mazes and keep taking ground from each other."
+msgstr "Tres familias construyen laberintos y no dejan de quitarse terreno."
+
+msgid "Families compete"
+msgstr "Las familias compiten"
+
+msgid "Tribes"
+msgstr "Tribus"
+
+msgid "Three restless families. Each hunts one of the others and flees from the third."
+msgstr "Tres familias inquietas. Cada una caza a otra y huye de la tercera."
+
+msgid "Ram's Horns"
+msgstr "Cuernos de carnero"
+
+msgid "Three families chase each other in endless spirals, like the ram's horns on a kilim."
+msgstr "Tres familias se persiguen en espirales sin fin, como los cuernos de carnero de un kilim."
 
 msgid "Everything dies out. Only the new cells Konway adds will show up briefly."
 msgstr "Todo se extingue. Solo se verán un momento las células nuevas que añada Konway."
@@ -780,6 +798,24 @@ msgstr "Una célula viva nunca muere."
 
 msgid "A living cell stays alive with %1 living neighbors. Otherwise it dies."
 msgstr "Una célula viva sigue viva con %1 vecinas vivas. Si no, muere."
+
+msgid "Cells die of old age. Steps they live at most: %1"
+msgstr "Las células mueren de viejas. Pasos que viven como máximo: %1"
+
+msgid "After a death the spot rests before a new cell can be born there. Steps of rest: %1"
+msgstr "Tras una muerte, el sitio descansa antes de que pueda nacer allí una célula nueva. Pasos de descanso: %1"
+
+msgid "There are three families, and each one is hunted by the next, in a circle."
+msgstr "Hay tres familias, y a cada una la caza la siguiente, en círculo."
+
+msgid "Hunters kill the cells they touch."
+msgstr "Los cazadores matan las células que tocan."
+
+msgid "A cell touched by hunters joins their family."
+msgstr "Una célula tocada por cazadores se une a su familia."
+
+msgid "New cells on the border between two families join the hunters."
+msgstr "Las células nuevas en la frontera entre dos familias se unen a los cazadores."
 
 msgid "How the world works"
 msgstr "Cómo funciona el mundo"
@@ -840,6 +876,24 @@ msgid "Stays alive with %1 living neighbor"
 msgid_plural "Stays alive with %1 living neighbors"
 msgstr[0] "Sigue viva con %1 vecina viva"
 msgstr[1] "Sigue viva con %1 vecinas vivas"
+
+msgid "Three rival families"
+msgstr "Tres familias rivales"
+
+msgid "Each family has its own color, hunts another and is hunted by the third."
+msgstr "Cada familia tiene su color, caza a otra y es cazada por la tercera."
+
+msgid "Old age"
+msgstr "Vejez"
+
+msgid "Steps after which a cell dies in any case. This keeps rules that fill the screen in motion."
+msgstr "Pasos tras los cuales una célula muere en cualquier caso. Así las reglas que llenan la pantalla siguen en movimiento."
+
+msgid "Rest after a death"
+msgstr "Descanso tras una muerte"
+
+msgid "Steps before a new cell can be born on the same spot. Moving shapes leave tails."
+msgstr "Pasos antes de que pueda nacer una célula nueva en el mismo sitio. Las formas en movimiento dejan estela."
 
 msgid "Good to know"
 msgstr "Conviene saber"

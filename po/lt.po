@@ -719,32 +719,50 @@ msgstr "High Life"
 msgid "Like Classic Life, but a little more fertile. Some shapes copy themselves."
 msgstr "Kaip klasikinė gyvybė, tik truputį vaisingesnė. Kai kurios figūros pačios save kopijuoja."
 
-msgid "Day & Night"
-msgstr "Diena ir naktis"
+msgid "Restless Life"
+msgstr "Nerami gyvybė"
 
-msgid "Cells gather into large islands with restless shores."
-msgstr "Ląstelės telkiasi į dideles salas neramiais krantais."
+msgid "Crowds like in Classic Life, but they never calm down."
+msgstr "Minios kaip Klasikinėje gyvybėje, tik jos niekada nenurimsta."
 
-msgid "Maze"
-msgstr "Labirintas"
+msgid "Endless Maze"
+msgstr "Begalinis labirintas"
 
-msgid "Corridors grow until they fill the screen, then almost everything stands still."
-msgstr "Koridoriai auga, kol užpildo ekraną, tada beveik viskas sustoja."
+msgid "Old walls crumble and new ones grow in the gaps, so the maze never stops redrawing itself."
+msgstr "Senos sienos griūva, spragose auga naujos, todėl labirintas vis persipiešia iš naujo."
 
-msgid "Lace"
-msgstr "Nėriniai"
+msgid "Comets"
+msgstr "Kometos"
 
-msgid "Cells never die. A lace pattern spreads until there is no room left."
-msgstr "Ląstelės niekada nemiršta. Nėrinių raštas plečiasi, kol nebelieka vietos."
+msgid "Bright heads race across the screen, each with a tail behind it."
+msgstr "Ryškios galvos skrieja per ekraną, kiekviena su uodega iš paskos."
 
-msgid "Sparks"
-msgstr "Kibirkštys"
+msgid "Waves"
+msgstr "Bangos"
 
-msgid "Every cell lives for a single step, so the screen keeps bursting."
-msgstr "Kiekviena ląstelė gyvena tik vieną žingsnį, todėl ekranas nuolat kibirkščiuoja."
+msgid "Waves roll over the screen, collide and start again."
+msgstr "Bangos ritasi per ekraną, susiduria ir prasideda iš naujo."
 
-msgid "Flickers strongly"
-msgstr "Stipriai mirga"
+msgid "Rival Mazes"
+msgstr "Varžovų labirintai"
+
+msgid "Three families build mazes and keep taking ground from each other."
+msgstr "Trys šeimos stato labirintus ir vis atima viena iš kitos žemę."
+
+msgid "Families compete"
+msgstr "Šeimos varžosi"
+
+msgid "Tribes"
+msgstr "Gentys"
+
+msgid "Three restless families. Each hunts one of the others and flees from the third."
+msgstr "Trys neramios šeimos. Kiekviena medžioja vieną iš kitų ir bėga nuo trečios."
+
+msgid "Ram's Horns"
+msgstr "Avino ragai"
+
+msgid "Three families chase each other in endless spirals, like the ram's horns on a kilim."
+msgstr "Trys šeimos vejasi viena kitą begalinėmis spiralėmis, lyg avino ragai kilime."
 
 msgid "Everything dies out. Only the new cells Konway adds will show up briefly."
 msgstr "Viskas išmiršta. Trumpam pasirodys tik naujos „Konway“ pridėtos ląstelės."
@@ -782,6 +800,24 @@ msgstr "Gyva ląstelė niekada nemiršta."
 
 msgid "A living cell stays alive with %1 living neighbors. Otherwise it dies."
 msgstr "Gyva ląstelė lieka gyva, kai gyvų kaimynių yra %1. Kitaip ji miršta."
+
+msgid "Cells die of old age. Steps they live at most: %1"
+msgstr "Ląstelės miršta nuo senatvės. Daugiausia žingsnių, kiek jos gyvena: %1"
+
+msgid "After a death the spot rests before a new cell can be born there. Steps of rest: %1"
+msgstr "Po mirties vieta ilsisi, kol joje vėl gali gimti ląstelė. Poilsio žingsnių: %1"
+
+msgid "There are three families, and each one is hunted by the next, in a circle."
+msgstr "Yra trys šeimos, ir kiekvieną medžioja kita – ratu."
+
+msgid "Hunters kill the cells they touch."
+msgstr "Medžiotojai žudo ląsteles, kurias paliečia."
+
+msgid "A cell touched by hunters joins their family."
+msgstr "Medžiotojų paliesta ląstelė pereina į jų šeimą."
+
+msgid "New cells on the border between two families join the hunters."
+msgstr "Naujos ląstelės dviejų šeimų pasienyje prisijungia prie medžiotojų."
 
 msgid "How the world works"
 msgstr "Kaip veikia pasaulis"
@@ -844,6 +880,24 @@ msgid_plural "Stays alive with %1 living neighbors"
 msgstr[0] "Išlieka esant %1 gyvai kaimynei"
 msgstr[1] "Išlieka esant %1 gyvoms kaimynėms"
 msgstr[2] "Išlieka esant %1 gyvų kaimynių"
+
+msgid "Three rival families"
+msgstr "Trys šeimos varžovės"
+
+msgid "Each family has its own color, hunts another and is hunted by the third."
+msgstr "Kiekviena šeima turi savo spalvą, medžioja kitą, o ją medžioja trečia."
+
+msgid "Old age"
+msgstr "Senatvė"
+
+msgid "Steps after which a cell dies in any case. This keeps rules that fill the screen in motion."
+msgstr "Žingsniai, po kurių ląstelė miršta bet kuriuo atveju. Taip ekraną užpildančios taisyklės nesustoja."
+
+msgid "Rest after a death"
+msgstr "Poilsis po mirties"
+
+msgid "Steps before a new cell can be born on the same spot. Moving shapes leave tails."
+msgstr "Žingsniai, kol toje pačioje vietoje gali gimti nauja ląstelė. Judančios figūros palieka uodegas."
 
 msgid "Good to know"
 msgstr "Verta žinoti"

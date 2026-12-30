@@ -717,32 +717,50 @@ msgstr "High Life"
 msgid "Like Classic Life, but a little more fertile. Some shapes copy themselves."
 msgstr "Bizitza klasikoa bezalakoa, baina apur bat emankorragoa. Forma batzuek beren burua kopiatzen dute."
 
-msgid "Day & Night"
-msgstr "Eguna eta gaua"
+msgid "Restless Life"
+msgstr "Bizitza urduria"
 
-msgid "Cells gather into large islands with restless shores."
-msgstr "Zelulak ertz urduriko uharte handietan biltzen dira."
+msgid "Crowds like in Classic Life, but they never calm down."
+msgstr "Bizitza klasikoan bezalako jendetzak, baina inoiz lasaitzen ez direnak."
 
-msgid "Maze"
-msgstr "Labirintoa"
+msgid "Endless Maze"
+msgstr "Amaigabeko labirintoa"
 
-msgid "Corridors grow until they fill the screen, then almost everything stands still."
-msgstr "Korridoreak pantaila bete arte hazten dira, eta gero ia dena gelditzen da."
+msgid "Old walls crumble and new ones grow in the gaps, so the maze never stops redrawing itself."
+msgstr "Horma zaharrak erori eta hutsuneetan berriak hazten dira; labirintoa etengabe marrazten da berriro."
 
-msgid "Lace"
-msgstr "Parpaila"
+msgid "Comets"
+msgstr "Kometak"
 
-msgid "Cells never die. A lace pattern spreads until there is no room left."
-msgstr "Zelulak ez dira inoiz hiltzen. Parpaila bat hedatzen da lekurik geratzen ez den arte."
+msgid "Bright heads race across the screen, each with a tail behind it."
+msgstr "Buru distiratsuak pantailan zehar lasterka, bakoitza bere buztanarekin."
 
-msgid "Sparks"
-msgstr "Txinpartak"
+msgid "Waves"
+msgstr "Olatuak"
 
-msgid "Every cell lives for a single step, so the screen keeps bursting."
-msgstr "Zelula bakoitza urrats bakarrean bizi da, eta pantailak txinparta-jarioan dirau."
+msgid "Waves roll over the screen, collide and start again."
+msgstr "Olatuak pantailan zehar doaz, talka egin eta berriro hasten dira."
 
-msgid "Flickers strongly"
-msgstr "Asko egiten du keinu"
+msgid "Rival Mazes"
+msgstr "Labirinto lehiakideak"
+
+msgid "Three families build mazes and keep taking ground from each other."
+msgstr "Hiru familiak labirintoak eraikitzen dituzte eta elkarri lurra kentzen diote etengabe."
+
+msgid "Families compete"
+msgstr "Familiak lehian"
+
+msgid "Tribes"
+msgstr "Tribuak"
+
+msgid "Three restless families. Each hunts one of the others and flees from the third."
+msgstr "Hiru familia urduri. Bakoitzak beste bat ehizatzen du eta hirugarrenarengandik ihes egiten du."
+
+msgid "Ram's Horns"
+msgstr "Ahari-adarrak"
+
+msgid "Three families chase each other in endless spirals, like the ram's horns on a kilim."
+msgstr "Hiru familia elkarren atzetik dabiltza amaigabeko kiribiletan, kilimetako ahari-adarren antzera."
 
 msgid "Everything dies out. Only the new cells Konway adds will show up briefly."
 msgstr "Dena hiltzen da. Konway-k gehitutako zelula berriak soilik ikusiko dira une batez."
@@ -780,6 +798,24 @@ msgstr "Zelula bizi bat ez da inoiz hiltzen."
 
 msgid "A living cell stays alive with %1 living neighbors. Otherwise it dies."
 msgstr "Zelula bizi batek bizirik jarraitzen du %1 auzokide bizirekin. Bestela, hil egiten da."
+
+msgid "Cells die of old age. Steps they live at most: %1"
+msgstr "Zelulak zahartzaroz hiltzen dira. Gehienez bizi diren urratsak: %1"
+
+msgid "After a death the spot rests before a new cell can be born there. Steps of rest: %1"
+msgstr "Heriotza baten ondoren, lekuak atseden hartzen du zelula berri bat jaio aurretik. Atseden-urratsak: %1"
+
+msgid "There are three families, and each one is hunted by the next, in a circle."
+msgstr "Hiru familia daude, eta bakoitza hurrengoak ehizatzen du, zirkuluan."
+
+msgid "Hunters kill the cells they touch."
+msgstr "Ehiztariek ukitzen dituzten zelulak hiltzen dituzte."
+
+msgid "A cell touched by hunters joins their family."
+msgstr "Ehiztariek ukitutako zelula haien familiara batzen da."
+
+msgid "New cells on the border between two families join the hunters."
+msgstr "Bi familiaren mugan jaiotako zelula berriak ehiztariengana batzen dira."
 
 msgid "How the world works"
 msgstr "Nola dabilen mundua"
@@ -840,6 +876,24 @@ msgid "Stays alive with %1 living neighbor"
 msgid_plural "Stays alive with %1 living neighbors"
 msgstr[0] "Auzokide bizi %1ekin bizirik dirau"
 msgstr[1] "%1 auzokide bizirekin bizirik dirau"
+
+msgid "Three rival families"
+msgstr "Hiru familia lehiakide"
+
+msgid "Each family has its own color, hunts another and is hunted by the third."
+msgstr "Familia bakoitzak bere kolorea du, beste bat ehizatzen du eta hirugarrenak ehizatzen du bera."
+
+msgid "Old age"
+msgstr "Zahartzaroa"
+
+msgid "Steps after which a cell dies in any case. This keeps rules that fill the screen in motion."
+msgstr "Zenbat urratsen ondoren hiltzen den zelula bat nahitaez. Pantaila betetzen duten arauak mugimenduan mantentzen ditu."
+
+msgid "Rest after a death"
+msgstr "Atsedena heriotzaren ondoren"
+
+msgid "Steps before a new cell can be born on the same spot. Moving shapes leave tails."
+msgstr "Leku berean zelula berri bat jaio aurreko urratsak. Mugitzen diren formek buztana uzten dute."
 
 msgid "Good to know"
 msgstr "Jakitea komeni da"

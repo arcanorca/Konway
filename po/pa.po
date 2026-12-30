@@ -717,32 +717,50 @@ msgstr "ਹਾਈ ਲਾਈਫ਼"
 msgid "Like Classic Life, but a little more fertile. Some shapes copy themselves."
 msgstr "ਕਲਾਸਿਕ ਜੀਵਨ ਵਰਗਾ, ਪਰ ਥੋੜ੍ਹਾ ਵੱਧ ਉਪਜਾਊ। ਕੁਝ ਸ਼ਕਲਾਂ ਆਪਣੀ ਨਕਲ ਆਪ ਬਣਾਉਂਦੀਆਂ ਹਨ।"
 
-msgid "Day & Night"
-msgstr "ਦਿਨ ਅਤੇ ਰਾਤ"
+msgid "Restless Life"
+msgstr "ਬੇਚੈਨ ਜੀਵਨ"
 
-msgid "Cells gather into large islands with restless shores."
-msgstr "ਸੈੱਲ ਬੇਚੈਨ ਕਿਨਾਰਿਆਂ ਵਾਲੇ ਵੱਡੇ ਟਾਪੂਆਂ ਵਿੱਚ ਇਕੱਠੇ ਹੁੰਦੇ ਹਨ।"
+msgid "Crowds like in Classic Life, but they never calm down."
+msgstr "ਕਲਾਸਿਕ ਜੀਵਨ ਵਰਗੀਆਂ ਭੀੜਾਂ, ਪਰ ਉਹ ਕਦੇ ਸ਼ਾਂਤ ਨਹੀਂ ਹੁੰਦੀਆਂ।"
 
-msgid "Maze"
-msgstr "ਭੁੱਲ-ਭੁਲੱਈਆ"
+msgid "Endless Maze"
+msgstr "ਬੇਅੰਤ ਭੁੱਲ-ਭੁਲੱਈਆ"
 
-msgid "Corridors grow until they fill the screen, then almost everything stands still."
-msgstr "ਗਲਿਆਰੇ ਸਕਰੀਨ ਭਰਨ ਤੱਕ ਵਧਦੇ ਹਨ, ਫਿਰ ਲਗਭਗ ਸਭ ਕੁਝ ਰੁਕ ਜਾਂਦਾ ਹੈ।"
+msgid "Old walls crumble and new ones grow in the gaps, so the maze never stops redrawing itself."
+msgstr "ਪੁਰਾਣੀਆਂ ਕੰਧਾਂ ਢਹਿੰਦੀਆਂ ਹਨ ਅਤੇ ਖਾਲੀ ਥਾਵਾਂ ਵਿੱਚ ਨਵੀਆਂ ਉੱਗਦੀਆਂ ਹਨ, ਇਸ ਲਈ ਭੁੱਲ-ਭੁਲੱਈਆ ਆਪਣੇ ਆਪ ਨੂੰ ਮੁੜ ਵਾਹੁੰਦਾ ਰਹਿੰਦਾ ਹੈ।"
 
-msgid "Lace"
-msgstr "ਲੇਸ"
+msgid "Comets"
+msgstr "ਪੂਛਲ ਤਾਰੇ"
 
-msgid "Cells never die. A lace pattern spreads until there is no room left."
-msgstr "ਸੈੱਲ ਕਦੇ ਨਹੀਂ ਮਰਦੇ। ਲੇਸ ਦਾ ਨਮੂਨਾ ਥਾਂ ਮੁੱਕਣ ਤੱਕ ਫੈਲਦਾ ਹੈ।"
+msgid "Bright heads race across the screen, each with a tail behind it."
+msgstr "ਚਮਕਦੇ ਸਿਰ ਸਕਰੀਨ ਉੱਤੇ ਦੌੜਦੇ ਹਨ, ਹਰ ਇੱਕ ਦੇ ਪਿੱਛੇ ਇੱਕ ਪੂਛ।"
 
-msgid "Sparks"
-msgstr "ਚੰਗਿਆੜੇ"
+msgid "Waves"
+msgstr "ਲਹਿਰਾਂ"
 
-msgid "Every cell lives for a single step, so the screen keeps bursting."
-msgstr "ਹਰ ਸੈੱਲ ਸਿਰਫ਼ ਇੱਕ ਕਦਮ ਜਿਉਂਦਾ ਹੈ, ਇਸ ਲਈ ਸਕਰੀਨ ਲਗਾਤਾਰ ਚਮਕਦੀ ਹੈ।"
+msgid "Waves roll over the screen, collide and start again."
+msgstr "ਲਹਿਰਾਂ ਸਕਰੀਨ ਉੱਤੇ ਰਿੜ੍ਹਦੀਆਂ ਹਨ, ਟਕਰਾਉਂਦੀਆਂ ਹਨ ਅਤੇ ਫਿਰ ਸ਼ੁਰੂ ਹੁੰਦੀਆਂ ਹਨ।"
 
-msgid "Flickers strongly"
-msgstr "ਬਹੁਤ ਟਿਮਟਿਮਾਉਂਦਾ ਹੈ"
+msgid "Rival Mazes"
+msgstr "ਵਿਰੋਧੀ ਭੁੱਲ-ਭੁਲੱਈਏ"
+
+msgid "Three families build mazes and keep taking ground from each other."
+msgstr "ਤਿੰਨ ਪਰਿਵਾਰ ਭੁੱਲ-ਭੁਲੱਈਏ ਬਣਾਉਂਦੇ ਹਨ ਅਤੇ ਇੱਕ ਦੂਜੇ ਤੋਂ ਲਗਾਤਾਰ ਜ਼ਮੀਨ ਖੋਹੰਦੇ ਰਹਿੰਦੇ ਹਨ।"
+
+msgid "Families compete"
+msgstr "ਪਰਿਵਾਰਾਂ ਦਾ ਮੁਕਾਬਲਾ"
+
+msgid "Tribes"
+msgstr "ਕਬੀਲੇ"
+
+msgid "Three restless families. Each hunts one of the others and flees from the third."
+msgstr "ਤਿੰਨ ਬੇਚੈਨ ਪਰਿਵਾਰ। ਹਰ ਇੱਕ ਦੂਜਿਆਂ ਵਿੱਚੋਂ ਇੱਕ ਦਾ ਸ਼ਿਕਾਰ ਕਰਦਾ ਹੈ ਅਤੇ ਤੀਜੇ ਤੋਂ ਭੱਜਦਾ ਹੈ।"
+
+msgid "Ram's Horns"
+msgstr "ਭੇਡੂ ਦੇ ਸਿੰਙ"
+
+msgid "Three families chase each other in endless spirals, like the ram's horns on a kilim."
+msgstr "ਤਿੰਨ ਪਰਿਵਾਰ ਬੇਅੰਤ ਘੁੰਮਣਘੇਰੀਆਂ ਵਿੱਚ ਇੱਕ ਦੂਜੇ ਦਾ ਪਿੱਛਾ ਕਰਦੇ ਹਨ, ਜਿਵੇਂ ਕਿਲਿਮ ਉੱਤੇ ਭੇਡੂ ਦੇ ਸਿੰਙ।"
 
 msgid "Everything dies out. Only the new cells Konway adds will show up briefly."
 msgstr "ਸਭ ਕੁਝ ਮਰ ਜਾਂਦਾ ਹੈ। ਸਿਰਫ਼ Konway ਦੇ ਜੋੜੇ ਨਵੇਂ ਸੈੱਲ ਥੋੜ੍ਹੀ ਦੇਰ ਦਿਸਣਗੇ।"
@@ -780,6 +798,24 @@ msgstr "ਜਿਉਂਦਾ ਸੈੱਲ ਕਦੇ ਨਹੀਂ ਮਰਦਾ।"
 
 msgid "A living cell stays alive with %1 living neighbors. Otherwise it dies."
 msgstr "ਜਿਉਂਦਾ ਸੈੱਲ %1 ਜਿਉਂਦੇ ਗੁਆਂਢੀਆਂ ਨਾਲ ਜਿਉਂਦਾ ਰਹਿੰਦਾ ਹੈ। ਨਹੀਂ ਤਾਂ ਮਰ ਜਾਂਦਾ ਹੈ।"
+
+msgid "Cells die of old age. Steps they live at most: %1"
+msgstr "ਸੈੱਲ ਬੁਢਾਪੇ ਨਾਲ ਮਰਦੇ ਹਨ। ਵੱਧ ਤੋਂ ਵੱਧ ਕਦਮ ਜਿੰਨੇ ਉਹ ਜਿਉਂਦੇ ਹਨ: %1"
+
+msgid "After a death the spot rests before a new cell can be born there. Steps of rest: %1"
+msgstr "ਮੌਤ ਤੋਂ ਬਾਅਦ ਉਹ ਥਾਂ ਆਰਾਮ ਕਰਦੀ ਹੈ, ਫਿਰ ਹੀ ਉੱਥੇ ਨਵਾਂ ਸੈੱਲ ਜੰਮ ਸਕਦਾ ਹੈ। ਆਰਾਮ ਦੇ ਕਦਮ: %1"
+
+msgid "There are three families, and each one is hunted by the next, in a circle."
+msgstr "ਤਿੰਨ ਪਰਿਵਾਰ ਹਨ, ਅਤੇ ਹਰ ਇੱਕ ਦਾ ਸ਼ਿਕਾਰ ਅਗਲਾ ਕਰਦਾ ਹੈ, ਇੱਕ ਚੱਕਰ ਵਿੱਚ।"
+
+msgid "Hunters kill the cells they touch."
+msgstr "ਸ਼ਿਕਾਰੀ ਜਿਨ੍ਹਾਂ ਸੈੱਲਾਂ ਨੂੰ ਛੂਹੰਦੇ ਹਨ ਉਨ੍ਹਾਂ ਨੂੰ ਮਾਰ ਦਿੰਦੇ ਹਨ।"
+
+msgid "A cell touched by hunters joins their family."
+msgstr "ਸ਼ਿਕਾਰੀਆਂ ਦਾ ਛੂਹਿਆ ਸੈੱਲ ਉਨ੍ਹਾਂ ਦੇ ਪਰਿਵਾਰ ਵਿੱਚ ਸ਼ਾਮਲ ਹੋ ਜਾਂਦਾ ਹੈ।"
+
+msgid "New cells on the border between two families join the hunters."
+msgstr "ਦੋ ਪਰਿਵਾਰਾਂ ਦੀ ਸਰਹੱਦ ਉੱਤੇ ਜੰਮੇ ਨਵੇਂ ਸੈੱਲ ਸ਼ਿਕਾਰੀਆਂ ਵਿੱਚ ਸ਼ਾਮਲ ਹੋ ਜਾਂਦੇ ਹਨ।"
 
 msgid "How the world works"
 msgstr "ਦੁਨੀਆ ਕਿਵੇਂ ਚੱਲਦੀ ਹੈ"
@@ -840,6 +876,24 @@ msgid "Stays alive with %1 living neighbor"
 msgid_plural "Stays alive with %1 living neighbors"
 msgstr[0] "%1 ਜਿਉਂਦੇ ਗੁਆਂਢੀ ਨਾਲ ਬਚਦਾ ਹੈ"
 msgstr[1] "%1 ਜਿਉਂਦੇ ਗੁਆਂਢੀਆਂ ਨਾਲ ਬਚਦਾ ਹੈ"
+
+msgid "Three rival families"
+msgstr "ਤਿੰਨ ਵਿਰੋਧੀ ਪਰਿਵਾਰ"
+
+msgid "Each family has its own color, hunts another and is hunted by the third."
+msgstr "ਹਰ ਪਰਿਵਾਰ ਦਾ ਆਪਣਾ ਰੰਗ ਹੈ, ਉਹ ਇੱਕ ਦਾ ਸ਼ਿਕਾਰ ਕਰਦਾ ਹੈ ਅਤੇ ਤੀਜਾ ਉਸ ਦਾ ਸ਼ਿਕਾਰ ਕਰਦਾ ਹੈ।"
+
+msgid "Old age"
+msgstr "ਬੁਢਾਪਾ"
+
+msgid "Steps after which a cell dies in any case. This keeps rules that fill the screen in motion."
+msgstr "ਇੰਨੇ ਕਦਮਾਂ ਬਾਅਦ ਸੈੱਲ ਹਰ ਹਾਲ ਵਿੱਚ ਮਰ ਜਾਂਦਾ ਹੈ। ਇਸ ਨਾਲ ਸਕਰੀਨ ਭਰਨ ਵਾਲੇ ਨਿਯਮ ਚੱਲਦੇ ਰਹਿੰਦੇ ਹਨ।"
+
+msgid "Rest after a death"
+msgstr "ਮੌਤ ਤੋਂ ਬਾਅਦ ਆਰਾਮ"
+
+msgid "Steps before a new cell can be born on the same spot. Moving shapes leave tails."
+msgstr "ਉਸੇ ਥਾਂ ਨਵੇਂ ਸੈੱਲ ਦੇ ਜੰਮਣ ਤੋਂ ਪਹਿਲਾਂ ਦੇ ਕਦਮ। ਚੱਲਦੀਆਂ ਸ਼ਕਲਾਂ ਪੂਛਾਂ ਛੱਡਦੀਆਂ ਹਨ।"
 
 msgid "Good to know"
 msgstr "ਜਾਣਨ ਯੋਗ"

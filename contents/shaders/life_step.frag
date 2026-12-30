@@ -20,6 +20,9 @@ layout(std140, binding = 0) uniform buf {
     float dyingDecayStep;
     float lineage;
     float lineageEpoch;
+    // Beyond birth and survival, see ../ui/lib/rules.js. All of it needs `lineage`.
+    vec2 aging;    // steps a spot stays empty after a death, longest life or 0
+    vec4 families; // on, hunters that kill, hunters that take over, steps until one hunts
 } ubuf;
 
 layout(binding = 1) uniform sampler2D prevState;
@@ -92,6 +95,39 @@ float decodeHue(float stored)
     return max(stored * 255.0 - 1.0, 0.0) / 254.0;
 }
 
+// Steps since a living cell was born or taken over. Codes 0 to 3 are all the first step.
+float ageOf(vec4 cell)
+{
+    return max(floor(cell.g * 255.0 + 0.5) - 3.0, 0.0);
+}
+
+// Rival families are three hues: 1 in the place of the family, 0 elsewhere. The hunters of
+// each family are one place further, so `.yzx` finds them.
+vec3 familyOf(float stored)
+{
+    float k = min(floor(decodeHue(stored) * 3.0), 2.0);
+    return vec3(equal(vec3(k), vec3(0.0, 1.0, 2.0)));
+}
+
+float familyHue(vec3 family)
+{
+    return encodeHue((dot(family, vec3(0.0, 1.0, 2.0)) + 0.5) / 3.0);
+}
+
+// The family of a new cell with this many neighbours of each.
+vec3 familyOfNewborn(vec3 crowd, vec3 before)
+{
+    vec3 present = step(vec3(0.5), crowd);
+    float most = max(crowd.x, max(crowd.y, crowd.z));
+    vec3 claims = step(vec3(most - 0.5), crowd);
+    if (ubuf.families.y < 0.5 && abs(dot(present, vec3(1.0)) - 2.0) < 0.5) {
+        claims = present;
+    }
+    // Of two claims, that of the hunters counts. Three cancel out.
+    vec3 winner = claims * (vec3(1.0) - claims.yzx);
+    return dot(winner, vec3(1.0)) > 0.5 ? winner : before;
+}
+
 bool isInsideClockIsolation(vec2 pixel)
 {
     if (ubuf.clockEnabled < 0.5) {
@@ -116,6 +152,12 @@ void main()
     bool trackLineage = ubuf.lineage > 0.5;
     vec2 kin = vec2(0.0);
 
+    bool rivals = trackLineage && ubuf.families.x > 0.5;
+    // Seeds and stamps join the family of their place.
+    vec3 homeFamily = rivals ? familyOf(encodeHue(smoothHashNoise(pixel / 11.0) * 1.9 + ubuf.lineageEpoch)) : vec3(0.0);
+    vec3 family = prevSample.b > 0.002 ? familyOf(prevSample.b) : homeFamily;
+    bool takenOver = false;
+
     float alive;
     if (ubuf.seedMode > 0.5) {
         vec2 uv = (pixel + vec2(0.5)) / max(ubuf.texSize, vec2(1.0));
@@ -134,6 +176,8 @@ void main()
         alive = (organic > threshold || scatter < ubuf.density) ? 1.0 : 0.0;
     } else {
         float neighbors = 0.0;
+        vec3 crowd = vec3(0.0);
+        vec3 grown = vec3(0.0);
         for (int oy = -1; oy <= 1; ++oy) {
             for (int ox = -1; ox <= 1; ++ox) {
                 if (ox == 0 && oy == 0) {
@@ -142,7 +186,11 @@ void main()
                 vec4 cell = sampleCell(pixel + vec2(float(ox), float(oy)));
                 float cellAlive = step(0.5, cell.r);
                 neighbors += cellAlive;
-                if (trackLineage && cellAlive > 0.5 && cell.b > 0.002) {
+                if (rivals) {
+                    vec3 theirs = familyOf(cell.b) * cellAlive;
+                    crowd += theirs;
+                    grown += theirs * step(ubuf.families.w - 0.5, ageOf(cell));
+                } else if (trackLineage && cellAlive > 0.5 && cell.b > 0.002) {
                     float angle = decodeHue(cell.b) * 6.2831853;
                     kin += vec2(cos(angle), sin(angle));
                 }
@@ -154,12 +202,37 @@ void main()
         float born = isRuleBitSet(ubuf.bornMask, n);
         float survive = isRuleBitSet(ubuf.surviveMask, n);
         alive = current > 0.5 ? survive : born;
+
+        if (trackLineage && current > 0.5) {
+            if (ubuf.aging.y > 0.5 && ageOf(prevSample) > ubuf.aging.y - 0.5) {
+                alive = 0.0;
+            }
+        } else if (trackLineage && (1.0 - prevDying) * 255.0 < ubuf.aging.x - 0.5) {
+            alive = 0.0;
+        }
+        if (rivals && current > 0.5) {
+            vec3 hunter = family.zxy;
+            float hunters = dot(grown, hunter);
+            if (ubuf.families.y > 0.5 && hunters > ubuf.families.y - 0.5) {
+                alive = 0.0;
+            } else if (ubuf.families.z > 0.5 && hunters > ubuf.families.z - 0.5) {
+                alive = 1.0;
+                takenOver = true;
+                family = hunter;
+            }
+        } else if (rivals && alive > 0.5) {
+            family = familyOfNewborn(crowd, family);
+        }
     }
 
     if (ubuf.applyStamp > 0.5) {
         // Red = new cell. Blue without red = clear this cell to make room for a pattern.
         vec4 stamp = texture(stampTexture, (pixel + vec2(0.5)) / ubuf.texSize);
         alive = max(alive * (1.0 - step(0.5, stamp.b)), step(0.5, stamp.r));
+        if (rivals && stamp.r > 0.5) {
+            takenOver = prevAlive > 0.5;
+            family = homeFamily;
+        }
     }
     if (isInsideClockIsolation(pixel)) {
         alive = 0.0;
@@ -194,8 +267,18 @@ void main()
         } else {
             dying = prevAlive > 0.5 ? 1.0 : max(prevDying - tick, 0.0);
         }
+        if (takenOver) {
+            dying = 3.0 * tick;
+        }
         if (ubuf.seedMode > 0.5) {
             dying = 0.0;
+        }
+
+        if (rivals) {
+            float yarn = ubuf.seedMode > 0.5 ? familyHue(homeFamily)
+                : (aliveBinary > 0.5 || prevSample.b > 0.002 ? familyHue(family) : 0.0);
+            fragColor = vec4(aliveBinary, dying, yarn, 1.0) * ubuf.qt_Opacity;
+            return;
         }
 
         float hue = prevSample.b;

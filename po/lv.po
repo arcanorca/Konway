@@ -719,32 +719,50 @@ msgstr "High Life"
 msgid "Like Classic Life, but a little more fertile. Some shapes copy themselves."
 msgstr "Kā klasiskā dzīvība, tikai nedaudz auglīgāka. Dažas figūras pašas sevi kopē."
 
-msgid "Day & Night"
-msgstr "Diena un nakts"
+msgid "Restless Life"
+msgstr "Nemierīgā dzīvība"
 
-msgid "Cells gather into large islands with restless shores."
-msgstr "Šūnas sakopojas lielās salās ar nemierīgiem krastiem."
+msgid "Crowds like in Classic Life, but they never calm down."
+msgstr "Pūļi kā Klasiskajā dzīvībā, tikai tie nekad nenomierinās."
 
-msgid "Maze"
-msgstr "Labirints"
+msgid "Endless Maze"
+msgstr "Bezgalīgs labirints"
 
-msgid "Corridors grow until they fill the screen, then almost everything stands still."
-msgstr "Gaiteņi aug, līdz piepilda ekrānu, tad gandrīz viss sastingst."
+msgid "Old walls crumble and new ones grow in the gaps, so the maze never stops redrawing itself."
+msgstr "Vecās sienas sabrūk, spraugās izaug jaunas, tāpēc labirints nemitīgi pārzīmē sevi."
 
-msgid "Lace"
-msgstr "Mežģīnes"
+msgid "Comets"
+msgstr "Komētas"
 
-msgid "Cells never die. A lace pattern spreads until there is no room left."
-msgstr "Šūnas nekad nemirst. Mežģīņu raksts plešas, līdz vairs nav vietas."
+msgid "Bright heads race across the screen, each with a tail behind it."
+msgstr "Spožas galvas traucas pāri ekrānam, katra ar asti aiz sevis."
 
-msgid "Sparks"
-msgstr "Dzirksteles"
+msgid "Waves"
+msgstr "Viļņi"
 
-msgid "Every cell lives for a single step, so the screen keeps bursting."
-msgstr "Katra šūna dzīvo tikai vienu soli, tāpēc ekrāns nemitīgi dzirkstī."
+msgid "Waves roll over the screen, collide and start again."
+msgstr "Viļņi veļas pāri ekrānam, saduras un sākas no jauna."
 
-msgid "Flickers strongly"
-msgstr "Stipri mirgo"
+msgid "Rival Mazes"
+msgstr "Sāncenšu labirinti"
+
+msgid "Three families build mazes and keep taking ground from each other."
+msgstr "Trīs ģimenes būvē labirintus un nemitīgi atņem cita citai zemi."
+
+msgid "Families compete"
+msgstr "Ģimenes sacenšas"
+
+msgid "Tribes"
+msgstr "Ciltis"
+
+msgid "Three restless families. Each hunts one of the others and flees from the third."
+msgstr "Trīs nemierīgas ģimenes. Katra medī vienu no pārējām un bēg no trešās."
+
+msgid "Ram's Horns"
+msgstr "Auna ragi"
+
+msgid "Three families chase each other in endless spirals, like the ram's horns on a kilim."
+msgstr "Trīs ģimenes dzenas cita citai pakaļ bezgalīgās spirālēs kā auna ragi kelimā."
 
 msgid "Everything dies out. Only the new cells Konway adds will show up briefly."
 msgstr "Viss izmirst. Uz brīdi parādīsies tikai jaunās šūnas, ko pievieno Konway."
@@ -782,6 +800,24 @@ msgstr "Dzīva šūna nekad nemirst."
 
 msgid "A living cell stays alive with %1 living neighbors. Otherwise it dies."
 msgstr "Dzīva šūna paliek dzīva, ja dzīvo kaimiņu skaits ir %1. Citādi tā mirst."
+
+msgid "Cells die of old age. Steps they live at most: %1"
+msgstr "Šūnas mirst no vecuma. Visvairāk soļu, cik tās dzīvo: %1"
+
+msgid "After a death the spot rests before a new cell can be born there. Steps of rest: %1"
+msgstr "Pēc nāves vieta atpūšas, pirms tur var dzimt jauna šūna. Atpūtas soļi: %1"
+
+msgid "There are three families, and each one is hunted by the next, in a circle."
+msgstr "Ir trīs ģimenes, un katru medī nākamā – pa apli."
+
+msgid "Hunters kill the cells they touch."
+msgstr "Mednieki nogalina šūnas, kurām pieskaras."
+
+msgid "A cell touched by hunters joins their family."
+msgstr "Šūna, kurai pieskaras mednieki, pievienojas viņu ģimenei."
+
+msgid "New cells on the border between two families join the hunters."
+msgstr "Jaunas šūnas uz robežas starp divām ģimenēm pievienojas medniekiem."
 
 msgid "How the world works"
 msgstr "Kā pasaule darbojas"
@@ -844,6 +880,24 @@ msgid_plural "Stays alive with %1 living neighbors"
 msgstr[0] "Izdzīvo ar %1 dzīvu kaimiņu"
 msgstr[1] "Izdzīvo ar %1 dzīviem kaimiņiem"
 msgstr[2] "Izdzīvo ar %1 dzīviem kaimiņiem"
+
+msgid "Three rival families"
+msgstr "Trīs sāncenšu ģimenes"
+
+msgid "Each family has its own color, hunts another and is hunted by the third."
+msgstr "Katrai ģimenei ir sava krāsa, tā medī citu, un to medī trešā."
+
+msgid "Old age"
+msgstr "Vecums"
+
+msgid "Steps after which a cell dies in any case. This keeps rules that fill the screen in motion."
+msgstr "Soļi, pēc kuriem šūna mirst jebkurā gadījumā. Tā ekrānu aizpildošas kārtulas paliek kustībā."
+
+msgid "Rest after a death"
+msgstr "Atpūta pēc nāves"
+
+msgid "Steps before a new cell can be born on the same spot. Moving shapes leave tails."
+msgstr "Soļi, pirms tajā pašā vietā var dzimt jauna šūna. Kustīgas figūras atstāj astes."
 
 msgid "Good to know"
 msgstr "Noder zināt"

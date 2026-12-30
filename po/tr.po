@@ -718,32 +718,50 @@ msgstr "Bereketli Yaşam"
 msgid "Like Classic Life, but a little more fertile. Some shapes copy themselves."
 msgstr "Klasik Yaşam'a benzer ama biraz daha doğurgandır. Bazı şekiller kendini kopyalar."
 
-msgid "Day & Night"
-msgstr "Gece ve Gündüz"
+msgid "Restless Life"
+msgstr "Durulmayan Yaşam"
 
-msgid "Cells gather into large islands with restless shores."
-msgstr "Hücreler, kıyıları kıpır kıpır büyük adalarda toplanır."
+msgid "Crowds like in Classic Life, but they never calm down."
+msgstr "Klasik Yaşam'daki gibi kalabalıklar, ama hiç sakinleşmezler."
 
-msgid "Maze"
-msgstr "Labirent"
+msgid "Endless Maze"
+msgstr "Bitmeyen Labirent"
 
-msgid "Corridors grow until they fill the screen, then almost everything stands still."
-msgstr "Koridorlar ekranı doldurana kadar büyür, sonra neredeyse her şey durur."
+msgid "Old walls crumble and new ones grow in the gaps, so the maze never stops redrawing itself."
+msgstr "Eski duvarlar yıkılır, boşluklarda yenileri büyür. Labirent kendini hiç durmadan yeniden çizer."
 
-msgid "Lace"
-msgstr "Dantel"
+msgid "Comets"
+msgstr "Kuyrukluyıldızlar"
 
-msgid "Cells never die. A lace pattern spreads until there is no room left."
-msgstr "Hücreler hiç ölmez. Yer kalmayana kadar dantel gibi yayılır."
+msgid "Bright heads race across the screen, each with a tail behind it."
+msgstr "Parlak başlar arkalarında birer kuyrukla ekranda koşar."
 
-msgid "Sparks"
-msgstr "Kıvılcım"
+msgid "Waves"
+msgstr "Dalgalar"
 
-msgid "Every cell lives for a single step, so the screen keeps bursting."
-msgstr "Her hücre yalnızca bir adım yaşar, ekran sürekli parlar."
+msgid "Waves roll over the screen, collide and start again."
+msgstr "Dalgalar ekranda ilerler, çarpışır ve yeniden başlar."
 
-msgid "Flickers strongly"
-msgstr "Çok titrer"
+msgid "Rival Mazes"
+msgstr "Rakip Labirentler"
+
+msgid "Three families build mazes and keep taking ground from each other."
+msgstr "Üç aile labirent örer ve durmadan birbirinin toprağını alır."
+
+msgid "Families compete"
+msgstr "Aileler yarışır"
+
+msgid "Tribes"
+msgstr "Kabileler"
+
+msgid "Three restless families. Each hunts one of the others and flees from the third."
+msgstr "Üç yerinde duramayan aile. Her biri birini avlar, ötekinden kaçar."
+
+msgid "Ram's Horns"
+msgstr "Koçboynuzu"
+
+msgid "Three families chase each other in endless spirals, like the ram's horns on a kilim."
+msgstr "Üç aile, kilimdeki koçboynuzu gibi bitmeyen sarmallarla birbirini kovalar."
 
 msgid "Everything dies out. Only the new cells Konway adds will show up briefly."
 msgstr "Her şey ölür. Yalnızca Konway'in eklediği yeni hücreler kısa süre görünür."
@@ -781,6 +799,24 @@ msgstr "Canlı bir hücre hiç ölmez."
 
 msgid "A living cell stays alive with %1 living neighbors. Otherwise it dies."
 msgstr "Canlı bir hücre, %1 canlı komşusu varsa yaşamaya devam eder. Yoksa ölür."
+
+msgid "Cells die of old age. Steps they live at most: %1"
+msgstr "Hücreler yaşlanınca ölür. En çok yaşadıkları adım: %1"
+
+msgid "After a death the spot rests before a new cell can be born there. Steps of rest: %1"
+msgstr "Bir ölümden sonra o yerde yeni hücre doğmadan önce dinlenme olur. Dinlenme adımı: %1"
+
+msgid "There are three families, and each one is hunted by the next, in a circle."
+msgstr "Üç aile vardır ve her birini bir sonraki avlar, çember gibi."
+
+msgid "Hunters kill the cells they touch."
+msgstr "Avcılar dokundukları hücreleri öldürür."
+
+msgid "A cell touched by hunters joins their family."
+msgstr "Avcıların dokunduğu hücre onların ailesine katılır."
+
+msgid "New cells on the border between two families join the hunters."
+msgstr "İki ailenin sınırında doğan hücreler avcılara katılır."
 
 msgid "How the world works"
 msgstr "Dünya nasıl işliyor"
@@ -841,6 +877,24 @@ msgid "Stays alive with %1 living neighbor"
 msgid_plural "Stays alive with %1 living neighbors"
 msgstr[0] "%1 canlı komşuyla yaşar"
 msgstr[1] "%1 canlı komşuyla yaşar"
+
+msgid "Three rival families"
+msgstr "Üç rakip aile"
+
+msgid "Each family has its own color, hunts another and is hunted by the third."
+msgstr "Her ailenin kendi rengi vardır, birini avlar ve üçüncüsü tarafından avlanır."
+
+msgid "Old age"
+msgstr "Yaşlılık"
+
+msgid "Steps after which a cell dies in any case. This keeps rules that fill the screen in motion."
+msgstr "Bir hücrenin her durumda öldüğü adım sayısı. Ekranı dolduran kuralları hareketli tutar."
+
+msgid "Rest after a death"
+msgstr "Ölümden sonra dinlenme"
+
+msgid "Steps before a new cell can be born on the same spot. Moving shapes leave tails."
+msgstr "Aynı yerde yeni hücre doğmadan önce geçen adım. Hareket eden şekiller kuyruk bırakır."
 
 msgid "Good to know"
 msgstr "Bilmekte fayda var"

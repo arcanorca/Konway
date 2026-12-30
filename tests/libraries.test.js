@@ -23,26 +23,43 @@ function test(name, body) {
     }
 }
 
-const rules = load("contents/ui/lib/rules.js", ["parseRule", "LIFE"]);
+const rules = load("contents/ui/lib/rules.js", ["parseRule", "changed", "LIFE"]);
 const startup = load("contents/ui/lib/startup.js", ["coverageFromIntensity"]);
 const coverage = load("contents/ui/lib/coverage.js", ["coveredFraction"]);
 const activity = load("contents/ui/lib/activityMap.js", ["createState", "ingest", "decide"]);
-const miniLife = load("contents/ui/lib/miniLife.js", ["createWorld", "sprinkle", "stamp", "step", "judgeRule"]);
+const miniLife = load("contents/ui/lib/miniLife.js", ["createWorld", "sprinkle", "stamp", "step", "judgeRule", "carriesGlider"]);
 const ruleBook = load("contents/ui/lib/ruleBook.js", ["presets", "presetFor"]);
 const presets = load("contents/ui/lib/presets.js", ["defaults", "practicalPresets", "practicalPresetOrder"]);
 const languages = load("contents/ui/lib/languages.js", ["list", "rightToLeft", "codeFor", "systemLanguage"]);
+const clock = load("contents/ui/lib/clockFace.js", ["sizes", "digitRows", "build", "faceFor", "LINE", "TOOTH", "GAP", "KNOT"]);
 const patterns = load("contents/patterns/patternData.js", ["patternIndex", "patternCellsById"]);
 
 test("rules: common forms mean the same", () => {
     for (const text of ["B3/S23", "b3/s32", " B3 / S23 ", "23/3"]) {
-        assert.deepStrictEqual(rules.parseRule(text), { valid: true, born: 8, survive: 12, normalized: "B3/S23" }, text);
+        assert.deepStrictEqual(rules.parseRule(text), {
+            valid: true, born: 8, survive: 12, rest: 0, span: 0, families: false, killAt: 0, takeAt: 0, grown: 1,
+            tracked: false, normalized: "B3/S23"
+        }, text);
     }
     assert.strictEqual(rules.parseRule("B2/S").survive, 0);
     assert.strictEqual(rules.parseRule("B3/S012345678").survive, 511);
 });
 
+test("rules: resting spots, old age and families", () => {
+    const horns = rules.parseRule("b35678 / s012345678 / k10 / f3 / e2 / c4");
+    assert.strictEqual(horns.normalized, "B35678/S012345678/C4/F3/E2/K10");
+    assert.deepStrictEqual([horns.rest, horns.span, horns.families, horns.killAt, horns.takeAt, horns.grown, horns.tracked], [2, 0, true, 2, 0, 10, true]);
+    for (const text of ["B2/S/C3", "B2/S/3", "/2/3"]) {
+        assert.strictEqual(rules.parseRule(text).normalized, "B2/S/C3", text);
+    }
+    assert.strictEqual(rules.parseRule("B3/S23/C2/L0").valid, false);
+    assert.strictEqual(rules.parseRule("B3/S23/C2").normalized, "B3/S23");
+    assert.strictEqual(rules.changed(horns, { families: false }), "B35678/S012345678/C4");
+    assert.strictEqual(rules.changed(horns, { born: 8, rest: 0, span: 40 }), "B3/S012345678/L40/F3/E2/K10");
+});
+
 test("rules: invalid text falls back to Life and says so", () => {
-    for (const text of ["", "/", "B3", "B9/S23", "hello", null, undefined]) {
+    for (const text of ["", "/", "B3", "B9/S23", "B3/S23/", "B3/S23/X2", "B3/S23/C2/C3", "B3/S23/F2", "B3/S23/E2", "B3/S23/F3/K2", "B3/S23/F3/E2/T1", "B3/S23/L999", "hello", null, undefined]) {
         const rule = rules.parseRule(text);
         assert.strictEqual(rule.valid, false, String(text));
         assert.strictEqual(rule.normalized, rules.LIFE);
@@ -62,7 +79,8 @@ test("startup coverage rises from 0.5% to 100%", () => {
 
 test("thumbnail world follows the rule cell by cell", () => {
     for (const code of ["B3/S23", "B36/S23", "B3678/S34678", "B2/S", "B3/S012345678"]) {
-        const { born, survive } = rules.parseRule(code);
+        const rule = rules.parseRule(code);
+        const { born, survive } = rule;
         const world = miniLife.createWorld(19, 13);
         miniLife.sprinkle(world, 0.35, 5);
         for (let generation = 0; generation < 20; ++generation) {
@@ -78,7 +96,7 @@ test("thumbnail world follows the rule cell by cell", () => {
                 }
                 return ((now ? survive : born) >> n) & 1;
             });
-            const result = miniLife.step(world, born, survive);
+            const result = miniLife.step(world, rule);
             assert.deepStrictEqual(Array.from(world.cells), expected, code);
             assert.strictEqual(result.alive, expected.reduce((a, b) => a + b, 0));
             assert.strictEqual(result.changed, expected.filter((cell, i) => cell !== before[i]).length);
@@ -87,16 +105,49 @@ test("thumbnail world follows the rule cell by cell", () => {
 });
 
 test("rules: every card is a valid rule and behaves as its text says", () => {
-    const expected = { life: "busy", highlife: "busy", daynight: "still", maze: "still", lace: "still", seeds: "flicker" };
+    // Comets thin out in a world as small as this one.
+    const expected = { life: "busy", highlife: "busy", restless: "busy", maze: "busy", comets: "calm", waves: "busy", mazes: "busy", tribes: "busy", horns: "busy" };
     for (const preset of ruleBook.presets) {
         const rule = rules.parseRule(preset.rule);
         assert.strictEqual(rule.normalized, preset.rule);
         assert.strictEqual(ruleBook.presetFor(rule.normalized), preset.id);
-        assert.strictEqual(miniLife.judgeRule(rule.born, rule.survive), expected[preset.id], preset.id);
+        assert.strictEqual(miniLife.judgeRule(rule), expected[preset.id], preset.id);
     }
     assert.strictEqual(ruleBook.presetFor("B1/S1"), "");
-    assert.strictEqual(miniLife.judgeRule(0, 0), "empty");
-    assert.strictEqual(miniLife.judgeRule(1, 0), "flicker");
+    const verdict = (code) => miniLife.judgeRule(rules.parseRule(code));
+    assert.strictEqual(verdict("B/S"), "empty");
+    assert.strictEqual(verdict("B0/S"), "flicker");
+    for (const code of ["B3/S12345", "B3/S012345678", "B3678/S34678"]) {
+        assert.strictEqual(verdict(code), "still", code);
+    }
+});
+
+test("rules: the cards that promise it never come to rest", () => {
+    for (const preset of ruleBook.presets.slice(2)) {
+        const rule = rules.parseRule(preset.rule);
+        const world = miniLife.createWorld(128, 72);
+        miniLife.sprinkle(world, 0.12, 3);
+        for (let i = 0; i < 1500; ++i) {
+            miniLife.step(world, rule);
+        }
+        // Tiles of 8 x 8 cells in which nothing happens for 60 steps.
+        const busy = new Set();
+        for (let i = 0; i < 60; ++i) {
+            const { cells, family } = world;
+            miniLife.step(world, rule);
+            world.cells.forEach((cell, k) => {
+                if (cell !== cells[k] || (cell && family[k] !== world.family[k])) {
+                    busy.add(Math.floor(k / 128 / 8) * 16 + Math.floor(k % 128 / 8));
+                }
+            });
+        }
+        assert.ok(busy.size > 144 * 0.75, preset.id + ": only " + busy.size + " of 144 tiles move");
+        if (rule.families) {
+            const share = [0, 0, 0];
+            world.cells.forEach((cell, k) => { share[world.family[k]] += cell; });
+            assert.ok(Math.min(...share) > 0.05 * (share[0] + share[1] + share[2]), preset.id + ": " + share);
+        }
+    }
 });
 
 test("settings window knows every setting", () => {
@@ -193,6 +244,45 @@ test("window coverage matches a pixel count", () => {
         assert.ok(Math.abs(coverage.coveredFraction(windows, screen) - hit / 2400) < 1e-9, JSON.stringify(windows));
     }
     assert.strictEqual(coverage.coveredFraction([screen], { x: 0, y: 0, width: 0, height: 0 }), 0);
+});
+
+test("clock: ten different digits in every size, each filling its box", () => {
+    for (const size of clock.sizes) {
+        const drawn = [..."0123456789"].map((ch) => clock.digitRows(ch, size));
+        assert.strictEqual(new Set(drawn.map(String)).size, 10, "size " + size.scale);
+        for (const rows of drawn) {
+            assert.strictEqual(rows.length, size.h);
+            assert.ok(rows.every((row) => row.length === size.w));
+            assert.ok(rows[0].includes("1") && rows[size.h - 1].includes("1"));
+        }
+    }
+});
+
+test("clock: the woven border is unbroken and mirrored", () => {
+    const border = [clock.LINE, clock.TOOTH, clock.GAP, clock.KNOT];
+    for (let index = 0; index < clock.sizes.length; ++index) {
+        for (const time of [["9:41", ""], ["10:08", "PM"]]) {
+            const { w, h, roles } = clock.build(time[0], time[1], index, true);
+            assert.strictEqual(roles.length, w * h);
+            for (let i = 0; i < roles.length; ++i) {
+                const x = i % w;
+                const y = Math.floor(i / w);
+                const edge = x === 0 || y === 0 || x === w - 1 || y === h - 1;
+                assert.ok(!edge || border.includes(roles[i]));
+                if (border.includes(roles[i]) && index > 1) {
+                    assert.strictEqual(roles[y * w + w - 1 - x], roles[i]);
+                    assert.strictEqual(roles[(h - 1 - y) * w + x], roles[i]);
+                }
+            }
+        }
+    }
+});
+
+test("clock: takes a smaller size where the chosen one does not fit", () => {
+    const large = clock.faceFor("12:34", "", 2, true, 192, 108);
+    const small = clock.faceFor("12:34", "", 2, true, 64, 36);
+    assert.ok(small.w < large.w && small.w < 64 && small.h < 36);
+    assert.strictEqual(clock.faceFor("12:34", "", 2, true, 20, 12), null);
 });
 
 test("adaptive injector respects the allowed categories", () => {

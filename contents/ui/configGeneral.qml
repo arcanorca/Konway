@@ -4,13 +4,13 @@ import QtQuick.Layouts
 import QtQuick.Window
 import org.kde.kirigami as Kirigami
 import "components"
+import "lib/clockFace.js" as ClockFace
 import "lib/clockFormat.js" as ClockFormat
 import "lib/languages.js" as Languages
 
 PageScroll {
     id: page
 
-    readonly property var clockSizes: [0.35, 0.55, 0.75, 1.00, 1.35, 1.75, 2.00]
     readonly property bool clockOn: cfg.cfg_clockMode === "Hybrid Local Time"
     readonly property bool twelveHour: cfg.cfg_clockHourFormat === "12h"
 
@@ -19,16 +19,6 @@ PageScroll {
         "Balanced": { title: L10n.tr("Balanced"), description: L10n.tr("Always something going on, never in the way. A good start.") },
         "Lively": { title: L10n.tr("Lively"), description: L10n.tr("Small, quick cells and a busy screen.") }
     })
-
-    function clockSizeIndex(scale) {
-        let nearest = 0;
-        for (let i = 1; i < clockSizes.length; ++i) {
-            if (Math.abs(scale - clockSizes[i]) < Math.abs(scale - clockSizes[nearest])) {
-                nearest = i;
-            }
-        }
-        return nearest;
-    }
 
     SettingGroup {
         title: L10n.tr("Choose a profile")
@@ -107,7 +97,12 @@ PageScroll {
                 Layout.alignment: Qt.AlignHCenter | Qt.AlignTop
                 screenColor: page.cfg.groundColor
                 inkColor: page.cfg.inkColor
-                clockScale: page.clockSizes[page.clockSizeIndex(page.cfg.cfg_clockScale)]
+                deadColor: page.cfg.cfg_deadColor
+                look: page.cfg.classicLook ? "Classic" : page.cfg.cfg_visualStyle
+                colorFromKin: page.cfg.cfg_flowColorSource === "Family" || page.cfg.rule.families
+                dye: page.cfg.cfg_kilimDye
+                pattern: page.cfg.cfg_kilimPattern
+                clockScale: page.cfg.cfg_clockScale
                 cellSize: page.cfg.cfg_cellSize * page.cfg.cfg_simDownscale
                 time: ClockFormat.formatClock(new Date(2026, 0, 1, 21, 5), {
                     hour12: page.twelveHour,
@@ -123,11 +118,11 @@ PageScroll {
                 SliderRow {
                     title: L10n.tr("Size")
                     from: 0
-                    to: page.clockSizes.length - 1
+                    to: ClockFace.sizes.length - 1
                     stepSize: 1
-                    value: page.clockSizeIndex(page.cfg.cfg_clockScale)
-                    formatter: v => L10n.trc("clock size, e.g. 4 of 7", "%1 of %2", Math.round(v) + 1, page.clockSizes.length)
-                    onValueEdited: v => page.cfg.cfg_clockScale = page.clockSizes[Math.round(v)]
+                    value: ClockFace.sizeIndex(page.cfg.cfg_clockScale)
+                    formatter: v => L10n.trc("clock size, e.g. 4 of 7", "%1 of %2", Math.round(v) + 1, ClockFace.sizes.length)
+                    onValueEdited: v => page.cfg.cfg_clockScale = ClockFace.sizes[Math.round(v)].scale
                 }
 
                 SettingRow {

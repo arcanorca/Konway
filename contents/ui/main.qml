@@ -7,7 +7,9 @@ import "lib/mainConstants.js" as MainConstants
 import "lib/activityMap.js" as ActivityMap
 import "lib/chill.js" as Chill
 import "lib/clockFormat.js" as ClockFormat
+import "lib/clockFace.js" as ClockFace
 import "lib/looks.js" as Looks
+import "lib/miniLife.js" as MiniLife
 import "lib/rules.js" as Rules
 import "lib/startup.js" as Startup
 import "components"
@@ -17,9 +19,6 @@ WallpaperItem {
 
     readonly property var paletteDefaults: MainConstants.paletteDefaults
     readonly property var coreCuratedIds: MainConstants.coreCuratedIds
-    readonly property var clockGlyphs: MainConstants.clockGlyphs
-    readonly property var miniClockGlyphs: MainConstants.miniClockGlyphs
-    readonly property var ampmGlyphs: MainConstants.ampmGlyphs
     readonly property var defaultCategoryWeights: MainConstants.defaultCategoryWeights
 
     property var patternCatalog: []
@@ -28,10 +27,14 @@ WallpaperItem {
     property bool simulationInitialized: false
     property bool currentStateIsA: true
 
-    // Cells waiting in stampCanvas: painted once the canvas has drawn them, applied once a
-    // generation has consumed them.
-    property bool stampPainted: false
-    property bool stampApplied: true
+    // Cells waiting in stampCanvas carry the number of the call that queued them: painted once
+    // the canvas has drawn them, applied once a generation has consumed them. Numbers rather
+    // than flags, because a drag keeps adding cells while earlier ones are still on their way.
+    property int stampQueuedSeq: 0
+    property int stampPaintedSeq: 0
+    property int stampAppliedSeq: 0
+    readonly property bool stampPainted: stampPaintedSeq > stampAppliedSeq
+    readonly property bool stampApplied: stampAppliedSeq === stampQueuedSeq
     // A generation was scheduled and the scene has not been rendered since. Stepping again
     // before that would overwrite a generation nobody computed.
     property bool framePending: false
@@ -44,8 +47,6 @@ WallpaperItem {
 
     property real randomSeed: 0.0
     property int generation: 0
-    // Drifts through the hues so that seeds planted at the same spot differ over time.
-    readonly property real lineageEpoch: (generation * 0.0137) % 1.0
     property int inactivityCounter: 0
     property int stepsSincePatternInjection: 0
     property int rescueCooldownSteps: 0
@@ -61,15 +62,18 @@ WallpaperItem {
     property int clockRegionW: 0
     property int clockRegionH: 0
     property int clockLastMinuteToken: -1
-    property string clockLastText: ""
-    property var clockCurrentCells: []
-    property var clockPreviousCells: []
-    property var clockNextCells: []
-    property var clockRenderCells: []
-    property int clockTransitionStep: 0
-    property int clockTransitionTotalSteps: 6
-    property int clockBarrierPadding: Math.max(2, Math.min(8, Math.round(2 * cfgClockScale)))
-    property int clockBarrierThickness: Math.max(1, Math.round(cfgClockScale))
+    // The clock is a block of cells, see lib/clockFace.js. Its texture holds two
+    // times: a new one is painted over the one that is out of sight, then the looks change
+    // from side to side.
+    property var clockSides: [null, null]
+    property int clockSide: 0
+    property bool clockTurnPending: false
+    property bool clockTurnInstant: false
+    property real clockTurnProgress: 1.0
+    readonly property int clockTurnMs: 1800
+    readonly property int clockBarrierPadding: 2
+    readonly property bool clockShown: clockModeEnabled && clockRegionValid && (renderRunning || cfgClockWhilePaused)
+    readonly property vector3d clockTurn: Qt.vector3d(clockTurnProgress, clockSide, clockShown ? 1 : 0)
 
     property string lastPreviewSeedRequest: ""
     property string lastReseedRequest: ""
@@ -125,8 +129,6 @@ WallpaperItem {
     // Flow and Kilim colour cells by lineage, which the step shader only tracks on request.
     property bool livingLook: cfgVisualStyle !== "Classic"
     property var livingLookColors: Looks.overlayColors(cfgVisualStyle, cfgKilimDye)
-    property color worldInkColor: livingLook ? livingLookColors.ink : cfgAliveColor
-    property color worldDeadColor: livingLook ? livingLookColors.ground : cfgDeadColor
     property color worldGroundColor: livingLook ? livingLookColors.ground : cfgBackgroundColor
 
     property bool cfgPhotoSafe: cfgBool("photosensitiveSafe", false)
@@ -206,6 +208,9 @@ WallpaperItem {
     property bool clockModeEnabled: cfgClockMode === "Hybrid Local Time"
     property var activeRule: Rules.parseRule(cfgRuleString)
     property bool lifeRuleActive: activeRule.normalized === Rules.LIFE
+    readonly property bool gliderFlies: MiniLife.carriesGlider(activeRule)
+    // The age and family of cells, for looks and rules that need them.
+    readonly property bool trackLineage: livingLook || activeRule.tracked
 
     // Adaptive injector: tile-level activity model fed by the GPU tile probe.
     // The Classic injector reads the same map to see how much of the screen has life.
@@ -220,7 +225,6 @@ WallpaperItem {
     property bool tileProbeHealthy: tileProbeFailureStreak < 5
     property bool adaptiveWanted: cfgAutoInject && cfgInjectionStyle !== "Classic"
     property bool adaptiveInjectionActive: adaptiveWanted && tileProbeHealthy
-    property bool classicInjectionActive: cfgAutoInject && !adaptiveInjectionActive
     property real effectiveLiveliness: cfgPhotoSafe ? Math.min(cfgLiveliness, 0.45) : cfgLiveliness
     property int adaptiveTickMs: Math.max(700, Math.min(4000, Math.round(6000 / Math.max(0.5, effectiveTps))))
     property int tileProbeIntervalMs: Math.max(600, Math.min(3000, Math.round(2400 / Math.max(0.5, effectiveTps))))
@@ -311,29 +315,6 @@ WallpaperItem {
         return downscale;
     }
 
-    function applySafeSaturation(colorValue) {
-        const luma = colorValue.r * 0.2126 + colorValue.g * 0.7152 + colorValue.b * 0.0722;
-        const sat = cfgPhotoSafe ? clamp01(cfgSafeSaturation) : 1.0;
-        const r = luma + (colorValue.r - luma) * sat;
-        const g = luma + (colorValue.g - luma) * sat;
-        const b = luma + (colorValue.b - luma) * sat;
-        return Qt.rgba(clamp01(r), clamp01(g), clamp01(b), colorValue.a);
-    }
-
-    function renderPaletteActivity(activity, alpha) {
-        const contrast = cfgPhotoSafe ? clamp01(cfgSafeContrast) : 1.0;
-        const centered = (clamp01(activity) - 0.5) * contrast + 0.5;
-        const balanced = clamp01(centered);
-        let r = worldDeadColor.r + (worldInkColor.r - worldDeadColor.r) * balanced;
-        let g = worldDeadColor.g + (worldInkColor.g - worldDeadColor.g) * balanced;
-        let b = worldDeadColor.b + (worldInkColor.b - worldDeadColor.b) * balanced;
-        r = worldGroundColor.r + (r - worldGroundColor.r) * 0.9;
-        g = worldGroundColor.g + (g - worldGroundColor.g) * 0.9;
-        b = worldGroundColor.b + (b - worldGroundColor.b) * 0.9;
-        const safeAdjusted = applySafeSaturation(Qt.rgba(clamp01(r), clamp01(g), clamp01(b), 1.0));
-        return Qt.rgba(safeAdjusted.r, safeAdjusted.g, safeAdjusted.b, alpha === undefined ? 1.0 : clamp01(alpha));
-    }
-
     function parseEnabledCategories() {
         return cfgEnabledCategories.split(",").map(function (entry) {
             return entry.trim();
@@ -395,28 +376,6 @@ WallpaperItem {
         return { x: x, y: y };
     }
 
-    function uniqueCells(cells) {
-        if (!cells || cells.length === 0) {
-            return [];
-        }
-
-        const seen = {};
-        const out = [];
-        for (let i = 0; i < cells.length; ++i) {
-            const mapped = projectCellToGrid(cells[i].x, cells[i].y, "round", "discard");
-            if (!mapped) {
-                continue;
-            }
-            const key = cellKey(mapped.x, mapped.y);
-            if (seen[key]) {
-                continue;
-            }
-            seen[key] = true;
-            out.push(mapped);
-        }
-        return out;
-    }
-
     function setClockRegion(x, y, w, h) {
         clockRegionX = Math.max(0, Math.floor(x));
         clockRegionY = Math.max(0, Math.floor(y));
@@ -470,22 +429,10 @@ WallpaperItem {
         return filtered;
     }
 
-    function transitionHash(x, y, seed) {
-        const v = Math.sin((x * 12.9898 + y * 78.233 + seed) * 43758.5453123);
-        return v - Math.floor(v);
-    }
-
-    function resetClockState(resetRegion) {
+    function resetClockState() {
         clockLastMinuteToken = -1;
-        clockLastText = "";
-        clockCurrentCells = [];
-        clockPreviousCells = [];
-        clockNextCells = [];
-        clockRenderCells = [];
-        clockTransitionStep = 0;
-        if (resetRegion) {
-            clearClockRegion();
-        }
+        clockSides = [null, null];
+        clearClockRegion();
     }
 
     function clockNowSnapshot() {
@@ -502,430 +449,60 @@ WallpaperItem {
         };
     }
 
-    function snappedClockScale(rawValue) {
-        const stops = [0.35, 0.55, 0.75, 1.00, 1.35, 1.75, 2.00];
-        const value = Math.max(0.35, Math.min(2.0, Number(rawValue)));
-        let nearest = stops[0];
-        let bestDistance = Math.abs(value - nearest);
-        for (let i = 1; i < stops.length; ++i) {
-            const distance = Math.abs(value - stops[i]);
-            if (distance < bestDistance) {
-                bestDistance = distance;
-                nearest = stops[i];
-            }
-        }
-        return nearest;
+    // Keeps life out of the cells of `face`, centred in the world, and paints it.
+    function showClockFace(face, instant) {
+        const area = ClockFace.placed(face, simGridWidth, simGridHeight);
+        const old = instant ? null : clockSides[clockSide];
+        // While the old time is still in sight, its cells must stay free as well.
+        const x = old ? Math.min(old.x, area.x) : area.x;
+        const y = old ? Math.min(old.y, area.y) : area.y;
+        setClockRegion(x, y,
+            Math.max(area.x + area.w, old ? old.x + old.w : 0) - x,
+            Math.max(area.y + area.h, old ? old.y + old.h : 0) - y);
+
+        const sides = clockSides.slice();
+        sides[1 - clockSide] = area;
+        clockTurnInstant = instant;
+        clockTurnPending = true;
+        clockSides = sides;
     }
 
-    function clockOverlayScale() {
-        const s = snappedClockScale(cfgClockScale);
-        // Desk Clock: emulate ~1.5px stroke thickness without switching to full 2px blocks.
-        if (Math.abs(s - 0.75) < 0.001) {
-            return 1.5;
+    function startClockTurn() {
+        if (!clockTurnPending) {
+            return;
         }
-        // Preserve crisp pixel-art look for small tiers (Pocket/Wristwatch/Desk Clock).
-        if (s <= 0.80) {
-            return 1.0;
+        clockTurnPending = false;
+        clockTurnAnimation.stop();
+        clockSide = 1 - clockSide;
+        clockTurnProgress = clockTurnInstant ? 1.0 : 0.0;
+        if (!clockTurnInstant) {
+            clockTurnAnimation.begin();
         }
-        // For bigger tiers, allow controlled enlargement while keeping readability.
-        return Math.max(1.0, Math.min(1.38, 0.86 + s * 0.29));
+        clockTurnInstant = false;
     }
 
-    function buildClockCellsForText(text, suffix) {
-        if (!text || !text.length) {
-            return null;
-        }
-
-        const chars = text.split("");
-        const scale = snappedClockScale(cfgClockScale);
-        const profiles = [
-            { scale: 0.35, glyphs: miniClockGlyphs, pixelPitch: 1, pixelBlock: 1, charSpacing: 1, colonSlotFactor: 0.62 },
-            { scale: 0.55, glyphs: clockGlyphs, pixelPitch: 1, pixelBlock: 1, charSpacing: 1, colonSlotFactor: 0.52 },
-            { scale: 0.75, glyphs: clockGlyphs, pixelPitch: 2, pixelBlock: 1, charSpacing: 2, colonSlotFactor: 0.50 },
-            { scale: 1.00, glyphs: clockGlyphs, pixelPitch: 2, pixelBlock: 2, charSpacing: 1, colonSlotFactor: 0.50 },
-            { scale: 1.35, glyphs: clockGlyphs, pixelPitch: 3, pixelBlock: 2, charSpacing: 2, colonSlotFactor: 0.48 },
-            { scale: 1.75, glyphs: clockGlyphs, pixelPitch: 4, pixelBlock: 3, charSpacing: 2, colonSlotFactor: 0.46 },
-            { scale: 2.00, glyphs: clockGlyphs, pixelPitch: 4, pixelBlock: 4, charSpacing: 3, colonSlotFactor: 0.46 }
-        ];
-
-        function glyphFor(profile, ch) {
-            const set = profile.glyphs || clockGlyphs;
-            return set[ch] || set["0"] || clockGlyphs[ch] || clockGlyphs["0"];
-        }
-
-        function glyphPixelWidth(profile, glyph) {
-            if (!glyph || glyph.length === 0) {
-                return 0;
-            }
-            const glyphW = glyph[0].length;
-            return (glyphW - 1) * profile.pixelPitch + profile.pixelBlock;
-        }
-
-        function glyphPixelHeight(profile, glyph) {
-            if (!glyph || glyph.length === 0) {
-                return 0;
-            }
-            const glyphH = glyph.length;
-            return (glyphH - 1) * profile.pixelPitch + profile.pixelBlock;
-        }
-
-        function colonAdvanceWidth(profile, glyph) {
-            if (!glyph || glyph.length === 0) {
-                return 0;
-            }
-            const baseWidth = glyphPixelWidth(profile, glyph);
-            if (chars.length < 4 || chars.indexOf(":") < 0) {
-                return baseWidth;
-            }
-            const refGlyph = glyphFor(profile, "0");
-            const refWidth = glyphPixelWidth(profile, refGlyph);
-            // Digital clocks look more balanced when ":" occupies about half a digit slot.
-            const factor = Math.max(0.35, Math.min(0.80, Number(profile.colonSlotFactor || 0.50)));
-            const ideal = Math.max(baseWidth, Math.floor(refWidth * factor));
-            return ideal;
-        }
-
-        function glyphAdvanceWidth(profile, ch, glyph) {
-            if (ch === ":") {
-                return colonAdvanceWidth(profile, glyph);
-            }
-            return glyphPixelWidth(profile, glyph);
-        }
-
-        function glyphDrawOffsetX(profile, ch, glyph) {
-            if (ch !== ":") {
-                return 0;
-            }
-            const advance = glyphAdvanceWidth(profile, ch, glyph);
-            const base = glyphPixelWidth(profile, glyph);
-            return Math.max(0, Math.floor((advance - base) * 0.5));
-        }
-
-        // AM/PM is drawn at roughly half size, bottom-aligned after the digits.
-        const suffixChars = (suffix && suffix.length) ? suffix.split("") : [];
-
-        function suffixPitch(profile) {
-            return Math.max(1, Math.ceil(profile.pixelPitch / 2));
-        }
-
-        function suffixBlock(profile) {
-            return Math.max(1, Math.ceil(profile.pixelBlock / 2));
-        }
-
-        function suffixGlyphWidth(profile, glyph) {
-            return (glyph[0].length - 1) * suffixPitch(profile) + suffixBlock(profile);
-        }
-
-        function suffixGlyphHeight(profile, glyph) {
-            return (glyph.length - 1) * suffixPitch(profile) + suffixBlock(profile);
-        }
-
-        function suffixGap(profile) {
-            return profile.pixelPitch * 2 + profile.charSpacing;
-        }
-
-        function measureSuffix(profile) {
-            let w = 0;
-            let h = 0;
-            for (let i = 0; i < suffixChars.length; ++i) {
-                const glyph = ampmGlyphs[suffixChars[i]];
-                if (!glyph) {
-                    continue;
-                }
-                w += suffixGlyphWidth(profile, glyph);
-                if (i < suffixChars.length - 1) {
-                    w += suffixPitch(profile);
-                }
-                h = Math.max(h, suffixGlyphHeight(profile, glyph));
-            }
-            return { w: w, h: h };
-        }
-
-        function measurePattern(profile) {
-            const digits = measureDigits(profile);
-            if (suffixChars.length === 0) {
-                return { w: digits.w, h: digits.h, digitsW: digits.w, digitsH: digits.h };
-            }
-            const tail = measureSuffix(profile);
-            return {
-                w: digits.w + suffixGap(profile) + tail.w,
-                h: Math.max(digits.h, tail.h),
-                digitsW: digits.w,
-                digitsH: digits.h
-            };
-        }
-
-        function measureDigits(profile) {
-            let w = 0;
-            let h = 0;
-            for (let i = 0; i < chars.length; ++i) {
-                const ch = chars[i];
-                const glyph = glyphFor(profile, ch);
-                if (!glyph || glyph.length === 0) {
-                    continue;
-                }
-                const glyphPixelW = glyphAdvanceWidth(profile, ch, glyph);
-                const glyphPixelH = glyphPixelHeight(profile, glyph);
-                w += glyphPixelW;
-                if (i < chars.length - 1) {
-                    w += profile.charSpacing;
-                }
-                h = Math.max(h, glyphPixelH);
-            }
-            return { w: w, h: h };
-        }
-
-        let profileIndex = 0;
-        let bestDistance = 999.0;
-        for (let i = 0; i < profiles.length; ++i) {
-            const distance = Math.abs(scale - profiles[i].scale);
-            if (distance < bestDistance) {
-                bestDistance = distance;
-                profileIndex = i;
-            }
-        }
-
-        let profile = profiles[profileIndex];
-        let measured = measurePattern(profile);
-
-        // Keep geometry distinct by selected size as much as possible.
-        // Only downshift if the chosen profile cannot fit in current simulation grid.
-        while (profileIndex > 0 && (measured.w + 3 >= simGridWidth || measured.h + 3 >= simGridHeight)) {
-            profileIndex -= 1;
-            profile = profiles[profileIndex];
-            measured = measurePattern(profile);
-        }
-
-        const totalW = measured.w;
-        const totalH = measured.h;
-        if (totalW < 1 || totalH < 1) {
-            return null;
-        }
-        if (totalW + 3 >= simGridWidth || totalH + 3 >= simGridHeight) {
-            return null;
-        }
-
-        const originX = Math.max(1, Math.floor((simGridWidth - totalW) * 0.5));
-        const originY = Math.max(1, Math.floor((simGridHeight - totalH) * 0.5));
-
-        const cells = [];
-        let cursor = 0;
-
-        for (let ci = 0; ci < chars.length; ++ci) {
-            const ch = chars[ci];
-            const glyph = glyphFor(profile, ch);
-            if (!glyph || glyph.length === 0) {
-                continue;
-            }
-
-            const drawOffsetX = glyphDrawOffsetX(profile, ch, glyph);
-            for (let gy = 0; gy < glyph.length; ++gy) {
-                const row = glyph[gy];
-                for (let gx = 0; gx < row.length; ++gx) {
-                    if (row[gx] !== "1") {
-                        continue;
-                    }
-
-                    const baseX = originX + cursor + drawOffsetX + gx * profile.pixelPitch;
-                    const baseY = originY + gy * profile.pixelPitch;
-
-                    for (let by = 0; by < profile.pixelBlock; ++by) {
-                        for (let bx = 0; bx < profile.pixelBlock; ++bx) {
-                            cells.push({ x: baseX + bx, y: baseY + by });
-                        }
-                    }
-                }
-            }
-
-            cursor += glyphAdvanceWidth(profile, ch, glyph);
-            if (ci < chars.length - 1) {
-                cursor += profile.charSpacing;
-            }
-        }
-
-        if (suffixChars.length > 0) {
-            const sp = suffixPitch(profile);
-            const sb = suffixBlock(profile);
-            const tail = measureSuffix(profile);
-            let tailCursor = originX + measured.digitsW + suffixGap(profile);
-            const tailTop = originY + Math.max(0, measured.h - tail.h);
-
-            for (let si = 0; si < suffixChars.length; ++si) {
-                const glyph = ampmGlyphs[suffixChars[si]];
-                if (!glyph) {
-                    continue;
-                }
-                for (let gy = 0; gy < glyph.length; ++gy) {
-                    for (let gx = 0; gx < glyph[gy].length; ++gx) {
-                        if (glyph[gy][gx] !== "1") {
-                            continue;
-                        }
-                        for (let by = 0; by < sb; ++by) {
-                            for (let bx = 0; bx < sb; ++bx) {
-                                cells.push({
-                                    x: tailCursor + gx * sp + bx,
-                                    y: tailTop + gy * sp + by
-                                });
-                            }
-                        }
-                    }
-                }
-                tailCursor += suffixGlyphWidth(profile, glyph) + sp;
-            }
-        }
-
-        const deduped = uniqueCells(cells);
-        if (deduped.length === 0) {
-            return null;
-        }
-
-        return {
-            x: originX,
-            y: originY,
-            w: totalW,
-            h: totalH,
-            cells: deduped
-        };
-    }
-
-    function clearClockPatternFromSimulation() {
-        // Clock exclusion is handled in life_step shader; only reset overlay state.
-        resetClockState(true);
-    }
-
-    function scheduleClockPattern(pattern, forceInstant) {
-        if (!pattern || !pattern.cells || pattern.cells.length === 0) {
-            return false;
-        }
-
-        if (!clockCurrentCells.length || forceInstant) {
-            setClockRegion(pattern.x, pattern.y, pattern.w, pattern.h);
-            clockCurrentCells = pattern.cells;
-            clockPreviousCells = [];
-            clockNextCells = [];
-            clockRenderCells = pattern.cells;
-            clockTransitionStep = 0;
-            return true;
-        }
-
-        const unionX = Math.min(clockRegionX, pattern.x);
-        const unionY = Math.min(clockRegionY, pattern.y);
-        const unionW = Math.max(clockRegionX + clockRegionW, pattern.x + pattern.w) - unionX;
-        const unionH = Math.max(clockRegionY + clockRegionH, pattern.y + pattern.h) - unionY;
-        setClockRegion(unionX, unionY, unionW, unionH);
-
-        clockPreviousCells = clockCurrentCells;
-        clockNextCells = pattern.cells;
-        clockRenderCells = clockCurrentCells;
-        clockTransitionStep = 0;
-        return true;
-    }
-
-    function refreshClock(forceInstant) {
+    function refreshClock(instant) {
         if (!clockModeEnabled || !simulationInitialized || (!renderRunning && !cfgClockWhilePaused)) {
             return;
         }
-        // The transition animation is driven by simulation steps, so snap while paused.
-        forceInstant = forceInstant || !renderRunning;
-
         const snapshot = clockNowSnapshot();
-        if (!forceInstant && snapshot.minuteToken === clockLastMinuteToken) {
+        if (!instant && snapshot.minuteToken === clockLastMinuteToken) {
             return;
         }
-
-        const pattern = buildClockCellsForText(snapshot.text, snapshot.suffix);
-        if (!pattern) {
+        const face = ClockFace.faceFor(snapshot.text, snapshot.suffix, cfgClockScale,
+            cfgVisualStyle === "Kilim", simGridWidth, simGridHeight);
+        if (!face) {
+            clearClockRegion();
             return;
         }
-
-        if (scheduleClockPattern(pattern, forceInstant)) {
-            clockLastMinuteToken = snapshot.minuteToken;
-            clockLastText = snapshot.text;
-        }
+        clockLastMinuteToken = snapshot.minuteToken;
+        showClockFace(face, instant || !renderRunning || !cfgSmoothMotion);
     }
 
     function rebuildClockNow() {
         if (clockModeEnabled && simulationInitialized) {
-            clearClockPatternFromSimulation();
+            resetClockState();
             refreshClock(true);
-        }
-    }
-
-    function maintainClockDisplay() {
-        if (!clockModeEnabled || !simulationInitialized || !renderRunning) {
-            return;
-        }
-
-        if (!clockCurrentCells || clockCurrentCells.length === 0 || !clockRegionValid) {
-            refreshClock(true);
-        }
-    }
-
-    function runClockTransitionStep() {
-        if (!clockModeEnabled) {
-            return;
-        }
-
-        if (!clockPreviousCells.length || !clockNextCells.length) {
-            clockRenderCells = clockCurrentCells;
-            return;
-        }
-
-        const totalSteps = Math.max(1, clockTransitionTotalSteps);
-        const nextStep = Math.min(totalSteps, clockTransitionStep + 1);
-        const progress = nextStep / totalSteps;
-
-        const oldSet = {};
-        for (let i = 0; i < clockPreviousCells.length; ++i) {
-            oldSet[cellKey(clockPreviousCells[i].x, clockPreviousCells[i].y)] = true;
-        }
-
-        const newSet = {};
-        for (let j = 0; j < clockNextCells.length; ++j) {
-            newSet[cellKey(clockNextCells[j].x, clockNextCells[j].y)] = true;
-        }
-
-        const renderCells = [];
-        const seen = {};
-        for (let oi = 0; oi < clockPreviousCells.length; ++oi) {
-            const oldCell = clockPreviousCells[oi];
-            const oldKey = cellKey(oldCell.x, oldCell.y);
-            if (newSet[oldKey]) {
-                if (!seen[oldKey]) {
-                    seen[oldKey] = true;
-                    renderCells.push(oldCell);
-                }
-                continue;
-            }
-            if (transitionHash(oldCell.x, oldCell.y, 17.0) > progress) {
-                if (!seen[oldKey]) {
-                    seen[oldKey] = true;
-                    renderCells.push(oldCell);
-                }
-            }
-        }
-
-        for (let ni = 0; ni < clockNextCells.length; ++ni) {
-            const newCell = clockNextCells[ni];
-            const newKey = cellKey(newCell.x, newCell.y);
-            if (oldSet[newKey]) {
-                continue;
-            }
-            if (transitionHash(newCell.x, newCell.y, 73.0) <= progress) {
-                if (!seen[newKey]) {
-                    seen[newKey] = true;
-                    renderCells.push(newCell);
-                }
-            }
-        }
-
-        clockRenderCells = renderCells;
-        clockTransitionStep = nextStep;
-        if (clockTransitionStep >= totalSteps) {
-            clockCurrentCells = clockNextCells;
-            clockPreviousCells = [];
-            clockNextCells = [];
-            clockRenderCells = clockCurrentCells;
         }
     }
 
@@ -970,7 +547,7 @@ WallpaperItem {
             if (!allowLarge && Math.max(entry.bboxW || 0, entry.bboxH || 0) > maxSize) {
                 return false;
             }
-            if (Rules.parseRule(entry.rule).normalized !== activeRule.normalized) {
+            if (entry.rule !== activeRule.normalized) {
                 return false;
             }
             return true;
@@ -1103,18 +680,25 @@ WallpaperItem {
         if (filtered.length === 0) {
             return false;
         }
-        if (stampApplied) {
-            stampCanvas.pendingCells = [];
-            stampCanvas.pendingClears = [];
+        dropAppliedStamps();
+        stampQueuedSeq += 1;
+        const waiting = {};
+        for (let i = 0; i < stampCanvas.pendingCells.length; ++i) {
+            waiting[cellKey(stampCanvas.pendingCells[i].x, stampCanvas.pendingCells[i].y)] = true;
         }
-        stampCanvas.pendingCells = uniqueCells(stampCanvas.pendingCells.concat(filtered));
+        const fresh = filtered.filter(cell => !waiting[cellKey(cell.x, cell.y)]);
+        stampCanvas.pendingCells = stampCanvas.pendingCells.concat(
+            fresh.map(cell => ({ x: cell.x, y: cell.y, seq: stampQueuedSeq })));
         if (clearArea) {
-            stampCanvas.pendingClears = stampCanvas.pendingClears.concat([clearArea]);
+            stampCanvas.pendingClears = stampCanvas.pendingClears.concat([{ area: clearArea, seq: stampQueuedSeq }]);
         }
-        stampApplied = false;
-        stampPainted = false;
         stampCanvas.requestPaint();
         return true;
+    }
+
+    function dropAppliedStamps() {
+        stampCanvas.pendingCells = stampCanvas.pendingCells.filter(cell => cell.seq > stampAppliedSeq);
+        stampCanvas.pendingClears = stampCanvas.pendingClears.filter(clear => clear.seq > stampAppliedSeq);
     }
 
     function buildRandomCluster(cellCount, clusterRadius) {
@@ -1223,11 +807,18 @@ WallpaperItem {
         return ok;
     }
 
+    // A click releases a glider, or paints a dot under rules that would tear a glider apart.
+    function stampClickAt(screenX, screenY) {
+        if (!gliderFlies || !stampGliderAtScreen(screenX, screenY)) {
+            paintStroke(screenX, screenY, screenX, screenY);
+        }
+    }
+
     function discardStamp() {
         stampCanvas.pendingCells = [];
         stampCanvas.pendingClears = [];
-        stampApplied = true;
-        stampPainted = false;
+        stampPaintedSeq = stampQueuedSeq;
+        stampAppliedSeq = stampQueuedSeq;
     }
 
     // Places a whole pattern or nothing: never clipped by the clock or by the screen edges.
@@ -1628,8 +1219,9 @@ WallpaperItem {
         pendingResetRequested = true;
         pendingResetReason = reason;
         // Let the new world draw itself even while paused.
+        // Counted from here, or an old world would settle, and pause, before the reset.
         worldSettled = false;
-        settleAt = settleGenerations;
+        settleAt = generation + settleGenerations;
         if (canResetNow()) {
             resetTimer.reason = reason;
             resetTimer.restart();
@@ -1655,9 +1247,10 @@ WallpaperItem {
         pendingResetReason = "";
 
         discardStamp();
-        resetClockState(true);
+        resetClockState();
 
         generation = 0;
+        settleAt = settleGenerations;
         inactivityCounter = 0;
         stepsSincePatternInjection = 0;
         rescueCooldownSteps = 0;
@@ -1702,10 +1295,7 @@ WallpaperItem {
             return false;
         }
 
-        runClockTransitionStep();
-        maintainClockDisplay();
-
-        const stamping = !stampApplied && stampPainted;
+        const stamping = stampPainted;
         if (currentStateIsA) {
             seedModeB = false;
             applyStampB = stamping;
@@ -1717,7 +1307,7 @@ WallpaperItem {
         }
         currentStateIsA = !currentStateIsA;
         if (stamping) {
-            stampApplied = true;
+            stampAppliedSeq = stampPaintedSeq;
         }
 
         inactivityCounter += 1;
@@ -1737,30 +1327,25 @@ WallpaperItem {
         color: worldGroundColor
     }
 
-    ShaderEffect {
+    WorldStep {
         id: statePassA
-        visible: false
         width: simGridWidth
         height: simGridHeight
 
-        property variant prevState: stateBTexture
-        property variant stampTexture: stampTexture
-        property vector2d texSize: Qt.vector2d(simGridWidth, simGridHeight)
-        property real density: root.startupCoverage
-        property real randomSeed: root.randomSeed
-        property real wrapEdges: cfgWrapEdges ? 1.0 : 0.0
-        property real seedMode: root.seedModeA ? 1.0 : 0.0
-        property real applyStamp: root.applyStampA ? 1.0 : 0.0
-        property real bornMask: root.activeRule.born
-        property real surviveMask: root.activeRule.survive
-        property vector4d clockRect: Qt.vector4d(clockRegionX, clockRegionY, clockRegionW, clockRegionH)
-        property real clockEnabled: clockModeEnabled && clockRegionValid ? 1.0 : 0.0
-        property real clockPad: clockBarrierPadding
-        property real dyingDecayStep: 1.0 / Math.max(1, effectiveDyingFadeTicks)
-        property real lineage: livingLook ? 1.0 : 0.0
-        property real lineageEpoch: root.lineageEpoch
-
-        fragmentShader: Qt.resolvedUrl("../shaders/life_step.frag.qsb")
+        prevState: stateBTexture
+        stampTexture: stampCells
+        seeding: root.seedModeA
+        stamping: root.applyStampA
+        rule: root.activeRule
+        wrap: cfgWrapEdges
+        tracking: trackLineage
+        fadeTicks: effectiveDyingFadeTicks
+        generation: root.generation
+        density: startupCoverage
+        randomSeed: root.randomSeed
+        clockRect: Qt.vector4d(clockRegionX, clockRegionY, clockRegionW, clockRegionH)
+        clockEnabled: clockModeEnabled && clockRegionValid ? 1.0 : 0.0
+        clockPad: clockBarrierPadding
     }
 
     ShaderEffectSource {
@@ -1774,30 +1359,25 @@ WallpaperItem {
         textureSize: Qt.size(simGridWidth, simGridHeight)
     }
 
-    ShaderEffect {
+    WorldStep {
         id: statePassB
-        visible: false
         width: simGridWidth
         height: simGridHeight
 
-        property variant prevState: stateATexture
-        property variant stampTexture: stampTexture
-        property vector2d texSize: Qt.vector2d(simGridWidth, simGridHeight)
-        property real density: root.startupCoverage
-        property real randomSeed: root.randomSeed
-        property real wrapEdges: cfgWrapEdges ? 1.0 : 0.0
-        property real seedMode: root.seedModeB ? 1.0 : 0.0
-        property real applyStamp: root.applyStampB ? 1.0 : 0.0
-        property real bornMask: root.activeRule.born
-        property real surviveMask: root.activeRule.survive
-        property vector4d clockRect: Qt.vector4d(clockRegionX, clockRegionY, clockRegionW, clockRegionH)
-        property real clockEnabled: clockModeEnabled && clockRegionValid ? 1.0 : 0.0
-        property real clockPad: clockBarrierPadding
-        property real dyingDecayStep: 1.0 / Math.max(1, effectiveDyingFadeTicks)
-        property real lineage: livingLook ? 1.0 : 0.0
-        property real lineageEpoch: root.lineageEpoch
-
-        fragmentShader: Qt.resolvedUrl("../shaders/life_step.frag.qsb")
+        prevState: stateATexture
+        stampTexture: stampCells
+        seeding: root.seedModeB
+        stamping: root.applyStampB
+        rule: root.activeRule
+        wrap: cfgWrapEdges
+        tracking: trackLineage
+        fadeTicks: effectiveDyingFadeTicks
+        generation: root.generation
+        density: startupCoverage
+        randomSeed: root.randomSeed
+        clockRect: Qt.vector4d(clockRegionX, clockRegionY, clockRegionW, clockRegionH)
+        clockEnabled: clockModeEnabled && clockRegionValid ? 1.0 : 0.0
+        clockPad: clockBarrierPadding
     }
 
     ShaderEffectSource {
@@ -1821,12 +1401,20 @@ WallpaperItem {
         property var pendingCells: []
         property var pendingClears: []
 
+        property int drawnSeq: 0
+
         onPaint: {
+            // The generation on its way to the screen still reads the cells drawn last.
+            if (root.framePending) {
+                return;
+            }
+            root.dropAppliedStamps();
+            drawnSeq = root.stampQueuedSeq;
             const ctx = getContext("2d");
             ctx.clearRect(0, 0, width, height);
             ctx.fillStyle = "#0000ff";
             for (let j = 0; j < pendingClears.length; ++j) {
-                const area = pendingClears[j];
+                const area = pendingClears[j].area;
                 ctx.fillRect(area.x, area.y, area.width, area.height);
             }
             ctx.fillStyle = "#ffffff";
@@ -1836,13 +1424,13 @@ WallpaperItem {
         }
 
         onPainted: {
-            stampTexture.scheduleUpdate();
-            root.stampPainted = true;
+            stampCells.scheduleUpdate();
+            root.stampPaintedSeq = Math.max(root.stampPaintedSeq, drawnSeq);
         }
     }
 
     ShaderEffectSource {
-        id: stampTexture
+        id: stampCells
         visible: false
         sourceItem: stampCanvas
         hideSource: true
@@ -1850,6 +1438,39 @@ WallpaperItem {
         recursive: false
         smooth: false
         textureSize: Qt.size(simGridWidth, simGridHeight)
+    }
+
+    ClockTexture {
+        id: clockCells
+        columns: clockModeEnabled ? simGridWidth : 1
+        rows: clockModeEnabled ? simGridHeight : 1
+        sides: root.clockSides
+        onPainted: clockTurnStart.restart()
+    }
+
+    // The texture is drawn with the next frame; the change must not start before that.
+    Timer {
+        id: clockTurnStart
+        interval: 80
+        onTriggered: root.startClockTurn()
+    }
+
+    Timer {
+        id: clockTurnAnimation
+        property real started: 0
+        interval: 50
+        repeat: true
+        function begin() {
+            started = Date.now();
+            start();
+        }
+        onTriggered: {
+            const progress = (Date.now() - started) / clockTurnMs;
+            clockTurnProgress = progress >= 0 && progress < 1 && renderRunning ? progress : 1.0;
+            if (clockTurnProgress >= 1.0) {
+                stop();
+            }
+        }
     }
 
     ShaderEffect {
@@ -1922,27 +1543,26 @@ WallpaperItem {
         }
     }
 
-    ShaderEffect {
-        id: visualizePass
+    ClassicSurface {
+        id: classicSurface
         visible: !livingLook && worldVisible
         anchors.fill: parent
 
-        property variant stateTexture: currentStateIsA ? stateATexture : stateBTexture
-        property variant prevStateTexture: currentStateIsA ? stateBTexture : stateATexture
-        property color aliveColor: cfgAliveColor
-        property color deadColor: cfgDeadColor
-        property color backgroundColor: cfgBackgroundColor
-        property real contrast: cfgPhotoSafe ? cfgSafeContrast : 1.0
-        property real safeMode: cfgPhotoSafe ? 1.0 : 0.0
-        property real safeSaturation: cfgSafeSaturation
-        property real dyingPower: effectiveDyingFadeEnabled ? 0.5 : 0.0
-        property vector2d texSize: Qt.vector2d(simGridWidth, simGridHeight)
-        property real cellShapeMode: cfgCellShape === "Go Board" ? 2.0 : (cfgCellShape === "Circle" ? 1.0 : 0.0)
-        property real goBoardGrid: cfgCellShape === "Go Board" ? 1.0 : 0.0
-        property real _padding0: 0.0
-        property real _padding1: 0.0
-
-        fragmentShader: Qt.resolvedUrl("../shaders/visualize.frag.qsb")
+        stateTexture: currentStateIsA ? stateATexture : stateBTexture
+        prevStateTexture: currentStateIsA ? stateBTexture : stateATexture
+        gridSize: Qt.vector2d(simGridWidth, simGridHeight)
+        rule: activeRule
+        aliveColor: cfgAliveColor
+        deadColor: cfgDeadColor
+        backgroundColor: cfgBackgroundColor
+        cellShape: cfgCellShape
+        fading: effectiveDyingFadeEnabled
+        fadeTicks: effectiveDyingFadeTicks
+        safe: cfgPhotoSafe
+        safeContrast: cfgSafeContrast
+        safeSaturation: cfgSafeSaturation
+        clockTexture: clockCells.texture
+        clockTurn: root.clockTurn
     }
 
     LivingSurface {
@@ -1953,67 +1573,16 @@ WallpaperItem {
         style: cfgVisualStyle
         stateTexture: currentStateIsA ? stateATexture : stateBTexture
         gridSize: Qt.vector2d(simGridWidth, simGridHeight)
-        colorFromKin: cfgFlowColorSource === "Family"
+        colorFromKin: cfgFlowColorSource === "Family" || activeRule.families
         dye: cfgKilimDye
         pattern: cfgKilimPattern
         smoothMotion: cfgSmoothMotion
         stepsPerSecond: effectiveTps
         contrast: cfgPhotoSafe ? cfgSafeContrast : 1.0
         saturation: cfgPhotoSafe ? cfgSafeSaturation : 1.0
-    }
-
-    Rectangle {
-        id: clockFaceOverlay
-        visible: clockModeEnabled && clockRegionValid && (renderRunning || cfgClockWhilePaused)
-        z: 14
-        clip: true
-        radius: 6
-        color: root.renderPaletteActivity(0.0, 0.96)
-
-        readonly property real pad: clockBarrierPadding
-        x: Math.max(0, Math.floor(((clockRegionX - pad) / Math.max(1, simGridWidth)) * root.width))
-        y: Math.max(0, Math.floor(((clockRegionY - pad) / Math.max(1, simGridHeight)) * root.height))
-        width: Math.max(2, Math.floor(((clockRegionW + pad * 2) / Math.max(1, simGridWidth)) * root.width))
-        height: Math.max(2, Math.floor(((clockRegionH + pad * 2) / Math.max(1, simGridHeight)) * root.height))
-
-        Repeater {
-            model: root.clockRenderCells && root.clockRenderCells.length ? root.clockRenderCells : root.clockCurrentCells
-            delegate: Rectangle {
-                required property var modelData
-
-                readonly property real cellW: root.width / Math.max(1, root.simGridWidth)
-                readonly property real cellH: root.height / Math.max(1, root.simGridHeight)
-                readonly property real visualScale: root.clockOverlayScale()
-                readonly property real pixelW: Math.max(1, Math.ceil(cellW * visualScale))
-                readonly property real pixelH: Math.max(1, Math.ceil(cellH * visualScale))
-                readonly property real baseX: (modelData.x / Math.max(1, root.simGridWidth)) * root.width
-                readonly property real baseY: (modelData.y / Math.max(1, root.simGridHeight)) * root.height
-
-                x: Math.floor(baseX + (cellW - pixelW) * 0.5) - clockFaceOverlay.x
-                y: Math.floor(baseY + (cellH - pixelH) * 0.5) - clockFaceOverlay.y
-                width: pixelW
-                height: pixelH
-                color: root.renderPaletteActivity(1.0, cfgPhotoSafe ? 0.88 : 1.0)
-                radius: cfgCellShape === "Square" ? 0 : Math.min(width, height) * 0.5
-            }
-        }
-    }
-
-    Rectangle {
-        id: clockBoundaryOverlay
-        visible: clockModeEnabled && clockRegionValid && (renderRunning || cfgClockWhilePaused)
-        z: 15
-        color: "transparent"
-        radius: 6
-
-        readonly property real pad: clockBarrierPadding
-        x: Math.max(0, Math.floor(((clockRegionX - pad) / Math.max(1, simGridWidth)) * root.width))
-        y: Math.max(0, Math.floor(((clockRegionY - pad) / Math.max(1, simGridHeight)) * root.height))
-        width: Math.max(2, Math.floor(((clockRegionW + pad * 2) / Math.max(1, simGridWidth)) * root.width))
-        height: Math.max(2, Math.floor(((clockRegionH + pad * 2) / Math.max(1, simGridHeight)) * root.height))
-
-        border.width: Math.max(1, clockBarrierThickness)
-        border.color: root.renderPaletteActivity(0.72, 0.55)
+        clockTexture: clockCells.texture
+        clockTurn: root.clockTurn
+        clockRows: Qt.vector2d(clockRegionY, clockRegionH)
     }
 
     Rectangle {
@@ -2026,47 +1595,12 @@ WallpaperItem {
         Behavior on opacity { NumberAnimation { duration: 1500 } }
     }
 
-    MouseArea {
-        id: seedMouseArea
-        anchors.fill: parent
-        z: 20
+    DesktopPointer {
+        id: desktopPointer
+        wallpaper: root
         enabled: cfgCursorDrawEnabled && renderRunning
-        visible: cfgCursorDrawEnabled
-        acceptedButtons: Qt.LeftButton
-        hoverEnabled: true
-        propagateComposedEvents: true
-        preventStealing: false
-        property real lastX: 0
-        property real lastY: 0
-        property bool dragging: false
-
-        onPressed: function (mouse) {
-            lastX = mouse.x;
-            lastY = mouse.y;
-            dragging = false;
-        }
-
-        onPositionChanged: function (mouse) {
-            if (!(mouse.buttons & Qt.LeftButton)) {
-                return;
-            }
-            const dx = mouse.x - lastX;
-            const dy = mouse.y - lastY;
-            if (!dragging && dx * dx + dy * dy < 16.0) {
-                return;
-            }
-            dragging = true;
-            root.paintStroke(lastX, lastY, mouse.x, mouse.y);
-            lastX = mouse.x;
-            lastY = mouse.y;
-        }
-
-        onReleased: function (mouse) {
-            if (!dragging && !root.stampGliderAtScreen(mouse.x, mouse.y)) {
-                root.paintStroke(mouse.x, mouse.y, mouse.x, mouse.y);
-            }
-            dragging = false;
-        }
+        onDragged: (fromX, fromY, toX, toY) => root.paintStroke(fromX, fromY, toX, toY)
+        onClicked: (x, y) => root.stampClickAt(x, y)
     }
 
     // Loaded on demand: the wallpaper must keep working without the task manager module.
@@ -2101,6 +1635,9 @@ WallpaperItem {
         function onFrameSwapped() {
             root.framePending = false;
             root.frameStalled = false;
+            if (root.stampQueuedSeq > root.stampPaintedSeq) {
+                stampCanvas.requestPaint();
+            }
         }
         // The simulation lives in textures, which are lost with the graphics context.
         function onSceneGraphInvalidated() {
@@ -2245,12 +1782,14 @@ WallpaperItem {
     onViewportWidthPxChanged: requestReset("size changed")
     onViewportHeightPxChanged: requestReset("size changed")
 
-    // Classic and the living looks read the state texture differently. A few generations
+    // The state texture holds ages and hues only while lineage is tracked. A few generations
     // convert it, also when the change is made while the world is paused.
-    onLivingLookChanged: {
+    onTrackLineageChanged: {
         settleAt = generation + settleGenerations;
         worldSettled = false;
     }
+    // Only Kilim frames the clock.
+    onCfgVisualStyleChanged: rebuildClockNow()
     onCfgCellSizeChanged: requestReset("cell size changed")
     onCfgWrapEdgesChanged: requestReset("topology changed")
     onCfgRuleStringChanged: requestReset("rule changed")

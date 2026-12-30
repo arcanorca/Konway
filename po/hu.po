@@ -717,32 +717,50 @@ msgstr "High Life"
 msgid "Like Classic Life, but a little more fertile. Some shapes copy themselves."
 msgstr "Olyan, mint a klasszikus élet, csak kicsit termékenyebb. Egyes alakzatok lemásolják önmagukat."
 
-msgid "Day & Night"
-msgstr "Nappal és éjszaka"
+msgid "Restless Life"
+msgstr "Nyughatatlan élet"
 
-msgid "Cells gather into large islands with restless shores."
-msgstr "A sejtek nagy, nyugtalan partú szigetekbe gyűlnek."
+msgid "Crowds like in Classic Life, but they never calm down."
+msgstr "Tömegek, mint a Klasszikus életben, de sosem nyugszanak meg."
 
-msgid "Maze"
-msgstr "Útvesztő"
+msgid "Endless Maze"
+msgstr "Végtelen labirintus"
 
-msgid "Corridors grow until they fill the screen, then almost everything stands still."
-msgstr "Folyosók nőnek, amíg be nem töltik a képernyőt, aztán szinte minden megáll."
+msgid "Old walls crumble and new ones grow in the gaps, so the maze never stops redrawing itself."
+msgstr "A régi falak leomlanak, a résekben újak nőnek, így a labirintus folyton újrarajzolja magát."
 
-msgid "Lace"
-msgstr "Csipke"
+msgid "Comets"
+msgstr "Üstökösök"
 
-msgid "Cells never die. A lace pattern spreads until there is no room left."
-msgstr "A sejtek sosem pusztulnak el. A csipkeminta addig terjed, amíg van hely."
+msgid "Bright heads race across the screen, each with a tail behind it."
+msgstr "Fényes fejek száguldanak át a képernyőn, mindegyik mögött csóva."
 
-msgid "Sparks"
-msgstr "Szikrák"
+msgid "Waves"
+msgstr "Hullámok"
 
-msgid "Every cell lives for a single step, so the screen keeps bursting."
-msgstr "Minden sejt csak egyetlen lépésig él, így a képernyő folyton szikrázik."
+msgid "Waves roll over the screen, collide and start again."
+msgstr "Hullámok gördülnek át a képernyőn, összeütköznek, és újrakezdik."
 
-msgid "Flickers strongly"
-msgstr "Erősen vibrál"
+msgid "Rival Mazes"
+msgstr "Rivális labirintusok"
+
+msgid "Three families build mazes and keep taking ground from each other."
+msgstr "Három család épít labirintust, és folyton elveszik egymás területét."
+
+msgid "Families compete"
+msgstr "Versengő családok"
+
+msgid "Tribes"
+msgstr "Törzsek"
+
+msgid "Three restless families. Each hunts one of the others and flees from the third."
+msgstr "Három nyughatatlan család. Mindegyik vadászik az egyik másikra, és menekül a harmadik elől."
+
+msgid "Ram's Horns"
+msgstr "Kosszarv"
+
+msgid "Three families chase each other in endless spirals, like the ram's horns on a kilim."
+msgstr "Három család kergeti egymást végtelen spirálokban, mint a kosszarv a kilimen."
 
 msgid "Everything dies out. Only the new cells Konway adds will show up briefly."
 msgstr "Minden kihal. Csak a Konway által hozzáadott új sejtek látszanak rövid ideig."
@@ -780,6 +798,24 @@ msgstr "Az élő sejt sosem pusztul el."
 
 msgid "A living cell stays alive with %1 living neighbors. Otherwise it dies."
 msgstr "Az élő sejt %1 élő szomszéddal életben marad. Különben elpusztul."
+
+msgid "Cells die of old age. Steps they live at most: %1"
+msgstr "A sejtek végelgyengülésben elpusztulnak. Legfeljebb ennyi lépésig élnek: %1"
+
+msgid "After a death the spot rests before a new cell can be born there. Steps of rest: %1"
+msgstr "Pusztulás után a hely pihen, mielőtt új sejt születhetne ott. Pihenő lépések: %1"
+
+msgid "There are three families, and each one is hunted by the next, in a circle."
+msgstr "Három család van, és mindegyikre a következő vadászik, körben."
+
+msgid "Hunters kill the cells they touch."
+msgstr "A vadászok megölik a sejteket, amelyekhez hozzáérnek."
+
+msgid "A cell touched by hunters joins their family."
+msgstr "Amelyik sejthez vadászok érnek, átáll a családjukhoz."
+
+msgid "New cells on the border between two families join the hunters."
+msgstr "A két család határán születő új sejtek a vadászokhoz csatlakoznak."
 
 msgid "How the world works"
 msgstr "Hogyan működik a világ"
@@ -840,6 +876,24 @@ msgid "Stays alive with %1 living neighbor"
 msgid_plural "Stays alive with %1 living neighbors"
 msgstr[0] "%1 élő szomszéddal életben marad"
 msgstr[1] "%1 élő szomszéddal életben marad"
+
+msgid "Three rival families"
+msgstr "Három rivális család"
+
+msgid "Each family has its own color, hunts another and is hunted by the third."
+msgstr "Minden családnak saját színe van, vadászik egy másikra, és a harmadik vadászik rá."
+
+msgid "Old age"
+msgstr "Öregség"
+
+msgid "Steps after which a cell dies in any case. This keeps rules that fill the screen in motion."
+msgstr "Ennyi lépés után a sejt mindenképpen elpusztul. Így a képernyőt kitöltő szabályok is mozgásban maradnak."
+
+msgid "Rest after a death"
+msgstr "Pihenő pusztulás után"
+
+msgid "Steps before a new cell can be born on the same spot. Moving shapes leave tails."
+msgstr "Ennyi lépés után születhet új sejt ugyanazon a helyen. A mozgó alakzatok csóvát húznak."
 
 msgid "Good to know"
 msgstr "Jó tudni"

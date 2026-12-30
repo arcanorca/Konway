@@ -2,6 +2,7 @@ import QtQuick
 import QtQuick.Controls as QQC2
 import org.kde.kirigami as Kirigami
 import "../lib/looks.js" as Looks
+import "../lib/rules.js" as Rules
 
 // A small running world drawn with the wallpaper's own shaders, so colors, cell size,
 // speed and rule look exactly as they will on the desktop.
@@ -24,8 +25,7 @@ Rectangle {
     property real saturation: 1.0
     property int cellSize: 10
     property real stepsPerSecond: 3
-    property int bornMask: 8
-    property int surviveMask: 12
+    property var rule: Rules.parseRule(Rules.LIFE)
     property bool wrap: true
     // 0 .. 1, or negative to add nothing after the start.
     property real liveliness: 0.5
@@ -94,8 +94,7 @@ Rectangle {
     onGridWChanged: Qt.callLater(restart)
     onGridHChanged: Qt.callLater(restart)
     onLivingChanged: Qt.callLater(restart)
-    onBornMaskChanged: Qt.callLater(restart)
-    onSurviveMaskChanged: Qt.callLater(restart)
+    onRuleChanged: Qt.callLater(restart)
     Component.onCompleted: restart()
 
     Timer {
@@ -105,32 +104,23 @@ Rectangle {
         onTriggered: preview.step()
     }
 
-    ShaderEffect {
+    WorldStep {
         id: stepPass
-        visible: false
         width: preview.gridW
         height: preview.gridH
 
         // The world feeds itself, and that loop would keep these items attached to a window
         // that is being destroyed, which crashes Plasma. So it is cut when the window closes.
-        property var prevState: preview.windowOpen ? world : null
-        property var stampTexture: stampSource
-        property vector2d texSize: Qt.vector2d(preview.gridW, preview.gridH)
-        property real density: 0.12
-        property real randomSeed: preview.randomSeed
-        property real wrapEdges: preview.wrap ? 1.0 : 0.0
-        property real seedMode: preview.seeding ? 1.0 : 0.0
-        property real applyStamp: stampCells.count > 0 ? 1.0 : 0.0
-        property real bornMask: preview.bornMask
-        property real surviveMask: preview.surviveMask
-        property vector4d clockRect: Qt.vector4d(0, 0, 0, 0)
-        property real clockEnabled: 0.0
-        property real clockPad: 0.0
-        property real dyingDecayStep: 1.0 / Math.max(1, preview.fadeTicks)
-        property real lineage: preview.living ? 1.0 : 0.0
-        property real lineageEpoch: (preview.generation * 0.0137) % 1.0
-
-        fragmentShader: Qt.resolvedUrl("../../shaders/life_step.frag.qsb")
+        prevState: preview.windowOpen ? world : null
+        stampTexture: stampSource
+        seeding: preview.seeding
+        stamping: stampCells.count > 0
+        rule: preview.rule
+        wrap: preview.wrap
+        tracking: preview.living || preview.rule.tracked
+        fadeTicks: preview.fadeTicks
+        generation: preview.generation
+        randomSeed: preview.randomSeed
     }
 
     ShaderEffectSource {
@@ -180,24 +170,22 @@ Rectangle {
         height: preview.gridH * preview.cellSize
         visible: preview.canDraw
 
-        ShaderEffect {
+        ClassicSurface {
             anchors.fill: parent
             visible: !preview.living
 
-            property var stateTexture: world
-            property var prevStateTexture: world
-            property color aliveColor: preview.aliveColor
-            property color deadColor: preview.deadColor
-            property color backgroundColor: preview.groundColor
-            property real contrast: preview.safe ? preview.contrast : 1.0
-            property real safeMode: preview.safe ? 1.0 : 0.0
-            property real safeSaturation: preview.saturation
-            property real dyingPower: preview.fading ? 0.5 : 0.0
-            property vector2d texSize: Qt.vector2d(preview.gridW, preview.gridH)
-            property real cellShapeMode: preview.cellShape === "Go Board" ? 2.0 : (preview.cellShape === "Circle" ? 1.0 : 0.0)
-            property real goBoardGrid: preview.cellShape === "Go Board" ? 1.0 : 0.0
-
-            fragmentShader: Qt.resolvedUrl("../../shaders/visualize.frag.qsb")
+            stateTexture: world
+            gridSize: Qt.vector2d(preview.gridW, preview.gridH)
+            rule: preview.rule
+            aliveColor: preview.aliveColor
+            deadColor: preview.deadColor
+            backgroundColor: preview.groundColor
+            cellShape: preview.cellShape
+            fading: preview.fading
+            fadeTicks: preview.fadeTicks
+            safe: preview.safe
+            safeContrast: preview.contrast
+            safeSaturation: preview.saturation
         }
 
         LivingSurface {
@@ -207,7 +195,7 @@ Rectangle {
             style: preview.look
             stateTexture: world
             gridSize: Qt.vector2d(preview.gridW, preview.gridH)
-            colorFromKin: preview.colorFromKin
+            colorFromKin: preview.colorFromKin || preview.rule.families
             dye: preview.dye
             pattern: preview.pattern
             smoothMotion: preview.smoothMotion

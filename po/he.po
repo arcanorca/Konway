@@ -719,32 +719,50 @@ msgstr "High Life"
 msgid "Like Classic Life, but a little more fertile. Some shapes copy themselves."
 msgstr "כמו חיים קלאסיים, אבל קצת יותר פורה. יש צורות שמעתיקות את עצמן."
 
-msgid "Day & Night"
-msgstr "יום ולילה"
+msgid "Restless Life"
+msgstr "חיים חסרי מנוח"
 
-msgid "Cells gather into large islands with restless shores."
-msgstr "תאים מתקבצים לאיים גדולים עם חופים חסרי מנוחה."
+msgid "Crowds like in Classic Life, but they never calm down."
+msgstr "המונים כמו בחיים קלאסיים, אבל הם אף פעם לא נרגעים."
 
-msgid "Maze"
-msgstr "מבוך"
+msgid "Endless Maze"
+msgstr "מבוך אין־סופי"
 
-msgid "Corridors grow until they fill the screen, then almost everything stands still."
-msgstr "מסדרונות גדלים עד שהם ממלאים את המסך, ואז כמעט הכול נעצר."
+msgid "Old walls crumble and new ones grow in the gaps, so the maze never stops redrawing itself."
+msgstr "קירות ישנים מתפוררים וחדשים צומחים ברווחים, כך שהמבוך לא מפסיק לצייר את עצמו מחדש."
 
-msgid "Lace"
-msgstr "תחרה"
+msgid "Comets"
+msgstr "שביטים"
 
-msgid "Cells never die. A lace pattern spreads until there is no room left."
-msgstr "תאים לא מתים לעולם. דוגמת תחרה מתפשטת עד שלא נשאר מקום."
+msgid "Bright heads race across the screen, each with a tail behind it."
+msgstr "ראשים בוהקים דוהרים על המסך, ולכל אחד זנב מאחוריו."
 
-msgid "Sparks"
-msgstr "ניצוצות"
+msgid "Waves"
+msgstr "גלים"
 
-msgid "Every cell lives for a single step, so the screen keeps bursting."
-msgstr "כל תא חי צעד אחד בלבד, ולכן המסך ממשיך להתיז ניצוצות."
+msgid "Waves roll over the screen, collide and start again."
+msgstr "גלים מתגלגלים על המסך, מתנגשים ומתחילים מחדש."
 
-msgid "Flickers strongly"
-msgstr "מהבהב חזק"
+msgid "Rival Mazes"
+msgstr "מבוכים יריבים"
+
+msgid "Three families build mazes and keep taking ground from each other."
+msgstr "שלוש משפחות בונות מבוכים וכובשות שטח זו מזו שוב ושוב."
+
+msgid "Families compete"
+msgstr "המשפחות מתחרות"
+
+msgid "Tribes"
+msgstr "שבטים"
+
+msgid "Three restless families. Each hunts one of the others and flees from the third."
+msgstr "שלוש משפחות חסרות מנוח. כל אחת צדה אחת מהאחרות ובורחת מהשלישית."
+
+msgid "Ram's Horns"
+msgstr "קרני איל"
+
+msgid "Three families chase each other in endless spirals, like the ram's horns on a kilim."
+msgstr "שלוש משפחות רודפות זו אחר זו בספירלות אין־סופיות, כמו קרני האיל שעל קילים."
 
 msgid "Everything dies out. Only the new cells Konway adds will show up briefly."
 msgstr "הכול נכחד. רק התאים החדשים ש־Konway מוסיף ייראו לזמן קצר."
@@ -782,6 +800,24 @@ msgstr "תא חי לא מת לעולם."
 
 msgid "A living cell stays alive with %1 living neighbors. Otherwise it dies."
 msgstr "תא חי נשאר בחיים עם %1 שכנים חיים. אחרת הוא מת."
+
+msgid "Cells die of old age. Steps they live at most: %1"
+msgstr "תאים מתים מזקנה. מספר הצעדים המרבי שהם חיים: %1"
+
+msgid "After a death the spot rests before a new cell can be born there. Steps of rest: %1"
+msgstr "אחרי מוות המקום נח לפני שיוכל להיוולד בו תא חדש. צעדי מנוחה: %1"
+
+msgid "There are three families, and each one is hunted by the next, in a circle."
+msgstr "יש שלוש משפחות, וכל אחת ניצודה על ידי הבאה אחריה, במעגל."
+
+msgid "Hunters kill the cells they touch."
+msgstr "ציידים הורגים את התאים שהם נוגעים בהם."
+
+msgid "A cell touched by hunters joins their family."
+msgstr "תא שציידים נוגעים בו מצטרף למשפחה שלהם."
+
+msgid "New cells on the border between two families join the hunters."
+msgstr "תאים חדשים בגבול שבין שתי משפחות מצטרפים לציידים."
 
 msgid "How the world works"
 msgstr "איך העולם עובד"
@@ -844,6 +880,24 @@ msgid_plural "Stays alive with %1 living neighbors"
 msgstr[0] "שורד עם שכן חי %1"
 msgstr[1] "שורד עם %1 שכנים חיים"
 msgstr[2] "שורד עם %1 שכנים חיים"
+
+msgid "Three rival families"
+msgstr "שלוש משפחות יריבות"
+
+msgid "Each family has its own color, hunts another and is hunted by the third."
+msgstr "לכל משפחה צבע משלה, היא צדה אחת וניצודה על ידי השלישית."
+
+msgid "Old age"
+msgstr "זקנה"
+
+msgid "Steps after which a cell dies in any case. This keeps rules that fill the screen in motion."
+msgstr "מספר הצעדים שאחריו תא מת בכל מקרה. זה שומר על תנועה בכללים שממלאים את המסך."
+
+msgid "Rest after a death"
+msgstr "מנוחה אחרי מוות"
+
+msgid "Steps before a new cell can be born on the same spot. Moving shapes leave tails."
+msgstr "צעדים לפני שתא חדש יכול להיוולד באותו מקום. צורות נעות משאירות זנבות."
 
 msgid "Good to know"
 msgstr "כדאי לדעת"

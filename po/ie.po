@@ -717,32 +717,50 @@ msgstr "High Life"
 msgid "Like Classic Life, but a little more fertile. Some shapes copy themselves."
 msgstr "Quam Classic vive, ma un poc plu fertil. Quelc formes copia se self."
 
-msgid "Day & Night"
-msgstr "Die e nocte"
+msgid "Restless Life"
+msgstr "Ínquiet vive"
 
-msgid "Cells gather into large islands with restless shores."
-msgstr "Cellules colecte se in grand insules con ínquiet costas."
+msgid "Crowds like in Classic Life, but they never calm down."
+msgstr "Turbas quam in Classic vive, ma quel nequande calma se."
 
-msgid "Maze"
-msgstr "Labirinte"
+msgid "Endless Maze"
+msgstr "Labirinte sin fine"
 
-msgid "Corridors grow until they fill the screen, then almost everything stands still."
-msgstr "Coridores cresce til que ili plena li ecran, poy quasi omnicos halta."
+msgid "Old walls crumble and new ones grow in the gaps, so the maze never stops redrawing itself."
+msgstr "Old mures crula e nov mures cresce in li breches, talmen que li labirinte nequande cessa redesignar se."
 
-msgid "Lace"
-msgstr "Dentelle"
+msgid "Comets"
+msgstr "Cometes"
 
-msgid "Cells never die. A lace pattern spreads until there is no room left."
-msgstr "Cellules nequande mori. Un patron de dentelle extende se til que ne plu hay spacie."
+msgid "Bright heads race across the screen, each with a tail behind it."
+msgstr "Brilliant capes curre trans li ecran, chascun con un caude detra se."
 
-msgid "Sparks"
-msgstr "Scintilles"
+msgid "Waves"
+msgstr "Undes"
 
-msgid "Every cell lives for a single step, so the screen keeps bursting."
-msgstr "Chascun cellul vive solmen un passu, dunc li ecran scintilla sin pausa."
+msgid "Waves roll over the screen, collide and start again."
+msgstr "Undes rula sur li ecran, collide e recomensa."
 
-msgid "Flickers strongly"
-msgstr "Scintilla fortmen"
+msgid "Rival Mazes"
+msgstr "Rival labirintes"
+
+msgid "Three families build mazes and keep taking ground from each other."
+msgstr "Tri families construe labirintes e sin cessa prende terren unaltru."
+
+msgid "Families compete"
+msgstr "Families concurre"
+
+msgid "Tribes"
+msgstr "Tribes"
+
+msgid "Three restless families. Each hunts one of the others and flees from the third."
+msgstr "Tri ínquiet families. Chascun chassa un del altres e fugi del triesim."
+
+msgid "Ram's Horns"
+msgstr "Cornes de aries"
+
+msgid "Three families chase each other in endless spirals, like the ram's horns on a kilim."
+msgstr "Tri families persecue unaltru in spirales sin fine, quam li cornes de aries sur un kilim."
 
 msgid "Everything dies out. Only the new cells Konway adds will show up briefly."
 msgstr "Omnicos mori. Solmen li nov cellules quel Konway adjunte va aparir curtmen."
@@ -780,6 +798,24 @@ msgstr "Un vivent cellul nequande mori."
 
 msgid "A living cell stays alive with %1 living neighbors. Otherwise it dies."
 msgstr "Un vivent cellul supervive con %1 vivent vicinos. Altrimen it mori."
+
+msgid "Cells die of old age. Steps they live at most: %1"
+msgstr "Cellules mori de vetustità. Passus quel ili vive al maxim: %1"
+
+msgid "After a death the spot rests before a new cell can be born there. Steps of rest: %1"
+msgstr "Pos un morte li plazza reposa ante que un nov cellul posse nascer ta. Passus de reposa: %1"
+
+msgid "There are three families, and each one is hunted by the next, in a circle."
+msgstr "Hay tri families, e chascun es chassat per li sequent, in circul."
+
+msgid "Hunters kill the cells they touch."
+msgstr "Chassatores mata li cellules queles ili tucha."
+
+msgid "A cell touched by hunters joins their family."
+msgstr "Un cellul tuchat de chassatores adjunte se a lor familie."
+
+msgid "New cells on the border between two families join the hunters."
+msgstr "Nov cellules sur li frontiera inter du families adjunte se al chassatores."
 
 msgid "How the world works"
 msgstr "Qualmen li munde functiona"
@@ -840,6 +876,24 @@ msgid "Stays alive with %1 living neighbor"
 msgid_plural "Stays alive with %1 living neighbors"
 msgstr[0] "Supervive con %1 vivent vicino"
 msgstr[1] "Supervive con %1 vivent vicinos"
+
+msgid "Three rival families"
+msgstr "Tri rival families"
+
+msgid "Each family has its own color, hunts another and is hunted by the third."
+msgstr "Chascun familie have su propri color, chassa un altri e es chassat per li triesim."
+
+msgid "Old age"
+msgstr "Vetustità"
+
+msgid "Steps after which a cell dies in any case. This keeps rules that fill the screen in motion."
+msgstr "Passus pos queles un cellul mori in omni casu. To tene in movement li regules quel plena li ecran."
+
+msgid "Rest after a death"
+msgstr "Reposa pos un morte"
+
+msgid "Steps before a new cell can be born on the same spot. Moving shapes leave tails."
+msgstr "Passus ante que un nov cellul posse nascer al sam plazza. Movent formes lassa caudes."
 
 msgid "Good to know"
 msgstr "Bon a saver"

@@ -719,32 +719,50 @@ msgstr "High Life"
 msgid "Like Classic Life, but a little more fertile. Some shapes copy themselves."
 msgstr "Ca viața clasică, dar puțin mai fertilă. Unele forme se copiază singure."
 
-msgid "Day & Night"
-msgstr "Zi și noapte"
+msgid "Restless Life"
+msgstr "Viață neliniștită"
 
-msgid "Cells gather into large islands with restless shores."
-msgstr "Celulele se adună în insule mari cu țărmuri neliniștite."
+msgid "Crowds like in Classic Life, but they never calm down."
+msgstr "Mulțimi ca în viața clasică, dar care nu se liniștesc niciodată."
 
-msgid "Maze"
-msgstr "Labirint"
+msgid "Endless Maze"
+msgstr "Labirint fără sfârșit"
 
-msgid "Corridors grow until they fill the screen, then almost everything stands still."
-msgstr "Coridoarele cresc până umplu ecranul, apoi aproape totul stă pe loc."
+msgid "Old walls crumble and new ones grow in the gaps, so the maze never stops redrawing itself."
+msgstr "Zidurile vechi se dărâmă și în goluri cresc altele noi, așa că labirintul se redesenează fără oprire."
 
-msgid "Lace"
-msgstr "Dantelă"
+msgid "Comets"
+msgstr "Comete"
 
-msgid "Cells never die. A lace pattern spreads until there is no room left."
-msgstr "Celulele nu mor niciodată. O dantelă se întinde până nu mai rămâne loc."
+msgid "Bright heads race across the screen, each with a tail behind it."
+msgstr "Capete strălucitoare gonesc pe ecran, fiecare cu o coadă în urmă."
 
-msgid "Sparks"
-msgstr "Scântei"
+msgid "Waves"
+msgstr "Valuri"
 
-msgid "Every cell lives for a single step, so the screen keeps bursting."
-msgstr "Fiecare celulă trăiește un singur pas, așa că ecranul scânteiază mereu."
+msgid "Waves roll over the screen, collide and start again."
+msgstr "Valurile străbat ecranul, se ciocnesc și o iau de la început."
 
-msgid "Flickers strongly"
-msgstr "Pâlpâie puternic"
+msgid "Rival Mazes"
+msgstr "Labirinturi rivale"
+
+msgid "Three families build mazes and keep taking ground from each other."
+msgstr "Trei familii construiesc labirinturi și își tot iau teren una alteia."
+
+msgid "Families compete"
+msgstr "Familii în competiție"
+
+msgid "Tribes"
+msgstr "Triburi"
+
+msgid "Three restless families. Each hunts one of the others and flees from the third."
+msgstr "Trei familii neliniștite. Fiecare vânează una dintre celelalte și fuge de a treia."
+
+msgid "Ram's Horns"
+msgstr "Coarne de berbec"
+
+msgid "Three families chase each other in endless spirals, like the ram's horns on a kilim."
+msgstr "Trei familii se fugăresc în spirale fără sfârșit, precum coarnele de berbec de pe un chilim."
 
 msgid "Everything dies out. Only the new cells Konway adds will show up briefly."
 msgstr "Totul moare. Doar celulele noi adăugate de Konway se vor vedea puțin timp."
@@ -782,6 +800,24 @@ msgstr "O celulă vie nu moare niciodată."
 
 msgid "A living cell stays alive with %1 living neighbors. Otherwise it dies."
 msgstr "O celulă vie rămâne în viață cu %1 vecini vii. Altfel moare."
+
+msgid "Cells die of old age. Steps they live at most: %1"
+msgstr "Celulele mor de bătrânețe. Pași trăiți cel mult: %1"
+
+msgid "After a death the spot rests before a new cell can be born there. Steps of rest: %1"
+msgstr "După o moarte, locul se odihnește înainte să se poată naște acolo o celulă nouă. Pași de odihnă: %1"
+
+msgid "There are three families, and each one is hunted by the next, in a circle."
+msgstr "Există trei familii, iar fiecare este vânată de următoarea, în cerc."
+
+msgid "Hunters kill the cells they touch."
+msgstr "Vânătorii ucid celulele pe care le ating."
+
+msgid "A cell touched by hunters joins their family."
+msgstr "O celulă atinsă de vânători trece în familia lor."
+
+msgid "New cells on the border between two families join the hunters."
+msgstr "Celulele noi de la granița dintre două familii trec la vânători."
 
 msgid "How the world works"
 msgstr "Cum funcționează lumea"
@@ -844,6 +880,24 @@ msgid_plural "Stays alive with %1 living neighbors"
 msgstr[0] "Supraviețuiește cu %1 vecin viu"
 msgstr[1] "Supraviețuiește cu %1 vecini vii"
 msgstr[2] "Supraviețuiește cu %1 de vecini vii"
+
+msgid "Three rival families"
+msgstr "Trei familii rivale"
+
+msgid "Each family has its own color, hunts another and is hunted by the third."
+msgstr "Fiecare familie are culoarea ei, vânează alta și este vânată de a treia."
+
+msgid "Old age"
+msgstr "Bătrânețe"
+
+msgid "Steps after which a cell dies in any case. This keeps rules that fill the screen in motion."
+msgstr "Pași după care o celulă moare oricum. Astfel, regulile care umplu ecranul rămân în mișcare."
+
+msgid "Rest after a death"
+msgstr "Odihnă după o moarte"
+
+msgid "Steps before a new cell can be born on the same spot. Moving shapes leave tails."
+msgstr "Pași înainte să se poată naște o celulă nouă în același loc. Formele în mișcare lasă cozi."
 
 msgid "Good to know"
 msgstr "Bine de știut"

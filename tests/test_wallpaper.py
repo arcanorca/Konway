@@ -129,6 +129,129 @@ def check_evolution(born, survive, wrap=True, generations=25, **config):
     assert not world.warnings, world.warnings
 
 
+def families_and_cells(world):
+    """Living cells with their family, in a world whose cell colour is FAMILY_RED."""
+    image = world.image()
+    scale = image.width() / (COLS * CELL)
+    out = {}
+    for y in range(ROWS):
+        for x in range(COLS):
+            c = image.pixelColor(int((x + 0.5) * CELL * scale), int((y + 0.5) * CELL * scale))
+            channels = [c.red(), c.green(), c.blue()]
+            if max(channels) > 100:
+                out[x, y] = channels.index(max(channels))
+    return out
+
+
+FAMILY_RED = "#ff8080"
+
+
+def evolve_tracked(cells, home, age, born, survive, rest=0, span=0, families=False, kill=0, take=0, grown=1):
+    """One generation of the rules in lib/rules.js. `cells` maps living cells to families,
+    `home` has the last family of every spot, `age` the steps since its last change."""
+    after, homes, ages = {}, dict(home), {}
+    for x in range(COLS):
+        for y in range(ROWS):
+            spot = (x, y)
+            around = [((x + dx) % COLS, (y + dy) % ROWS) for dx in (-1, 0, 1) for dy in (-1, 0, 1) if dx or dy]
+            around = [c for c in around if c in cells]
+            family = cells.get(spot, 0)
+            if spot in cells:
+                lives = len(around) in survive and not (span and age[spot] >= span)
+                hunter = (family + 1) % 3
+                hunters = sum(cells[c] == hunter and age[c] >= grown for c in around)
+                if families and kill and hunters >= kill:
+                    lives = False
+                elif families and take and hunters >= take:
+                    lives, family = True, hunter
+            else:
+                lives = len(around) in born and age[spot] >= rest
+                if families and lives:
+                    counts = [sum(cells[c] == k for c in around) for k in range(3)]
+                    claims = {k for k in range(3) if counts[k] == max(counts)}
+                    if not kill and counts.count(0) == 1:
+                        claims = {k for k in range(3) if counts[k]}
+                    if len(claims) == 1:
+                        family, = claims
+                    elif len(claims) == 2:
+                        family, = {k for k in claims if (k - 1) % 3 in claims}
+                    else:
+                        family = home.get(spot)
+            if lives:
+                after[spot] = family
+                homes[spot] = family
+            same = lives == (spot in cells) and after.get(spot) == cells.get(spot)
+            ages[spot] = age[spot] + 1 if same else 0
+    return after, homes, ages
+
+
+def check_tracked(code, generations, **rule):
+    world = Wallpaper(ruleString=code, initialDensity=0.7, aliveColor=FAMILY_RED)
+    world.wait("simulationInitialized")
+    world.hold()
+    # A fresh world, so that the age of every cell is known.
+    world.js("resetSimulation('test')")
+    world.js("discardStamp()")
+    world.wait("!framePending")
+    cells = families_and_cells(world)
+    assert len(cells) > 100
+    if rule.get("families"):
+        assert set(cells.values()) == {0, 1, 2}, "a family is missing at the start"
+    age = {(x, y): 0 if (x, y) in cells else 255 for x in range(COLS) for y in range(ROWS)}
+    home = dict(cells)
+    for generation in range(generations):
+        world.step()
+        cells, home, age = evolve_tracked(cells, home, age, **rule)
+        actual = families_and_cells(world)
+        # Three equal claims leave a spot to its last family. A picture cannot show which one
+        # that is where no cell has lived yet.
+        for spot in [c for c in cells if cells[c] is None and c in actual]:
+            cells[spot] = home[spot] = actual[spot]
+        wrong = [c for c in set(cells) | set(actual) if cells.get(c) != actual.get(c)]
+        assert not wrong, f"{code}, generation {generation}: {len(wrong)} cells differ, first {wrong[0]}"
+    assert not world.warnings, world.warnings
+
+
+def test_resting_spots_and_old_age_are_exact():
+    check_tracked("B2/S/C3", 25, born=(2,), survive=(), rest=1)
+    check_tracked("B3/S1234/C6/L60", 70, born=(3,), survive=(1, 2, 3, 4), rest=4, span=60)
+
+
+def test_rival_families_are_exact():
+    check_tracked("B3/S023/F3/T1", 25, born=(3,), survive=(0, 2, 3), families=True, take=1)
+    check_tracked("B35678/S012345678/C4/F3/E2/K10", 40, born=(3, 5, 6, 7, 8), survive=range(9), rest=2,
+                  families=True, kill=2, grown=10)
+    check_tracked("B3/S1234/C6/L60/F3", 70, born=(3,), survive=(1, 2, 3, 4), rest=4, span=60, families=True)
+
+
+def test_families_survive_a_change_of_look():
+    world = Wallpaper(ruleString="B35678/S012345678/C4/F3/E2/K10", initialDensity=0.7, aliveColor=FAMILY_RED)
+    world.wait("generation > 30")
+    world.hold()
+    before = families_and_cells(world)
+    assert set(before.values()) == {0, 1, 2}
+    for look in ("Kilim", "Flow", "Classic"):
+        world.set(visualStyle=look, smoothMotion=False)
+        world.spin(0.3)
+    assert families_and_cells(world) == before
+
+
+def test_a_stamp_brings_its_own_family():
+    world = Wallpaper(ruleString="B3/S012345678/F3/E2/K10", initialDensity=0.8, aliveColor=FAMILY_RED, cursorBrushSize=5)
+    world.wait("generation > 20")
+    world.hold()
+    changed = 0
+    for x in range(60, 600, 90):
+        before = families_and_cells(world)
+        world.js(f"paintStroke({x}, 240, {x}, 240)")
+        world.wait("stampPainted")
+        world.step()
+        after = families_and_cells(world)
+        changed += any(before.get((x // CELL + dx, 24 + dy), -1) not in (-1, after.get((x // CELL + dx, 24 + dy)))
+                       for dx in range(-1, 2) for dy in range(-1, 2))
+    assert changed, "painting on a full world changed no family"
+
+
 def test_life_is_exact():
     check_evolution((3,), (2, 3))
 
@@ -397,13 +520,259 @@ def test_quick_drag_leaves_no_gaps():
     assert world.js("stampCanvas.pendingCells.length") == 31
 
 
-def test_clock_area_stays_empty():
-    world = Wallpaper(clockMode="Hybrid Local Time", clockScale=0.35, initialDensity=0.8)
-    world.wait("simulationInitialized && generation > 5")
+def test_drag_draws_while_it_is_still_moving():
+    world = Wallpaper(cursorBrushSize=1, ruleString="B/S012345678", initialDensity=0)
+    world.wait("simulationInitialized && stampApplied && worldSettled")
+    world.hold()
+    world.js("paintStroke(105, 205, 155, 205)")
+    world.wait("stampPainted")
+    # The pointer moves on just before the next generation, and again before it is drawn.
+    world.js("paintStroke(205, 205, 255, 205)")
+    world.js("runOneStep()")
+    world.js("paintStroke(305, 205, 355, 205)")
+    world.wait("!framePending")
+    assert world.cells() >= {(x, 20) for x in range(10, 16)}, "the first cells still wait"
+    world.wait("stampPainted")
+    world.step()
+    assert world.cells() >= {(x + i, 20) for x in (10, 20, 30) for i in range(6)}
+
+
+class Desktop(Wallpaper):
+    """The wallpaper below a desktop, stacked as Plasma does it, and driven by real input.
+
+    `keeps_presses` is Plasma 6.8.3 and newer: the desktop accepts the left press itself.
+    """
+
+    def __init__(self, keeps_presses, **config):
+        from PySide6.QtCore import QObject, QPoint, QSizeF, QUrl, Qt
+        from PySide6.QtQml import QQmlComponent
+        from PySide6.QtQuick import QQuickItem
+
+        super().__init__(ruleString="B/S012345678", initialDensity=0, cursorBrushSize=1, **config)
+        self.QPoint, self.Qt = QPoint, Qt
+
+        class Layout(QQuickItem):
+            presses = 0
+
+            def mousePressEvent(self, event):
+                self.presses += 1
+                event.setAccepted(keeps_presses)
+
+        content = self.view.contentItem()
+        self.root.setZ(-1000)
+        self.layout = Layout(content)
+        self.layout.setSize(QSizeF(COLS * CELL, ROWS * CELL))
+        self.layout.setAcceptedMouseButtons(Qt.MouseButton.LeftButton)
+        component = QQmlComponent(self.view.engine())
+        # A widget at 400,300, icons at 0,400, and at 0,200 icons as Folder View has them:
+        # not a MouseArea, but a type of Plasma's own.
+        component.setData(b"""
+            import QtQuick
+            Item {
+                property int widgetClicks: 0
+                property int iconClicks: 0
+                anchors.fill: parent
+                Item {
+                    property var applet: ({})
+                    x: 400; y: 300; width: 100; height: 100
+                    Rectangle { anchors.fill: parent }
+                    TapHandler { onTapped: widgetClicks += 1 }
+                }
+                MouseArea { x: 0; y: 400; width: 100; height: 80; onClicked: iconClicks += 1 }
+                Item {
+                    property int acceptedButtons: Qt.LeftButton
+                    x: 0; y: 200; width: 100; height: 80
+                }
+                MouseArea { x: 200; y: 400; width: 100; height: 80; acceptedButtons: Qt.RightButton }
+            }""", QUrl())
+        self.items = component.create()
+        assert self.items, component.errorString()
+        self.items.setParentItem(self.layout)
+        QObject.setParent(self.items, self.layout)
+        self.wait("simulationInitialized && stampApplied && worldSettled")
+        self.before = self.cells()
+
+    def drag(self, start, *stops, release=True):
+        from PySide6.QtTest import QTest
+        left, none = self.Qt.MouseButton.LeftButton, self.Qt.KeyboardModifier.NoModifier
+        QTest.mousePress(self.view, left, none, self.QPoint(*start))
+        for stop in stops:
+            self.spin(0.02)
+            QTest.mouseMove(self.view, self.QPoint(*stop))
+        self.spin(0.02)
+        if release:
+            QTest.mouseRelease(self.view, left, none, self.QPoint(*(stops or [start])[-1]))
+        self.spin(0.05)
+
+    def drawn(self):
+        self.wait("stampApplied && !framePending")
+        return self.cells() - self.before
+
+    def drew(self, expected):
+        """Exactly these cells, apart from those that were alive before."""
+        return self.drawn() == expected - self.before
+
+
+def test_mouse_draws_whether_or_not_the_desktop_keeps_the_press():
+    for keeps_presses in (False, True):
+        world = Desktop(keeps_presses)
+        world.drag((305, 105), (355, 105), (355, 155))
+        line = {(x, 10) for x in range(30, 36)} | {(35, y) for y in range(10, 16)}
+        assert world.drew(line), (keeps_presses, world.drawn() ^ line)
+        world.drag((505, 105))
+        assert world.drew(line | {(50, 10)}), (keeps_presses, world.drawn() ^ line)
+        assert world.layout.presses == 2, f"the desktop saw {world.layout.presses} presses"
+        world.view.close()
+
+
+def test_widgets_and_icons_keep_their_presses():
+    world = Desktop(True)
+    world.drag((450, 350))
+    world.drag((450, 350), (300, 350), (250, 250))
+    world.drag((50, 440))
+    world.drag((50, 440), (150, 440), (250, 250))
+    world.drag((50, 240), (150, 240), (250, 250))
+    assert world.items.property("widgetClicks") == 1 and world.items.property("iconClicks") >= 1
+    assert not world.drawn(), world.drawn()
+    world.drag((250, 440))
+    assert world.drew({(25, 44)}), "an item that only takes right clicks is no obstacle"
+
+
+def test_drawing_can_be_switched_off():
+    world = Desktop(True, cursorDrawEnabled=False)
+    world.drag((305, 105), (355, 105))
+    assert not world.drawn()
+
+
+def test_touch_draws_too():
+    from PySide6.QtTest import QTest
+    world = Desktop(True)
+    screen = QTest.createTouchDevice()
+    at = lambda x, y: world.QPoint(x, y)
+    QTest.touchEvent(world.view, screen).press(0, at(305, 105)).commit()
+    for x in (320, 340, 355):
+        world.spin(0.02)
+        QTest.touchEvent(world.view, screen).move(0, at(x, 105)).commit()
+    QTest.touchEvent(world.view, screen).release(0, at(355, 105)).commit()
+    world.spin(0.05)
+    assert world.drew({(x, 10) for x in range(30, 36)}), world.drawn()
+
+
+def test_clicks_release_gliders_only_where_they_fly():
+    for rule, cells in (("B3/S23", 5), ("B36/S23", 5), ("B3678/S34678", 1),
+                        ("B3/S23/F3", 5), ("B2/S/C3", 1), ("B3/S023/F3/T1", 5)):
+        world = Wallpaper(ruleString=rule, cursorBrushSize=1)
+        world.wait("simulationInitialized && stampApplied")
+        world.js("stampClickAt(200, 200)")
+        assert world.js("stampCanvas.pendingCells.length") == cells, rule
+        world.view.close()
+
+
+CLOCK = {"clockMode": "Hybrid Local Time", "clockScale": 0.55, "initialDensity": 0.3}
+
+
+def clock_cells(world):
+    """What the clock should show in its area now, and where that area is."""
+    # Read as text: the engine hands out arrays as wrapped values.
+    import json
+    area = json.loads(world.js("JSON.stringify(clockSides[clockSide])"))
+    area["ink"] = {(area["x"] + i % area["w"], area["y"] + i // area["w"])
+                   for i, role in enumerate(area["face"]["roles"]) if role >= 8}
+    return area
+
+
+def in_clock(world, cells):
+    x, y, w, h = (int(world.js("clockRegion" + side)) for side in "XYWH")
+    return {c for c in cells if x <= c[0] < x + w and y <= c[1] < y + h}
+
+
+def test_clock_is_drawn_from_whole_cells():
+    # A bright cell of the clock is as wide as any living cell, and nothing else is bright.
+    for look in ("Classic", "Flow"):
+        world = Wallpaper(visualStyle=look, smoothMotion=False, **CLOCK)
+        world.wait("worldSettled && !clockTurnPending && clockSides[clockSide]")
+        world.hold()
+        world.spin(0.2)
+        ink = clock_cells(world)["ink"]
+        assert len(ink) > 40 and in_clock(world, world.cells()) == ink, look
+        assert not world.warnings, world.warnings
+        world.view.close()
+
+
+def test_clock_area_is_kept_free():
+    world = Wallpaper(**CLOCK)
+    world.wait("simulationInitialized && clockRegionValid")
     x, y = int(world.js("clockRegionX")), int(world.js("clockRegionY"))
-    assert world.js("clockRegionValid && clockCurrentCells.length > 0")
-    world.set(clockMode="Hybrid Local Time")
     assert not world.js(f"filterStampCells([{{x:{x},y:{y}}}]).length")
+    assert world.js("filterStampCells([{x:1,y:1}]).length") == 1
+
+
+def test_clock_changes_to_the_next_time():
+    show = "showClockFace(ClockFace.faceFor('{}', '', cfgClockScale, false, simGridWidth, simGridHeight), false)"
+    world = Wallpaper(**CLOCK)
+    world.wait("worldSettled && !clockTurnPending && clockSides[clockSide]")
+    world.hold()
+    world.js("clockTimer.stop()")
+    for time_shown in ("23:59", "0:00", "10:47"):
+        world.js(show.format(time_shown))
+        world.wait("!clockTurnPending")
+        assert world.js("clockTurnProgress") < 1, "the change should be gradual"
+        world.wait("clockTurnProgress === 1")
+        world.spin(0.2)
+        assert in_clock(world, world.cells()) == clock_cells(world)["ink"], time_shown
+
+
+def test_clock_keeps_time_while_paused():
+    world = Wallpaper(pauseWhenHidden=True, **CLOCK)
+    world.wait("worldSettled && !renderRunning && !clockTurnPending")
+    generation = world.js("generation")
+    side = world.js("clockSide")
+    world.js("clockLastMinuteToken = -1")
+    world.wait(f"clockSide !== {int(side)}")
+    world.spin(0.3)
+    assert world.js("generation") == generation and world.js("clockTurnProgress") == 1
+    assert in_clock(world, world.cells()) == clock_cells(world)["ink"]
+    world.set(clockWhilePaused=False)
+    world.spin(0.3)
+    assert not in_clock(world, world.cells())
+
+
+def test_clock_keeps_its_color_among_families():
+    # The spots below the digits still belong to families, whose colors must not show.
+    world = Wallpaper(ruleString="B3/S1234/C6/L60/F3", dyingFadeEnabled=True,
+                      **{**CLOCK, "aliveColor": FAMILY_RED})
+    world.wait("worldSettled && !clockTurnPending && clockSides[clockSide]")
+    world.hold()
+    world.spin(0.2)
+    ink = clock_cells(world)["ink"]
+    shown = families_and_cells(world)
+    assert {c: 0 for c in ink} == {c: shown[c] for c in in_clock(world, shown)}
+    assert set(shown.values()) == {0, 1, 2}, "the world around the clock lost a family"
+    assert not world.warnings, world.warnings
+
+
+def test_kilim_weaves_the_clock():
+    # The digits get the wool relief of the cells around them instead of one flat colour.
+    world = Wallpaper(visualStyle="Kilim", smoothMotion=False, **CLOCK)
+    world.wait("worldSettled && !clockTurnPending && clockSides[clockSide]")
+    world.hold()
+    world.spin(0.2)
+    image = world.image()
+    area = clock_cells(world)
+    shades = [image.pixelColor(x * CELL + dx, y * CELL + dy).lightness()
+              for x, y in area["ink"] for dx in (3, 5, 7) for dy in (3, 5, 7)]
+    assert len(set(shades)) > 30, f"only {len(set(shades))} shades"
+    assert sum(shades) / len(shades) > 150, "the digits should be pale yarn"
+    assert not world.warnings, world.warnings
+
+
+def test_a_paused_world_can_still_start_over():
+    world = Wallpaper(pauseWhenHidden=True)
+    world.wait("worldSettled && !renderRunning && !framePending")
+    # A generation of the old world, just before the reset, must not count as the new one.
+    assert world.js("[requestReset('test'), runOneStep(), renderRunning][2]")
+    world.wait("!pendingResetRequested && generation < 12")
+    world.wait("worldSettled && !renderRunning")
 
 
 def test_no_categories_means_none():

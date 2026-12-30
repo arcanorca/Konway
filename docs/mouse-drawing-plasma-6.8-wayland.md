@@ -1,6 +1,23 @@
 # Mouse drawing on Plasma 6.8.4 Wayland — investigation notes (2026-12-30)
 
-Status: **Drag-painting fixed and verified in local install only** (`~/.local/share/plasma/wallpapers/com.github.arcanorca.konway/contents/ui/main.qml`). Repository `contents/ui/main.qml` has **not** been modified yet. Single left-click (`TapHandler`) verification is still open.
+Status: **fixed in the repository**, in `contents/ui/components/DesktopPointer.qml`. The sections below the line are the original notes; the local patch they describe was not used.
+
+## What changed in Plasma
+
+plasma-desktop 6.8.3 added `focusPolicy: Qt.StrongFocus` to the `AppletsLayout` in the desktop containment's `main.qml`, so that a click on the desktop takes the focus away from widgets. `AppletsLayout::mousePressEvent()` still ignores the press, but Qt accepts any press that gave an item focus: `QQuickItemPrivate::deliverPointerEvent()` ends with `if (focusAccepted) event->accept();`. The layout therefore becomes the exclusive grabber and the wallpaper below it gets nothing. This answers the question about `setAccepted(false)` below. The line is also on Plasma's master branch, and [KDE's forum](https://discuss.kde.org/t/did-plasma-desktop-6-8-3-intentionally-stop-passing-mouse-clicks-to-wallpaper-plugins-in-desktop-layout/52046) calls the effect on wallpapers an accident.
+
+## Why handlers on the wallpaper are not enough
+
+- `TapHandler` and `PointHandler` refuse a press that already has an exclusive grabber (`QQuickSinglePointHandler::wantsPointerEvent()`). That is why the single click never arrived.
+- `DragHandler` does see it, but then takes the grab away from whoever has it. With default permissions that includes widgets.
+
+## The fix
+
+An invisible item lies on top of the containment and holds a `PointHandler`. Being on top, it sees each press before anyone can grab it; being a `PointHandler`, it accepts nothing, so the desktop behaves as if it were not there. It leaves a press alone when it lands on a widget, on desktop icons, or while the desktop is being edited. Whatever it does not recognise counts as empty desktop, so an unknown change in Plasma leaves drawing on rather than off.
+
+Checked with xdotool in `plasmoidviewer`, which loads the real desktop containment, on Plasma 6.8.4 (Qt 6.12.1), 6.6.6 and 6.5.6, under X11 with software OpenGL. Not checked: a full Plasma session under Wayland. `tests/test_wallpaper.py` now sends real mouse and touch events through a desktop that keeps the press and one that does not.
+
+---
 
 ## Environment (MEASURED)
 
@@ -94,7 +111,7 @@ Applied only to `~/.local/share/plasma/wallpapers/com.github.arcanorca.konway/co
 
 - User confirmed drag drawing works on screen.
 
-## Open items / TODO before merging into repo
+## Open items at the time
 
 - **Single left-click (`TapHandler`) is unverified (`NOT DONE`):** Zero `[konway-fix] tap` / `tapHandler pressed` lines appeared in the final test log. Verify whether `TapHandler` (`DragThreshold` + `TakeOverForbidden`) fails to receive `LeftButton` taps while `AppletsLayout_QML_101` holds the exclusive grab, or whether only drags were performed.
 - **Check widget dragging interaction:** Confirm default `DragHandler.grabPermissions` does not steal drags from desktop widgets (`ItemContainer`) on a containment with active widgets (`widgets=` was empty during this test).
