@@ -9,6 +9,7 @@ import "lib/chill.js" as Chill
 import "lib/clockFormat.js" as ClockFormat
 import "lib/clockFace.js" as ClockFace
 import "lib/looks.js" as Looks
+import "lib/miniLife.js" as MiniLife
 import "lib/rules.js" as Rules
 import "lib/startup.js" as Startup
 import "components"
@@ -26,10 +27,14 @@ WallpaperItem {
     property bool simulationInitialized: false
     property bool currentStateIsA: true
 
-    // Cells waiting in stampCanvas: painted once the canvas has drawn them, applied once a
-    // generation has consumed them.
-    property bool stampPainted: false
-    property bool stampApplied: true
+    // Cells waiting in stampCanvas carry the number of the call that queued them: painted once
+    // the canvas has drawn them, applied once a generation has consumed them. Numbers rather
+    // than flags, because a drag keeps adding cells while earlier ones are still on their way.
+    property int stampQueuedSeq: 0
+    property int stampPaintedSeq: 0
+    property int stampAppliedSeq: 0
+    readonly property bool stampPainted: stampPaintedSeq > stampAppliedSeq
+    readonly property bool stampApplied: stampAppliedSeq === stampQueuedSeq
     // A generation was scheduled and the scene has not been rendered since. Stepping again
     // before that would overwrite a generation nobody computed.
     property bool framePending: false
@@ -204,6 +209,7 @@ WallpaperItem {
     property bool clockModeEnabled: cfgClockMode === "Hybrid Local Time"
     property var activeRule: Rules.parseRule(cfgRuleString)
     property bool lifeRuleActive: activeRule.normalized === Rules.LIFE
+    readonly property bool gliderFlies: MiniLife.carriesGlider(activeRule.born, activeRule.survive)
 
     // Adaptive injector: tile-level activity model fed by the GPU tile probe.
     // The Classic injector reads the same map to see how much of the screen has life.
@@ -696,18 +702,25 @@ WallpaperItem {
         if (filtered.length === 0) {
             return false;
         }
-        if (stampApplied) {
-            stampCanvas.pendingCells = [];
-            stampCanvas.pendingClears = [];
+        dropAppliedStamps();
+        stampQueuedSeq += 1;
+        const waiting = {};
+        for (let i = 0; i < stampCanvas.pendingCells.length; ++i) {
+            waiting[cellKey(stampCanvas.pendingCells[i].x, stampCanvas.pendingCells[i].y)] = true;
         }
-        stampCanvas.pendingCells = uniqueCells(stampCanvas.pendingCells.concat(filtered));
+        const fresh = uniqueCells(filtered).filter(cell => !waiting[cellKey(cell.x, cell.y)]);
+        stampCanvas.pendingCells = stampCanvas.pendingCells.concat(
+            fresh.map(cell => ({ x: cell.x, y: cell.y, seq: stampQueuedSeq })));
         if (clearArea) {
-            stampCanvas.pendingClears = stampCanvas.pendingClears.concat([clearArea]);
+            stampCanvas.pendingClears = stampCanvas.pendingClears.concat([{ area: clearArea, seq: stampQueuedSeq }]);
         }
-        stampApplied = false;
-        stampPainted = false;
         stampCanvas.requestPaint();
         return true;
+    }
+
+    function dropAppliedStamps() {
+        stampCanvas.pendingCells = stampCanvas.pendingCells.filter(cell => cell.seq > stampAppliedSeq);
+        stampCanvas.pendingClears = stampCanvas.pendingClears.filter(clear => clear.seq > stampAppliedSeq);
     }
 
     function buildRandomCluster(cellCount, clusterRadius) {
@@ -816,11 +829,18 @@ WallpaperItem {
         return ok;
     }
 
+    // A click releases a glider, or paints a dot under rules that would tear a glider apart.
+    function stampClickAt(screenX, screenY) {
+        if (!gliderFlies || !stampGliderAtScreen(screenX, screenY)) {
+            paintStroke(screenX, screenY, screenX, screenY);
+        }
+    }
+
     function discardStamp() {
         stampCanvas.pendingCells = [];
         stampCanvas.pendingClears = [];
-        stampApplied = true;
-        stampPainted = false;
+        stampPaintedSeq = stampQueuedSeq;
+        stampAppliedSeq = stampQueuedSeq;
     }
 
     // Places a whole pattern or nothing: never clipped by the clock or by the screen edges.
@@ -1295,7 +1315,7 @@ WallpaperItem {
             return false;
         }
 
-        const stamping = !stampApplied && stampPainted;
+        const stamping = stampPainted;
         if (currentStateIsA) {
             seedModeB = false;
             applyStampB = stamping;
@@ -1307,7 +1327,7 @@ WallpaperItem {
         }
         currentStateIsA = !currentStateIsA;
         if (stamping) {
-            stampApplied = true;
+            stampAppliedSeq = stampPaintedSeq;
         }
 
         inactivityCounter += 1;
@@ -1411,12 +1431,20 @@ WallpaperItem {
         property var pendingCells: []
         property var pendingClears: []
 
+        property int drawnSeq: 0
+
         onPaint: {
+            // The generation on its way to the screen still reads the cells drawn last.
+            if (root.framePending) {
+                return;
+            }
+            root.dropAppliedStamps();
+            drawnSeq = root.stampQueuedSeq;
             const ctx = getContext("2d");
             ctx.clearRect(0, 0, width, height);
             ctx.fillStyle = "#0000ff";
             for (let j = 0; j < pendingClears.length; ++j) {
-                const area = pendingClears[j];
+                const area = pendingClears[j].area;
                 ctx.fillRect(area.x, area.y, area.width, area.height);
             }
             ctx.fillStyle = "#ffffff";
@@ -1427,7 +1455,7 @@ WallpaperItem {
 
         onPainted: {
             stampTexture.scheduleUpdate();
-            root.stampPainted = true;
+            root.stampPaintedSeq = Math.max(root.stampPaintedSeq, drawnSeq);
         }
     }
 
@@ -1598,47 +1626,12 @@ WallpaperItem {
         Behavior on opacity { NumberAnimation { duration: 1500 } }
     }
 
-    MouseArea {
-        id: seedMouseArea
-        anchors.fill: parent
-        z: 20
+    DesktopPointer {
+        id: desktopPointer
+        wallpaper: root
         enabled: cfgCursorDrawEnabled && renderRunning
-        visible: cfgCursorDrawEnabled
-        acceptedButtons: Qt.LeftButton
-        hoverEnabled: true
-        propagateComposedEvents: true
-        preventStealing: false
-        property real lastX: 0
-        property real lastY: 0
-        property bool dragging: false
-
-        onPressed: function (mouse) {
-            lastX = mouse.x;
-            lastY = mouse.y;
-            dragging = false;
-        }
-
-        onPositionChanged: function (mouse) {
-            if (!(mouse.buttons & Qt.LeftButton)) {
-                return;
-            }
-            const dx = mouse.x - lastX;
-            const dy = mouse.y - lastY;
-            if (!dragging && dx * dx + dy * dy < 16.0) {
-                return;
-            }
-            dragging = true;
-            root.paintStroke(lastX, lastY, mouse.x, mouse.y);
-            lastX = mouse.x;
-            lastY = mouse.y;
-        }
-
-        onReleased: function (mouse) {
-            if (!dragging && !root.stampGliderAtScreen(mouse.x, mouse.y)) {
-                root.paintStroke(mouse.x, mouse.y, mouse.x, mouse.y);
-            }
-            dragging = false;
-        }
+        onDragged: (fromX, fromY, toX, toY) => root.paintStroke(fromX, fromY, toX, toY)
+        onClicked: (x, y) => root.stampClickAt(x, y)
     }
 
     // Loaded on demand: the wallpaper must keep working without the task manager module.
@@ -1673,6 +1666,9 @@ WallpaperItem {
         function onFrameSwapped() {
             root.framePending = false;
             root.frameStalled = false;
+            if (root.stampQueuedSeq > root.stampPaintedSeq) {
+                stampCanvas.requestPaint();
+            }
         }
         // The simulation lives in textures, which are lost with the graphics context.
         function onSceneGraphInvalidated() {

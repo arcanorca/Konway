@@ -1,7 +1,7 @@
 .pragma library
 
-// Small CPU version of the world for the settings window: thumbnails and the
-// "what does this rule do" check. No QML types, so node can test it.
+// Small CPU version of the world: thumbnails and the "what does this rule do" check in the
+// settings window, and whether a rule carries gliders. No QML types, so node can test it.
 // A world is { w, h, cells } with one byte per cell; edges always connect.
 
 function createWorld(w, h) {
@@ -114,4 +114,18 @@ function judgeRule(bornMask, surviveMask) {
         return "still";
     }
     return changed < 0.03 ? "calm" : "busy";
+}
+
+// Whether Life's glider travels under this rule: after four generations it has to be the same
+// five cells, one step further along the diagonal.
+function carriesGlider(bornMask, surviveMask) {
+    const glider = [{ x: 1, y: 0 }, { x: 2, y: 1 }, { x: 0, y: 2 }, { x: 1, y: 2 }, { x: 2, y: 2 }];
+    const world = createWorld(12, 12);
+    const expected = createWorld(12, 12);
+    stamp(world, glider, 4, 4);
+    stamp(expected, glider, 5, 5);
+    for (let i = 0; i < 4; ++i) {
+        step(world, bornMask, surviveMask);
+    }
+    return world.cells.every((cell, i) => cell === expected.cells[i]);
 }

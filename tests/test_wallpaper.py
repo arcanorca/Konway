@@ -397,6 +397,153 @@ def test_quick_drag_leaves_no_gaps():
     assert world.js("stampCanvas.pendingCells.length") == 31
 
 
+def test_drag_draws_while_it_is_still_moving():
+    world = Wallpaper(cursorBrushSize=1, ruleString="B/S012345678", initialDensity=0)
+    world.wait("simulationInitialized && stampApplied && worldSettled")
+    world.hold()
+    world.js("paintStroke(105, 205, 155, 205)")
+    world.wait("stampPainted")
+    # The pointer moves on just before the next generation, and again before it is drawn.
+    world.js("paintStroke(205, 205, 255, 205)")
+    world.js("runOneStep()")
+    world.js("paintStroke(305, 205, 355, 205)")
+    world.wait("!framePending")
+    assert world.cells() >= {(x, 20) for x in range(10, 16)}, "the first cells still wait"
+    world.wait("stampPainted")
+    world.step()
+    assert world.cells() >= {(x + i, 20) for x in (10, 20, 30) for i in range(6)}
+
+
+class Desktop(Wallpaper):
+    """The wallpaper below a desktop, stacked as Plasma does it, and driven by real input.
+
+    `keeps_presses` is Plasma 6.8.3 and newer: the desktop accepts the left press itself.
+    """
+
+    def __init__(self, keeps_presses, **config):
+        from PySide6.QtCore import QObject, QPoint, QSizeF, QUrl, Qt
+        from PySide6.QtQml import QQmlComponent
+        from PySide6.QtQuick import QQuickItem
+
+        super().__init__(ruleString="B/S012345678", initialDensity=0, cursorBrushSize=1, **config)
+        self.QPoint, self.Qt = QPoint, Qt
+
+        class Layout(QQuickItem):
+            presses = 0
+
+            def mousePressEvent(self, event):
+                self.presses += 1
+                event.setAccepted(keeps_presses)
+
+        content = self.view.contentItem()
+        self.root.setZ(-1000)
+        self.layout = Layout(content)
+        self.layout.setSize(QSizeF(COLS * CELL, ROWS * CELL))
+        self.layout.setAcceptedMouseButtons(Qt.MouseButton.LeftButton)
+        component = QQmlComponent(self.view.engine())
+        # A widget at 400,300, icons at 0,400, and at 0,200 icons as Folder View has them:
+        # not a MouseArea, but a type of Plasma's own.
+        component.setData(b"""
+            import QtQuick
+            Item {
+                property int widgetClicks: 0
+                property int iconClicks: 0
+                anchors.fill: parent
+                Item {
+                    property var applet: ({})
+                    x: 400; y: 300; width: 100; height: 100
+                    Rectangle { anchors.fill: parent }
+                    TapHandler { onTapped: widgetClicks += 1 }
+                }
+                MouseArea { x: 0; y: 400; width: 100; height: 80; onClicked: iconClicks += 1 }
+                Item {
+                    property int acceptedButtons: Qt.LeftButton
+                    x: 0; y: 200; width: 100; height: 80
+                }
+                MouseArea { x: 200; y: 400; width: 100; height: 80; acceptedButtons: Qt.RightButton }
+            }""", QUrl())
+        self.items = component.create()
+        assert self.items, component.errorString()
+        self.items.setParentItem(self.layout)
+        QObject.setParent(self.items, self.layout)
+        self.wait("simulationInitialized && stampApplied && worldSettled")
+        self.before = self.cells()
+
+    def drag(self, start, *stops, release=True):
+        from PySide6.QtTest import QTest
+        left, none = self.Qt.MouseButton.LeftButton, self.Qt.KeyboardModifier.NoModifier
+        QTest.mousePress(self.view, left, none, self.QPoint(*start))
+        for stop in stops:
+            self.spin(0.02)
+            QTest.mouseMove(self.view, self.QPoint(*stop))
+        self.spin(0.02)
+        if release:
+            QTest.mouseRelease(self.view, left, none, self.QPoint(*(stops or [start])[-1]))
+        self.spin(0.05)
+
+    def drawn(self):
+        self.wait("stampApplied && !framePending")
+        return self.cells() - self.before
+
+    def drew(self, expected):
+        """Exactly these cells, apart from those that were alive before."""
+        return self.drawn() == expected - self.before
+
+
+def test_mouse_draws_whether_or_not_the_desktop_keeps_the_press():
+    for keeps_presses in (False, True):
+        world = Desktop(keeps_presses)
+        world.drag((305, 105), (355, 105), (355, 155))
+        line = {(x, 10) for x in range(30, 36)} | {(35, y) for y in range(10, 16)}
+        assert world.drew(line), (keeps_presses, world.drawn() ^ line)
+        world.drag((505, 105))
+        assert world.drew(line | {(50, 10)}), (keeps_presses, world.drawn() ^ line)
+        assert world.layout.presses == 2, f"the desktop saw {world.layout.presses} presses"
+        world.view.close()
+
+
+def test_widgets_and_icons_keep_their_presses():
+    world = Desktop(True)
+    world.drag((450, 350))
+    world.drag((450, 350), (300, 350), (250, 250))
+    world.drag((50, 440))
+    world.drag((50, 440), (150, 440), (250, 250))
+    world.drag((50, 240), (150, 240), (250, 250))
+    assert world.items.property("widgetClicks") == 1 and world.items.property("iconClicks") >= 1
+    assert not world.drawn(), world.drawn()
+    world.drag((250, 440))
+    assert world.drew({(25, 44)}), "an item that only takes right clicks is no obstacle"
+
+
+def test_drawing_can_be_switched_off():
+    world = Desktop(True, cursorDrawEnabled=False)
+    world.drag((305, 105), (355, 105))
+    assert not world.drawn()
+
+
+def test_touch_draws_too():
+    from PySide6.QtTest import QTest
+    world = Desktop(True)
+    screen = QTest.createTouchDevice()
+    at = lambda x, y: world.QPoint(x, y)
+    QTest.touchEvent(world.view, screen).press(0, at(305, 105)).commit()
+    for x in (320, 340, 355):
+        world.spin(0.02)
+        QTest.touchEvent(world.view, screen).move(0, at(x, 105)).commit()
+    QTest.touchEvent(world.view, screen).release(0, at(355, 105)).commit()
+    world.spin(0.05)
+    assert world.drew({(x, 10) for x in range(30, 36)}), world.drawn()
+
+
+def test_clicks_release_gliders_only_where_they_fly():
+    for rule, cells in (("B3/S23", 5), ("B36/S23", 5), ("B3678/S34678", 1)):
+        world = Wallpaper(ruleString=rule, cursorBrushSize=1)
+        world.wait("simulationInitialized && stampApplied")
+        world.js("stampClickAt(200, 200)")
+        assert world.js("stampCanvas.pendingCells.length") == cells, rule
+        world.view.close()
+
+
 CLOCK = {"clockMode": "Hybrid Local Time", "clockScale": 0.55, "initialDensity": 0.3}
 
 

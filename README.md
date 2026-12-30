@@ -75,7 +75,7 @@ The ground carries one of eight patterns, taken from an Anatolian kilim and a Cr
 
 ## Draw on it
 
-Click to place a glider, drag to paint cells.
+Click to place a glider, drag to paint cells. A touchscreen works too. Under rules that would tear a glider apart, a click paints a dot.
 
 <p align="center">
   <img src="assets/drawing.gif" alt="Painting a line of cells with the mouse and watching it come alive" width="800">
@@ -191,6 +191,12 @@ Bug reports, ideas and patches are welcome in the [issues](https://github.com/ar
 - **Patterns.** Add an `.rle` file under `contents/patterns/rle/` and rebuild the index.
 
 ## Changelog
+
+### Next
+
+- Fixed: drawing with the mouse did nothing on Plasma 6.8.3 and newer. It no longer depends on which clicks the desktop passes on to the wallpaper.
+- Fixed: cells could appear late, or get lost, while the mouse was still moving.
+- Drawing works on touchscreens ([#5](https://github.com/arcanorca/Konway/issues/5)).
 
 ### 0.3.0
 
