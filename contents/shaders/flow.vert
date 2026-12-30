@@ -61,7 +61,8 @@ vec3 tintColor(float turns)
     float x = fract(turns) * ubuf.tints - 0.5;
     vec3 a = tintAt(floor(x));
     vec3 b = tintAt(floor(x) + 1.0);
-    return sqrt(mix(a * a, b * b, smoothstep(0.0, 1.0, fract(x))));
+    // mix() can round to just below 0, and the root of that is black on some GPUs.
+    return sqrt(max(mix(a * a, b * b, smoothstep(0.0, 1.0, fract(x))), vec3(0.0)));
 }
 
 void main()

@@ -36,6 +36,14 @@ layout(binding = 4) uniform sampler2D clockTexture;
 // Same as in life_step.frag.
 const float HOLD = 3.0;
 const float FADE = 4.0;
+
+// Mixed as light, not as sRGB values: half-faded yarn stays a clear color. mix() can round to
+// just below 0 where a channel is 0, and the root of that is black on some GPUs.
+vec3 mixLight(vec3 a, vec3 b, float t)
+{
+    return sqrt(max(mix(a * a, b * b, t), vec3(0.0)));
+}
+
 // Weft threads in one repeat of the wool photograph.
 const float WOOL_WEFTS = 54.0;
 
@@ -156,10 +164,9 @@ void main()
         // The stitch still shows the family it had before, see life_step.frag.
         float before = (floor((cell.r - 0.58) * 10.0) + 0.5) / 3.0;
         vec3 old = mix(ground, yarnColor((floor(before * 254.0) + 1.0) / 255.0), ubuf.contrast);
-        yarn = sqrt(mix(old * old, yarn * yarn, ease));
+        yarn = mixLight(old, yarn, ease);
     }
-    // Mixed as light, not as sRGB values: half-faded yarn stays a clear color.
-    vec3 color = sqrt(mix(ground * ground, yarn * yarn, cover));
+    vec3 color = mixLight(ground, yarn, cover);
 
     if (ubuf.clockShown > 0.5 && all(greaterThanEqual(clockPos, vec2(0.0))) && all(lessThan(clockPos, ubuf.clockArea.zw))) {
         vec2 clockCell = floor(clockPos);
