@@ -80,6 +80,7 @@ PageScroll {
         title: L10n.tr("Pace")
 
         SliderRow {
+            enabled: !page.cfg.cfg_slowPace
             title: L10n.tr("Speed")
             description: L10n.tr("How often the world takes a step. 1 to 3 is relaxing, above 6 is lively.")
             from: 1
@@ -91,6 +92,23 @@ PageScroll {
             toLabel: L10n.trc("speed", "Fast")
             onValueEdited: v => page.cfg.cfg_tps = Math.round(v)
         }
+
+        SwitchRow {
+            title: L10n.tr("Slower than one step per second")
+            checked: page.cfg.cfg_slowPace
+            onToggled: on => page.cfg.cfg_slowPace = on
+        }
+
+        SliderRow {
+            visible: page.cfg.cfg_slowPace
+            title: L10n.tr("Time between steps")
+            from: 1.5
+            to: 10
+            stepSize: 0.5
+            value: page.cfg.cfg_slowStepSeconds
+            formatter: v => L10n.trc("seconds", "%1 s", v.toLocaleString(Qt.locale(), "f", 1))
+            onValueEdited: v => page.cfg.cfg_slowStepSeconds = v
+        }
     }
 
     SettingGroup {
@@ -98,6 +116,7 @@ PageScroll {
 
         SwitchRow {
             title: L10n.tr("Add new life")
+            controlWidth: whereRow.contentWidth
             description: L10n.tr("Left alone, every world calms down in the end. Konway can add new cells to keep it going.")
             checked: page.cfg.cfg_autoInject
             onToggled: on => page.cfg.cfg_autoInject = on
@@ -116,6 +135,7 @@ PageScroll {
         }
 
         SettingRow {
+            id: whereRow
             visible: page.cfg.cfg_autoInject
             title: L10n.tr("Where")
             description: page.adaptive
@@ -209,6 +229,7 @@ PageScroll {
         SettingRow {
             visible: page.cfg.showAdvanced && page.cfg.cfg_autoInject && !page.adaptive
             title: L10n.tr("Pattern choice")
+            controlWidth: whereRow.contentWidth
 
             QQC2.ComboBox {
                 wheelEnabled: false
@@ -243,6 +264,7 @@ PageScroll {
         SettingRow {
             visible: page.cfg.showAdvanced
             title: L10n.tr("Largest pattern")
+            controlWidth: whereRow.contentWidth
             description: L10n.tr("Patterns wider or taller than this are left out.")
 
             QQC2.SpinBox {
@@ -266,6 +288,7 @@ PageScroll {
         SwitchRow {
             visible: page.cfg.showAdvanced
             title: L10n.tr("No size limit")
+            controlWidth: whereRow.contentWidth
             checked: page.cfg.cfg_allowLargePatterns
             onToggled: on => page.cfg.cfg_allowLargePatterns = on
         }

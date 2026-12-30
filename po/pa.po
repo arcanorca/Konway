@@ -8,8 +8,36 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
+msgid "Family colors"
+msgstr "ਪਰਿਵਾਰਾਂ ਦੇ ਰੰਗ"
+
+msgid "Click a color, or type its hex code."
+msgstr "ਕਿਸੇ ਰੰਗ ਉੱਤੇ ਕਲਿੱਕ ਕਰੋ ਜਾਂ ਉਸ ਦਾ ਹੈਕਸ ਕੋਡ ਲਿਖੋ।"
+
+msgid "The three families take colors that fit the look."
+msgstr "ਤਿੰਨੇ ਪਰਿਵਾਰ ਦਿੱਖ ਨਾਲ ਮੇਲ ਖਾਂਦੇ ਰੰਗ ਲੈਂਦੇ ਹਨ।"
+
+msgid "Family %1"
+msgstr "ਪਰਿਵਾਰ %1"
+
+msgid "Automatic"
+msgstr "ਆਟੋਮੈਟਿਕ"
+
+msgid "Custom"
+msgstr "ਕਸਟਮ"
+
 msgid "Konway needs hardware-accelerated graphics (OpenGL or Vulkan), but Plasma is using software rendering on this system."
 msgstr "Konway ਨੂੰ ਹਾਰਡਵੇਅਰ ਨਾਲ ਤੇਜ਼ ਕੀਤੀ ਗਰਾਫਿਕਸ (OpenGL ਜਾਂ Vulkan) ਚਾਹੀਦੀ ਹੈ, ਪਰ ਇਸ ਸਿਸਟਮ ਉੱਤੇ ਪਲਾਜ਼ਮਾ ਸਾਫਟਵੇਅਰ ਰੈਂਡਰਿੰਗ ਵਰਤ ਰਿਹਾ ਹੈ।"
+
+msgctxt "palette that follows the colors of the desktop"
+msgid "System"
+msgstr "ਸਿਸਟਮ"
+
+msgid "Show All %1 Palettes"
+msgstr "ਸਾਰੇ %1 ਪੈਲੇਟ ਵੇਖਾਓ"
+
+msgid "Show Fewer"
+msgstr "ਘੱਟ ਵੇਖਾਓ"
 
 msgid "Hide Live Preview"
 msgstr "ਝਲਕ ਲੁਕਾਓ"
@@ -30,12 +58,12 @@ msgid "Look"
 msgstr "ਦਿੱਖ"
 
 msgctxt "@title:tab"
-msgid "Life"
-msgstr "ਜੀਵਨ"
-
-msgctxt "@title:tab"
 msgid "Rules"
 msgstr "ਨਿਯਮ"
+
+msgctxt "@title:tab"
+msgid "Life"
+msgstr "ਜੀਵਨ"
 
 msgctxt "@title:tab"
 msgid "Comfort"
@@ -141,6 +169,16 @@ msgctxt "speed"
 msgid "Fast"
 msgstr "ਤੇਜ਼"
 
+msgid "Slower than one step per second"
+msgstr "ਪ੍ਰਤੀ ਸਕਿੰਟ ਇੱਕ ਕਦਮ ਤੋਂ ਹੌਲੀ"
+
+msgid "Time between steps"
+msgstr "ਕਦਮਾਂ ਵਿਚਕਾਰ ਸਮਾਂ"
+
+msgctxt "seconds"
+msgid "%1 s"
+msgstr "%1 ਸਕਿੰਟ"
+
 msgid "Keeping the world alive"
 msgstr "ਦੁਨੀਆ ਨੂੰ ਜਿਉਂਦਾ ਰੱਖਣਾ"
 
@@ -181,10 +219,6 @@ msgstr "ਕਿਤੇ ਵੀ"
 
 msgid "Check every"
 msgstr "ਪੜਤਾਲ ਦਾ ਵਕਫ਼ਾ"
-
-msgctxt "seconds"
-msgid "%1 s"
-msgstr "%1 ਸਕਿੰਟ"
 
 msgid "Refill below"
 msgstr "ਇਸ ਤੋਂ ਘੱਟ ਹੋਣ ਉੱਤੇ ਭਰੋ"
@@ -319,6 +353,22 @@ msgctxt "undyed light wool"
 msgid "Wool"
 msgstr "ਉੱਨ"
 
+msgctxt "brown natural dye"
+msgid "Walnut"
+msgstr "ਅਖਰੋਟ"
+
+msgctxt "yellow natural dye"
+msgid "Saffron"
+msgstr "ਕੇਸਰ"
+
+msgctxt "green natural dye"
+msgid "Olive"
+msgstr "ਜ਼ੈਤੂਨ"
+
+msgctxt "color of wool"
+msgid "Turquoise"
+msgstr "ਫ਼ਿਰੋਜ਼ੀ"
+
 msgctxt "woven pattern"
 msgid "Diamonds"
 msgstr "ਸਮਚਤੁਰਭੁਜ"
@@ -355,8 +405,26 @@ msgctxt "woven pattern"
 msgid "Plain"
 msgstr "ਸਾਦਾ"
 
+msgid "Ground"
+msgstr "ਜ਼ਮੀਨ"
+
 msgid "Look"
 msgstr "ਦਿੱਖ"
+
+msgid "Colors"
+msgstr "ਰੰਗ"
+
+msgid "Your own colors"
+msgstr "ਤੁਹਾਡੇ ਆਪਣੇ ਰੰਗ"
+
+msgid "Empty"
+msgstr "ਖਾਲੀ"
+
+msgid "Living"
+msgstr "ਜਿਉਂਦੇ"
+
+msgid "Color %1"
+msgstr "ਰੰਗ %1"
 
 msgid "Color comes from"
 msgstr "ਰੰਗ ਕਿੱਥੋਂ ਆਵੇ"
@@ -375,59 +443,11 @@ msgctxt "color comes from"
 msgid "Family"
 msgstr "ਪਰਿਵਾਰ"
 
-msgid "Dye"
-msgstr "ਰੰਗਤ"
-
-msgid "The natural dye that sets the ground and yarn colors."
-msgstr "ਕੁਦਰਤੀ ਰੰਗਤ, ਜੋ ਜ਼ਮੀਨ ਅਤੇ ਧਾਗਿਆਂ ਦੇ ਰੰਗ ਤੈਅ ਕਰਦੀ ਹੈ।"
-
 msgid "Pattern"
 msgstr "ਨਮੂਨਾ"
 
 msgid "The motif woven into the ground. It stays still while the cells live on top of it."
 msgstr "ਜ਼ਮੀਨ ਵਿੱਚ ਬੁਣਿਆ ਨਮੂਨਾ। ਇਹ ਟਿਕਿਆ ਰਹਿੰਦਾ ਹੈ ਅਤੇ ਸੈੱਲ ਇਸ ਦੇ ਉੱਪਰ ਜਿਉਂਦੇ ਹਨ।"
-
-msgid "Smooth changes"
-msgstr "ਸਹਿਜ ਤਬਦੀਲੀਆਂ"
-
-msgid "Cells grow and fade instead of switching at once. Turn it off to save power."
-msgstr "ਸੈੱਲ ਇਕਦਮ ਬਦਲਣ ਦੀ ਥਾਂ ਵਧਦੇ ਅਤੇ ਫਿੱਕੇ ਪੈਂਦੇ ਹਨ। ਊਰਜਾ ਬਚਾਉਣ ਲਈ ਬੰਦ ਕਰੋ।"
-
-msgid "Colors"
-msgstr "ਰੰਗ"
-
-msgid "Show All %1 Palettes"
-msgstr "ਸਾਰੇ %1 ਪੈਲੇਟ ਵੇਖਾਓ"
-
-msgid "Show Fewer"
-msgstr "ਘੱਟ ਵੇਖਾਓ"
-
-msgid "Your own colors"
-msgstr "ਤੁਹਾਡੇ ਆਪਣੇ ਰੰਗ"
-
-msgid "Change any of the three to make your own palette."
-msgstr "ਆਪਣਾ ਪੈਲੇਟ ਬਣਾਉਣ ਲਈ ਤਿੰਨਾਂ ਵਿੱਚੋਂ ਕੋਈ ਵੀ ਬਦਲੋ।"
-
-msgid "You are using your own palette."
-msgstr "ਤੁਸੀਂ ਆਪਣਾ ਪੈਲੇਟ ਵਰਤ ਰਹੇ ਹੋ।"
-
-msgid "Color of living cells"
-msgstr "ਜਿਉਂਦੇ ਸੈੱਲਾਂ ਦਾ ਰੰਗ"
-
-msgid "Living"
-msgstr "ਜਿਉਂਦੇ"
-
-msgid "Color of empty cells"
-msgstr "ਖਾਲੀ ਸੈੱਲਾਂ ਦਾ ਰੰਗ"
-
-msgid "Empty"
-msgstr "ਖਾਲੀ"
-
-msgid "Color behind the cells"
-msgstr "ਸੈੱਲਾਂ ਦੇ ਪਿੱਛੇ ਦਾ ਰੰਗ"
-
-msgid "Ground"
-msgstr "ਜ਼ਮੀਨ"
 
 msgid "Cells"
 msgstr "ਸੈੱਲ"
@@ -476,6 +496,12 @@ msgid_plural "%1 steps"
 msgstr[0] "%1 ਕਦਮ"
 msgstr[1] "%1 ਕਦਮ"
 
+msgid "Smooth changes"
+msgstr "ਸਹਿਜ ਤਬਦੀਲੀਆਂ"
+
+msgid "Cells grow and fade instead of switching at once. Turn it off to save power."
+msgstr "ਸੈੱਲ ਇਕਦਮ ਬਦਲਣ ਦੀ ਥਾਂ ਵਧਦੇ ਅਤੇ ਫਿੱਕੇ ਪੈਂਦੇ ਹਨ। ਊਰਜਾ ਬਚਾਉਣ ਲਈ ਬੰਦ ਕਰੋ।"
+
 msgid "Off"
 msgstr "ਬੰਦ"
 
@@ -515,8 +541,8 @@ msgstr "ਅਚਾਨਕ ਭੀੜ ਦੀ ਥਾਂ ਬਹੁਤਾ ਕਰਕੇ 
 msgid "Dim in the evening"
 msgstr "ਸ਼ਾਮ ਨੂੰ ਮੱਧਮ ਕਰੋ"
 
-msgid "Darkens the wallpaper during the hours you choose."
-msgstr "ਤੁਹਾਡੇ ਚੁਣੇ ਘੰਟਿਆਂ ਦੌਰਾਨ ਵਾਲਪੇਪਰ ਗੂੜ੍ਹਾ ਕਰਦਾ ਹੈ।"
+msgid "Darkens the wallpaper during the hours you choose. The change is gradual and takes 45 minutes."
+msgstr "ਤੁਹਾਡੇ ਚੁਣੇ ਘੰਟਿਆਂ ਦੌਰਾਨ ਵਾਲਪੇਪਰ ਗੂੜ੍ਹਾ ਕਰਦਾ ਹੈ। ਤਬਦੀਲੀ ਹੌਲੀ-ਹੌਲੀ ਹੁੰਦੀ ਹੈ ਅਤੇ 45 ਮਿੰਟ ਲੈਂਦੀ ਹੈ।"
 
 msgid "How dark"
 msgstr "ਕਿੰਨਾ ਹਨੇਰਾ"
@@ -550,12 +576,6 @@ msgstr "ਕੰਟਰਾਸਟ"
 
 msgid "Color strength"
 msgstr "ਰੰਗ ਦੀ ਤੀਬਰਤਾ"
-
-msgid "Slow it down further"
-msgstr "ਹੋਰ ਹੌਲੀ ਕਰੋ"
-
-msgid "Share of normal speed"
-msgstr "ਆਮ ਗਤੀ ਦਾ ਹਿੱਸਾ"
 
 msgid "Slow and soft, with large cells. For a calm background."
 msgstr "ਹੌਲੀ ਤੇ ਨਰਮ, ਵੱਡੇ ਸੈੱਲਾਂ ਨਾਲ। ਸ਼ਾਂਤ ਬੈਕਗਰਾਊਂਡ ਲਈ।"
@@ -684,18 +704,6 @@ msgctxt "multiplier"
 msgid "%1×"
 msgstr "%1×"
 
-msgid "Wake up only as often as needed"
-msgstr "ਸਿਰਫ਼ ਲੋੜ ਪੈਣ ਉੱਤੇ ਜਾਗੋ"
-
-msgid "Matches Konway's internal timer to the speed you chose. Best left on."
-msgstr "Konway ਦੇ ਅੰਦਰੂਨੀ ਟਾਈਮਰ ਨੂੰ ਤੁਹਾਡੀ ਚੁਣੀ ਗਤੀ ਨਾਲ ਮਿਲਾਉਂਦਾ ਹੈ। ਚਾਲੂ ਰੱਖਣਾ ਹੀ ਬਿਹਤਰ ਹੈ।"
-
-msgid "Timer rate"
-msgstr "ਟਾਈਮਰ ਦੀ ਦਰ"
-
-msgid "How many times per second Konway checks whether a step is due."
-msgstr "Konway ਇੱਕ ਸਕਿੰਟ ਵਿੱਚ ਕਿੰਨੀ ਵਾਰ ਵੇਖਦਾ ਹੈ ਕਿ ਕਦਮ ਦਾ ਸਮਾਂ ਹੋਇਆ ਜਾਂ ਨਹੀਂ।"
-
 msgid "Show technical details on the desktop"
 msgstr "ਡੈਸਕਟਾਪ ਉੱਤੇ ਤਕਨੀਕੀ ਵੇਰਵੇ ਵੇਖਾਓ"
 
@@ -817,6 +825,20 @@ msgstr "ਸ਼ਿਕਾਰੀਆਂ ਦਾ ਛੂਹਿਆ ਸੈੱਲ ਉਨ�
 msgid "New cells on the border between two families join the hunters."
 msgstr "ਦੋ ਪਰਿਵਾਰਾਂ ਦੀ ਸਰਹੱਦ ਉੱਤੇ ਜੰਮੇ ਨਵੇਂ ਸੈੱਲ ਸ਼ਿਕਾਰੀਆਂ ਵਿੱਚ ਸ਼ਾਮਲ ਹੋ ਜਾਂਦੇ ਹਨ।"
 
+msgid "Choose a rule"
+msgstr "ਨਿਯਮ ਚੁਣੋ"
+
+msgctxt "%1 is the name of a rule"
+msgid "%1 in words"
+msgstr "%1, ਸ਼ਬਦਾਂ ਵਿੱਚ"
+
+msgid "Your own rule in words"
+msgstr "ਤੁਹਾਡਾ ਆਪਣਾ ਨਿਯਮ, ਸ਼ਬਦਾਂ ਵਿੱਚ"
+
+msgctxt "%1 is a sentence about how a rule behaves"
+msgid "What to expect: %1"
+msgstr "ਕੀ ਉਮੀਦ ਰੱਖੀਏ: %1"
+
 msgid "How the world works"
 msgstr "ਦੁਨੀਆ ਕਿਵੇਂ ਚੱਲਦੀ ਹੈ"
 
@@ -840,20 +862,6 @@ msgstr "ਬਹੁਤ ਇਕੱਲਾ ਜਾਂ ਬਹੁਤ ਭੀੜ ਵਿੱ�
 
 msgid "In every step, each cell counts how many of the 8 cells around it are alive. A rule is simply a list of which numbers mean birth and which mean staying alive. The pictures show Classic Life."
 msgstr "ਹਰ ਕਦਮ ਉੱਤੇ ਹਰ ਸੈੱਲ ਗਿਣਦਾ ਹੈ ਕਿ ਉਸ ਦੇ ਆਲੇ-ਦੁਆਲੇ ਦੇ 8 ਸੈੱਲਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਜਿਉਂਦੇ ਹਨ। ਨਿਯਮ ਬੱਸ ਇੱਕ ਸੂਚੀ ਹੈ ਕਿ ਕਿਹੜੀਆਂ ਗਿਣਤੀਆਂ ਦਾ ਮਤਲਬ ਜਨਮ ਹੈ ਅਤੇ ਕਿਹੜੀਆਂ ਦਾ ਜਿਉਂਦੇ ਰਹਿਣਾ। ਤਸਵੀਰਾਂ ਕਲਾਸਿਕ ਜੀਵਨ ਵੇਖਾਉਂਦੀਆਂ ਹਨ।"
-
-msgid "Choose a rule"
-msgstr "ਨਿਯਮ ਚੁਣੋ"
-
-msgctxt "%1 is the name of a rule"
-msgid "%1 in words"
-msgstr "%1, ਸ਼ਬਦਾਂ ਵਿੱਚ"
-
-msgid "Your own rule in words"
-msgstr "ਤੁਹਾਡਾ ਆਪਣਾ ਨਿਯਮ, ਸ਼ਬਦਾਂ ਵਿੱਚ"
-
-msgctxt "%1 is a sentence about how a rule behaves"
-msgid "What to expect: %1"
-msgstr "ਕੀ ਉਮੀਦ ਰੱਖੀਏ: %1"
 
 msgid "Make your own rule"
 msgstr "ਆਪਣਾ ਨਿਯਮ ਬਣਾਓ"

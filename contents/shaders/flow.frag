@@ -15,7 +15,17 @@ layout(std140, binding = 0) uniform buf {
     float colorFromKin;
     float contrast;
     float saturation;
-    vec3 clockTurn;
+    // The clock, see ../ui/components/ClockTexture.qml.
+    vec4 clockArea;
+    float clockPitch;
+    float clockShown;
+    // Own colors: how many of the tints count, 0 for all hues. A ground with alpha 0 is not used.
+    float tints;
+    vec4 tint0;
+    vec4 tint1;
+    vec4 tint2;
+    vec4 tint3;
+    vec4 ownGround;
 } ubuf;
 
 layout(binding = 1) uniform sampler2D stateTexture;
@@ -25,16 +35,41 @@ layout(binding = 2) uniform sampler2D clockTexture;
 float cellSize(vec4 cell, float ease)
 {
     if (cell.r > 0.5) {
+        // Joined another family without ever being gone, see life_step.frag.
+        if (cell.r < 0.9 && fract((cell.r - 0.58) * 10.0) > 0.5) {
+            return 1.0;
+        }
         // 0..3 of 255: born in this generation.
         return cell.g < 0.014 ? ease : 1.0;
     }
     return cell.g > 0.998 ? 1.0 - ease : 0.0;
 }
 
+vec3 tintAt(float i)
+{
+    float k = mod(i + ubuf.tints, ubuf.tints);
+    return k < 0.5 ? ubuf.tint0.rgb : (k < 1.5 ? ubuf.tint1.rgb : (k < 2.5 ? ubuf.tint2.rgb : ubuf.tint3.rgb));
+}
+
+// The tints in a circle, each pure in the middle of its share. Mixed as light, so that the
+// colors in between stay clear. Same in flow.vert.
+vec3 tintColor(float turns)
+{
+    float x = fract(turns) * ubuf.tints - 0.5;
+    vec3 a = tintAt(floor(x));
+    vec3 b = tintAt(floor(x) + 1.0);
+    // mix() can round to just below 0, and the root of that is black on some GPUs.
+    return sqrt(max(mix(a * a, b * b, smoothstep(0.0, 1.0, fract(x))), vec3(0.0)));
+}
+
 // Fourier fit of oklch(0.83, 0.125, hue): same lightness and chroma as the light field.
 vec3 kinColor(float stored)
 {
-    float angle = max(stored * 255.0 - 1.0, 0.0) / 254.0 * 6.2831853;
+    float turns = max(stored * 255.0 - 1.0, 0.0) / 254.0;
+    if (ubuf.tints > 0.5) {
+        return tintColor(turns);
+    }
+    float angle = turns * 6.2831853;
     float c = cos(angle);
     float s = sin(angle);
     return vec3(0.7252, 0.7602, 0.7416)
@@ -63,6 +98,11 @@ void main()
         float size = cellSize(cell, ease);
         float dist = length(cellCoord - cellIndex - vec2(0.5));
         vec3 light = ubuf.colorFromKin > 0.5 ? kinColor(cell.b) : lightColor;
+        if (cell.r > 0.5 && cell.r < 0.9 && ubuf.colorFromKin > 0.5) {
+            // Taken over by another family, see life_step.frag: the light changes over.
+            float before = (floor((cell.r - 0.58) * 10.0) + 0.5) / 3.0;
+            light = mix(kinColor((floor(before * 254.0) + 1.0) / 255.0), light, ease);
+        }
 
         if (cell.r < 0.5) {
             float dust = exp(-gone / 7.0) * (1.0 - smoothstep(0.10, 0.45, dist));
@@ -76,18 +116,16 @@ void main()
         }
     }
 
-    if (ubuf.clockTurn.z > 0.5) {
-        vec2 roles = floor(texture(clockTexture, (cellIndex + vec2(0.5)) / ubuf.texSize).rg * 15.0 + 0.5);
-        if (roles.x + roles.y > 0.5) {
-            // Each cell of a new time grows or shrinks in its own moment.
-            vec2 change = ubuf.clockTurn.y > 0.5 ? roles : roles.yx;
-            float moment = fract(52.9829189 * fract(dot(cellIndex, vec2(0.06711056, 0.00583715)))) * 0.7;
-            float turned = smoothstep(moment, moment + 0.3, ubuf.clockTurn.x);
-            vec2 glow = mix(clockLight(change.x), clockLight(change.y), turned);
-            float digit = (change.x < 7.5 || (change.y > 7.5 && turned > 0.5) ? change.y : change.x) - 8.0;
+    vec2 clockPos = cellCoord / ubuf.clockPitch - ubuf.clockArea.xy;
+    if (ubuf.clockShown > 0.5 && all(greaterThanEqual(clockPos, vec2(0.0))) && all(lessThan(clockPos, ubuf.clockArea.zw))) {
+        vec2 clockCell = floor(clockPos);
+        float role = floor(texture(clockTexture, (clockCell + vec2(0.5)) / ubuf.clockArea.zw).r * 15.0 + 0.5);
+        if (role > 0.5) {
+            vec2 glow = clockLight(role);
+            float digit = max(role - 8.0, 0.0);
             vec3 light = ubuf.colorFromKin > 0.5 ? kinColor(fract(0.08 + digit * 0.23)) : lightColor;
-            float dist = length(cellCoord - cellIndex - vec2(0.5));
-            float edge = 1.2 / max(ubuf.cellPx, 1.0);
+            float dist = length(clockPos - clockCell - vec2(0.5));
+            float edge = 1.2 / max(ubuf.cellPx * ubuf.clockPitch, 1.0);
             float radius = 0.44 * sqrt(glow.x);
             color = mix(color, light * 0.56, 0.55 * glow.y * (1.0 - smoothstep(0.10, 0.45, dist)));
             color = mix(color, light, (1.0 - smoothstep(radius - edge, radius + edge, dist)) * smoothstep(0.0, 0.15, glow.x));

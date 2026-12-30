@@ -8,8 +8,36 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
+msgid "Family colors"
+msgstr "Ngjyrat e familjeve"
+
+msgid "Click a color, or type its hex code."
+msgstr "Klikoni një ngjyrë ose shkruani kodin e saj heksadecimal."
+
+msgid "The three families take colors that fit the look."
+msgstr "Tri familjet marrin ngjyra që i shkojnë pamjes."
+
+msgid "Family %1"
+msgstr "Familja %1"
+
+msgid "Automatic"
+msgstr "Automatike"
+
+msgid "Custom"
+msgstr "Vetjake"
+
 msgid "Konway needs hardware-accelerated graphics (OpenGL or Vulkan), but Plasma is using software rendering on this system."
 msgstr "Konway-t i duhet grafikë e përshpejtuar nga hardueri (OpenGL ose Vulkan), por Plasma në këtë sistem po përdor vizatim me softuer."
+
+msgctxt "palette that follows the colors of the desktop"
+msgid "System"
+msgstr "Sistemi"
+
+msgid "Show All %1 Palettes"
+msgstr "Shfaqi të %1 paletat"
+
+msgid "Show Fewer"
+msgstr "Shfaq më pak"
 
 msgid "Hide Live Preview"
 msgstr "Fshihe paraparjen"
@@ -30,12 +58,12 @@ msgid "Look"
 msgstr "Pamja"
 
 msgctxt "@title:tab"
-msgid "Life"
-msgstr "Jeta"
-
-msgctxt "@title:tab"
 msgid "Rules"
 msgstr "Rregullat"
+
+msgctxt "@title:tab"
+msgid "Life"
+msgstr "Jeta"
 
 msgctxt "@title:tab"
 msgid "Comfort"
@@ -141,6 +169,16 @@ msgctxt "speed"
 msgid "Fast"
 msgstr "Shpejt"
 
+msgid "Slower than one step per second"
+msgstr "Më ngadalë se një hap në sekondë"
+
+msgid "Time between steps"
+msgstr "Koha mes hapave"
+
+msgctxt "seconds"
+msgid "%1 s"
+msgstr "%1 s"
+
 msgid "Keeping the world alive"
 msgstr "Mbajtja gjallë e botës"
 
@@ -181,10 +219,6 @@ msgstr "Kudo"
 
 msgid "Check every"
 msgstr "Kontrollo çdo"
-
-msgctxt "seconds"
-msgid "%1 s"
-msgstr "%1 s"
 
 msgid "Refill below"
 msgstr "Mbush nën"
@@ -319,6 +353,22 @@ msgctxt "undyed light wool"
 msgid "Wool"
 msgstr "Lesh"
 
+msgctxt "brown natural dye"
+msgid "Walnut"
+msgstr "Arrë"
+
+msgctxt "yellow natural dye"
+msgid "Saffron"
+msgstr "Shafran"
+
+msgctxt "green natural dye"
+msgid "Olive"
+msgstr "Ulli"
+
+msgctxt "color of wool"
+msgid "Turquoise"
+msgstr "Bruz"
+
 msgctxt "woven pattern"
 msgid "Diamonds"
 msgstr "Rombe"
@@ -355,8 +405,26 @@ msgctxt "woven pattern"
 msgid "Plain"
 msgstr "Pa motiv"
 
+msgid "Ground"
+msgstr "Sfondi"
+
 msgid "Look"
 msgstr "Pamja"
+
+msgid "Colors"
+msgstr "Ngjyrat"
+
+msgid "Your own colors"
+msgstr "Ngjyrat tuaja"
+
+msgid "Empty"
+msgstr "Bosh"
+
+msgid "Living"
+msgstr "Të gjalla"
+
+msgid "Color %1"
+msgstr "Ngjyra %1"
 
 msgid "Color comes from"
 msgstr "Ngjyra vjen nga"
@@ -375,59 +443,11 @@ msgctxt "color comes from"
 msgid "Family"
 msgstr "Familja"
 
-msgid "Dye"
-msgstr "Boja"
-
-msgid "The natural dye that sets the ground and yarn colors."
-msgstr "Boja natyrale që cakton ngjyrat e sfondit dhe të fijeve."
-
 msgid "Pattern"
 msgstr "Motivi"
 
 msgid "The motif woven into the ground. It stays still while the cells live on top of it."
 msgstr "Motivi i endur në sfond. Ai rri i palëvizur, ndërsa qelizat jetojnë mbi të."
-
-msgid "Smooth changes"
-msgstr "Ndryshime të buta"
-
-msgid "Cells grow and fade instead of switching at once. Turn it off to save power."
-msgstr "Qelizat rriten dhe zbehen, në vend që të ndërrohen menjëherë. Çaktivizojeni për të kursyer energji."
-
-msgid "Colors"
-msgstr "Ngjyrat"
-
-msgid "Show All %1 Palettes"
-msgstr "Shfaqi të %1 paletat"
-
-msgid "Show Fewer"
-msgstr "Shfaq më pak"
-
-msgid "Your own colors"
-msgstr "Ngjyrat tuaja"
-
-msgid "Change any of the three to make your own palette."
-msgstr "Ndryshoni cilëndo nga të trija për të krijuar paletën tuaj."
-
-msgid "You are using your own palette."
-msgstr "Po përdorni paletën tuaj."
-
-msgid "Color of living cells"
-msgstr "Ngjyra e qelizave të gjalla"
-
-msgid "Living"
-msgstr "Të gjalla"
-
-msgid "Color of empty cells"
-msgstr "Ngjyra e qelizave bosh"
-
-msgid "Empty"
-msgstr "Bosh"
-
-msgid "Color behind the cells"
-msgstr "Ngjyra prapa qelizave"
-
-msgid "Ground"
-msgstr "Sfondi"
 
 msgid "Cells"
 msgstr "Qelizat"
@@ -476,6 +496,12 @@ msgid_plural "%1 steps"
 msgstr[0] "%1 hap"
 msgstr[1] "%1 hapa"
 
+msgid "Smooth changes"
+msgstr "Ndryshime të buta"
+
+msgid "Cells grow and fade instead of switching at once. Turn it off to save power."
+msgstr "Qelizat rriten dhe zbehen, në vend që të ndërrohen menjëherë. Çaktivizojeni për të kursyer energji."
+
 msgid "Off"
 msgstr "Joaktive"
 
@@ -515,8 +541,8 @@ msgstr "Kryesisht avionë që rrëshqasin, në vend të turmave të papritura."
 msgid "Dim in the evening"
 msgstr "Errëso në mbrëmje"
 
-msgid "Darkens the wallpaper during the hours you choose."
-msgstr "E errëson sfondin gjatë orëve që zgjidhni."
+msgid "Darkens the wallpaper during the hours you choose. The change is gradual and takes 45 minutes."
+msgstr "E errëson sfondin gjatë orëve që zgjidhni. Ndryshimi është gradual dhe zgjat 45 minuta."
 
 msgid "How dark"
 msgstr "Sa errët"
@@ -550,12 +576,6 @@ msgstr "Kontrasti"
 
 msgid "Color strength"
 msgstr "Fortësia e ngjyrave"
-
-msgid "Slow it down further"
-msgstr "Ngadalësoje edhe më"
-
-msgid "Share of normal speed"
-msgstr "Pjesë e shpejtësisë normale"
 
 msgid "Slow and soft, with large cells. For a calm background."
 msgstr "E ngadaltë dhe e butë, me qeliza të mëdha. Për një sfond të qetë."
@@ -684,18 +704,6 @@ msgctxt "multiplier"
 msgid "%1×"
 msgstr "%1×"
 
-msgid "Wake up only as often as needed"
-msgstr "Zgjohu vetëm sa herë duhet"
-
-msgid "Matches Konway's internal timer to the speed you chose. Best left on."
-msgstr "E përshtat kohëmatësin e brendshëm të Konway-t me shpejtësinë e zgjedhur. Më mirë lëreni aktiv."
-
-msgid "Timer rate"
-msgstr "Shpeshtësia e kohëmatësit"
-
-msgid "How many times per second Konway checks whether a step is due."
-msgstr "Sa herë në sekondë kontrollon Konway nëse ka ardhur koha për një hap."
-
 msgid "Show technical details on the desktop"
 msgstr "Shfaq hollësi teknike në desktop"
 
@@ -817,6 +825,20 @@ msgstr "Një qelizë e prekur nga gjahtarët kalon në familjen e tyre."
 msgid "New cells on the border between two families join the hunters."
 msgstr "Qelizat e reja në kufirin mes dy familjeve u bashkohen gjahtarëve."
 
+msgid "Choose a rule"
+msgstr "Zgjidhni një rregull"
+
+msgctxt "%1 is the name of a rule"
+msgid "%1 in words"
+msgstr "%1 me fjalë"
+
+msgid "Your own rule in words"
+msgstr "Rregulli juaj me fjalë"
+
+msgctxt "%1 is a sentence about how a rule behaves"
+msgid "What to expect: %1"
+msgstr "Çfarë të prisni: %1"
+
 msgid "How the world works"
 msgstr "Si funksionon bota"
 
@@ -840,20 +862,6 @@ msgstr "Shumë e vetmuar ose shumë e ngjeshur, dhe vdes."
 
 msgid "In every step, each cell counts how many of the 8 cells around it are alive. A rule is simply a list of which numbers mean birth and which mean staying alive. The pictures show Classic Life."
 msgstr "Në çdo hap, çdo qelizë numëron sa nga 8 qelizat përreth janë gjallë. Një rregull është thjesht një listë e numrave që do të thonë lindje dhe atyre që do të thonë mbijetesë. Figurat tregojnë jetën klasike."
-
-msgid "Choose a rule"
-msgstr "Zgjidhni një rregull"
-
-msgctxt "%1 is the name of a rule"
-msgid "%1 in words"
-msgstr "%1 me fjalë"
-
-msgid "Your own rule in words"
-msgstr "Rregulli juaj me fjalë"
-
-msgctxt "%1 is a sentence about how a rule behaves"
-msgid "What to expect: %1"
-msgstr "Çfarë të prisni: %1"
 
 msgid "Make your own rule"
 msgstr "Bëni rregullin tuaj"

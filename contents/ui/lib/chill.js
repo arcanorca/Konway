@@ -23,7 +23,7 @@ function dimFraction(hour, minute, startHour, endHour, rampMinutes) {
         return 0.0;
     }
     const ramp = Math.max(1, Number(rampMinutes));
-    const now = clamp(Number(hour), 0, 23) * 60 + clamp(Number(minute), 0, 59);
+    const now = clamp(Number(hour), 0, 23) * 60 + clamp(Number(minute), 0, 60);
 
     const span = (end - start + 1440) % 1440;
     const elapsed = (now - start + 1440) % 1440;

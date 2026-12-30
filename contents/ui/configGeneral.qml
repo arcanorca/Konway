@@ -81,6 +81,7 @@ PageScroll {
 
         SwitchRow {
             title: L10n.tr("Show a clock in the middle of the world")
+            controlWidth: hourFormat.contentWidth
             description: L10n.tr("Drawn from cells. Life flows around it and never covers it.")
             checked: page.clockOn
             onToggled: on => page.cfg.cfg_clockMode = on ? "Hybrid Local Time" : "Off"
@@ -100,7 +101,9 @@ PageScroll {
                 deadColor: page.cfg.cfg_deadColor
                 look: page.cfg.classicLook ? "Classic" : page.cfg.cfg_visualStyle
                 colorFromKin: page.cfg.cfg_flowColorSource === "Family" || page.cfg.rule.families
-                dye: page.cfg.cfg_kilimDye
+                flowPalette: page.cfg.flowPalette
+                dye: page.cfg.kilimDye
+                familyColors: page.cfg.rule.families ? page.cfg.familyColors : []
                 pattern: page.cfg.cfg_kilimPattern
                 clockScale: page.cfg.cfg_clockScale
                 cellSize: page.cfg.cfg_cellSize * page.cfg.cfg_simDownscale
@@ -126,6 +129,7 @@ PageScroll {
                 }
 
                 SettingRow {
+                    id: hourFormat
                     title: L10n.tr("Hour format")
 
                     Segmented {
@@ -141,6 +145,7 @@ PageScroll {
                 SwitchRow {
                     visible: page.twelveHour
                     title: L10n.tr("Show AM or PM")
+                    controlWidth: hourFormat.contentWidth
                     checked: page.cfg.cfg_clockShowAmPm
                     onToggled: on => page.cfg.cfg_clockShowAmPm = on
                 }
@@ -148,12 +153,14 @@ PageScroll {
                 SwitchRow {
                     visible: page.twelveHour
                     title: L10n.tr("Two digits for the hour, as in 09:05")
+                    controlWidth: hourFormat.contentWidth
                     checked: page.cfg.cfg_clockLeadingZero
                     onToggled: on => page.cfg.cfg_clockLeadingZero = on
                 }
 
                 SwitchRow {
                     title: L10n.tr("Keep time while Konway is paused")
+                    controlWidth: hourFormat.contentWidth
                     checked: page.cfg.cfg_clockWhilePaused
                     onToggled: on => page.cfg.cfg_clockWhilePaused = on
                 }

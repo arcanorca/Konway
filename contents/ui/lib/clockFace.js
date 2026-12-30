@@ -1,7 +1,10 @@
 .pragma library
 
 // The clock as a drawing made of cells: every look then draws these cells the way it draws
-// its living ones. Nothing here knows about pixels or colours.
+// its living ones. How large they are follows from the size of the clock, not from the size
+// of the living cells: one of them covers a few living cells, exactly one, or a fraction of
+// one. So a clock is as large as asked for, and as readable, on any world. Always whole
+// numbers, so that the two grids line up.
 
 // What a cell of the clock is. Digits count up from DIGIT, so each can have its own family.
 var FIELD = 1;      // quiet cell between the digits
@@ -15,7 +18,8 @@ var DIGIT = 8;
 var COLON = 14;
 var SUFFIX = 15;
 
-// One entry per size in the settings. Height, width and stroke of a digit, in cells.
+// One entry per size in the settings. Height, width and stroke of a digit, in cells. The
+// digits of a size are as tall on the screen as `h` cells of CELL_PX.
 var sizes = [
     { scale: 0.35, h: 5, w: 3, t: 1, gap: 1 },
     { scale: 0.55, h: 7, w: 5, t: 1, gap: 1 },
@@ -25,6 +29,10 @@ var sizes = [
     { scale: 1.75, h: 24, w: 15, t: 4, gap: 3 },
     { scale: 2.00, h: 28, w: 18, t: 4, gap: 4 }
 ];
+
+var CELL_PX = 10;
+// Below this a digit is hard to read.
+var SMALLEST_PX = 4;
 
 // The three smallest sizes are drawn by hand; the others are built from strokes.
 var smallDigits = ({
@@ -94,6 +102,12 @@ function inRing(x, y, top, w, h, t) {
     return inBox(x, y, 0, top, w, h, t) && !inBox(x, y, t, top + t, w - 2 * t, h - 2 * t, Math.floor(t / 2));
 }
 
+// From the top of a stem at `right` down to the left edge, everywhere equally wide.
+function inSlant(x, y, right, rows, t) {
+    var from = Math.max(0, Math.round(right * (1 - y / Math.max(1, rows))));
+    return x >= from && x < from + t + Math.floor(t / 3);
+}
+
 function inDigit(ch, x, y, w, h, t) {
     if (ch === "9") {
         return inDigit("6", w - 1 - x, h - 1 - y, w, h, t);
@@ -111,17 +125,20 @@ function inDigit(ch, x, y, w, h, t) {
     case "1":
         stem = Math.floor((w - t) / 2);
         return (x >= stem && x < stem + t)
-            || (x < stem && y >= stem - x && y < stem - x + t && x >= stem - t)
+            || (x < stem && x >= stem - t && y >= stem - x && y <= t + Math.floor(t / 2))
             || (y >= h - t && x >= stem - t && x < stem + 2 * t);
     case "2":
-        if (y < mid) {
-            return upper && (x >= w / 2 || y < lip);
-        }
         if (y >= h - t) {
             return true;
         }
-        stem = Math.round((h - t - 1 - y) * (w - t) / Math.max(1, h - t - 1 - mid));
-        return x >= stem && x < stem + t;
+        if (y < mid) {
+            // Only the outer curve closes again; on the inside the stroke runs straight into
+            // the slant.
+            return upper && (y < lip || x >= w - t);
+        }
+        // One cell sideways per row, or very nearly, so that no step stands out.
+        stem = 1 + Math.round((h - t - 1 - y) * (w - t - 2) / Math.max(1, h - t - 1 - mid));
+        return x >= stem && x < Math.min(stem + t + Math.floor(t / 3), w - 1 - Math.floor((y - mid) / 2));
     case "3":
         return (upper && (x >= w / 2 || y < lip) && !(y >= mid && x < t))
             || (lower && (x >= w / 2 || y >= h - lip) && !(y < mid + t && x < t));
@@ -129,8 +146,7 @@ function inDigit(ch, x, y, w, h, t) {
         stem = w - t - Math.max(1, Math.floor(t / 2));
         return (x >= stem && x < stem + t)
             || (y >= h - 2 * t - Math.floor(h / 10) && y < h - t - Math.floor(h / 10))
-            || (y < h - t - Math.floor(h / 10) && x < stem
-                && Math.abs(x - stem * (1 - y / Math.max(1, h - 2 * t - Math.floor(h / 10)))) < t * 0.75);
+            || (y < h - t - Math.floor(h / 10) && x < stem && inSlant(x, y, stem, h - 2 * t - Math.floor(h / 10), t));
     case "5":
         return y < t || (x < t && y < mid + t)
             || (lower && (x >= w / 2 || y >= h - lip || y < mid + t));
@@ -195,13 +211,15 @@ function layout(text, suffix, size) {
     var parts = [];
     var x = 0;
     var digits = 0;
+    var count = text.replace(":", "").length;
     for (var i = 0; i < text.length; ++i) {
         var colon = text[i] === ":";
         var rows = colon ? colonRows(size) : digitRows(text[i], size);
         if (i > 0) {
             x += size.gap;
         }
-        parts.push({ x: x, y: 0, rows: rows, role: colon ? COLON : DIGIT + Math.min(5, digits) });
+        parts.push({ x: x, y: 0, rows: rows, role: colon ? COLON : DIGIT + Math.min(5, digits),
+            place: colon ? "colon" : count - digits });
         x += rows[0].length;
         digits += colon ? 0 : 1;
     }
@@ -211,7 +229,7 @@ function layout(text, suffix, size) {
         if (letter) {
             letter = enlarge(letter, times);
             x += j === 0 ? 2 * size.gap : times;
-            parts.push({ x: x, y: size.h - letter.length, rows: letter, role: SUFFIX });
+            parts.push({ x: x, y: size.h - letter.length, rows: letter, role: SUFFIX, place: "suffix" });
             x += letter[0].length;
         }
     }
@@ -240,13 +258,15 @@ function borderRole(x, y, w, h, teeth) {
     return Math.min(step, 2 * teeth - step) <= teeth - depth ? TOOTH : GAP;
 }
 
-// The whole clock: a w by h block of roles, one per cell, 0 where the world shows through.
+// The whole clock. `ink` lists the cells of its digits, `place` counts the digits from the
+// right. See paint() for `roles`.
 function build(text, suffix, index, woven) {
     var size = sizes[index];
     var face = layout(text, suffix, size);
     var teeth = !woven || size.h < 10 ? 0 : (size.h < 19 ? 2 : 3);
     var border = woven ? (teeth ? teeth + 2 : 1) : 0;
-    var margin = border + (size.h < 10 ? 2 : (size.h < 19 ? 3 : 4));
+    // Without a border the field only has to hold the glow of the digits.
+    var margin = border + (!woven || size.h < 10 ? 2 : (size.h < 19 ? 3 : 4));
     var w = face.w + 2 * margin;
     var h = face.h + 2 * margin;
     if (teeth) {
@@ -257,25 +277,32 @@ function build(text, suffix, index, woven) {
     var left = Math.floor((w - face.w) / 2);
     var top = Math.floor((h - face.h) / 2);
 
-    var roles = [];
-    for (var i = 0; i < w * h; ++i) {
-        roles.push(FIELD);
-    }
     var ink = [];
     face.parts.forEach(function (part) {
         part.rows.forEach(function (row, py) {
             for (var px = 0; px < row.length; ++px) {
                 if (row[px] === "1") {
-                    ink.push({ x: left + part.x + px, y: top + part.y + py, role: part.role });
+                    ink.push({ x: left + part.x + px, y: top + part.y + py, role: part.role, place: part.place });
                 }
             }
         });
     });
+    return { w: w, h: h, ink: ink, border: border, teeth: teeth, index: index, woven: !!woven,
+        roles: paint(w, h, ink, border, teeth) };
+}
+
+// A w by h block of roles, one per cell, 0 where the world shows through.
+function paint(w, h, ink, border, teeth) {
+    var roles = [];
+    for (var i = 0; i < w * h; ++i) {
+        roles.push(FIELD);
+    }
     [2, 1].forEach(function (reach) {
         ink.forEach(function (cell) {
             for (var dy = -reach; dy <= reach; ++dy) {
                 for (var dx = -reach; dx <= reach; ++dx) {
-                    if (Math.abs(dx) + Math.abs(dy) <= reach + 1) {
+                    if (Math.abs(dx) + Math.abs(dy) <= reach + 1 && cell.x + dx >= 0 && cell.x + dx < w
+                        && cell.y + dy >= 0 && cell.y + dy < h) {
                         roles[(cell.y + dy) * w + cell.x + dx] = reach > 1 ? AROUND : NEAR;
                     }
                 }
@@ -296,28 +323,202 @@ function build(text, suffix, index, woven) {
             }
         }
     }
-    return { w: w, h: h, roles: roles };
+    return roles;
+}
+
+// How to draw every size on a world whose cells are `cellPx` wide: which entry of `sizes`,
+// and `pitch`, the living cells per cell of the clock. Each size is as close as possible to
+// what it should be, and always larger than the one before.
+function choices(cellPx) {
+    var pitches = [];
+    for (var n = 1; n * cellPx <= 2 * CELL_PX || n === 1; ++n) {
+        pitches.push(n);
+    }
+    for (var part = 2; cellPx / part >= CELL_PX / 2; ++part) {
+        pitches.push(1 / part);
+    }
+    var last = 0;
+    return sizes.map(function (wanted) {
+        var best = null;
+        pitches.forEach(function (pitch) {
+            var px = cellPx * pitch;
+            sizes.forEach(function (size, index) {
+                // Mostly the height counts, but digits should not get coarser or finer either.
+                var cost = Math.abs(Math.log(size.h * px / (wanted.h * CELL_PX)))
+                    + 0.2 * Math.abs(Math.log(px / CELL_PX));
+                if (size.h * px > last * 1.08 && (!best || cost < best.cost - 1e-9)) {
+                    best = { index: index, pitch: pitch, cost: cost };
+                }
+            });
+        });
+        last = sizes[best.index].h * cellPx * best.pitch;
+        return best;
+    });
 }
 
 // The clock in the chosen size, or in the largest one that leaves the world some room.
-// Null when not even the smallest fits.
-function faceFor(text, suffix, scale, woven, gridW, gridH) {
+// Null when not even the smallest readable one fits.
+function faceFor(text, suffix, scale, woven, gridW, gridH, cellPx) {
     if (!text) {
         return null;
     }
-    for (var i = sizeIndex(scale); i >= 0; --i) {
-        var face = build(text, suffix, i, woven);
-        if (face.w + 2 < gridW && face.h + 2 < gridH) {
+    cellPx = cellPx || CELL_PX;
+    var all = choices(cellPx);
+    var tries = all.slice(0, sizeIndex(scale) + 1).reverse();
+    for (var part = Math.ceil(1 / all[0].pitch) + 1; cellPx / part >= SMALLEST_PX; ++part) {
+        tries.push({ index: 0, pitch: 1 / part });
+    }
+    for (var i = 0; i < tries.length; ++i) {
+        var face = build(text, suffix, tries[i].index, woven);
+        face.pitch = tries[i].pitch;
+        if (face.w * face.pitch + 2 < gridW && face.h * face.pitch + 2 < gridH) {
             return face;
         }
     }
     return null;
 }
 
-// Where a face goes: the middle of the world.
+// Where a face goes: the middle of the world. Counted in cells of the clock.
 function placed(face, gridW, gridH) {
     return face ? {
-        x: Math.floor((gridW - face.w) / 2), y: Math.floor((gridH - face.h) / 2),
-        w: face.w, h: face.h, face: face
+        x: Math.floor((gridW / face.pitch - face.w) / 2), y: Math.floor((gridH / face.pitch - face.h) / 2),
+        w: face.w, h: face.h, pitch: face.pitch, face: face
     } : null;
+}
+
+// The smallest area that holds both of these, either of which may be null.
+function around(a, b) {
+    if (!a || !b) {
+        return a || b;
+    }
+    var x = Math.min(a.x, b.x);
+    var y = Math.min(a.y, b.y);
+    return {
+        x: x, y: y, pitch: a.pitch,
+        w: Math.max(a.x + a.w, b.x + b.w) - x, h: Math.max(a.y + a.h, b.y + b.h) - y
+    };
+}
+
+// The living cells to keep free for an area. A woven border hides what it lies on, so life
+// may reach under it and leaves no gap beside it. Without a border, a cell half hidden would
+// look cut off, so every cell the area touches stays free.
+function covered(area, woven) {
+    // Thirds and the like are not exact.
+    var low = woven ? function (v) { return Math.ceil(v - 0.001); } : function (v) { return Math.floor(v + 0.001); };
+    var high = woven ? function (v) { return Math.floor(v + 0.001); } : function (v) { return Math.ceil(v - 0.001); };
+    var x = low(area.x * area.pitch);
+    var y = low(area.y * area.pitch);
+    return {
+        x: x, y: y,
+        w: Math.max(0, high((area.x + area.w) * area.pitch) - x),
+        h: Math.max(0, high((area.y + area.h) * area.pitch) - y)
+    };
+}
+
+// How the cells of one time walk to the next. Both are areas from placed(). Cells that both
+// times share stay where they are. Every other one goes to the nearest free spot of the digit
+// in the same place; where the numbers differ, cells split up or join. Null if the two are
+// drawn too differently.
+function walk(before, after) {
+    if (!before || !after || before.pitch !== after.pitch || before.face.index !== after.face.index
+        || before.face.woven !== after.face.woven) {
+        return null;
+    }
+    var steps = [];
+    function add(a, b, still) {
+        // Neighbors set off at different moments.
+        steps.push({ a: a, b: b, still: still, wait: ((a.x * 7 + a.y * 13 + b.x * 5) % 11) / 11 });
+    }
+    function inWorld(area) {
+        return area.face.ink.map(function (cell) {
+            return { x: area.x + cell.x, y: area.y + cell.y, role: cell.role, place: cell.place };
+        });
+    }
+    var old = inWorld(before);
+    var next = inWorld(after);
+    var places = {};
+    old.concat(next).forEach(function (cell) { places[cell.place] = true; });
+
+    function nearest(cell, others) {
+        var best = null;
+        var least = Infinity;
+        others.forEach(function (other) {
+            var d = (cell.x - other.x) * (cell.x - other.x) + (cell.y - other.y) * (cell.y - other.y);
+            if (d < least) {
+                least = d;
+                best = other;
+            }
+        });
+        return best;
+    }
+
+    for (var place in places) {
+        var from = old.filter(function (cell) { return String(cell.place) === place; });
+        var to = next.filter(function (cell) { return String(cell.place) === place; });
+        var spots = {};
+        from.forEach(function (cell) { spots[cell.x + "," + cell.y] = cell; });
+        var stay = {};
+        var goals = to.filter(function (cell) {
+            var same = spots[cell.x + "," + cell.y];
+            if (same) {
+                stay[cell.x + "," + cell.y] = true;
+                add(same, cell, true);
+            }
+            return !same;
+        });
+        var movers = from.filter(function (cell) { return !stay[cell.x + "," + cell.y]; });
+        var pairs = [];
+        movers.forEach(function (cell, i) {
+            goals.forEach(function (goal, k) {
+                pairs.push([(cell.x - goal.x) * (cell.x - goal.x) + (cell.y - goal.y) * (cell.y - goal.y), i, k]);
+            });
+        });
+        pairs.sort(function (p, q) { return p[0] - q[0]; });
+        var gone = {};
+        var filled = {};
+        pairs.forEach(function (pair) {
+            if (!gone[pair[1]] && !filled[pair[2]]) {
+                gone[pair[1]] = filled[pair[2]] = true;
+                add(movers[pair[1]], goals[pair[2]], false);
+            }
+        });
+        movers.forEach(function (cell, i) {
+            if (!gone[i]) {
+                add(cell, nearest(cell, to.length ? to : next), false);
+            }
+        });
+        goals.forEach(function (goal, k) {
+            if (!filled[k]) {
+                add(nearest(goal, from.length ? from : old), goal, false);
+            }
+        });
+    }
+    return { before: before, after: after, steps: steps };
+}
+
+// The clock on its way, `progress` from 0 to 1, as an area like those from placed().
+function onTheWay(plan, progress) {
+    function ease(t) {
+        t = Math.max(0, Math.min(1, t));
+        return t * t * (3 - 2 * t);
+    }
+    var a = plan.before;
+    var b = plan.after;
+    // The border moves first when the clock gets wider, last when it gets narrower.
+    var t = ease(b.w >= a.w ? progress * 2 : progress * 2 - 1);
+    var left = Math.round(a.x + (b.x - a.x) * t);
+    var right = Math.round(a.x + a.w + (b.x + b.w - a.x - a.w) * t);
+    var w = right - left;
+    var spots = {};
+    plan.steps.forEach(function (step) {
+        var gone = step.still ? 0 : ease((progress - 0.3 * step.wait) / 0.7);
+        var x = Math.round(step.a.x + (step.b.x - step.a.x) * gone) - left;
+        var y = Math.round(step.a.y + (step.b.y - step.a.y) * gone) - a.y;
+        if (x >= a.face.border && y >= 0 && x < w - a.face.border && y < a.h) {
+            spots[y * w + x] = { x: x, y: y, role: progress < 0.5 ? step.a.role : step.b.role };
+        }
+    });
+    var ink = Object.keys(spots).map(function (key) { return spots[key]; });
+    return { x: left, y: a.y, w: w, h: a.h, pitch: a.pitch,
+        face: { w: w, h: a.h, woven: a.face.woven, roles: paint(w, a.h, ink, a.face.border, a.face.teeth) } };
 }

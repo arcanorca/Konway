@@ -46,6 +46,7 @@ function stamp(world, points, left, top) {
         const x = (((points[i].x + left) % world.w) + world.w) % world.w;
         const y = (((points[i].y + top) % world.h) + world.h) % world.h;
         world.cells[y * world.w + x] = 1;
+        world.age[y * world.w + x] = 0;
     }
 }
 

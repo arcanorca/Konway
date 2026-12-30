@@ -8,8 +8,36 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
+msgid "Family colors"
+msgstr "家族颜色"
+
+msgid "Click a color, or type its hex code."
+msgstr "点击颜色，或输入其十六进制代码。"
+
+msgid "The three families take colors that fit the look."
+msgstr "三个家族使用与外观相配的颜色。"
+
+msgid "Family %1"
+msgstr "家族 %1"
+
+msgid "Automatic"
+msgstr "自动"
+
+msgid "Custom"
+msgstr "自定义"
+
 msgid "Konway needs hardware-accelerated graphics (OpenGL or Vulkan), but Plasma is using software rendering on this system."
 msgstr "Konway 需要硬件加速图形（OpenGL 或 Vulkan），但此系统上的 Plasma 正在使用软件渲染。"
+
+msgctxt "palette that follows the colors of the desktop"
+msgid "System"
+msgstr "系统"
+
+msgid "Show All %1 Palettes"
+msgstr "显示全部 %1 个配色方案"
+
+msgid "Show Fewer"
+msgstr "收起"
 
 msgid "Hide Live Preview"
 msgstr "隐藏实时预览"
@@ -30,12 +58,12 @@ msgid "Look"
 msgstr "外观"
 
 msgctxt "@title:tab"
-msgid "Life"
-msgstr "生命"
-
-msgctxt "@title:tab"
 msgid "Rules"
 msgstr "规则"
+
+msgctxt "@title:tab"
+msgid "Life"
+msgstr "生命"
 
 msgctxt "@title:tab"
 msgid "Comfort"
@@ -141,6 +169,16 @@ msgctxt "speed"
 msgid "Fast"
 msgstr "快"
 
+msgid "Slower than one step per second"
+msgstr "慢于每秒一步"
+
+msgid "Time between steps"
+msgstr "每步间隔"
+
+msgctxt "seconds"
+msgid "%1 s"
+msgstr "%1 秒"
+
 msgid "Keeping the world alive"
 msgstr "让世界保持活力"
 
@@ -181,10 +219,6 @@ msgstr "任意位置"
 
 msgid "Check every"
 msgstr "检查间隔"
-
-msgctxt "seconds"
-msgid "%1 s"
-msgstr "%1 秒"
 
 msgid "Refill below"
 msgstr "低于此值时补充"
@@ -319,6 +353,22 @@ msgctxt "undyed light wool"
 msgid "Wool"
 msgstr "羊毛白"
 
+msgctxt "brown natural dye"
+msgid "Walnut"
+msgstr "胡桃"
+
+msgctxt "yellow natural dye"
+msgid "Saffron"
+msgstr "藏红花"
+
+msgctxt "green natural dye"
+msgid "Olive"
+msgstr "橄榄"
+
+msgctxt "color of wool"
+msgid "Turquoise"
+msgstr "绿松石"
+
 msgctxt "woven pattern"
 msgid "Diamonds"
 msgstr "菱形"
@@ -355,8 +405,26 @@ msgctxt "woven pattern"
 msgid "Plain"
 msgstr "素色"
 
+msgid "Ground"
+msgstr "底色"
+
 msgid "Look"
 msgstr "外观"
+
+msgid "Colors"
+msgstr "颜色"
+
+msgid "Your own colors"
+msgstr "自定义颜色"
+
+msgid "Empty"
+msgstr "空细胞"
+
+msgid "Living"
+msgstr "活细胞"
+
+msgid "Color %1"
+msgstr "颜色 %1"
 
 msgid "Color comes from"
 msgstr "颜色来自"
@@ -375,59 +443,11 @@ msgctxt "color comes from"
 msgid "Family"
 msgstr "家族"
 
-msgid "Dye"
-msgstr "染料"
-
-msgid "The natural dye that sets the ground and yarn colors."
-msgstr "决定底色和纱线颜色的天然染料。"
-
 msgid "Pattern"
 msgstr "图案"
 
 msgid "The motif woven into the ground. It stays still while the cells live on top of it."
 msgstr "织在底色里的图案。它静止不动，细胞在它上面生活。"
-
-msgid "Smooth changes"
-msgstr "平滑变化"
-
-msgid "Cells grow and fade instead of switching at once. Turn it off to save power."
-msgstr "细胞会逐渐生长和淡出，而不是瞬间切换。关闭可节省电量。"
-
-msgid "Colors"
-msgstr "颜色"
-
-msgid "Show All %1 Palettes"
-msgstr "显示全部 %1 个配色方案"
-
-msgid "Show Fewer"
-msgstr "收起"
-
-msgid "Your own colors"
-msgstr "自定义颜色"
-
-msgid "Change any of the three to make your own palette."
-msgstr "更改三种颜色中的任意一种，即可创建自己的配色方案。"
-
-msgid "You are using your own palette."
-msgstr "您正在使用自己的配色方案。"
-
-msgid "Color of living cells"
-msgstr "活细胞的颜色"
-
-msgid "Living"
-msgstr "活细胞"
-
-msgid "Color of empty cells"
-msgstr "空细胞的颜色"
-
-msgid "Empty"
-msgstr "空细胞"
-
-msgid "Color behind the cells"
-msgstr "细胞后面的颜色"
-
-msgid "Ground"
-msgstr "底色"
 
 msgid "Cells"
 msgstr "细胞"
@@ -475,6 +495,12 @@ msgid "%1 step"
 msgid_plural "%1 steps"
 msgstr[0] "%1 步"
 
+msgid "Smooth changes"
+msgstr "平滑变化"
+
+msgid "Cells grow and fade instead of switching at once. Turn it off to save power."
+msgstr "细胞会逐渐生长和淡出，而不是瞬间切换。关闭可节省电量。"
+
 msgid "Off"
 msgstr "关"
 
@@ -514,8 +540,8 @@ msgstr "主要是飘过的滑翔机，而不是突然出现的群体。"
 msgid "Dim in the evening"
 msgstr "夜间变暗"
 
-msgid "Darkens the wallpaper during the hours you choose."
-msgstr "在您选择的时段内调暗壁纸。"
+msgid "Darkens the wallpaper during the hours you choose. The change is gradual and takes 45 minutes."
+msgstr "在您选择的时段内调暗壁纸。变化是渐进的，需要 45 分钟。"
 
 msgid "How dark"
 msgstr "变暗程度"
@@ -549,12 +575,6 @@ msgstr "对比度"
 
 msgid "Color strength"
 msgstr "色彩浓度"
-
-msgid "Slow it down further"
-msgstr "进一步减速"
-
-msgid "Share of normal speed"
-msgstr "正常速度的比例"
 
 msgid "Slow and soft, with large cells. For a calm background."
 msgstr "缓慢柔和，细胞较大。适合作为平静的背景。"
@@ -682,18 +702,6 @@ msgctxt "multiplier"
 msgid "%1×"
 msgstr "%1×"
 
-msgid "Wake up only as often as needed"
-msgstr "仅在需要时唤醒"
-
-msgid "Matches Konway's internal timer to the speed you chose. Best left on."
-msgstr "使 Konway 的内部定时器与您选择的速度一致。建议保持开启。"
-
-msgid "Timer rate"
-msgstr "定时器频率"
-
-msgid "How many times per second Konway checks whether a step is due."
-msgstr "Konway 每秒检查多少次是否该走下一步。"
-
 msgid "Show technical details on the desktop"
 msgstr "在桌面上显示技术细节"
 
@@ -815,6 +823,20 @@ msgstr "被猎手碰到的细胞会加入它们的家族。"
 msgid "New cells on the border between two families join the hunters."
 msgstr "在两个家族交界处诞生的新细胞会加入猎手一方。"
 
+msgid "Choose a rule"
+msgstr "选择规则"
+
+msgctxt "%1 is the name of a rule"
+msgid "%1 in words"
+msgstr "%1：文字说明"
+
+msgid "Your own rule in words"
+msgstr "您的规则：文字说明"
+
+msgctxt "%1 is a sentence about how a rule behaves"
+msgid "What to expect: %1"
+msgstr "预期效果：%1"
+
 msgid "How the world works"
 msgstr "世界如何运转"
 
@@ -838,20 +860,6 @@ msgstr "太孤单或太拥挤，细胞就会死亡。"
 
 msgid "In every step, each cell counts how many of the 8 cells around it are alive. A rule is simply a list of which numbers mean birth and which mean staying alive. The pictures show Classic Life."
 msgstr "在每一步中，每个细胞都会数一数周围 8 个细胞中有多少个活着。规则只是一份清单，列出哪些数字代表诞生，哪些数字代表存活。图片展示的是经典生命。"
-
-msgid "Choose a rule"
-msgstr "选择规则"
-
-msgctxt "%1 is the name of a rule"
-msgid "%1 in words"
-msgstr "%1：文字说明"
-
-msgid "Your own rule in words"
-msgstr "您的规则：文字说明"
-
-msgctxt "%1 is a sentence about how a rule behaves"
-msgid "What to expect: %1"
-msgstr "预期效果：%1"
 
 msgid "Make your own rule"
 msgstr "创建自己的规则"

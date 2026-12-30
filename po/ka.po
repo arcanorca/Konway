@@ -8,8 +8,36 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
+msgid "Family colors"
+msgstr "ოჯახების ფერები"
+
+msgid "Click a color, or type its hex code."
+msgstr "დააწკაპუნეთ ფერზე ან აკრიფეთ მისი თექვსმეტობითი კოდი."
+
+msgid "The three families take colors that fit the look."
+msgstr "სამი ოჯახი იღებს ფერებს, რომლებიც იერსახეს შეეფერება."
+
+msgid "Family %1"
+msgstr "ოჯახი %1"
+
+msgid "Automatic"
+msgstr "ავტომატური"
+
+msgid "Custom"
+msgstr "საკუთარი"
+
 msgid "Konway needs hardware-accelerated graphics (OpenGL or Vulkan), but Plasma is using software rendering on this system."
 msgstr "Konway-ს სჭირდება აპარატურულად აჩქარებული გრაფიკა (OpenGL ან Vulkan), მაგრამ Plasma ამ სისტემაზე პროგრამულ რენდერს იყენებს."
+
+msgctxt "palette that follows the colors of the desktop"
+msgid "System"
+msgstr "სისტემა"
+
+msgid "Show All %1 Palettes"
+msgstr "ყველა პალიტრის ჩვენება (%1)"
+
+msgid "Show Fewer"
+msgstr "ნაკლების ჩვენება"
 
 msgid "Hide Live Preview"
 msgstr "ესკიზის დამალვა"
@@ -30,12 +58,12 @@ msgid "Look"
 msgstr "იერსახე"
 
 msgctxt "@title:tab"
-msgid "Life"
-msgstr "სიცოცხლე"
-
-msgctxt "@title:tab"
 msgid "Rules"
 msgstr "წესები"
+
+msgctxt "@title:tab"
+msgid "Life"
+msgstr "სიცოცხლე"
 
 msgctxt "@title:tab"
 msgid "Comfort"
@@ -141,6 +169,16 @@ msgctxt "speed"
 msgid "Fast"
 msgstr "სწრაფად"
 
+msgid "Slower than one step per second"
+msgstr "წამში ერთ ნაბიჯზე ნელა"
+
+msgid "Time between steps"
+msgstr "დრო ნაბიჯებს შორის"
+
+msgctxt "seconds"
+msgid "%1 s"
+msgstr "%1 წმ"
+
 msgid "Keeping the world alive"
 msgstr "სამყაროს სიცოცხლის შენარჩუნება"
 
@@ -181,10 +219,6 @@ msgstr "ყველგან"
 
 msgid "Check every"
 msgstr "შემოწმება ყოველ"
-
-msgctxt "seconds"
-msgid "%1 s"
-msgstr "%1 წმ"
 
 msgid "Refill below"
 msgstr "შევსება, თუ ნაკლებია"
@@ -319,6 +353,22 @@ msgctxt "undyed light wool"
 msgid "Wool"
 msgstr "მატყლი"
 
+msgctxt "brown natural dye"
+msgid "Walnut"
+msgstr "კაკალი"
+
+msgctxt "yellow natural dye"
+msgid "Saffron"
+msgstr "ზაფრანა"
+
+msgctxt "green natural dye"
+msgid "Olive"
+msgstr "ზეთისხილი"
+
+msgctxt "color of wool"
+msgid "Turquoise"
+msgstr "ფირუზი"
+
 msgctxt "woven pattern"
 msgid "Diamonds"
 msgstr "რომბები"
@@ -355,8 +405,26 @@ msgctxt "woven pattern"
 msgid "Plain"
 msgstr "უბრალო"
 
+msgid "Ground"
+msgstr "ფონი"
+
 msgid "Look"
 msgstr "იერსახე"
+
+msgid "Colors"
+msgstr "ფერები"
+
+msgid "Your own colors"
+msgstr "თქვენი საკუთარი ფერები"
+
+msgid "Empty"
+msgstr "ცარიელი"
+
+msgid "Living"
+msgstr "ცოცხალი"
+
+msgid "Color %1"
+msgstr "ფერი %1"
 
 msgid "Color comes from"
 msgstr "ფერის წყარო"
@@ -375,59 +443,11 @@ msgctxt "color comes from"
 msgid "Family"
 msgstr "ოჯახი"
 
-msgid "Dye"
-msgstr "საღებავი"
-
-msgid "The natural dye that sets the ground and yarn colors."
-msgstr "ბუნებრივი საღებავი, რომელიც ფონისა და ძაფების ფერებს განსაზღვრავს."
-
 msgid "Pattern"
 msgstr "ორნამენტი"
 
 msgid "The motif woven into the ground. It stays still while the cells live on top of it."
 msgstr "ფონში ჩაქსოვილი მოტივი. ის უძრავია, უჯრედები კი მის ზემოდან ცხოვრობენ."
-
-msgid "Smooth changes"
-msgstr "რბილი ცვლილებები"
-
-msgid "Cells grow and fade instead of switching at once. Turn it off to save power."
-msgstr "უჯრედები იზრდება და ხუნდება, ნაცვლად ერთბაშად შეცვლისა. ენერგიის დასაზოგად გამორთეთ."
-
-msgid "Colors"
-msgstr "ფერები"
-
-msgid "Show All %1 Palettes"
-msgstr "ყველა პალიტრის ჩვენება (%1)"
-
-msgid "Show Fewer"
-msgstr "ნაკლების ჩვენება"
-
-msgid "Your own colors"
-msgstr "თქვენი საკუთარი ფერები"
-
-msgid "Change any of the three to make your own palette."
-msgstr "შეცვალეთ სამიდან ნებისმიერი და შექმენით საკუთარი პალიტრა."
-
-msgid "You are using your own palette."
-msgstr "საკუთარ პალიტრას იყენებთ."
-
-msgid "Color of living cells"
-msgstr "ცოცხალი უჯრედების ფერი"
-
-msgid "Living"
-msgstr "ცოცხალი"
-
-msgid "Color of empty cells"
-msgstr "ცარიელი უჯრედების ფერი"
-
-msgid "Empty"
-msgstr "ცარიელი"
-
-msgid "Color behind the cells"
-msgstr "ფერი უჯრედების უკან"
-
-msgid "Ground"
-msgstr "ფონი"
 
 msgid "Cells"
 msgstr "უჯრედები"
@@ -476,6 +496,12 @@ msgid_plural "%1 steps"
 msgstr[0] "%1 ნაბიჯი"
 msgstr[1] "%1 ნაბიჯი"
 
+msgid "Smooth changes"
+msgstr "რბილი ცვლილებები"
+
+msgid "Cells grow and fade instead of switching at once. Turn it off to save power."
+msgstr "უჯრედები იზრდება და ხუნდება, ნაცვლად ერთბაშად შეცვლისა. ენერგიის დასაზოგად გამორთეთ."
+
 msgid "Off"
 msgstr "გამორთული"
 
@@ -515,8 +541,8 @@ msgstr "ძირითადად მოლივლივე პლანე�
 msgid "Dim in the evening"
 msgstr "საღამოობით ჩაბნელება"
 
-msgid "Darkens the wallpaper during the hours you choose."
-msgstr "აბნელებს ფონის სურათს თქვენს მიერ არჩეულ საათებში."
+msgid "Darkens the wallpaper during the hours you choose. The change is gradual and takes 45 minutes."
+msgstr "აბნელებს ფონის სურათს თქვენს მიერ არჩეულ საათებში. ცვლილება თანდათანობითია და 45 წუთს გრძელდება."
 
 msgid "How dark"
 msgstr "რამდენად ბნელი"
@@ -550,12 +576,6 @@ msgstr "კონტრასტი"
 
 msgid "Color strength"
 msgstr "ფერის სიმძლავრე"
-
-msgid "Slow it down further"
-msgstr "კიდევ უფრო შენელება"
-
-msgid "Share of normal speed"
-msgstr "ჩვეულებრივი სიჩქარის წილი"
 
 msgid "Slow and soft, with large cells. For a calm background."
 msgstr "ნელი და რბილი, დიდი უჯრედებით. მშვიდი ფონისთვის."
@@ -684,18 +704,6 @@ msgctxt "multiplier"
 msgid "%1×"
 msgstr "%1×"
 
-msgid "Wake up only as often as needed"
-msgstr "გაღვიძება მხოლოდ საჭიროებისას"
-
-msgid "Matches Konway's internal timer to the speed you chose. Best left on."
-msgstr "Konway-ის შიდა ტაიმერს არჩეულ სიჩქარეს უსადაგებს. სჯობს ჩართული დარჩეს."
-
-msgid "Timer rate"
-msgstr "ტაიმერის სიხშირე"
-
-msgid "How many times per second Konway checks whether a step is due."
-msgstr "წამში რამდენჯერ ამოწმებს Konway, დადგა თუ არა ნაბიჯის დრო."
-
 msgid "Show technical details on the desktop"
 msgstr "ტექნიკური დეტალების ჩვენება სამუშაო მაგიდაზე"
 
@@ -817,6 +825,20 @@ msgstr "უჯრედი, რომელსაც მონადირეე
 msgid "New cells on the border between two families join the hunters."
 msgstr "ორი ოჯახის საზღვარზე დაბადებული უჯრედები მონადირეებს უერთდება."
 
+msgid "Choose a rule"
+msgstr "აირჩიეთ წესი"
+
+msgctxt "%1 is the name of a rule"
+msgid "%1 in words"
+msgstr "%1 სიტყვებით"
+
+msgid "Your own rule in words"
+msgstr "თქვენი წესი სიტყვებით"
+
+msgctxt "%1 is a sentence about how a rule behaves"
+msgid "What to expect: %1"
+msgstr "რას უნდა ელოდოთ: %1"
+
 msgid "How the world works"
 msgstr "როგორ მუშაობს სამყარო"
 
@@ -840,20 +862,6 @@ msgstr "ძალიან მარტო ან ძალიან შევ�
 
 msgid "In every step, each cell counts how many of the 8 cells around it are alive. A rule is simply a list of which numbers mean birth and which mean staying alive. The pictures show Classic Life."
 msgstr "ყოველ ნაბიჯზე ყველა უჯრედი ითვლის, მის გარშემო მყოფი 8 უჯრედიდან რამდენია ცოცხალი. წესი უბრალოდ სიაა: რომელი რიცხვები ნიშნავს დაბადებას და რომელი გადარჩენას. სურათებზე კლასიკური სიცოცხლეა."
-
-msgid "Choose a rule"
-msgstr "აირჩიეთ წესი"
-
-msgctxt "%1 is the name of a rule"
-msgid "%1 in words"
-msgstr "%1 სიტყვებით"
-
-msgid "Your own rule in words"
-msgstr "თქვენი წესი სიტყვებით"
-
-msgctxt "%1 is a sentence about how a rule behaves"
-msgid "What to expect: %1"
-msgstr "რას უნდა ელოდოთ: %1"
 
 msgid "Make your own rule"
 msgstr "შექმენით საკუთარი წესი"

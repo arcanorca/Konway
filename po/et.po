@@ -8,8 +8,36 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
+msgid "Family colors"
+msgstr "Perede värvid"
+
+msgid "Click a color, or type its hex code."
+msgstr "Klõpsa värvil või kirjuta selle kuueteistkümnendkood."
+
+msgid "The three families take colors that fit the look."
+msgstr "Kolm peret saavad värvid, mis sobivad välimusega."
+
+msgid "Family %1"
+msgstr "Pere %1"
+
+msgid "Automatic"
+msgstr "Automaatne"
+
+msgid "Custom"
+msgstr "Kohandatud"
+
 msgid "Konway needs hardware-accelerated graphics (OpenGL or Vulkan), but Plasma is using software rendering on this system."
 msgstr "Konway vajab riistvaraliselt kiirendatud graafikat (OpenGL või Vulkan), aga Plasma kasutab selles süsteemis tarkvaralist renderdamist."
+
+msgctxt "palette that follows the colors of the desktop"
+msgid "System"
+msgstr "Süsteem"
+
+msgid "Show All %1 Palettes"
+msgstr "Näita kõiki %1 paletti"
+
+msgid "Show Fewer"
+msgstr "Näita vähem"
 
 msgid "Hide Live Preview"
 msgstr "Peida eelvaatlus"
@@ -30,12 +58,12 @@ msgid "Look"
 msgstr "Välimus"
 
 msgctxt "@title:tab"
-msgid "Life"
-msgstr "Elu"
-
-msgctxt "@title:tab"
 msgid "Rules"
 msgstr "Reeglid"
+
+msgctxt "@title:tab"
+msgid "Life"
+msgstr "Elu"
 
 msgctxt "@title:tab"
 msgid "Comfort"
@@ -141,6 +169,16 @@ msgctxt "speed"
 msgid "Fast"
 msgstr "Kiire"
 
+msgid "Slower than one step per second"
+msgstr "Aeglasemalt kui üks samm sekundis"
+
+msgid "Time between steps"
+msgstr "Sammude vahe"
+
+msgctxt "seconds"
+msgid "%1 s"
+msgstr "%1 s"
+
 msgid "Keeping the world alive"
 msgstr "Maailma elus hoidmine"
 
@@ -181,10 +219,6 @@ msgstr "Kõikjale"
 
 msgid "Check every"
 msgstr "Kontrolli iga"
-
-msgctxt "seconds"
-msgid "%1 s"
-msgstr "%1 s"
 
 msgid "Refill below"
 msgstr "Täida, kui alla"
@@ -319,6 +353,22 @@ msgctxt "undyed light wool"
 msgid "Wool"
 msgstr "Vill"
 
+msgctxt "brown natural dye"
+msgid "Walnut"
+msgstr "Pähkel"
+
+msgctxt "yellow natural dye"
+msgid "Saffron"
+msgstr "Safran"
+
+msgctxt "green natural dye"
+msgid "Olive"
+msgstr "Oliiv"
+
+msgctxt "color of wool"
+msgid "Turquoise"
+msgstr "Türkiis"
+
 msgctxt "woven pattern"
 msgid "Diamonds"
 msgstr "Rombid"
@@ -355,8 +405,26 @@ msgctxt "woven pattern"
 msgid "Plain"
 msgstr "Ühevärviline"
 
+msgid "Ground"
+msgstr "Põhi"
+
 msgid "Look"
 msgstr "Välimus"
+
+msgid "Colors"
+msgstr "Värvid"
+
+msgid "Your own colors"
+msgstr "Sinu enda värvid"
+
+msgid "Empty"
+msgstr "Tühi"
+
+msgid "Living"
+msgstr "Elus"
+
+msgid "Color %1"
+msgstr "Värv %1"
 
 msgid "Color comes from"
 msgstr "Värvi allikas"
@@ -375,59 +443,11 @@ msgctxt "color comes from"
 msgid "Family"
 msgstr "Pere"
 
-msgid "Dye"
-msgstr "Värvaine"
-
-msgid "The natural dye that sets the ground and yarn colors."
-msgstr "Looduslik värvaine, mis määrab põhja ja lõngade värvid."
-
 msgid "Pattern"
 msgstr "Muster"
 
 msgid "The motif woven into the ground. It stays still while the cells live on top of it."
 msgstr "Põhja kootud motiiv. See püsib paigal, rakud elavad selle peal."
-
-msgid "Smooth changes"
-msgstr "Sujuvad muutused"
-
-msgid "Cells grow and fade instead of switching at once. Turn it off to save power."
-msgstr "Rakud kasvavad ja hajuvad, selle asemel et korraga vahetuda. Energia säästmiseks lülita välja."
-
-msgid "Colors"
-msgstr "Värvid"
-
-msgid "Show All %1 Palettes"
-msgstr "Näita kõiki %1 paletti"
-
-msgid "Show Fewer"
-msgstr "Näita vähem"
-
-msgid "Your own colors"
-msgstr "Sinu enda värvid"
-
-msgid "Change any of the three to make your own palette."
-msgstr "Muuda mõnda kolmest ja loo oma palett."
-
-msgid "You are using your own palette."
-msgstr "Sa kasutad oma paletti."
-
-msgid "Color of living cells"
-msgstr "Elusate rakkude värv"
-
-msgid "Living"
-msgstr "Elus"
-
-msgid "Color of empty cells"
-msgstr "Tühjade rakkude värv"
-
-msgid "Empty"
-msgstr "Tühi"
-
-msgid "Color behind the cells"
-msgstr "Rakkude taga olev värv"
-
-msgid "Ground"
-msgstr "Põhi"
 
 msgid "Cells"
 msgstr "Rakud"
@@ -476,6 +496,12 @@ msgid_plural "%1 steps"
 msgstr[0] "%1 samm"
 msgstr[1] "%1 sammu"
 
+msgid "Smooth changes"
+msgstr "Sujuvad muutused"
+
+msgid "Cells grow and fade instead of switching at once. Turn it off to save power."
+msgstr "Rakud kasvavad ja hajuvad, selle asemel et korraga vahetuda. Energia säästmiseks lülita välja."
+
 msgid "Off"
 msgstr "Väljas"
 
@@ -515,8 +541,8 @@ msgstr "Enamasti triivivad liuglejad äkiliste rahvahulkade asemel."
 msgid "Dim in the evening"
 msgstr "Õhtul tuhmimaks"
 
-msgid "Darkens the wallpaper during the hours you choose."
-msgstr "Muudab taustapildi valitud tundidel tumedamaks."
+msgid "Darkens the wallpaper during the hours you choose. The change is gradual and takes 45 minutes."
+msgstr "Muudab taustapildi valitud tundidel tumedamaks. Muutus on sujuv ja kestab 45 minutit."
 
 msgid "How dark"
 msgstr "Kui tume"
@@ -550,12 +576,6 @@ msgstr "Kontrast"
 
 msgid "Color strength"
 msgstr "Värvide tugevus"
-
-msgid "Slow it down further"
-msgstr "Aeglusta veelgi"
-
-msgid "Share of normal speed"
-msgstr "Osa tavalisest kiirusest"
 
 msgid "Slow and soft, with large cells. For a calm background."
 msgstr "Aeglane ja pehme, suurte rakkudega. Rahulikuks taustaks."
@@ -684,18 +704,6 @@ msgctxt "multiplier"
 msgid "%1×"
 msgstr "%1×"
 
-msgid "Wake up only as often as needed"
-msgstr "Ärka ainult nii sageli kui vaja"
-
-msgid "Matches Konway's internal timer to the speed you chose. Best left on."
-msgstr "Sobitab Konway sisemise taimeri valitud kiirusega. Parem jätta sisse lülitatuks."
-
-msgid "Timer rate"
-msgstr "Taimeri sagedus"
-
-msgid "How many times per second Konway checks whether a step is due."
-msgstr "Mitu korda sekundis Konway kontrollib, kas on aeg sammu astuda."
-
 msgid "Show technical details on the desktop"
 msgstr "Näita töölaual tehnilisi üksikasju"
 
@@ -817,6 +825,20 @@ msgstr "Küttide puudutatud rakk liitub nende perega."
 msgid "New cells on the border between two families join the hunters."
 msgstr "Kahe pere piiril sündivad uued rakud liituvad küttidega."
 
+msgid "Choose a rule"
+msgstr "Vali reegel"
+
+msgctxt "%1 is the name of a rule"
+msgid "%1 in words"
+msgstr "%1 sõnadega"
+
+msgid "Your own rule in words"
+msgstr "Sinu enda reegel sõnadega"
+
+msgctxt "%1 is a sentence about how a rule behaves"
+msgid "What to expect: %1"
+msgstr "Mida oodata: %1"
+
 msgid "How the world works"
 msgstr "Kuidas maailm toimib"
 
@@ -840,20 +862,6 @@ msgstr "Liiga üksi või liiga kitsas, ja rakk sureb."
 
 msgid "In every step, each cell counts how many of the 8 cells around it are alive. A rule is simply a list of which numbers mean birth and which mean staying alive. The pictures show Classic Life."
 msgstr "Igal sammul loeb iga rakk, mitu teda ümbritsevast 8 rakust on elus. Reegel on lihtsalt loend sellest, millised arvud tähendavad sündi ja millised ellujäämist. Pildid näitavad klassikalist elu."
-
-msgid "Choose a rule"
-msgstr "Vali reegel"
-
-msgctxt "%1 is the name of a rule"
-msgid "%1 in words"
-msgstr "%1 sõnadega"
-
-msgid "Your own rule in words"
-msgstr "Sinu enda reegel sõnadega"
-
-msgctxt "%1 is a sentence about how a rule behaves"
-msgid "What to expect: %1"
-msgstr "Mida oodata: %1"
 
 msgid "Make your own rule"
 msgstr "Tee oma reegel"

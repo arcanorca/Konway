@@ -8,8 +8,36 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n == 1 ? 0 : n == 2 ? 1 : 2);\n"
 
+msgid "Family colors"
+msgstr "צבעי המשפחות"
+
+msgid "Click a color, or type its hex code."
+msgstr "לחצו על צבע או הקלידו את הקוד ההקסדצימלי שלו."
+
+msgid "The three families take colors that fit the look."
+msgstr "שלוש המשפחות מקבלות צבעים שמתאימים למראה."
+
+msgid "Family %1"
+msgstr "משפחה %1"
+
+msgid "Automatic"
+msgstr "אוטומטי"
+
+msgid "Custom"
+msgstr "מותאם אישית"
+
 msgid "Konway needs hardware-accelerated graphics (OpenGL or Vulkan), but Plasma is using software rendering on this system."
 msgstr "ל־Konway דרושה גרפיקה עם האצת חומרה (OpenGL או Vulkan), אבל פלזמה משתמשת בעיבוד תוכנה במערכת הזאת."
+
+msgctxt "palette that follows the colors of the desktop"
+msgid "System"
+msgstr "מערכת"
+
+msgid "Show All %1 Palettes"
+msgstr "הצגת כל %1 ערכות הצבעים"
+
+msgid "Show Fewer"
+msgstr "הצגת פחות"
 
 msgid "Hide Live Preview"
 msgstr "הסתרת התצוגה המקדימה"
@@ -30,12 +58,12 @@ msgid "Look"
 msgstr "מראה"
 
 msgctxt "@title:tab"
-msgid "Life"
-msgstr "חיים"
-
-msgctxt "@title:tab"
 msgid "Rules"
 msgstr "כללים"
+
+msgctxt "@title:tab"
+msgid "Life"
+msgstr "חיים"
 
 msgctxt "@title:tab"
 msgid "Comfort"
@@ -141,6 +169,16 @@ msgctxt "speed"
 msgid "Fast"
 msgstr "מהר"
 
+msgid "Slower than one step per second"
+msgstr "איטי יותר מצעד אחד בשנייה"
+
+msgid "Time between steps"
+msgstr "הזמן בין הצעדים"
+
+msgctxt "seconds"
+msgid "%1 s"
+msgstr "%1 שנ׳"
+
 msgid "Keeping the world alive"
 msgstr "שמירה על העולם בחיים"
 
@@ -181,10 +219,6 @@ msgstr "בכל מקום"
 
 msgid "Check every"
 msgstr "בדיקה כל"
-
-msgctxt "seconds"
-msgid "%1 s"
-msgstr "%1 שנ׳"
 
 msgid "Refill below"
 msgstr "מילוי מתחת ל־"
@@ -319,6 +353,22 @@ msgctxt "undyed light wool"
 msgid "Wool"
 msgstr "צמר"
 
+msgctxt "brown natural dye"
+msgid "Walnut"
+msgstr "אגוז"
+
+msgctxt "yellow natural dye"
+msgid "Saffron"
+msgstr "זעפרן"
+
+msgctxt "green natural dye"
+msgid "Olive"
+msgstr "זית"
+
+msgctxt "color of wool"
+msgid "Turquoise"
+msgstr "טורקיז"
+
 msgctxt "woven pattern"
 msgid "Diamonds"
 msgstr "מעוינים"
@@ -355,8 +405,26 @@ msgctxt "woven pattern"
 msgid "Plain"
 msgstr "חלק"
 
+msgid "Ground"
+msgstr "רקע"
+
 msgid "Look"
 msgstr "מראה"
+
+msgid "Colors"
+msgstr "צבעים"
+
+msgid "Your own colors"
+msgstr "צבעים משלך"
+
+msgid "Empty"
+msgstr "ריקים"
+
+msgid "Living"
+msgstr "חיים"
+
+msgid "Color %1"
+msgstr "צבע %1"
 
 msgid "Color comes from"
 msgstr "הצבע מגיע מ"
@@ -375,59 +443,11 @@ msgctxt "color comes from"
 msgid "Family"
 msgstr "המשפחה"
 
-msgid "Dye"
-msgstr "צבע אריגה"
-
-msgid "The natural dye that sets the ground and yarn colors."
-msgstr "הצבע הטבעי שקובע את צבעי הרקע והחוטים."
-
 msgid "Pattern"
 msgstr "דוגמה"
 
 msgid "The motif woven into the ground. It stays still while the cells live on top of it."
 msgstr "המוטיב הארוג ברקע. הוא נשאר במקומו, והתאים חיים מעליו."
-
-msgid "Smooth changes"
-msgstr "שינויים חלקים"
-
-msgid "Cells grow and fade instead of switching at once. Turn it off to save power."
-msgstr "התאים גדלים ודוהים במקום להתחלף בבת אחת. כדאי לכבות כדי לחסוך בחשמל."
-
-msgid "Colors"
-msgstr "צבעים"
-
-msgid "Show All %1 Palettes"
-msgstr "הצגת כל %1 ערכות הצבעים"
-
-msgid "Show Fewer"
-msgstr "הצגת פחות"
-
-msgid "Your own colors"
-msgstr "צבעים משלך"
-
-msgid "Change any of the three to make your own palette."
-msgstr "שינוי של אחד מהשלושה ייצור ערכת צבעים משלך."
-
-msgid "You are using your own palette."
-msgstr "ערכת הצבעים שלך בשימוש."
-
-msgid "Color of living cells"
-msgstr "צבע התאים החיים"
-
-msgid "Living"
-msgstr "חיים"
-
-msgid "Color of empty cells"
-msgstr "צבע התאים הריקים"
-
-msgid "Empty"
-msgstr "ריקים"
-
-msgid "Color behind the cells"
-msgstr "הצבע מאחורי התאים"
-
-msgid "Ground"
-msgstr "רקע"
 
 msgid "Cells"
 msgstr "תאים"
@@ -477,6 +497,12 @@ msgstr[0] "צעד %1"
 msgstr[1] "%1 צעדים"
 msgstr[2] "%1 צעדים"
 
+msgid "Smooth changes"
+msgstr "שינויים חלקים"
+
+msgid "Cells grow and fade instead of switching at once. Turn it off to save power."
+msgstr "התאים גדלים ודוהים במקום להתחלף בבת אחת. כדאי לכבות כדי לחסוך בחשמל."
+
 msgid "Off"
 msgstr "כבוי"
 
@@ -516,8 +542,8 @@ msgstr "בעיקר גלשנים נסחפים במקום המונים פתאומ�
 msgid "Dim in the evening"
 msgstr "עמעום בערב"
 
-msgid "Darkens the wallpaper during the hours you choose."
-msgstr "מכהה את הטפט בשעות שבחרת."
+msgid "Darkens the wallpaper during the hours you choose. The change is gradual and takes 45 minutes."
+msgstr "מכהה את הטפט בשעות שבחרת. השינוי הדרגתי ונמשך 45 דקות."
 
 msgid "How dark"
 msgstr "כמה כהה"
@@ -551,12 +577,6 @@ msgstr "ניגודיות"
 
 msgid "Color strength"
 msgstr "עוצמת הצבעים"
-
-msgid "Slow it down further"
-msgstr "להאט עוד יותר"
-
-msgid "Share of normal speed"
-msgstr "חלק מהמהירות הרגילה"
 
 msgid "Slow and soft, with large cells. For a calm background."
 msgstr "איטי ורך, עם תאים גדולים. לרקע רגוע."
@@ -686,18 +706,6 @@ msgctxt "multiplier"
 msgid "%1×"
 msgstr "%1×"
 
-msgid "Wake up only as often as needed"
-msgstr "להתעורר רק לפי הצורך"
-
-msgid "Matches Konway's internal timer to the speed you chose. Best left on."
-msgstr "מתאים את הקוצב הפנימי של Konway למהירות שבחרת. כדאי להשאיר פעיל."
-
-msgid "Timer rate"
-msgstr "קצב הקוצב"
-
-msgid "How many times per second Konway checks whether a step is due."
-msgstr "כמה פעמים בשנייה Konway בודק אם הגיע הזמן לצעד."
-
 msgid "Show technical details on the desktop"
 msgstr "הצגת פרטים טכניים על שולחן העבודה"
 
@@ -819,6 +827,20 @@ msgstr "תא שציידים נוגעים בו מצטרף למשפחה שלהם."
 msgid "New cells on the border between two families join the hunters."
 msgstr "תאים חדשים בגבול שבין שתי משפחות מצטרפים לציידים."
 
+msgid "Choose a rule"
+msgstr "בחירת כלל"
+
+msgctxt "%1 is the name of a rule"
+msgid "%1 in words"
+msgstr "%1 במילים"
+
+msgid "Your own rule in words"
+msgstr "הכלל שלך במילים"
+
+msgctxt "%1 is a sentence about how a rule behaves"
+msgid "What to expect: %1"
+msgstr "למה לצפות: %1"
+
 msgid "How the world works"
 msgstr "איך העולם עובד"
 
@@ -842,20 +864,6 @@ msgstr "בודד מדי או צפוף מדי, והוא מת."
 
 msgid "In every step, each cell counts how many of the 8 cells around it are alive. A rule is simply a list of which numbers mean birth and which mean staying alive. The pictures show Classic Life."
 msgstr "בכל צעד, כל תא סופר כמה מ־8 התאים שסביבו חיים. כלל הוא פשוט רשימה של המספרים שמשמעותם לידה והמספרים שמשמעותם הישרדות. התמונות מראות חיים קלאסיים."
-
-msgid "Choose a rule"
-msgstr "בחירת כלל"
-
-msgctxt "%1 is the name of a rule"
-msgid "%1 in words"
-msgstr "%1 במילים"
-
-msgid "Your own rule in words"
-msgstr "הכלל שלך במילים"
-
-msgctxt "%1 is a sentence about how a rule behaves"
-msgid "What to expect: %1"
-msgstr "למה לצפות: %1"
 
 msgid "Make your own rule"
 msgstr "יצירת כלל משלך"

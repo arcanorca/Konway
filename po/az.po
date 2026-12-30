@@ -8,8 +8,36 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
+msgid "Family colors"
+msgstr "Ailə rəngləri"
+
+msgid "Click a color, or type its hex code."
+msgstr "Rəngə klikləyin və ya onun onaltılıq kodunu yazın."
+
+msgid "The three families take colors that fit the look."
+msgstr "Üç ailə görünüşə uyğun rənglər alır."
+
+msgid "Family %1"
+msgstr "Ailə %1"
+
+msgid "Automatic"
+msgstr "Avtomatik"
+
+msgid "Custom"
+msgstr "Fərdi"
+
 msgid "Konway needs hardware-accelerated graphics (OpenGL or Vulkan), but Plasma is using software rendering on this system."
 msgstr "Konway aparat sürətləndirməli qrafika (OpenGL və ya Vulkan) tələb edir, lakin Plasma bu sistemdə proqram təsvirindən istifadə edir."
+
+msgctxt "palette that follows the colors of the desktop"
+msgid "System"
+msgstr "Sistem"
+
+msgid "Show All %1 Palettes"
+msgstr "%1 palitranın hamısını göstər"
+
+msgid "Show Fewer"
+msgstr "Daha az göstər"
 
 msgid "Hide Live Preview"
 msgstr "Önbaxışı gizlət"
@@ -30,12 +58,12 @@ msgid "Look"
 msgstr "Görünüş"
 
 msgctxt "@title:tab"
-msgid "Life"
-msgstr "Həyat"
-
-msgctxt "@title:tab"
 msgid "Rules"
 msgstr "Qaydalar"
+
+msgctxt "@title:tab"
+msgid "Life"
+msgstr "Həyat"
 
 msgctxt "@title:tab"
 msgid "Comfort"
@@ -141,6 +169,16 @@ msgctxt "speed"
 msgid "Fast"
 msgstr "Sürətli"
 
+msgid "Slower than one step per second"
+msgstr "Saniyədə bir addımdan yavaş"
+
+msgid "Time between steps"
+msgstr "Addımlar arasındakı vaxt"
+
+msgctxt "seconds"
+msgid "%1 s"
+msgstr "%1 san"
+
 msgid "Keeping the world alive"
 msgstr "Dünyanı canlı saxlamaq"
 
@@ -181,10 +219,6 @@ msgstr "İstənilən yer"
 
 msgid "Check every"
 msgstr "Yoxlama aralığı"
-
-msgctxt "seconds"
-msgid "%1 s"
-msgstr "%1 san"
 
 msgid "Refill below"
 msgstr "Bundan az olanda doldur"
@@ -319,6 +353,22 @@ msgctxt "undyed light wool"
 msgid "Wool"
 msgstr "Yun"
 
+msgctxt "brown natural dye"
+msgid "Walnut"
+msgstr "Qoz"
+
+msgctxt "yellow natural dye"
+msgid "Saffron"
+msgstr "Zəfəran"
+
+msgctxt "green natural dye"
+msgid "Olive"
+msgstr "Zeytun"
+
+msgctxt "color of wool"
+msgid "Turquoise"
+msgstr "Firuzəyi"
+
 msgctxt "woven pattern"
 msgid "Diamonds"
 msgstr "Romblar"
@@ -355,8 +405,26 @@ msgctxt "woven pattern"
 msgid "Plain"
 msgstr "Sadə"
 
+msgid "Ground"
+msgstr "Zəmin"
+
 msgid "Look"
 msgstr "Görünüş"
+
+msgid "Colors"
+msgstr "Rənglər"
+
+msgid "Your own colors"
+msgstr "Öz rəngləriniz"
+
+msgid "Empty"
+msgstr "Boş"
+
+msgid "Living"
+msgstr "Canlı"
+
+msgid "Color %1"
+msgstr "Rəng %1"
 
 msgid "Color comes from"
 msgstr "Rəngin mənbəyi"
@@ -375,59 +443,11 @@ msgctxt "color comes from"
 msgid "Family"
 msgstr "Ailə"
 
-msgid "Dye"
-msgstr "Boya"
-
-msgid "The natural dye that sets the ground and yarn colors."
-msgstr "Zəminin və ipliklərin rəngini müəyyən edən təbii boya."
-
 msgid "Pattern"
 msgstr "Naxış"
 
 msgid "The motif woven into the ground. It stays still while the cells live on top of it."
 msgstr "Zəminə toxunmuş motiv. O tərpənmir, hüceyrələr onun üstündə yaşayır."
-
-msgid "Smooth changes"
-msgstr "Yumşaq keçidlər"
-
-msgid "Cells grow and fade instead of switching at once. Turn it off to save power."
-msgstr "Hüceyrələr birdən dəyişmək əvəzinə böyüyüb solur. Enerjiyə qənaət üçün söndürün."
-
-msgid "Colors"
-msgstr "Rənglər"
-
-msgid "Show All %1 Palettes"
-msgstr "%1 palitranın hamısını göstər"
-
-msgid "Show Fewer"
-msgstr "Daha az göstər"
-
-msgid "Your own colors"
-msgstr "Öz rəngləriniz"
-
-msgid "Change any of the three to make your own palette."
-msgstr "Öz palitranızı yaratmaq üçün üçündən birini dəyişin."
-
-msgid "You are using your own palette."
-msgstr "Öz palitranızdan istifadə edirsiniz."
-
-msgid "Color of living cells"
-msgstr "Canlı hüceyrələrin rəngi"
-
-msgid "Living"
-msgstr "Canlı"
-
-msgid "Color of empty cells"
-msgstr "Boş hüceyrələrin rəngi"
-
-msgid "Empty"
-msgstr "Boş"
-
-msgid "Color behind the cells"
-msgstr "Hüceyrələrin arxasındakı rəng"
-
-msgid "Ground"
-msgstr "Zəmin"
 
 msgid "Cells"
 msgstr "Hüceyrələr"
@@ -476,6 +496,12 @@ msgid_plural "%1 steps"
 msgstr[0] "%1 addım"
 msgstr[1] "%1 addım"
 
+msgid "Smooth changes"
+msgstr "Yumşaq keçidlər"
+
+msgid "Cells grow and fade instead of switching at once. Turn it off to save power."
+msgstr "Hüceyrələr birdən dəyişmək əvəzinə böyüyüb solur. Enerjiyə qənaət üçün söndürün."
+
 msgid "Off"
 msgstr "Sönülü"
 
@@ -515,8 +541,8 @@ msgstr "Qəfil izdihamlar əvəzinə əsasən süzən planerlər."
 msgid "Dim in the evening"
 msgstr "Axşamlar qaralt"
 
-msgid "Darkens the wallpaper during the hours you choose."
-msgstr "Seçdiyiniz saatlarda divar kağızını qaraldır."
+msgid "Darkens the wallpaper during the hours you choose. The change is gradual and takes 45 minutes."
+msgstr "Seçdiyiniz saatlarda divar kağızını qaraldır. Dəyişiklik tədricən olur və 45 dəqiqə çəkir."
 
 msgid "How dark"
 msgstr "Nə qədər qaranlıq"
@@ -550,12 +576,6 @@ msgstr "Kontrast"
 
 msgid "Color strength"
 msgstr "Rəng gücü"
-
-msgid "Slow it down further"
-msgstr "Daha da yavaşlat"
-
-msgid "Share of normal speed"
-msgstr "Adi sürətin payı"
 
 msgid "Slow and soft, with large cells. For a calm background."
 msgstr "Böyük hüceyrələrlə yavaş və yumşaq. Sakit arxa fon üçün."
@@ -684,18 +704,6 @@ msgctxt "multiplier"
 msgid "%1×"
 msgstr "%1×"
 
-msgid "Wake up only as often as needed"
-msgstr "Yalnız lazım olanda oyan"
-
-msgid "Matches Konway's internal timer to the speed you chose. Best left on."
-msgstr "Konway-in daxili taymerini seçdiyiniz sürətə uyğunlaşdırır. Yanılı qalması yaxşıdır."
-
-msgid "Timer rate"
-msgstr "Taymerin tezliyi"
-
-msgid "How many times per second Konway checks whether a step is due."
-msgstr "Konway-in saniyədə neçə dəfə addım vaxtının çatdığını yoxlaması."
-
 msgid "Show technical details on the desktop"
 msgstr "İş masasında texniki təfərrüatları göstər"
 
@@ -817,6 +825,20 @@ msgstr "Ovçuların toxunduğu hüceyrə onların ailəsinə qoşulur."
 msgid "New cells on the border between two families join the hunters."
 msgstr "İki ailənin sərhədində doğulan hüceyrələr ovçulara qoşulur."
 
+msgid "Choose a rule"
+msgstr "Qayda seçin"
+
+msgctxt "%1 is the name of a rule"
+msgid "%1 in words"
+msgstr "Sözlə: %1"
+
+msgid "Your own rule in words"
+msgstr "Öz qaydanız sözlə"
+
+msgctxt "%1 is a sentence about how a rule behaves"
+msgid "What to expect: %1"
+msgstr "Nə gözləməli: %1"
+
 msgid "How the world works"
 msgstr "Dünya necə işləyir"
 
@@ -840,20 +862,6 @@ msgstr "Çox tənha və ya çox sıxlıqda olan hüceyrə ölür."
 
 msgid "In every step, each cell counts how many of the 8 cells around it are alive. A rule is simply a list of which numbers mean birth and which mean staying alive. The pictures show Classic Life."
 msgstr "Hər addımda hər hüceyrə ətrafındakı 8 hüceyrədən neçəsinin canlı olduğunu sayır. Qayda sadəcə hansı sayların doğum, hansıların sağ qalma demək olduğunu göstərən siyahıdır. Şəkillər Klassik həyatı göstərir."
-
-msgid "Choose a rule"
-msgstr "Qayda seçin"
-
-msgctxt "%1 is the name of a rule"
-msgid "%1 in words"
-msgstr "Sözlə: %1"
-
-msgid "Your own rule in words"
-msgstr "Öz qaydanız sözlə"
-
-msgctxt "%1 is a sentence about how a rule behaves"
-msgid "What to expect: %1"
-msgstr "Nə gözləməli: %1"
 
 msgid "Make your own rule"
 msgstr "Öz qaydanızı yaradın"

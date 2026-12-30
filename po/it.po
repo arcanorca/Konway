@@ -8,8 +8,36 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
+msgid "Family colors"
+msgstr "Colori delle famiglie"
+
+msgid "Click a color, or type its hex code."
+msgstr "Fai clic su un colore o scrivi il suo codice esadecimale."
+
+msgid "The three families take colors that fit the look."
+msgstr "Le tre famiglie prendono colori adatti all'aspetto."
+
+msgid "Family %1"
+msgstr "Famiglia %1"
+
+msgid "Automatic"
+msgstr "Automatico"
+
+msgid "Custom"
+msgstr "Personalizzato"
+
 msgid "Konway needs hardware-accelerated graphics (OpenGL or Vulkan), but Plasma is using software rendering on this system."
 msgstr "Konway richiede una grafica con accelerazione hardware (OpenGL o Vulkan), ma su questo sistema Plasma usa il rendering software."
+
+msgctxt "palette that follows the colors of the desktop"
+msgid "System"
+msgstr "Sistema"
+
+msgid "Show All %1 Palettes"
+msgstr "Mostra tutte le %1 tavolozze"
+
+msgid "Show Fewer"
+msgstr "Mostra meno"
 
 msgid "Hide Live Preview"
 msgstr "Nascondi anteprima"
@@ -30,12 +58,12 @@ msgid "Look"
 msgstr "Aspetto"
 
 msgctxt "@title:tab"
-msgid "Life"
-msgstr "Vita"
-
-msgctxt "@title:tab"
 msgid "Rules"
 msgstr "Regole"
+
+msgctxt "@title:tab"
+msgid "Life"
+msgstr "Vita"
 
 msgctxt "@title:tab"
 msgid "Comfort"
@@ -141,6 +169,16 @@ msgctxt "speed"
 msgid "Fast"
 msgstr "Veloce"
 
+msgid "Slower than one step per second"
+msgstr "Più lento di un passo al secondo"
+
+msgid "Time between steps"
+msgstr "Tempo tra i passi"
+
+msgctxt "seconds"
+msgid "%1 s"
+msgstr "%1 s"
+
 msgid "Keeping the world alive"
 msgstr "Tenere vivo il mondo"
 
@@ -181,10 +219,6 @@ msgstr "Ovunque"
 
 msgid "Check every"
 msgstr "Controlla ogni"
-
-msgctxt "seconds"
-msgid "%1 s"
-msgstr "%1 s"
 
 msgid "Refill below"
 msgstr "Ripopola sotto"
@@ -319,6 +353,22 @@ msgctxt "undyed light wool"
 msgid "Wool"
 msgstr "Lana"
 
+msgctxt "brown natural dye"
+msgid "Walnut"
+msgstr "Noce"
+
+msgctxt "yellow natural dye"
+msgid "Saffron"
+msgstr "Zafferano"
+
+msgctxt "green natural dye"
+msgid "Olive"
+msgstr "Oliva"
+
+msgctxt "color of wool"
+msgid "Turquoise"
+msgstr "Turchese"
+
 msgctxt "woven pattern"
 msgid "Diamonds"
 msgstr "Rombi"
@@ -355,8 +405,26 @@ msgctxt "woven pattern"
 msgid "Plain"
 msgstr "Liscio"
 
+msgid "Ground"
+msgstr "Sfondo"
+
 msgid "Look"
 msgstr "Aspetto"
+
+msgid "Colors"
+msgstr "Colori"
+
+msgid "Your own colors"
+msgstr "I tuoi colori"
+
+msgid "Empty"
+msgstr "Vuote"
+
+msgid "Living"
+msgstr "Vive"
+
+msgid "Color %1"
+msgstr "Colore %1"
 
 msgid "Color comes from"
 msgstr "Il colore viene da"
@@ -375,59 +443,11 @@ msgctxt "color comes from"
 msgid "Family"
 msgstr "Famiglia"
 
-msgid "Dye"
-msgstr "Tintura"
-
-msgid "The natural dye that sets the ground and yarn colors."
-msgstr "La tintura naturale che determina i colori dello sfondo e dei fili."
-
 msgid "Pattern"
 msgstr "Motivo"
 
 msgid "The motif woven into the ground. It stays still while the cells live on top of it."
 msgstr "Il motivo tessuto nel fondo. Resta fermo mentre le cellule ci vivono sopra."
-
-msgid "Smooth changes"
-msgstr "Cambiamenti graduali"
-
-msgid "Cells grow and fade instead of switching at once. Turn it off to save power."
-msgstr "Le cellule crescono e sfumano invece di cambiare di colpo. Disattiva per risparmiare energia."
-
-msgid "Colors"
-msgstr "Colori"
-
-msgid "Show All %1 Palettes"
-msgstr "Mostra tutte le %1 tavolozze"
-
-msgid "Show Fewer"
-msgstr "Mostra meno"
-
-msgid "Your own colors"
-msgstr "I tuoi colori"
-
-msgid "Change any of the three to make your own palette."
-msgstr "Cambia uno qualsiasi dei tre per creare la tua tavolozza."
-
-msgid "You are using your own palette."
-msgstr "Stai usando la tua tavolozza."
-
-msgid "Color of living cells"
-msgstr "Colore delle cellule vive"
-
-msgid "Living"
-msgstr "Vive"
-
-msgid "Color of empty cells"
-msgstr "Colore delle cellule vuote"
-
-msgid "Empty"
-msgstr "Vuote"
-
-msgid "Color behind the cells"
-msgstr "Colore dietro le cellule"
-
-msgid "Ground"
-msgstr "Sfondo"
 
 msgid "Cells"
 msgstr "Cellule"
@@ -476,6 +496,12 @@ msgid_plural "%1 steps"
 msgstr[0] "%1 passo"
 msgstr[1] "%1 passi"
 
+msgid "Smooth changes"
+msgstr "Cambiamenti graduali"
+
+msgid "Cells grow and fade instead of switching at once. Turn it off to save power."
+msgstr "Le cellule crescono e sfumano invece di cambiare di colpo. Disattiva per risparmiare energia."
+
 msgid "Off"
 msgstr "Disattivato"
 
@@ -515,8 +541,8 @@ msgstr "Soprattutto alianti alla deriva invece di folle improvvise."
 msgid "Dim in the evening"
 msgstr "Attenua di sera"
 
-msgid "Darkens the wallpaper during the hours you choose."
-msgstr "Scurisce lo sfondo nelle ore che scegli."
+msgid "Darkens the wallpaper during the hours you choose. The change is gradual and takes 45 minutes."
+msgstr "Scurisce lo sfondo nelle ore che scegli. Il cambiamento è graduale e dura 45 minuti."
 
 msgid "How dark"
 msgstr "Quanto scuro"
@@ -550,12 +576,6 @@ msgstr "Contrasto"
 
 msgid "Color strength"
 msgstr "Intensità dei colori"
-
-msgid "Slow it down further"
-msgstr "Rallenta ancora"
-
-msgid "Share of normal speed"
-msgstr "Quota della velocità normale"
 
 msgid "Slow and soft, with large cells. For a calm background."
 msgstr "Lento e morbido, con cellule grandi. Per uno sfondo tranquillo."
@@ -684,18 +704,6 @@ msgctxt "multiplier"
 msgid "%1×"
 msgstr "%1×"
 
-msgid "Wake up only as often as needed"
-msgstr "Risveglia solo quando serve"
-
-msgid "Matches Konway's internal timer to the speed you chose. Best left on."
-msgstr "Adatta il temporizzatore interno di Konway alla velocità scelta. Meglio lasciarlo attivo."
-
-msgid "Timer rate"
-msgstr "Frequenza del temporizzatore"
-
-msgid "How many times per second Konway checks whether a step is due."
-msgstr "Quante volte al secondo Konway controlla se è ora di fare un passo."
-
 msgid "Show technical details on the desktop"
 msgstr "Mostra dettagli tecnici sul desktop"
 
@@ -817,6 +825,20 @@ msgstr "Una cellula toccata dai cacciatori entra nella loro famiglia."
 msgid "New cells on the border between two families join the hunters."
 msgstr "Le nuove cellule al confine tra due famiglie si uniscono ai cacciatori."
 
+msgid "Choose a rule"
+msgstr "Scegli una regola"
+
+msgctxt "%1 is the name of a rule"
+msgid "%1 in words"
+msgstr "%1 a parole"
+
+msgid "Your own rule in words"
+msgstr "La tua regola a parole"
+
+msgctxt "%1 is a sentence about how a rule behaves"
+msgid "What to expect: %1"
+msgstr "Che cosa aspettarsi: %1"
+
 msgid "How the world works"
 msgstr "Come funziona il mondo"
 
@@ -840,20 +862,6 @@ msgstr "Troppo sola o troppo stretta, muore."
 
 msgid "In every step, each cell counts how many of the 8 cells around it are alive. A rule is simply a list of which numbers mean birth and which mean staying alive. The pictures show Classic Life."
 msgstr "A ogni passo, ogni cellula conta quante delle 8 cellule intorno sono vive. Una regola è semplicemente un elenco di quali numeri significano nascita e quali sopravvivenza. Le immagini mostrano la vita classica."
-
-msgid "Choose a rule"
-msgstr "Scegli una regola"
-
-msgctxt "%1 is the name of a rule"
-msgid "%1 in words"
-msgstr "%1 a parole"
-
-msgid "Your own rule in words"
-msgstr "La tua regola a parole"
-
-msgctxt "%1 is a sentence about how a rule behaves"
-msgid "What to expect: %1"
-msgstr "Che cosa aspettarsi: %1"
 
 msgid "Make your own rule"
 msgstr "Crea la tua regola"

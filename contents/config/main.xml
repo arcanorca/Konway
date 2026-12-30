@@ -57,6 +57,14 @@
       <label>Target simulation ticks per second</label>
       <default>3</default>
     </entry>
+    <entry name="slowPace" type="Bool">
+      <label>Use slowStepSeconds instead of tps, for less than one step per second</label>
+      <default>false</default>
+    </entry>
+    <entry name="slowStepSeconds" type="Double">
+      <label>Seconds between two steps while slowPace is on</label>
+      <default>2</default>
+    </entry>
     <entry name="stepsPerFrame" type="Int">
       <label>Unused since 0.3.0, kept so older settings still load</label>
       <default>1</default>
@@ -186,9 +194,25 @@
       <label>What colors the cells in Flow: Place or Family</label>
       <default>Place</default>
     </entry>
+    <entry name="flowPalette" type="String">
+      <label>Colors of Flow: a palette from lib/looks.js, System or Custom</label>
+      <default>Aurora</default>
+    </entry>
+    <entry name="flowColors" type="String">
+      <label>Own colors of Flow, ground first, as five hex codes with commas between them</label>
+      <default></default>
+    </entry>
     <entry name="kilimDye" type="String">
-      <label>Dye set used by Kilim: Madder, Indigo or Wool</label>
+      <label>Colors of Kilim: a palette from lib/looks.js, System or Custom</label>
       <default>Madder</default>
+    </entry>
+    <entry name="kilimColors" type="String">
+      <label>Own colors of Kilim, ground first, as six hex codes with commas between them</label>
+      <default></default>
+    </entry>
+    <entry name="familyColors" type="String">
+      <label>Own colors of the three rival families, as three hex codes with commas between them. Empty to fit the look</label>
+      <default></default>
     </entry>
     <entry name="kilimPattern" type="String">
       <label>Ground pattern of the Kilim look: Diamond, Comb, Hook, Branch, Hexagon, Cross, Dancers, Star or Plain</label>
@@ -242,19 +266,11 @@
     </entry>
     <entry name="safeContrast" type="Double">
       <label>Contrast level while safe mode is enabled</label>
-      <default>0.78</default>
+      <default>0.50</default>
     </entry>
     <entry name="safeSaturation" type="Double">
       <label>Color saturation level while safe mode is enabled</label>
-      <default>0.50</default>
-    </entry>
-    <entry name="safeUltraLowTpsEnabled" type="Bool">
-      <label>Enable extra ultra-low TPS limiter in safe mode</label>
-      <default>false</default>
-    </entry>
-    <entry name="safeUltraLowTps" type="Double">
-      <label>Speed scale multiplier while safe mode is enabled</label>
-      <default>0.50</default>
+      <default>0.90</default>
     </entry>
   </group>
 
@@ -262,14 +278,6 @@
     <entry name="simDownscale" type="Int">
       <label>Simulation downscale multiplier</label>
       <default>1</default>
-    </entry>
-    <entry name="syncFpsWithTps" type="Bool">
-      <label>Sync internal driver rate with TPS</label>
-      <default>true</default>
-    </entry>
-    <entry name="maxFps" type="Int">
-      <label>Manual internal driver rate cap (Hz) when TPS sync is disabled</label>
-      <default>60</default>
     </entry>
     <entry name="pauseWhenHidden" type="Bool">
       <label>Pause whenever no Plasma window has focus</label>

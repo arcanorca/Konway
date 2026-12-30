@@ -8,8 +8,36 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
+msgid "Family colors"
+msgstr "Χρώματα οικογενειών"
+
+msgid "Click a color, or type its hex code."
+msgstr "Κάντε κλικ σε ένα χρώμα ή γράψτε τον δεκαεξαδικό κωδικό του."
+
+msgid "The three families take colors that fit the look."
+msgstr "Οι τρεις οικογένειες παίρνουν χρώματα που ταιριάζουν στην εμφάνιση."
+
+msgid "Family %1"
+msgstr "Οικογένεια %1"
+
+msgid "Automatic"
+msgstr "Αυτόματα"
+
+msgid "Custom"
+msgstr "Προσαρμοσμένο"
+
 msgid "Konway needs hardware-accelerated graphics (OpenGL or Vulkan), but Plasma is using software rendering on this system."
 msgstr "Το Konway χρειάζεται γραφικά με επιτάχυνση υλικού (OpenGL ή Vulkan), αλλά το Plasma χρησιμοποιεί αποτύπωση μέσω λογισμικού σε αυτό το σύστημα."
+
+msgctxt "palette that follows the colors of the desktop"
+msgid "System"
+msgstr "Σύστημα"
+
+msgid "Show All %1 Palettes"
+msgstr "Εμφάνιση και των %1 παλετών"
+
+msgid "Show Fewer"
+msgstr "Εμφάνιση λιγότερων"
 
 msgid "Hide Live Preview"
 msgstr "Απόκρυψη προεπισκόπησης"
@@ -30,12 +58,12 @@ msgid "Look"
 msgstr "Εμφάνιση"
 
 msgctxt "@title:tab"
-msgid "Life"
-msgstr "Ζωή"
-
-msgctxt "@title:tab"
 msgid "Rules"
 msgstr "Κανόνες"
+
+msgctxt "@title:tab"
+msgid "Life"
+msgstr "Ζωή"
 
 msgctxt "@title:tab"
 msgid "Comfort"
@@ -141,6 +169,16 @@ msgctxt "speed"
 msgid "Fast"
 msgstr "Γρήγορα"
 
+msgid "Slower than one step per second"
+msgstr "Πιο αργά από ένα βήμα το δευτερόλεπτο"
+
+msgid "Time between steps"
+msgstr "Χρόνος μεταξύ των βημάτων"
+
+msgctxt "seconds"
+msgid "%1 s"
+msgstr "%1 δ"
+
 msgid "Keeping the world alive"
 msgstr "Να μένει ζωντανός ο κόσμος"
 
@@ -181,10 +219,6 @@ msgstr "Οπουδήποτε"
 
 msgid "Check every"
 msgstr "Έλεγχος κάθε"
-
-msgctxt "seconds"
-msgid "%1 s"
-msgstr "%1 δ"
 
 msgid "Refill below"
 msgstr "Συμπλήρωση κάτω από"
@@ -319,6 +353,22 @@ msgctxt "undyed light wool"
 msgid "Wool"
 msgstr "Μαλλί"
 
+msgctxt "brown natural dye"
+msgid "Walnut"
+msgstr "Καρυδιά"
+
+msgctxt "yellow natural dye"
+msgid "Saffron"
+msgstr "Σαφράν"
+
+msgctxt "green natural dye"
+msgid "Olive"
+msgstr "Ελιά"
+
+msgctxt "color of wool"
+msgid "Turquoise"
+msgstr "Τιρκουάζ"
+
 msgctxt "woven pattern"
 msgid "Diamonds"
 msgstr "Ρόμβοι"
@@ -355,8 +405,26 @@ msgctxt "woven pattern"
 msgid "Plain"
 msgstr "Απλό"
 
+msgid "Ground"
+msgstr "Φόντο"
+
 msgid "Look"
 msgstr "Εμφάνιση"
+
+msgid "Colors"
+msgstr "Χρώματα"
+
+msgid "Your own colors"
+msgstr "Τα δικά σας χρώματα"
+
+msgid "Empty"
+msgstr "Άδεια"
+
+msgid "Living"
+msgstr "Ζωντανά"
+
+msgid "Color %1"
+msgstr "Χρώμα %1"
 
 msgid "Color comes from"
 msgstr "Το χρώμα προέρχεται από"
@@ -375,59 +443,11 @@ msgctxt "color comes from"
 msgid "Family"
 msgstr "Οικογένεια"
 
-msgid "Dye"
-msgstr "Βαφή"
-
-msgid "The natural dye that sets the ground and yarn colors."
-msgstr "Η φυσική βαφή που ορίζει τα χρώματα του φόντου και των νημάτων."
-
 msgid "Pattern"
 msgstr "Σχέδιο"
 
 msgid "The motif woven into the ground. It stays still while the cells live on top of it."
 msgstr "Το μοτίβο που είναι υφασμένο στο φόντο. Μένει ακίνητο, ενώ τα κύτταρα ζουν πάνω του."
-
-msgid "Smooth changes"
-msgstr "Ομαλές αλλαγές"
-
-msgid "Cells grow and fade instead of switching at once. Turn it off to save power."
-msgstr "Τα κύτταρα μεγαλώνουν και ξεθωριάζουν αντί να αλλάζουν απότομα. Απενεργοποιήστε το για εξοικονόμηση ενέργειας."
-
-msgid "Colors"
-msgstr "Χρώματα"
-
-msgid "Show All %1 Palettes"
-msgstr "Εμφάνιση και των %1 παλετών"
-
-msgid "Show Fewer"
-msgstr "Εμφάνιση λιγότερων"
-
-msgid "Your own colors"
-msgstr "Τα δικά σας χρώματα"
-
-msgid "Change any of the three to make your own palette."
-msgstr "Αλλάξτε οποιοδήποτε από τα τρία για να φτιάξετε τη δική σας παλέτα."
-
-msgid "You are using your own palette."
-msgstr "Χρησιμοποιείτε τη δική σας παλέτα."
-
-msgid "Color of living cells"
-msgstr "Χρώμα ζωντανών κυττάρων"
-
-msgid "Living"
-msgstr "Ζωντανά"
-
-msgid "Color of empty cells"
-msgstr "Χρώμα άδειων κυττάρων"
-
-msgid "Empty"
-msgstr "Άδεια"
-
-msgid "Color behind the cells"
-msgstr "Χρώμα πίσω από τα κύτταρα"
-
-msgid "Ground"
-msgstr "Φόντο"
 
 msgid "Cells"
 msgstr "Κύτταρα"
@@ -476,6 +496,12 @@ msgid_plural "%1 steps"
 msgstr[0] "%1 βήμα"
 msgstr[1] "%1 βήματα"
 
+msgid "Smooth changes"
+msgstr "Ομαλές αλλαγές"
+
+msgid "Cells grow and fade instead of switching at once. Turn it off to save power."
+msgstr "Τα κύτταρα μεγαλώνουν και ξεθωριάζουν αντί να αλλάζουν απότομα. Απενεργοποιήστε το για εξοικονόμηση ενέργειας."
+
 msgid "Off"
 msgstr "Ανενεργό"
 
@@ -515,8 +541,8 @@ msgstr "Κυρίως ανεμόπτερα που πλέουν αντί για ξ
 msgid "Dim in the evening"
 msgstr "Σκοτείνιασμα το βράδυ"
 
-msgid "Darkens the wallpaper during the hours you choose."
-msgstr "Σκοτεινιάζει την ταπετσαρία τις ώρες που επιλέγετε."
+msgid "Darkens the wallpaper during the hours you choose. The change is gradual and takes 45 minutes."
+msgstr "Σκοτεινιάζει την ταπετσαρία τις ώρες που επιλέγετε. Η αλλαγή είναι σταδιακή και διαρκεί 45 λεπτά."
 
 msgid "How dark"
 msgstr "Πόσο σκοτεινά"
@@ -550,12 +576,6 @@ msgstr "Αντίθεση"
 
 msgid "Color strength"
 msgstr "Ένταση χρωμάτων"
-
-msgid "Slow it down further"
-msgstr "Ακόμη πιο αργά"
-
-msgid "Share of normal speed"
-msgstr "Μέρος της κανονικής ταχύτητας"
 
 msgid "Slow and soft, with large cells. For a calm background."
 msgstr "Αργά και απαλά, με μεγάλα κύτταρα. Για ήρεμο φόντο."
@@ -684,18 +704,6 @@ msgctxt "multiplier"
 msgid "%1×"
 msgstr "%1×"
 
-msgid "Wake up only as often as needed"
-msgstr "Αφύπνιση μόνο όσο χρειάζεται"
-
-msgid "Matches Konway's internal timer to the speed you chose. Best left on."
-msgstr "Συντονίζει τον εσωτερικό χρονομετρητή του Konway με την ταχύτητα που επιλέξατε. Καλύτερα να μένει ενεργό."
-
-msgid "Timer rate"
-msgstr "Συχνότητα χρονομετρητή"
-
-msgid "How many times per second Konway checks whether a step is due."
-msgstr "Πόσες φορές το δευτερόλεπτο ελέγχει το Konway αν ήρθε η ώρα για βήμα."
-
 msgid "Show technical details on the desktop"
 msgstr "Εμφάνιση τεχνικών λεπτομερειών στην επιφάνεια εργασίας"
 
@@ -817,6 +825,20 @@ msgstr "Ένα κύτταρο που το αγγίζουν κυνηγοί περ
 msgid "New cells on the border between two families join the hunters."
 msgstr "Τα νέα κύτταρα στα σύνορα δύο οικογενειών πάνε με τους κυνηγούς."
 
+msgid "Choose a rule"
+msgstr "Επιλέξτε κανόνα"
+
+msgctxt "%1 is the name of a rule"
+msgid "%1 in words"
+msgstr "%1 με λόγια"
+
+msgid "Your own rule in words"
+msgstr "Ο δικός σας κανόνας με λόγια"
+
+msgctxt "%1 is a sentence about how a rule behaves"
+msgid "What to expect: %1"
+msgstr "Τι να περιμένετε: %1"
+
 msgid "How the world works"
 msgstr "Πώς λειτουργεί ο κόσμος"
 
@@ -840,20 +862,6 @@ msgstr "Πολύ μόνο ή πολύ στριμωγμένο, και πεθαί�
 
 msgid "In every step, each cell counts how many of the 8 cells around it are alive. A rule is simply a list of which numbers mean birth and which mean staying alive. The pictures show Classic Life."
 msgstr "Σε κάθε βήμα, κάθε κύτταρο μετρά πόσα από τα 8 κύτταρα γύρω του είναι ζωντανά. Ένας κανόνας είναι απλώς μια λίστα με τους αριθμούς που σημαίνουν γέννηση και εκείνους που σημαίνουν επιβίωση. Οι εικόνες δείχνουν την κλασική ζωή."
-
-msgid "Choose a rule"
-msgstr "Επιλέξτε κανόνα"
-
-msgctxt "%1 is the name of a rule"
-msgid "%1 in words"
-msgstr "%1 με λόγια"
-
-msgid "Your own rule in words"
-msgstr "Ο δικός σας κανόνας με λόγια"
-
-msgctxt "%1 is a sentence about how a rule behaves"
-msgid "What to expect: %1"
-msgstr "Τι να περιμένετε: %1"
 
 msgid "Make your own rule"
 msgstr "Φτιάξτε τον δικό σας κανόνα"

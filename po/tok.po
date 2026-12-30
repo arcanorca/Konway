@@ -8,8 +8,36 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;;\n"
 
+msgid "Family colors"
+msgstr "kule mama"
+
+msgid "Click a color, or type its hex code."
+msgstr "o luka e kule. ante la o sitelen e nanpa kule ona."
+
+msgid "The three families take colors that fit the look."
+msgstr "mama tu wan li kama jo e kule pona tawa lukin."
+
+msgid "Family %1"
+msgstr "mama nanpa %1"
+
+msgid "Automatic"
+msgstr "ilo li wile"
+
+msgid "Custom"
+msgstr "kule sina"
+
 msgid "Konway needs hardware-accelerated graphics (OpenGL or Vulkan), but Plasma is using software rendering on this system."
 msgstr "ilo Konway li wile e ilo sitelen pi wawa mute (OpenGL anu Vulkan). taso ilo Plasma li sitelen kepeken ilo sona taso."
+
+msgctxt "palette that follows the colors of the desktop"
+msgid "System"
+msgstr "ilo"
+
+msgid "Show All %1 Palettes"
+msgstr "o lukin e kulupu kule ali %1"
+
+msgid "Show Fewer"
+msgstr "o lukin e lili"
 
 msgid "Hide Live Preview"
 msgstr "o len e sitelen tawa"
@@ -30,12 +58,12 @@ msgid "Look"
 msgstr "lukin"
 
 msgctxt "@title:tab"
-msgid "Life"
-msgstr "ali"
-
-msgctxt "@title:tab"
 msgid "Rules"
 msgstr "nasin"
+
+msgctxt "@title:tab"
+msgid "Life"
+msgstr "ali"
 
 msgctxt "@title:tab"
 msgid "Comfort"
@@ -141,6 +169,16 @@ msgctxt "speed"
 msgid "Fast"
 msgstr "mute"
 
+msgid "Slower than one step per second"
+msgstr "tawa lili mute"
+
+msgid "Time between steps"
+msgstr "tenpo lon insa pi tawa tu"
+
+msgctxt "seconds"
+msgid "%1 s"
+msgstr "%1 s"
+
 msgid "Keeping the world alive"
 msgstr "o awen e ali ma"
 
@@ -181,10 +219,6 @@ msgstr "ma ali"
 
 msgid "Check every"
 msgstr "tenpo alasa"
-
-msgctxt "seconds"
-msgid "%1 s"
-msgstr "%1 s"
 
 msgid "Refill below"
 msgstr "o pana lon anpa"
@@ -319,6 +353,22 @@ msgctxt "undyed light wool"
 msgid "Wool"
 msgstr "len soweli"
 
+msgctxt "brown natural dye"
+msgid "Walnut"
+msgstr "kasi pimeja"
+
+msgctxt "yellow natural dye"
+msgid "Saffron"
+msgstr "kasi jelo"
+
+msgctxt "green natural dye"
+msgid "Olive"
+msgstr "kasi laso"
+
+msgctxt "color of wool"
+msgid "Turquoise"
+msgstr "laso telo"
+
 msgctxt "woven pattern"
 msgid "Diamonds"
 msgstr "leko sike"
@@ -355,8 +405,26 @@ msgctxt "woven pattern"
 msgid "Plain"
 msgstr "ala"
 
+msgid "Ground"
+msgstr "anpa"
+
 msgid "Look"
 msgstr "nasin"
+
+msgid "Colors"
+msgstr "kule"
+
+msgid "Your own colors"
+msgstr "kule sina"
+
+msgid "Empty"
+msgstr "ala"
+
+msgid "Living"
+msgstr "ali"
+
+msgid "Color %1"
+msgstr "kule nanpa %1"
 
 msgid "Color comes from"
 msgstr "kule li tan seme"
@@ -375,59 +443,11 @@ msgctxt "color comes from"
 msgid "Family"
 msgstr "mama"
 
-msgid "Dye"
-msgstr "telo kule"
-
-msgid "The natural dye that sets the ground and yarn colors."
-msgstr "telo kule kasi li lawa e kule anpa e kule linja."
-
 msgid "Pattern"
 msgstr "sitelen len"
 
 msgid "The motif woven into the ground. It stays still while the cells live on top of it."
 msgstr "sitelen ni li lon len anpa. ona li tawa ala. leko li ali lon sewi ona."
-
-msgid "Smooth changes"
-msgstr "ante pona"
-
-msgid "Cells grow and fade instead of switching at once. Turn it off to save power."
-msgstr "leko li suli lili li weka lili. ona li ante ala lon tenpo wan. o pini e ni tawa awen wawa."
-
-msgid "Colors"
-msgstr "kule"
-
-msgid "Show All %1 Palettes"
-msgstr "o lukin e kulupu kule ali %1"
-
-msgid "Show Fewer"
-msgstr "o lukin e lili"
-
-msgid "Your own colors"
-msgstr "kule sina"
-
-msgid "Change any of the three to make your own palette."
-msgstr "o ante e kule wan tan tu wan tawa pali pi kulupu kule sina."
-
-msgid "You are using your own palette."
-msgstr "sina kepeken kulupu kule sina."
-
-msgid "Color of living cells"
-msgstr "kule pi leko ali"
-
-msgid "Living"
-msgstr "ali"
-
-msgid "Color of empty cells"
-msgstr "kule pi leko ala"
-
-msgid "Empty"
-msgstr "ala"
-
-msgid "Color behind the cells"
-msgstr "kule monsi leko"
-
-msgid "Ground"
-msgstr "anpa"
 
 msgid "Cells"
 msgstr "leko"
@@ -475,6 +495,12 @@ msgid "%1 step"
 msgid_plural "%1 steps"
 msgstr[0] "tawa %1"
 
+msgid "Smooth changes"
+msgstr "ante pona"
+
+msgid "Cells grow and fade instead of switching at once. Turn it off to save power."
+msgstr "leko li suli lili li weka lili. ona li ante ala lon tenpo wan. o pini e ni tawa awen wawa."
+
 msgid "Off"
 msgstr "ala"
 
@@ -514,8 +540,8 @@ msgstr "waso lili li kama mute. kulupu suli li kama ala lon tenpo wan."
 msgid "Dim in the evening"
 msgstr "o pimeja lon tenpo pimeja"
 
-msgid "Darkens the wallpaper during the hours you choose."
-msgstr "sina anu e tenpo la sitelen supa li kama pimeja."
+msgid "Darkens the wallpaper during the hours you choose. The change is gradual and takes 45 minutes."
+msgstr "sina anu e tenpo la sitelen supa li kama pimeja. ante li kama lon tenpo lili 45."
 
 msgid "How dark"
 msgstr "pimeja seme"
@@ -549,12 +575,6 @@ msgstr "ante kule"
 
 msgid "Color strength"
 msgstr "wawa kule"
-
-msgid "Slow it down further"
-msgstr "o lili mute e tawa"
-
-msgid "Share of normal speed"
-msgstr "kipisi pi tawa pona"
 
 msgid "Slow and soft, with large cells. For a calm background."
 msgstr "tawa lili. leko suli. pona tawa supa awen."
@@ -682,18 +702,6 @@ msgctxt "multiplier"
 msgid "%1×"
 msgstr "%1×"
 
-msgid "Wake up only as often as needed"
-msgstr "wile la taso o pali"
-
-msgid "Matches Konway's internal timer to the speed you chose. Best left on."
-msgstr "ni li sama e ilo tenpo insa tawa wawa tawa sina. o awen e ni."
-
-msgid "Timer rate"
-msgstr "wawa pi ilo tenpo"
-
-msgid "How many times per second Konway checks whether a step is due."
-msgstr "tenpo lili la ilo Konway li lukin mute seme e ni: tenpo tawa li kama anu seme."
-
 msgid "Show technical details on the desktop"
 msgstr "o lukin e sona ilo lon supa"
 
@@ -815,6 +823,20 @@ msgstr "jan alasa li pilin e leko la leko li kama tawa mama ona."
 msgid "New cells on the border between two families join the hunters."
 msgstr "leko sin lon poka pi mama tu li kama tawa jan alasa."
 
+msgid "Choose a rule"
+msgstr "o anu e nasin"
+
+msgctxt "%1 is the name of a rule"
+msgid "%1 in words"
+msgstr "%1 lon toki"
+
+msgid "Your own rule in words"
+msgstr "nasin sina lon toki"
+
+msgctxt "%1 is a sentence about how a rule behaves"
+msgid "What to expect: %1"
+msgstr "ni li kama: %1"
+
 msgid "How the world works"
 msgstr "ma li pali seme"
 
@@ -838,20 +860,6 @@ msgstr "leko li wan taso anu poka mute ike la ona li moli."
 
 msgid "In every step, each cell counts how many of the 8 cells around it are alive. A rule is simply a list of which numbers mean birth and which mean staying alive. The pictures show Classic Life."
 msgstr "tawa ali la leko ali li nanpa e ni: leko poka 8 la ali li mute seme. nasin li lipu nanpa taso: nanpa seme li kama, nanpa seme li awen. sitelen li pana e ali majuna."
-
-msgid "Choose a rule"
-msgstr "o anu e nasin"
-
-msgctxt "%1 is the name of a rule"
-msgid "%1 in words"
-msgstr "%1 lon toki"
-
-msgid "Your own rule in words"
-msgstr "nasin sina lon toki"
-
-msgctxt "%1 is a sentence about how a rule behaves"
-msgid "What to expect: %1"
-msgstr "ni li kama: %1"
 
 msgid "Make your own rule"
 msgstr "o pali e nasin sina"

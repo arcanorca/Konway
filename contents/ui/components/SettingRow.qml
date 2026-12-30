@@ -12,6 +12,9 @@ GridLayout {
     property string description: ""
     property bool warning: false
     property bool stacked: false
+    // Rows with the same width here start their controls in one column.
+    property real controlWidth: 0
+    readonly property real contentWidth: slot.implicitWidth
     default property alias control: slot.data
 
     Layout.fillWidth: true
@@ -43,9 +46,15 @@ GridLayout {
     }
 
     RowLayout {
-        id: slot
         Layout.fillWidth: row.stacked
+        Layout.minimumWidth: row.controlWidth
         Layout.alignment: (row.stacked ? Qt.AlignLeft : Qt.AlignRight) | Qt.AlignVCenter
-        spacing: Kirigami.Units.smallSpacing
+
+        RowLayout {
+            id: slot
+            Layout.fillWidth: row.stacked
+            Layout.alignment: Qt.AlignLeft | Qt.AlignVCenter
+            spacing: Kirigami.Units.smallSpacing
+        }
     }
 }

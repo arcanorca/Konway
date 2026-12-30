@@ -8,8 +8,36 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n%10 != 1 || n%100 == 11);\n"
 
+msgid "Family colors"
+msgstr "Litir fjölskyldna"
+
+msgid "Click a color, or type its hex code."
+msgstr "Smelltu á lit eða sláðu inn sextándakóða hans."
+
+msgid "The three families take colors that fit the look."
+msgstr "Fjölskyldurnar þrjár fá liti sem passa við útlitið."
+
+msgid "Family %1"
+msgstr "Fjölskylda %1"
+
+msgid "Automatic"
+msgstr "Sjálfvirkt"
+
+msgid "Custom"
+msgstr "Sérsniðið"
+
 msgid "Konway needs hardware-accelerated graphics (OpenGL or Vulkan), but Plasma is using software rendering on this system."
 msgstr "Konway þarf vélbúnaðarhraðaða grafík (OpenGL eða Vulkan), en Plasma notar hugbúnaðarmyndgerð á þessu kerfi."
+
+msgctxt "palette that follows the colors of the desktop"
+msgid "System"
+msgstr "Kerfi"
+
+msgid "Show All %1 Palettes"
+msgstr "Sýna öll %1 litaspjöldin"
+
+msgid "Show Fewer"
+msgstr "Sýna færri"
 
 msgid "Hide Live Preview"
 msgstr "Fela forskoðun"
@@ -30,12 +58,12 @@ msgid "Look"
 msgstr "Útlit"
 
 msgctxt "@title:tab"
-msgid "Life"
-msgstr "Líf"
-
-msgctxt "@title:tab"
 msgid "Rules"
 msgstr "Reglur"
+
+msgctxt "@title:tab"
+msgid "Life"
+msgstr "Líf"
 
 msgctxt "@title:tab"
 msgid "Comfort"
@@ -141,6 +169,16 @@ msgctxt "speed"
 msgid "Fast"
 msgstr "Hratt"
 
+msgid "Slower than one step per second"
+msgstr "Hægar en eitt skref á sekúndu"
+
+msgid "Time between steps"
+msgstr "Tími milli skrefa"
+
+msgctxt "seconds"
+msgid "%1 s"
+msgstr "%1 s"
+
 msgid "Keeping the world alive"
 msgstr "Halda heiminum á lífi"
 
@@ -181,10 +219,6 @@ msgstr "Hvar sem er"
 
 msgid "Check every"
 msgstr "Athuga á"
-
-msgctxt "seconds"
-msgid "%1 s"
-msgstr "%1 s"
 
 msgid "Refill below"
 msgstr "Fylla á undir"
@@ -319,6 +353,22 @@ msgctxt "undyed light wool"
 msgid "Wool"
 msgstr "Ull"
 
+msgctxt "brown natural dye"
+msgid "Walnut"
+msgstr "Valhneta"
+
+msgctxt "yellow natural dye"
+msgid "Saffron"
+msgstr "Saffran"
+
+msgctxt "green natural dye"
+msgid "Olive"
+msgstr "Ólífa"
+
+msgctxt "color of wool"
+msgid "Turquoise"
+msgstr "Túrkís"
+
 msgctxt "woven pattern"
 msgid "Diamonds"
 msgstr "Tíglar"
@@ -355,8 +405,26 @@ msgctxt "woven pattern"
 msgid "Plain"
 msgstr "Einlitt"
 
+msgid "Ground"
+msgstr "Grunnur"
+
 msgid "Look"
 msgstr "Útlit"
+
+msgid "Colors"
+msgstr "Litir"
+
+msgid "Your own colors"
+msgstr "Þínir eigin litir"
+
+msgid "Empty"
+msgstr "Tómar"
+
+msgid "Living"
+msgstr "Lifandi"
+
+msgid "Color %1"
+msgstr "Litur %1"
 
 msgid "Color comes from"
 msgstr "Litur kemur frá"
@@ -375,59 +443,11 @@ msgctxt "color comes from"
 msgid "Family"
 msgstr "Fjölskyldu"
 
-msgid "Dye"
-msgstr "Litarefni"
-
-msgid "The natural dye that sets the ground and yarn colors."
-msgstr "Náttúrulega litarefnið sem ræður litum grunns og garns."
-
 msgid "Pattern"
 msgstr "Mynstur"
 
 msgid "The motif woven into the ground. It stays still while the cells live on top of it."
 msgstr "Myndin sem er ofin í grunninn. Hún er kyrr á meðan frumurnar lifa ofan á henni."
-
-msgid "Smooth changes"
-msgstr "Mjúkar breytingar"
-
-msgid "Cells grow and fade instead of switching at once. Turn it off to save power."
-msgstr "Frumur vaxa og dofna í stað þess að skipta snögglega. Slökktu á þessu til að spara orku."
-
-msgid "Colors"
-msgstr "Litir"
-
-msgid "Show All %1 Palettes"
-msgstr "Sýna öll %1 litaspjöldin"
-
-msgid "Show Fewer"
-msgstr "Sýna færri"
-
-msgid "Your own colors"
-msgstr "Þínir eigin litir"
-
-msgid "Change any of the three to make your own palette."
-msgstr "Breyttu einhverjum af þessum þremur til að búa til þitt eigið litaspjald."
-
-msgid "You are using your own palette."
-msgstr "Þú notar þitt eigið litaspjald."
-
-msgid "Color of living cells"
-msgstr "Litur lifandi frumna"
-
-msgid "Living"
-msgstr "Lifandi"
-
-msgid "Color of empty cells"
-msgstr "Litur tómra frumna"
-
-msgid "Empty"
-msgstr "Tómar"
-
-msgid "Color behind the cells"
-msgstr "Litur á bak við frumurnar"
-
-msgid "Ground"
-msgstr "Grunnur"
 
 msgid "Cells"
 msgstr "Frumur"
@@ -476,6 +496,12 @@ msgid_plural "%1 steps"
 msgstr[0] "%1 skref"
 msgstr[1] "%1 skref"
 
+msgid "Smooth changes"
+msgstr "Mjúkar breytingar"
+
+msgid "Cells grow and fade instead of switching at once. Turn it off to save power."
+msgstr "Frumur vaxa og dofna í stað þess að skipta snögglega. Slökktu á þessu til að spara orku."
+
 msgid "Off"
 msgstr "Slökkt"
 
@@ -515,8 +541,8 @@ msgstr "Aðallega svífandi svifflugur í stað skyndilegra hópa."
 msgid "Dim in the evening"
 msgstr "Dimma á kvöldin"
 
-msgid "Darkens the wallpaper during the hours you choose."
-msgstr "Dekkir veggfóðrið á þeim tímum sem þú velur."
+msgid "Darkens the wallpaper during the hours you choose. The change is gradual and takes 45 minutes."
+msgstr "Dekkir veggfóðrið á þeim tímum sem þú velur. Breytingin er hægfara og tekur 45 mínútur."
 
 msgid "How dark"
 msgstr "Hversu dimmt"
@@ -550,12 +576,6 @@ msgstr "Birtuskil"
 
 msgid "Color strength"
 msgstr "Litstyrkur"
-
-msgid "Slow it down further"
-msgstr "Hægja enn meira á"
-
-msgid "Share of normal speed"
-msgstr "Hluti af venjulegum hraða"
 
 msgid "Slow and soft, with large cells. For a calm background."
 msgstr "Hægt og mjúkt, með stórum frumum. Fyrir rólegan bakgrunn."
@@ -684,18 +704,6 @@ msgctxt "multiplier"
 msgid "%1×"
 msgstr "%1×"
 
-msgid "Wake up only as often as needed"
-msgstr "Vakna aðeins eins oft og þarf"
-
-msgid "Matches Konway's internal timer to the speed you chose. Best left on."
-msgstr "Lagar innri tímamæli Konway að hraðanum sem þú valdir. Best að hafa kveikt á þessu."
-
-msgid "Timer rate"
-msgstr "Tíðni tímamælis"
-
-msgid "How many times per second Konway checks whether a step is due."
-msgstr "Hversu oft á sekúndu Konway athugar hvort komið sé að skrefi."
-
 msgid "Show technical details on the desktop"
 msgstr "Sýna tæknilegar upplýsingar á skjáborðinu"
 
@@ -817,6 +825,20 @@ msgstr "Fruma sem veiðimenn snerta gengur í fjölskyldu þeirra."
 msgid "New cells on the border between two families join the hunters."
 msgstr "Nýjar frumur á mörkum tveggja fjölskyldna ganga til liðs við veiðimennina."
 
+msgid "Choose a rule"
+msgstr "Veldu reglu"
+
+msgctxt "%1 is the name of a rule"
+msgid "%1 in words"
+msgstr "%1 í orðum"
+
+msgid "Your own rule in words"
+msgstr "Þín eigin regla í orðum"
+
+msgctxt "%1 is a sentence about how a rule behaves"
+msgid "What to expect: %1"
+msgstr "Við hverju má búast: %1"
+
 msgid "How the world works"
 msgstr "Hvernig heimurinn virkar"
 
@@ -840,20 +862,6 @@ msgstr "Of einmana eða of þröngt, og hún deyr."
 
 msgid "In every step, each cell counts how many of the 8 cells around it are alive. A rule is simply a list of which numbers mean birth and which mean staying alive. The pictures show Classic Life."
 msgstr "Í hverju skrefi telur hver fruma hversu margar af 8 frumunum í kring eru á lífi. Regla er einfaldlega listi yfir hvaða tölur þýða fæðingu og hverjar þýða að halda lífi. Myndirnar sýna klassískt líf."
-
-msgid "Choose a rule"
-msgstr "Veldu reglu"
-
-msgctxt "%1 is the name of a rule"
-msgid "%1 in words"
-msgstr "%1 í orðum"
-
-msgid "Your own rule in words"
-msgstr "Þín eigin regla í orðum"
-
-msgctxt "%1 is a sentence about how a rule behaves"
-msgid "What to expect: %1"
-msgstr "Við hverju má búast: %1"
 
 msgid "Make your own rule"
 msgstr "Búðu til þína eigin reglu"

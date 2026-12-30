@@ -8,8 +8,36 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
+msgid "Family colors"
+msgstr "Màu của các gia đình"
+
+msgid "Click a color, or type its hex code."
+msgstr "Bấm vào một màu hoặc nhập mã hex của màu đó."
+
+msgid "The three families take colors that fit the look."
+msgstr "Ba gia đình dùng những màu hợp với diện mạo."
+
+msgid "Family %1"
+msgstr "Gia đình %1"
+
+msgid "Automatic"
+msgstr "Tự động"
+
+msgid "Custom"
+msgstr "Tùy chỉnh"
+
 msgid "Konway needs hardware-accelerated graphics (OpenGL or Vulkan), but Plasma is using software rendering on this system."
 msgstr "Konway cần đồ họa được tăng tốc phần cứng (OpenGL hoặc Vulkan), nhưng Plasma đang dùng kết xuất phần mềm trên hệ thống này."
+
+msgctxt "palette that follows the colors of the desktop"
+msgid "System"
+msgstr "Hệ thống"
+
+msgid "Show All %1 Palettes"
+msgstr "Hiện tất cả %1 bảng màu"
+
+msgid "Show Fewer"
+msgstr "Hiện ít hơn"
 
 msgid "Hide Live Preview"
 msgstr "Ẩn bản xem trước"
@@ -30,12 +58,12 @@ msgid "Look"
 msgstr "Diện mạo"
 
 msgctxt "@title:tab"
-msgid "Life"
-msgstr "Sự sống"
-
-msgctxt "@title:tab"
 msgid "Rules"
 msgstr "Quy tắc"
+
+msgctxt "@title:tab"
+msgid "Life"
+msgstr "Sự sống"
 
 msgctxt "@title:tab"
 msgid "Comfort"
@@ -141,6 +169,16 @@ msgctxt "speed"
 msgid "Fast"
 msgstr "Nhanh"
 
+msgid "Slower than one step per second"
+msgstr "Chậm hơn một bước mỗi giây"
+
+msgid "Time between steps"
+msgstr "Thời gian giữa các bước"
+
+msgctxt "seconds"
+msgid "%1 s"
+msgstr "%1 giây"
+
 msgid "Keeping the world alive"
 msgstr "Giữ cho thế giới sống"
 
@@ -181,10 +219,6 @@ msgstr "Bất cứ đâu"
 
 msgid "Check every"
 msgstr "Kiểm tra mỗi"
-
-msgctxt "seconds"
-msgid "%1 s"
-msgstr "%1 giây"
 
 msgid "Refill below"
 msgstr "Thêm khi dưới"
@@ -319,6 +353,22 @@ msgctxt "undyed light wool"
 msgid "Wool"
 msgstr "Len"
 
+msgctxt "brown natural dye"
+msgid "Walnut"
+msgstr "Óc chó"
+
+msgctxt "yellow natural dye"
+msgid "Saffron"
+msgstr "Nghệ tây"
+
+msgctxt "green natural dye"
+msgid "Olive"
+msgstr "Ô liu"
+
+msgctxt "color of wool"
+msgid "Turquoise"
+msgstr "Ngọc lam"
+
 msgctxt "woven pattern"
 msgid "Diamonds"
 msgstr "Hình thoi"
@@ -355,8 +405,26 @@ msgctxt "woven pattern"
 msgid "Plain"
 msgstr "Trơn"
 
+msgid "Ground"
+msgstr "Nền"
+
 msgid "Look"
 msgstr "Diện mạo"
+
+msgid "Colors"
+msgstr "Màu sắc"
+
+msgid "Your own colors"
+msgstr "Màu của riêng bạn"
+
+msgid "Empty"
+msgstr "Trống"
+
+msgid "Living"
+msgstr "Sống"
+
+msgid "Color %1"
+msgstr "Màu %1"
 
 msgid "Color comes from"
 msgstr "Màu đến từ"
@@ -375,59 +443,11 @@ msgctxt "color comes from"
 msgid "Family"
 msgstr "Gia đình"
 
-msgid "Dye"
-msgstr "Thuốc nhuộm"
-
-msgid "The natural dye that sets the ground and yarn colors."
-msgstr "Thuốc nhuộm tự nhiên quyết định màu nền và màu sợi."
-
 msgid "Pattern"
 msgstr "Hoa văn"
 
 msgid "The motif woven into the ground. It stays still while the cells live on top of it."
 msgstr "Họa tiết dệt vào nền. Nó đứng yên, còn các tế bào sống bên trên."
-
-msgid "Smooth changes"
-msgstr "Thay đổi mượt mà"
-
-msgid "Cells grow and fade instead of switching at once. Turn it off to save power."
-msgstr "Tế bào lớn lên và mờ dần thay vì đổi ngay lập tức. Tắt đi để tiết kiệm năng lượng."
-
-msgid "Colors"
-msgstr "Màu sắc"
-
-msgid "Show All %1 Palettes"
-msgstr "Hiện tất cả %1 bảng màu"
-
-msgid "Show Fewer"
-msgstr "Hiện ít hơn"
-
-msgid "Your own colors"
-msgstr "Màu của riêng bạn"
-
-msgid "Change any of the three to make your own palette."
-msgstr "Đổi bất kỳ màu nào trong ba màu để tạo bảng màu của riêng bạn."
-
-msgid "You are using your own palette."
-msgstr "Bạn đang dùng bảng màu của riêng mình."
-
-msgid "Color of living cells"
-msgstr "Màu của tế bào sống"
-
-msgid "Living"
-msgstr "Sống"
-
-msgid "Color of empty cells"
-msgstr "Màu của tế bào trống"
-
-msgid "Empty"
-msgstr "Trống"
-
-msgid "Color behind the cells"
-msgstr "Màu phía sau tế bào"
-
-msgid "Ground"
-msgstr "Nền"
 
 msgid "Cells"
 msgstr "Tế bào"
@@ -475,6 +495,12 @@ msgid "%1 step"
 msgid_plural "%1 steps"
 msgstr[0] "%1 bước"
 
+msgid "Smooth changes"
+msgstr "Thay đổi mượt mà"
+
+msgid "Cells grow and fade instead of switching at once. Turn it off to save power."
+msgstr "Tế bào lớn lên và mờ dần thay vì đổi ngay lập tức. Tắt đi để tiết kiệm năng lượng."
+
 msgid "Off"
 msgstr "Tắt"
 
@@ -514,8 +540,8 @@ msgstr "Chủ yếu là tàu lượn trôi qua thay vì những đám đông b�
 msgid "Dim in the evening"
 msgstr "Tối dần vào buổi tối"
 
-msgid "Darkens the wallpaper during the hours you choose."
-msgstr "Làm tối ảnh nền trong những giờ bạn chọn."
+msgid "Darkens the wallpaper during the hours you choose. The change is gradual and takes 45 minutes."
+msgstr "Làm tối ảnh nền trong những giờ bạn chọn. Quá trình thay đổi diễn ra từ từ và mất 45 phút."
 
 msgid "How dark"
 msgstr "Tối đến mức nào"
@@ -549,12 +575,6 @@ msgstr "Tương phản"
 
 msgid "Color strength"
 msgstr "Độ đậm của màu"
-
-msgid "Slow it down further"
-msgstr "Làm chậm hơn nữa"
-
-msgid "Share of normal speed"
-msgstr "Tỉ lệ so với tốc độ thường"
 
 msgid "Slow and soft, with large cells. For a calm background."
 msgstr "Chậm và mềm, với tế bào lớn. Dành cho một nền yên bình."
@@ -682,18 +702,6 @@ msgctxt "multiplier"
 msgid "%1×"
 msgstr "%1×"
 
-msgid "Wake up only as often as needed"
-msgstr "Chỉ thức dậy khi cần"
-
-msgid "Matches Konway's internal timer to the speed you chose. Best left on."
-msgstr "Khớp bộ hẹn giờ bên trong Konway với tốc độ bạn chọn. Nên để bật."
-
-msgid "Timer rate"
-msgstr "Tần suất bộ hẹn giờ"
-
-msgid "How many times per second Konway checks whether a step is due."
-msgstr "Mỗi giây Konway kiểm tra bao nhiêu lần xem đã đến lúc tiến một bước chưa."
-
 msgid "Show technical details on the desktop"
 msgstr "Hiện chi tiết kỹ thuật trên bàn làm việc"
 
@@ -815,6 +823,20 @@ msgstr "Tế bào bị kẻ săn chạm vào sẽ gia nhập gia đình của ch
 msgid "New cells on the border between two families join the hunters."
 msgstr "Tế bào mới ở ranh giới giữa hai gia đình sẽ theo về phe kẻ săn."
 
+msgid "Choose a rule"
+msgstr "Chọn một quy tắc"
+
+msgctxt "%1 is the name of a rule"
+msgid "%1 in words"
+msgstr "%1 bằng lời"
+
+msgid "Your own rule in words"
+msgstr "Quy tắc của bạn bằng lời"
+
+msgctxt "%1 is a sentence about how a rule behaves"
+msgid "What to expect: %1"
+msgstr "Điều sẽ xảy ra: %1"
+
 msgid "How the world works"
 msgstr "Thế giới hoạt động thế nào"
 
@@ -838,20 +860,6 @@ msgstr "Quá cô đơn hoặc quá chật chội, và nó chết."
 
 msgid "In every step, each cell counts how many of the 8 cells around it are alive. A rule is simply a list of which numbers mean birth and which mean staying alive. The pictures show Classic Life."
 msgstr "Ở mỗi bước, mỗi tế bào đếm xem có bao nhiêu trong 8 tế bào xung quanh còn sống. Quy tắc chỉ đơn giản là danh sách những số nào nghĩa là sinh ra và những số nào nghĩa là sống tiếp. Các hình minh họa sự sống cổ điển."
-
-msgid "Choose a rule"
-msgstr "Chọn một quy tắc"
-
-msgctxt "%1 is the name of a rule"
-msgid "%1 in words"
-msgstr "%1 bằng lời"
-
-msgid "Your own rule in words"
-msgstr "Quy tắc của bạn bằng lời"
-
-msgctxt "%1 is a sentence about how a rule behaves"
-msgid "What to expect: %1"
-msgstr "Điều sẽ xảy ra: %1"
 
 msgid "Make your own rule"
 msgstr "Tạo quy tắc của riêng bạn"

@@ -8,8 +8,36 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=((n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2);\n"
 
+msgid "Family colors"
+msgstr "Farby rodín"
+
+msgid "Click a color, or type its hex code."
+msgstr "Kliknite na farbu alebo napíšte jej hexadecimálny kód."
+
+msgid "The three families take colors that fit the look."
+msgstr "Tri rodiny dostanú farby, ktoré sa hodia k vzhľadu."
+
+msgid "Family %1"
+msgstr "Rodina %1"
+
+msgid "Automatic"
+msgstr "Automaticky"
+
+msgid "Custom"
+msgstr "Vlastné"
+
 msgid "Konway needs hardware-accelerated graphics (OpenGL or Vulkan), but Plasma is using software rendering on this system."
 msgstr "Konway potrebuje hardvérovo akcelerovanú grafiku (OpenGL alebo Vulkan), ale Plasma na tomto systéme používa softvérové vykresľovanie."
+
+msgctxt "palette that follows the colors of the desktop"
+msgid "System"
+msgstr "Systém"
+
+msgid "Show All %1 Palettes"
+msgstr "Zobraziť všetky palety (%1)"
+
+msgid "Show Fewer"
+msgstr "Zobraziť menej"
 
 msgid "Hide Live Preview"
 msgstr "Skryť náhľad"
@@ -30,12 +58,12 @@ msgid "Look"
 msgstr "Vzhľad"
 
 msgctxt "@title:tab"
-msgid "Life"
-msgstr "Život"
-
-msgctxt "@title:tab"
 msgid "Rules"
 msgstr "Pravidlá"
+
+msgctxt "@title:tab"
+msgid "Life"
+msgstr "Život"
 
 msgctxt "@title:tab"
 msgid "Comfort"
@@ -141,6 +169,16 @@ msgctxt "speed"
 msgid "Fast"
 msgstr "Rýchlo"
 
+msgid "Slower than one step per second"
+msgstr "Pomalšie ako jeden krok za sekundu"
+
+msgid "Time between steps"
+msgstr "Čas medzi krokmi"
+
+msgctxt "seconds"
+msgid "%1 s"
+msgstr "%1 s"
+
 msgid "Keeping the world alive"
 msgstr "Udržiavanie sveta pri živote"
 
@@ -181,10 +219,6 @@ msgstr "Kdekoľvek"
 
 msgid "Check every"
 msgstr "Kontrolovať každých"
-
-msgctxt "seconds"
-msgid "%1 s"
-msgstr "%1 s"
 
 msgid "Refill below"
 msgstr "Doplniť pri menej ako"
@@ -319,6 +353,22 @@ msgctxt "undyed light wool"
 msgid "Wool"
 msgstr "Vlna"
 
+msgctxt "brown natural dye"
+msgid "Walnut"
+msgstr "Orech"
+
+msgctxt "yellow natural dye"
+msgid "Saffron"
+msgstr "Šafran"
+
+msgctxt "green natural dye"
+msgid "Olive"
+msgstr "Oliva"
+
+msgctxt "color of wool"
+msgid "Turquoise"
+msgstr "Tyrkys"
+
 msgctxt "woven pattern"
 msgid "Diamonds"
 msgstr "Kosoštvorce"
@@ -355,8 +405,26 @@ msgctxt "woven pattern"
 msgid "Plain"
 msgstr "Bez vzoru"
 
+msgid "Ground"
+msgstr "Podklad"
+
 msgid "Look"
 msgstr "Vzhľad"
+
+msgid "Colors"
+msgstr "Farby"
+
+msgid "Your own colors"
+msgstr "Vlastné farby"
+
+msgid "Empty"
+msgstr "Prázdne"
+
+msgid "Living"
+msgstr "Živé"
+
+msgid "Color %1"
+msgstr "Farba %1"
 
 msgid "Color comes from"
 msgstr "Farba pochádza z"
@@ -375,59 +443,11 @@ msgctxt "color comes from"
 msgid "Family"
 msgstr "Rodiny"
 
-msgid "Dye"
-msgstr "Farbivo"
-
-msgid "The natural dye that sets the ground and yarn colors."
-msgstr "Prírodné farbivo, ktoré určuje farby podkladu a priadze."
-
 msgid "Pattern"
 msgstr "Vzor"
 
 msgid "The motif woven into the ground. It stays still while the cells live on top of it."
 msgstr "Motív votkaný do podkladu. Zostáva v pokoji a bunky žijú na ňom."
-
-msgid "Smooth changes"
-msgstr "Plynulé zmeny"
-
-msgid "Cells grow and fade instead of switching at once. Turn it off to save power."
-msgstr "Bunky rastú a blednú, namiesto toho, aby sa prepli naraz. Vypnutím ušetríte energiu."
-
-msgid "Colors"
-msgstr "Farby"
-
-msgid "Show All %1 Palettes"
-msgstr "Zobraziť všetky palety (%1)"
-
-msgid "Show Fewer"
-msgstr "Zobraziť menej"
-
-msgid "Your own colors"
-msgstr "Vlastné farby"
-
-msgid "Change any of the three to make your own palette."
-msgstr "Zmeňte ktorúkoľvek z troch a vytvorte si vlastnú paletu."
-
-msgid "You are using your own palette."
-msgstr "Používate vlastnú paletu."
-
-msgid "Color of living cells"
-msgstr "Farba živých buniek"
-
-msgid "Living"
-msgstr "Živé"
-
-msgid "Color of empty cells"
-msgstr "Farba prázdnych buniek"
-
-msgid "Empty"
-msgstr "Prázdne"
-
-msgid "Color behind the cells"
-msgstr "Farba za bunkami"
-
-msgid "Ground"
-msgstr "Podklad"
 
 msgid "Cells"
 msgstr "Bunky"
@@ -477,6 +497,12 @@ msgstr[0] "%1 krok"
 msgstr[1] "%1 kroky"
 msgstr[2] "%1 krokov"
 
+msgid "Smooth changes"
+msgstr "Plynulé zmeny"
+
+msgid "Cells grow and fade instead of switching at once. Turn it off to save power."
+msgstr "Bunky rastú a blednú, namiesto toho, aby sa prepli naraz. Vypnutím ušetríte energiu."
+
 msgid "Off"
 msgstr "Vypnuté"
 
@@ -516,8 +542,8 @@ msgstr "Väčšinou plávajúce klzáky namiesto náhlych davov."
 msgid "Dim in the evening"
 msgstr "Večer stlmiť"
 
-msgid "Darkens the wallpaper during the hours you choose."
-msgstr "V zvolených hodinách stmaví tapetu."
+msgid "Darkens the wallpaper during the hours you choose. The change is gradual and takes 45 minutes."
+msgstr "V zvolených hodinách stmaví tapetu. Zmena je pozvoľná a trvá 45 minút."
 
 msgid "How dark"
 msgstr "Ako tmavé"
@@ -551,12 +577,6 @@ msgstr "Kontrast"
 
 msgid "Color strength"
 msgstr "Sýtosť farieb"
-
-msgid "Slow it down further"
-msgstr "Ešte viac spomaliť"
-
-msgid "Share of normal speed"
-msgstr "Podiel bežnej rýchlosti"
 
 msgid "Slow and soft, with large cells. For a calm background."
 msgstr "Pomalý a mäkký, s veľkými bunkami. Pre pokojné pozadie."
@@ -686,18 +706,6 @@ msgctxt "multiplier"
 msgid "%1×"
 msgstr "%1×"
 
-msgid "Wake up only as often as needed"
-msgstr "Prebúdzať sa len tak často, ako treba"
-
-msgid "Matches Konway's internal timer to the speed you chose. Best left on."
-msgstr "Prispôsobí vnútorný časovač Konwaya zvolenej rýchlosti. Najlepšie je nechať zapnuté."
-
-msgid "Timer rate"
-msgstr "Frekvencia časovača"
-
-msgid "How many times per second Konway checks whether a step is due."
-msgstr "Koľkokrát za sekundu Konway overuje, či je čas na krok."
-
 msgid "Show technical details on the desktop"
 msgstr "Zobraziť na ploche technické podrobnosti"
 
@@ -819,6 +827,20 @@ msgstr "Bunka, ktorej sa dotknú lovci, prejde do ich rodiny."
 msgid "New cells on the border between two families join the hunters."
 msgstr "Nové bunky na hranici dvoch rodín prejdú k lovcom."
 
+msgid "Choose a rule"
+msgstr "Zvoľte pravidlo"
+
+msgctxt "%1 is the name of a rule"
+msgid "%1 in words"
+msgstr "%1 slovami"
+
+msgid "Your own rule in words"
+msgstr "Vaše vlastné pravidlo slovami"
+
+msgctxt "%1 is a sentence about how a rule behaves"
+msgid "What to expect: %1"
+msgstr "Čo čakať: %1"
+
 msgid "How the world works"
 msgstr "Ako svet funguje"
 
@@ -842,20 +864,6 @@ msgstr "Príliš osamelá alebo príliš stiesnená bunka zomrie."
 
 msgid "In every step, each cell counts how many of the 8 cells around it are alive. A rule is simply a list of which numbers mean birth and which mean staying alive. The pictures show Classic Life."
 msgstr "V každom kroku každá bunka spočíta, koľko z 8 buniek okolo nej žije. Pravidlo je jednoducho zoznam, ktoré čísla znamenajú narodenie a ktoré prežitie. Obrázky ukazujú klasický život."
-
-msgid "Choose a rule"
-msgstr "Zvoľte pravidlo"
-
-msgctxt "%1 is the name of a rule"
-msgid "%1 in words"
-msgstr "%1 slovami"
-
-msgid "Your own rule in words"
-msgstr "Vaše vlastné pravidlo slovami"
-
-msgctxt "%1 is a sentence about how a rule behaves"
-msgid "What to expect: %1"
-msgstr "Čo čakať: %1"
 
 msgid "Make your own rule"
 msgstr "Vytvorte si vlastné pravidlo"

@@ -13,24 +13,24 @@ ScreenPicture {
     property int cellSize: 10
     property string look: "Classic"
     property bool colorFromKin: false
+    property string flowPalette: "Aurora"
     property string dye: "Madder"
+    // As in LivingSurface.
+    property var familyColors: []
     property string pattern: "Diamond"
     property color inkColor: "#50C878"
     property color deadColor: screenColor
 
-    readonly property int columns: Math.max(32, Math.floor(Screen.width / Math.max(1, cellSize)))
-    readonly property int rows: Math.max(32, Math.floor(Screen.height / Math.max(1, cellSize)))
+    readonly property int columns: Math.max(16, Math.floor(Screen.width / Math.max(1, cellSize)))
+    readonly property int rows: Math.max(16, Math.floor(Screen.height / Math.max(1, cellSize)))
     readonly property var area: ClockFace.placed(ClockFace.faceFor(time.text, time.suffix, clockScale,
-        look === "Kilim", columns, rows), columns, rows)
-    readonly property vector3d shown: Qt.vector3d(1, 0, area ? 1 : 0)
+        look === "Kilim", columns, rows, Screen.width / columns), columns, rows)
 
     implicitWidth: Kirigami.Units.gridUnit * 18
 
     ClockTexture {
         id: clockCells
-        columns: picture.columns
-        rows: picture.rows
-        sides: [picture.area, null]
+        shown: picture.area
     }
 
     // A world without life.
@@ -61,7 +61,9 @@ ScreenPicture {
         deadColor: picture.deadColor
         backgroundColor: picture.screenColor
         clockTexture: clockCells.texture
-        clockTurn: picture.shown
+        clockArea: clockCells.area
+        clockPitch: clockCells.pitch
+        clockOn: picture.area !== null
     }
 
     LivingSurface {
@@ -71,11 +73,14 @@ ScreenPicture {
         stateTexture: emptyWorld
         gridSize: Qt.vector2d(picture.columns, picture.rows)
         colorFromKin: picture.colorFromKin
+        flowPalette: picture.flowPalette
         dye: picture.dye
+        familyColors: picture.familyColors
         pattern: picture.pattern
         smoothMotion: false
         clockTexture: clockCells.texture
-        clockTurn: picture.shown
-        clockRows: picture.area ? Qt.vector2d(picture.area.y, picture.area.h) : Qt.vector2d(0, 1)
+        clockArea: clockCells.area
+        clockPitch: clockCells.pitch
+        clockOn: picture.area !== null
     }
 }

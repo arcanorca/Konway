@@ -320,6 +320,94 @@ def test_families_keep_different_colours():
     assert len(hues) >= 3, f"all cells share a yarn: {hues}"
 
 
+def cell_colours(world):
+    from PySide6.QtCore import Qt
+    image = world.image().scaled(COLS, ROWS, mode=Qt.TransformationMode.SmoothTransformation)
+    return [image.pixelColor(x, y) for x in range(COLS) for y in range(ROWS)]
+
+
+def cell_middles(world):
+    image = world.image()
+    scale = image.width() / (COLS * CELL)
+    return [image.pixelColor(int((x + 0.5) * CELL * scale), int((y + 0.5) * CELL * scale)) for x in range(COLS) for y in range(ROWS)]
+
+
+def near(colour, code, tolerance):
+    wanted = [int(code[i:i + 2], 16) for i in (1, 3, 5)]
+    return all(abs(a - b) <= tolerance for a, b in zip((colour.red(), colour.green(), colour.blue()), wanted))
+
+
+def test_rival_families_wear_the_chosen_colours_in_every_look():
+    own = ["#ff2020", "#20ff20", "#2020ff"]
+    world = Wallpaper(ruleString="B35678/S012345678/C4/F3/E2/K10", initialDensity=0.8, smoothMotion=False,
+                      familyColors=",".join(own))
+    world.wait("generation > 25")
+    world.hold()
+    for look in ("Classic", "Flow", "Kilim"):
+        world.set(visualStyle=look)
+        world.spin(0.3)
+        middles = cell_middles(world)
+        # Classic mixes in a tenth of the ground, and wool has light and shade.
+        found = [sum(near(c, code, 90 if look == "Kilim" else 30) for c in middles) for code in own]
+        assert min(found) > 60, f"{look}: {found}"
+    assert not world.warnings, world.warnings
+
+
+def test_own_flow_and_kilim_colours_are_drawn():
+    flow = ["#300000", "#00ff00", "#00ff00", "#00ff00", "#00ff00"]
+    for source in ("Place", "Family"):
+        world = Wallpaper(visualStyle="Flow", flowPalette="Custom", flowColors=",".join(flow), smoothMotion=False,
+                          flowColorSource=source, initialDensity=0.7)
+        world.wait("generation > 5")
+        world.hold()
+        middles = cell_middles(world)
+        lit = [c for c in middles if max(c.red(), c.green(), c.blue()) > 200]
+        assert len(lit) > 30 and all(near(c, "#00ff00", 4) for c in lit), source
+        assert sum(near(c, "#300000", 12) for c in middles) > 500, source
+        world.view.close()
+    world = Wallpaper(visualStyle="Kilim", kilimDye="Custom", kilimPattern="Plain", smoothMotion=False, initialDensity=0.7,
+                      kilimColors="#004000" + ",#d020d0" * 5)
+    world.wait("generation > 5")
+    world.hold()
+    colours = cell_colours(world)
+    assert sum(near(c, "#d020d0", 60) for c in colours) > 30
+    assert sum(near(c, "#004000", 30) for c in colours) > 500
+    # Broken lists fall back to the first dye instead of drawing black.
+    world.set(kilimColors="#004000,oops")
+    world.spin(0.3)
+    assert sum(near(c, "#5a1f1b", 30) for c in cell_colours(world)) > 500
+    assert not world.warnings, world.warnings
+
+
+def test_system_palette_follows_the_desktop():
+    from PySide6.QtGui import QColor, QPalette
+
+    def use(window, accent):
+        palette = QPalette(QColor(window))
+        palette.setColor(QPalette.ColorRole.Window, QColor(window))
+        palette.setColor(QPalette.ColorRole.Highlight, QColor(accent))
+        world.app.setPalette(palette)
+        world.spin(0.3)
+        return world.js("systemColors.list")
+
+    world = Wallpaper(visualStyle="Kilim", kilimDye="System", kilimPattern="Plain", smoothMotion=False)
+    world.wait("generation > 5")
+    world.hold()
+    for window, accent in (("#202326", "#3daee9"), ("#eff0f1", "#e93d58"), ("#202326", "#808080"), ("#eff0f1", "#e8cb2d")):
+        codes = use(window, accent).split(",")
+        assert codes[0].lower() == window
+        channels = [[int(code[i:i + 2], 16) for i in (1, 3, 5)] for code in codes]
+
+        def apart(a, b):
+            return sum((p - q) ** 2 for p, q in zip(channels[a], channels[b])) ** 0.5
+
+        # Rival families wear the first, third and fifth color.
+        assert min(apart(1, 3), apart(3, 5), apart(5, 1)) > 60, (window, accent, codes)
+        assert min(apart(0, k) for k in range(1, 6)) > 60, (window, accent, codes)
+        assert sum(near(c, window, 30) for c in cell_colours(world)) > 500, (window, accent)
+    assert not world.warnings, world.warnings
+
+
 def test_kilim_blinkers_stay_on_the_cloth():
     from PySide6.QtCore import Qt
 
@@ -402,6 +490,23 @@ def test_kilim_patterns_differ_and_unknown_ones_fall_back():
         drawn[name] = bytes(image.pixelColor(x, y).red() for y in range(ROWS) for x in range(COLS))
     assert drawn["Gone"] == drawn["Diamond"]
     assert len({drawn[name] for name in names}) == len(names), "two patterns look the same"
+
+
+def test_kilim_dancers_lean_away_from_the_middle():
+    from PySide6.QtCore import QSize, Qt
+
+    # Nothing lives under this rule for long, so only the cloth is left.
+    world = Wallpaper(visualStyle="Kilim", kilimPattern="Dancers", ruleString="B8/S8", initialDensity=0.0)
+    world.wait("simulationInitialized && stampApplied && worldSettled")
+    world.spin(3)
+    # The mean of each cell, because single threads of the wool vary a lot.
+    image = world.image().scaled(QSize(COLS, ROWS), mode=Qt.SmoothTransformation)
+
+    def hair(center, lean):
+        return sum(image.pixelColor(COLS // 2 + center + lean * i, ROWS // 2 + 8).red() for i in (3, 4, 5)) / 3
+
+    for center, lean in ((-14, -1), (14, 1)):
+        assert hair(center, lean) > hair(center, -lean) + 10, (center, hair(center, lean), hair(center, -lean))
 
 
 def test_startup_draws_a_world_at_every_intensity():
@@ -660,7 +765,7 @@ def test_touch_draws_too():
 
 def test_clicks_release_gliders_only_where_they_fly():
     for rule, cells in (("B3/S23", 5), ("B36/S23", 5), ("B3678/S34678", 1),
-                        ("B3/S23/F3", 5), ("B2/S/C3", 1), ("B3/S023/F3/T1", 5)):
+                        ("B3/S23/F3", 5), ("B2/S/C3", 1), ("B3/S023/F3/T1", 5), ("B3/S23/L60", 5)):
         world = Wallpaper(ruleString=rule, cursorBrushSize=1)
         world.wait("simulationInitialized && stampApplied")
         world.js("stampClickAt(200, 200)")
@@ -675,7 +780,7 @@ def clock_cells(world):
     """What the clock should show in its area now, and where that area is."""
     # Read as text: the engine hands out arrays as wrapped values.
     import json
-    area = json.loads(world.js("JSON.stringify(clockSides[clockSide])"))
+    area = json.loads(world.js("JSON.stringify(clockOnScreen)"))
     area["ink"] = {(area["x"] + i % area["w"], area["y"] + i // area["w"])
                    for i, role in enumerate(area["face"]["roles"]) if role >= 8}
     return area
@@ -690,7 +795,7 @@ def test_clock_is_drawn_from_whole_cells():
     # A bright cell of the clock is as wide as any living cell, and nothing else is bright.
     for look in ("Classic", "Flow"):
         world = Wallpaper(visualStyle=look, smoothMotion=False, **CLOCK)
-        world.wait("worldSettled && !clockTurnPending && clockSides[clockSide]")
+        world.wait("worldSettled && clockTurnProgress === 1 && clockArea")
         world.hold()
         world.spin(0.2)
         ink = clock_cells(world)["ink"]
@@ -710,25 +815,30 @@ def test_clock_area_is_kept_free():
 def test_clock_changes_to_the_next_time():
     show = "showClockFace(ClockFace.faceFor('{}', '', cfgClockScale, false, simGridWidth, simGridHeight), false)"
     world = Wallpaper(**CLOCK)
-    world.wait("worldSettled && !clockTurnPending && clockSides[clockSide]")
+    world.wait("worldSettled && clockTurnProgress === 1 && clockArea")
     world.hold()
     world.js("clockTimer.stop()")
     for time_shown in ("23:59", "0:00", "10:47"):
         world.js(show.format(time_shown))
-        world.wait("!clockTurnPending")
-        assert world.js("clockTurnProgress") < 1, "the change should be gradual"
+        world.wait("clockTurnProgress > 0.4")
+        # What is on screen follows the cells on their way, a frame or two behind.
+        world.js("clockTurnAnimation.stop()")
+        world.spin(0.2)
+        walking = clock_cells(world)["ink"]
+        assert in_clock(world, world.cells()) == walking, f"on the way to {time_shown}"
+        world.js("clockTurnAnimation.start()")
         world.wait("clockTurnProgress === 1")
+        assert walking != clock_cells(world)["ink"], "the change should be gradual"
         world.spin(0.2)
         assert in_clock(world, world.cells()) == clock_cells(world)["ink"], time_shown
 
 
 def test_clock_keeps_time_while_paused():
     world = Wallpaper(pauseWhenHidden=True, **CLOCK)
-    world.wait("worldSettled && !renderRunning && !clockTurnPending")
+    world.wait("worldSettled && !renderRunning && clockArea")
     generation = world.js("generation")
-    side = world.js("clockSide")
-    world.js("clockLastMinuteToken = -1")
-    world.wait(f"clockSide !== {int(side)}")
+    world.js("[clockLastMinuteToken = -1, clockTimer.interval = 50]")
+    world.wait("clockLastMinuteToken !== -1")
     world.spin(0.3)
     assert world.js("generation") == generation and world.js("clockTurnProgress") == 1
     assert in_clock(world, world.cells()) == clock_cells(world)["ink"]
@@ -741,7 +851,7 @@ def test_clock_keeps_its_color_among_families():
     # The spots below the digits still belong to families, whose colors must not show.
     world = Wallpaper(ruleString="B3/S1234/C6/L60/F3", dyingFadeEnabled=True,
                       **{**CLOCK, "aliveColor": FAMILY_RED})
-    world.wait("worldSettled && !clockTurnPending && clockSides[clockSide]")
+    world.wait("worldSettled && clockTurnProgress === 1 && clockArea")
     world.hold()
     world.spin(0.2)
     ink = clock_cells(world)["ink"]
@@ -751,19 +861,109 @@ def test_clock_keeps_its_color_among_families():
     assert not world.warnings, world.warnings
 
 
+def test_clock_is_readable_on_large_and_small_cells():
+    # Its cells are then a part of a living cell, or several of them.
+    for cell in (4, 24, 40):
+        for look in ("Classic", "Flow"):
+            world = Wallpaper(visualStyle=look, smoothMotion=False, **{**CLOCK, "cellSize": cell})
+            world.wait("worldSettled && clockTurnProgress === 1 && clockArea")
+            world.hold()
+            world.spin(0.2)
+            area = clock_cells(world)
+            assert area["pitch"] > 1 if cell < 10 else area["pitch"] < 1
+            wide, high = (area["pitch"] * COLS * CELL / world.js("simGridWidth"),
+                          area["pitch"] * ROWS * CELL / world.js("simGridHeight"))
+            image = world.image()
+            scale = image.width() / (COLS * CELL)
+            lit = set()
+            for y in range(area["y"], area["y"] + area["h"]):
+                for x in range(area["x"], area["x"] + area["w"]):
+                    c = image.pixelColor(int((x + 0.5) * wide * scale), int((y + 0.5) * high * scale))
+                    if max(c.red(), c.green(), c.blue()) > 128:
+                        lit.add((x, y))
+            assert lit == area["ink"], (look, cell, len(lit ^ area["ink"]))
+            assert not world.warnings, world.warnings
+            world.view.close()
+
+
+def test_families_change_over_smoothly():
+    # Ram's Horns leaves no spot empty, so every change is one from family to family. In
+    # Tribes living cells change over as well.
+    from PySide6.QtCore import Qt
+
+    def shown():
+        image = world.image().scaled(COLS, ROWS, mode=Qt.TransformationMode.SmoothTransformation)
+        colours = [image.pixelColor(x, y) for x in range(COLS) for y in range(ROWS)]
+        return [(c.red(), c.green(), c.blue()) for c in colours]
+
+    def differing(a, b):
+        return sum(max(abs(p - q) for p, q in zip(*pair)) > 30 for pair in zip(a, b))
+
+    horns, tribes = "B35678/S012345678/C4/F3/E2/K10", "B3/S023/F3/T1"
+    own = "#ff2020,#20ff20,#2020ff"
+    for look, rule, colours in (("Kilim", horns, ""), ("Flow", horns, ""), ("Kilim", tribes, ""), ("Flow", tribes, ""),
+                                ("Kilim", horns, own), ("Flow", tribes, own)):
+        world = Wallpaper(visualStyle=look, ruleString=rule, familyColors=colours, initialDensity=0.7)
+        world.wait("simulationInitialized")
+        world.hold()
+        for _ in range(80):
+            world.step()
+        jumps = changes = 0
+        for _ in range(6):
+            world.js("livingSurface.phase = 1")
+            before = shown()
+            world.step()
+            world.js("livingSurface.phase = 0")
+            start = shown()
+            world.js("livingSurface.phase = 1")
+            jumps += differing(before, start)
+            changes += differing(before, shown())
+        assert changes > 50 and jumps < changes * 0.05, f"{look}, {rule}, {colours}: {jumps} of {changes} changes jump"
+        assert not world.warnings, world.warnings
+        world.view.close()
+
+
 def test_kilim_weaves_the_clock():
     # The digits get the wool relief of the cells around them instead of one flat colour.
     world = Wallpaper(visualStyle="Kilim", smoothMotion=False, **CLOCK)
-    world.wait("worldSettled && !clockTurnPending && clockSides[clockSide]")
+    world.wait("worldSettled && clockTurnProgress === 1 && clockArea")
     world.hold()
     world.spin(0.2)
     image = world.image()
     area = clock_cells(world)
-    shades = [image.pixelColor(x * CELL + dx, y * CELL + dy).lightness()
+    scale = image.width() / (COLS * CELL)
+    shades = [image.pixelColor(int((x * CELL + dx) * scale), int((y * CELL + dy) * scale)).lightness()
               for x, y in area["ink"] for dx in (3, 5, 7) for dy in (3, 5, 7)]
     assert len(set(shades)) > 30, f"only {len(set(shades))} shades"
     assert sum(shades) / len(shades) > 150, "the digits should be pale yarn"
     assert not world.warnings, world.warnings
+
+
+def test_clock_is_readable_among_own_colours():
+    from PySide6.QtCore import Qt
+
+    own = {"ruleString": "B3/S023/F3/T1", "familyColors": "#ff2020,#20ff20,#2020ff", "smoothMotion": False}
+    dark = "#301010,#401818,#381414,#ff8800,#401818,#301010"
+    for look, colours in (("Flow", {"flowPalette": "Custom", "flowColors": "#200808,#ffb0b0,#ffd0a0,#ffb0e0,#ffe0b0"}),
+                          ("Kilim", {"kilimDye": "Custom", "kilimColors": dark}),
+                          ("Kilim", {"kilimDye": "Custom", "kilimColors": dark, "familyColors": "", "ruleString": "B3/S23"})):
+        world = Wallpaper(visualStyle=look, **{**CLOCK, **own, **colours})
+        world.wait("worldSettled && clockTurnProgress === 1 && clockArea")
+        world.hold()
+        world.spin(0.2)
+        area = clock_cells(world)
+        image = world.image().scaled(COLS, ROWS, mode=Qt.TransformationMode.SmoothTransformation)
+
+        def light(cells):
+            colours = [image.pixelColor(x, y) for x, y in cells]
+            return sum(0.2126 * c.redF() + 0.7152 * c.greenF() + 0.0722 * c.blueF() for c in colours) / len(colours)
+
+        # The spots right beside the digits, which are the plain field.
+        roles, w = area["face"]["roles"], area["w"]
+        field = {(area["x"] + i % w, area["y"] + i // w) for i, role in enumerate(roles) if role in (1, 7)}
+        assert abs(light(area["ink"]) - light(field)) > 0.2, (look, colours, light(area["ink"]), light(field))
+        assert not world.warnings, world.warnings
+        world.view.close()
 
 
 def test_a_paused_world_can_still_start_over():
@@ -807,6 +1007,107 @@ def test_saved_requests_are_not_replayed():
     assert world.js("generation") > generation, "the world must not restart"
     world.set(reseedRequest="new")
     world.wait("generation < 5")
+
+
+def test_slow_pace_needs_no_other_setting():
+    world = Wallpaper(tps=20, slowPace=True, slowStepSeconds=2.5)
+    world.wait("simulationInitialized")
+    assert abs(world.js("effectiveTps") - 0.4) < 1e-6
+    assert world.js("stepTimer.interval") == 2500
+    generation = world.js("generation")
+    world.spin(5.2)
+    assert 1 <= world.js("generation") - generation <= 3
+    world.set(slowPace=False)
+    assert world.js("effectiveTps") == 20
+
+
+def count_timers(world, seconds):
+    """How often each timer of the wallpaper fires, by its id."""
+    from PySide6.QtCore import QObject
+    from PySide6.QtQml import qmlContext
+    fired, listening = Counter(), []
+    for timer in world.root.findChildren(QObject):
+        if timer.metaObject().className() == "QQmlTimer":
+            name = qmlContext(timer).nameForObject(timer) or "unnamed"
+            timer.triggered.connect(lambda name=name: fired.update([name]))
+            listening.append(timer)
+    assert listening
+    world.spin(seconds)
+    return fired
+
+
+def test_checks_share_the_wake_up_of_a_generation():
+    world = Wallpaper(tps=4, autoInject=True, injectionStyle="Adaptive", chillMode=True, chillBreathing=0.0,
+                      chillDimEnabled=True, **CLOCK)
+    world.wait("activityState && activityState.probes >= 2 && clockTurnProgress === 1")
+    generation, probes = world.js("generation"), world.js("activityState.probes")
+    world.js("clockLastMinuteToken = -1")
+    fired = count_timers(world, 3)
+    assert set(fired) <= {"stepTimer", "clockTurnAnimation"}, fired
+    assert abs(fired["stepTimer"] - 12) <= 1, fired
+    assert abs(world.js("generation") - generation - 12) <= 1
+    assert 3 <= world.js("activityState.probes") - probes <= 6
+    assert world.js("clockLastMinuteToken") >= 0
+    assert not world.warnings, world.warnings
+
+
+def test_a_shorter_injection_interval_applies_at_once():
+    world = Wallpaper(tps=4, autoInject=True, injectionStyle="Classic", injectIntervalMs=120000)
+    world.wait("worldSettled")
+    assert world.js("injectWait") > 60000
+    world.set(injectIntervalMs=500)
+    world.spin(0.6)
+    assert world.js("injectWait") <= 500
+
+
+def test_evening_dimming_starts_and_ends():
+    from datetime import datetime, timedelta
+    now = datetime.now()
+    # Long past both ramps, whatever the time.
+    hours = {"chillDimStart": (now - timedelta(hours=6)).hour, "chillDimEnd": (now + timedelta(hours=6)).hour}
+    world = Wallpaper(slowPace=True, slowStepSeconds=10.0, chillMode=True, chillDimEnabled=True,
+                      chillDimLevel=0.5, **hours)
+    world.wait("chillDimOverlay.opacity === 0.5", timeout=3)
+    world.set(chillDimEnabled=False)
+    world.spin(0.3)
+    assert 0 < world.js("chillDimOverlay.opacity") < 0.5 and world.js("chillDimOverlay.visible")
+    world.wait("!chillDimOverlay.visible", timeout=3)
+
+
+def test_a_late_frame_costs_no_generation():
+    world = Wallpaper(tps=5)
+    world.wait("worldSettled && !framePending")
+    world.js("windowEvents.enabled = false")
+    world.wait("stepOverdue")
+    generation = world.js("generation")
+    world.js("windowEvents.enabled = true")
+    world.js("root.Window.window.update()")
+    world.wait(f"generation === {int(generation)} + 1", timeout=0.15)
+
+
+def test_nothing_wakes_up_while_paused():
+    world = Wallpaper(pauseWhenHidden=True, autoInject=True, chillMode=True)
+    world.wait("worldSettled && !renderRunning && !framePending")
+    world.spin(1)
+    assert not count_timers(world, 2)
+
+
+def test_time_is_right_when_the_screen_comes_back():
+    world = Wallpaper(tps=3, **CLOCK)
+    world.wait("worldSettled && clockTurnProgress === 1")
+    world.js("windowEvents.enabled = false")
+    world.wait("frameStalled")
+    world.js("clockLastMinuteToken = -1")
+    world.wait("clockLastMinuteToken >= 0", timeout=3)
+    assert world.js("clockTurnProgress") == 1
+
+
+def test_slow_worlds_keep_the_minute():
+    world = Wallpaper(slowPace=True, slowStepSeconds=10.0, **CLOCK)
+    world.wait("simulationInitialized && !framePending")
+    assert world.js("clockTimer.running") and 0 < world.js("clockTimer.interval") <= 10000
+    world.set(slowPace=False)
+    assert not world.js("clockTimer.running")
 
 
 def test_software_rendering_explains_itself():

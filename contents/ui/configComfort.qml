@@ -77,7 +77,7 @@ PageScroll {
         SwitchRow {
             visible: page.zen
             title: L10n.tr("Dim in the evening")
-            description: L10n.tr("Darkens the wallpaper during the hours you choose.")
+            description: L10n.tr("Darkens the wallpaper during the hours you choose. The change is gradual and takes 45 minutes.")
             checked: page.cfg.cfg_chillDimEnabled
             onToggled: on => page.cfg.cfg_chillDimEnabled = on
         }
@@ -129,8 +129,6 @@ PageScroll {
         SliderRow {
             visible: page.gentle
             title: L10n.tr("Contrast")
-            from: 0.40
-            to: 1
             value: page.cfg.cfg_safeContrast
             onValueEdited: v => page.cfg.cfg_safeContrast = v
         }
@@ -140,22 +138,6 @@ PageScroll {
             title: L10n.tr("Color strength")
             value: page.cfg.cfg_safeSaturation
             onValueEdited: v => page.cfg.cfg_safeSaturation = v
-        }
-
-        SwitchRow {
-            visible: page.gentle
-            title: L10n.tr("Slow it down further")
-            checked: page.cfg.cfg_safeUltraLowTpsEnabled
-            onToggled: on => page.cfg.cfg_safeUltraLowTpsEnabled = on
-        }
-
-        SliderRow {
-            visible: page.gentle && page.cfg.cfg_safeUltraLowTpsEnabled
-            title: L10n.tr("Share of normal speed")
-            from: 0.10
-            to: 0.95
-            value: page.cfg.cfg_safeUltraLowTps
-            onValueEdited: v => page.cfg.cfg_safeUltraLowTps = v
         }
     }
 }

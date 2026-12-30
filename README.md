@@ -35,7 +35,7 @@ Crisp cells as squares, dots or stones on a grid. Pick one of 48 palettes or you
 
 ### Flow
 
-Soft cells on a dark ground, with trails that fade slowly. The colors come from one of two places.
+Soft cells on a dark ground, with trails that fade slowly. Pick one of 17 palettes, the colors of your system or your own, which reach the cells in one of two ways.
 
 <table>
   <tr>
@@ -46,7 +46,7 @@ Soft cells on a dark ground, with trails that fade slowly. The colors come from 
 
 ### Kilim
 
-Every cell is a knot of wool, colored by its family. There are three natural dyes.
+Every cell is a knot of wool, colored by its family. Pick one of 13 dyes, from madder and indigo to walnut and saffron. **System** follows the color scheme and accent of your desktop, and with **Custom** you choose the ground and the five yarns yourself.
 
 <table>
   <tr>
@@ -85,7 +85,7 @@ This needs the desktop layout **Desktop**. In **Folder View**, Plasma's default,
 
 ## Read the time
 
-An optional clock is made of the same cells as the world around it: woven with its own border in Kilim, points of light in Flow, plain cells in Classic. Life flows around it and never covers it.
+An optional clock is made of the same cells as the world around it: woven with its own border in Kilim, points of light in Flow, plain cells in Classic. Life flows around it and never covers it. You choose its size on its own: it stays the same on small and on large cells.
 
 <p align="center">
   <img src="assets/kilim_clock.jpg" alt="The clock woven into a Kilim desktop" width="49%">
@@ -103,11 +103,11 @@ A small world at the top of the window shows every change at real size before yo
 <table>
   <tr>
     <td width="50%" align="center"><img src="assets/settings_general.png" width="400"><br><small><b>Start</b></small><br><sub>Three profiles, a new world, and the clock.</sub></td>
-    <td width="50%" align="center"><img src="assets/settings_appearance.png" width="400"><br><small><b>Look</b></small><br><sub>Classic, Flow or Kilim, 48 palettes and cell size.</sub></td>
+    <td width="50%" align="center"><img src="assets/settings_appearance.png" width="400"><br><small><b>Look</b></small><br><sub>Classic, Flow or Kilim, their colors and cell size.</sub></td>
   </tr>
   <tr>
-    <td width="50%" align="center"><img src="assets/settings_life.png" width="400"><br><small><b>Life</b></small><br><sub>Speed, how new life arrives, mouse drawing and edges.</sub></td>
     <td width="50%" align="center"><img src="assets/settings_rules.png" width="400"><br><small><b>Rules</b></small><br><sub>Nine ready-made rules, explained in pictures.</sub></td>
+    <td width="50%" align="center"><img src="assets/settings_life.png" width="400"><br><small><b>Life</b></small><br><sub>Speed, how new life arrives, mouse drawing and edges.</sub></td>
   </tr>
   <tr>
     <td width="50%" align="center"><img src="assets/settings_custom_rule.png" width="400"><br><small><b>Your own rule</b></small><br><sub>Choose the numbers, add old age, rest or rival families, and read what the rule does.</sub></td>
@@ -117,7 +117,7 @@ A small world at the top of the window shows every change at real size before yo
 
 ## Rules
 
-Conway's Life is the default. Six more rules are made for a wallpaper: they keep going on their own, and no part of the screen freezes. In the last three, families of different colors compete. Each hunts one family and is hunted by the other.
+Conway's Life is the default. Six more rules are made for a wallpaper: they keep going on their own, and no part of the screen freezes. In the last three, families of different colors compete. Each hunts one family and is hunted by the other. Their colors fit the look, unless you choose your own.
 
 <table>
   <tr>
@@ -150,13 +150,13 @@ A rule code can go beyond birth and survival: `/C6` lets a spot rest after a dea
 | Tab | What it controls |
 | --- | --- |
 | Start | Profiles, new world, clock, language |
-| Look | Look, Kilim dye and pattern, palette and own colors, cell size and shape, trails |
-| Life | Speed, new life and which patterns may appear, mouse, edges, cells at the start, pattern library |
-| Rules | When cells are born, stay alive and die, old age, rest after a death, rival families |
+| Look | Look, palettes, dyes and own colors, Kilim pattern, cell size and shape, trails |
+| Rules | When cells are born, stay alive and die, old age, rest after a death, rival families and their colors |
+| Life | Speed, also slower than one step per second, new life and which patterns may appear, mouse, edges, cells at the start, pattern library |
 | Comfort | Zen mode, evening dim, reduced contrast and flicker |
 | Power | Pausing, and fine-tuning under advanced settings |
 
-**Show advanced settings** reveals rarely needed options.
+**Show advanced settings** reveals rarely needed options. It appears on the tabs that have some: Rules, Life and Power.
 
 The settings speak all 65 languages Plasma 6.6 is available in, and follow the language of your system. **Start > Language** picks another one for Konway alone. Most translations have not been checked by a native speaker yet; corrections to the files in `po/` are welcome.
 
@@ -212,14 +212,25 @@ Bug reports, ideas and patches are welcome in the [issues](https://github.com/ar
 
 ## Changelog
 
-### Next
+### 0.4.0
 
 - Fixed: drawing with the mouse did nothing on Plasma 6.8.3 and newer. It no longer depends on which clicks the desktop passes on to the wallpaper.
 - Fixed: cells could appear late, or get lost, while the mouse was still moving.
 - Fixed: a paused wallpaper could miss a change of rule or cell size until it ran again.
 - Drawing works on touchscreens ([#5](https://github.com/arcanorca/Konway/issues/5)).
-- The clock is drawn with the cells of each look: woven into the cloth in Kilim, points of light in Flow. Its digits are redrawn in all seven sizes.
+- The clock is drawn with the cells of each look: woven into the cloth in Kilim, points of light in Flow. Its digits are redrawn in all seven sizes. When the time changes, the cells of the old digits walk to their places in the new ones.
+- Life comes right up to the clock, without an empty strip around it.
+- The clock keeps its size, and stays readable, whatever the cell size: large cells no longer make it large or hide it.
+- Fixed: on screens scaled by 125% or 150% the clock was garbled, and drawing by mouse or touch missed cells.
+- Fixed: once Ram's Horns had filled the screen, colors snapped from one family to the next. They now change smoothly in Kilim and Flow, also in Tribes and Rival Mazes.
+- Fixed: on some graphics cards, colors without any red, green or blue turned cells black in Kilim.
+- Fixed: very large cells were squeezed flat on smaller screens.
 - New rules that never come to rest: Restless Life, Endless Maze, Comets, Waves, and three with rival families, Rival Mazes, Tribes and Ram's Horns. Day & Night, Maze, Lace and Sparks left the cards, because they fill up and freeze or flicker strongly. Their codes still work.
+- Own colors everywhere, by color dialog or hex code: custom palettes for Kilim and Flow, and a color for each rival family in every look.
+- Speeds down to one step in ten seconds, beside the normal speed on the Life tab. They replace “Slow it down further”, which needed reduced contrast; if you used it, set the slow speed again.
+- Reduced contrast starts at 50% with 90% color strength, and the contrast goes down to 0.
+- 17 palettes for Flow and 13 for Kilim, picked for each look and partly based on the themes of [SunReactor](https://github.com/arcanorca/SunReactor), and one that follows the colors of the system.
+- Clearer settings: every look has its colors in one place, own colors open only when chosen, the Rules tab comes before Life and starts with the ready-made rules, and the switch for advanced settings appears only where it does something.
 
 ### 0.3.0
 

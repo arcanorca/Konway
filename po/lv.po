@@ -8,8 +8,36 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : 2);\n"
 
+msgid "Family colors"
+msgstr "Ģimeņu krāsas"
+
+msgid "Click a color, or type its hex code."
+msgstr "Noklikšķiniet uz krāsas vai ierakstiet tās heksadecimālo kodu."
+
+msgid "The three families take colors that fit the look."
+msgstr "Trīs ģimenes iegūst izskatam piemērotas krāsas."
+
+msgid "Family %1"
+msgstr "%1. ģimene"
+
+msgid "Automatic"
+msgstr "Automātiski"
+
+msgid "Custom"
+msgstr "Pielāgots"
+
 msgid "Konway needs hardware-accelerated graphics (OpenGL or Vulkan), but Plasma is using software rendering on this system."
 msgstr "Konway nepieciešama aparatūras paātrināta grafika (OpenGL vai Vulkan), bet Plasma šajā sistēmā izmanto programmatūras renderēšanu."
+
+msgctxt "palette that follows the colors of the desktop"
+msgid "System"
+msgstr "Sistēma"
+
+msgid "Show All %1 Palettes"
+msgstr "Rādīt visas paletes (%1)"
+
+msgid "Show Fewer"
+msgstr "Rādīt mazāk"
 
 msgid "Hide Live Preview"
 msgstr "Paslēpt priekšskatījumu"
@@ -30,12 +58,12 @@ msgid "Look"
 msgstr "Izskats"
 
 msgctxt "@title:tab"
-msgid "Life"
-msgstr "Dzīvība"
-
-msgctxt "@title:tab"
 msgid "Rules"
 msgstr "Kārtulas"
+
+msgctxt "@title:tab"
+msgid "Life"
+msgstr "Dzīvība"
 
 msgctxt "@title:tab"
 msgid "Comfort"
@@ -141,6 +169,16 @@ msgctxt "speed"
 msgid "Fast"
 msgstr "Ātri"
 
+msgid "Slower than one step per second"
+msgstr "Lēnāk par vienu soli sekundē"
+
+msgid "Time between steps"
+msgstr "Laiks starp soļiem"
+
+msgctxt "seconds"
+msgid "%1 s"
+msgstr "%1 s"
+
 msgid "Keeping the world alive"
 msgstr "Pasaules uzturēšana pie dzīvības"
 
@@ -181,10 +219,6 @@ msgstr "Jebkur"
 
 msgid "Check every"
 msgstr "Pārbaudīt ik pēc"
-
-msgctxt "seconds"
-msgid "%1 s"
-msgstr "%1 s"
 
 msgid "Refill below"
 msgstr "Papildināt, ja mazāk par"
@@ -319,6 +353,22 @@ msgctxt "undyed light wool"
 msgid "Wool"
 msgstr "Vilna"
 
+msgctxt "brown natural dye"
+msgid "Walnut"
+msgstr "Valrieksts"
+
+msgctxt "yellow natural dye"
+msgid "Saffron"
+msgstr "Safrāns"
+
+msgctxt "green natural dye"
+msgid "Olive"
+msgstr "Olīva"
+
+msgctxt "color of wool"
+msgid "Turquoise"
+msgstr "Tirkīzs"
+
 msgctxt "woven pattern"
 msgid "Diamonds"
 msgstr "Rombi"
@@ -355,8 +405,26 @@ msgctxt "woven pattern"
 msgid "Plain"
 msgstr "Bez raksta"
 
+msgid "Ground"
+msgstr "Pamats"
+
 msgid "Look"
 msgstr "Izskats"
+
+msgid "Colors"
+msgstr "Krāsas"
+
+msgid "Your own colors"
+msgstr "Jūsu krāsas"
+
+msgid "Empty"
+msgstr "Tukšas"
+
+msgid "Living"
+msgstr "Dzīvas"
+
+msgid "Color %1"
+msgstr "%1. krāsa"
 
 msgid "Color comes from"
 msgstr "Krāsu nosaka"
@@ -375,59 +443,11 @@ msgctxt "color comes from"
 msgid "Family"
 msgstr "Ģimene"
 
-msgid "Dye"
-msgstr "Krāsviela"
-
-msgid "The natural dye that sets the ground and yarn colors."
-msgstr "Dabiskā krāsviela, kas nosaka pamata un dzijas krāsas."
-
 msgid "Pattern"
 msgstr "Raksts"
 
 msgid "The motif woven into the ground. It stays still while the cells live on top of it."
 msgstr "Pamatnē ieausts motīvs. Tas ir nekustīgs, un šūnas dzīvo uz tā."
-
-msgid "Smooth changes"
-msgstr "Plūstošas pārmaiņas"
-
-msgid "Cells grow and fade instead of switching at once. Turn it off to save power."
-msgstr "Šūnas aug un izgaist, nevis pārslēdzas uzreiz. Izslēdziet, lai taupītu enerģiju."
-
-msgid "Colors"
-msgstr "Krāsas"
-
-msgid "Show All %1 Palettes"
-msgstr "Rādīt visas paletes (%1)"
-
-msgid "Show Fewer"
-msgstr "Rādīt mazāk"
-
-msgid "Your own colors"
-msgstr "Jūsu krāsas"
-
-msgid "Change any of the three to make your own palette."
-msgstr "Mainiet jebkuru no trim un izveidojiet savu paleti."
-
-msgid "You are using your own palette."
-msgstr "Jūs izmantojat savu paleti."
-
-msgid "Color of living cells"
-msgstr "Dzīvo šūnu krāsa"
-
-msgid "Living"
-msgstr "Dzīvas"
-
-msgid "Color of empty cells"
-msgstr "Tukšo šūnu krāsa"
-
-msgid "Empty"
-msgstr "Tukšas"
-
-msgid "Color behind the cells"
-msgstr "Krāsa aiz šūnām"
-
-msgid "Ground"
-msgstr "Pamats"
 
 msgid "Cells"
 msgstr "Šūnas"
@@ -477,6 +497,12 @@ msgstr[0] "%1 solis"
 msgstr[1] "%1 soļi"
 msgstr[2] "%1 soļu"
 
+msgid "Smooth changes"
+msgstr "Plūstošas pārmaiņas"
+
+msgid "Cells grow and fade instead of switching at once. Turn it off to save power."
+msgstr "Šūnas aug un izgaist, nevis pārslēdzas uzreiz. Izslēdziet, lai taupītu enerģiju."
+
 msgid "Off"
 msgstr "Izslēgts"
 
@@ -516,8 +542,8 @@ msgstr "Pārsvarā slīdoši planieri pēkšņu pūļu vietā."
 msgid "Dim in the evening"
 msgstr "Vakarā aptumšot"
 
-msgid "Darkens the wallpaper during the hours you choose."
-msgstr "Aptumšo ekrāntapeti jūsu izvēlētajās stundās."
+msgid "Darkens the wallpaper during the hours you choose. The change is gradual and takes 45 minutes."
+msgstr "Aptumšo ekrāntapeti jūsu izvēlētajās stundās. Pāreja ir pakāpeniska un ilgst 45 minūtes."
 
 msgid "How dark"
 msgstr "Cik tumši"
@@ -551,12 +577,6 @@ msgstr "Kontrasts"
 
 msgid "Color strength"
 msgstr "Krāsu stiprums"
-
-msgid "Slow it down further"
-msgstr "Palēnināt vēl vairāk"
-
-msgid "Share of normal speed"
-msgstr "Daļa no parastā ātruma"
 
 msgid "Slow and soft, with large cells. For a calm background."
 msgstr "Lēni un maigi, ar lielām šūnām. Mierīgam fonam."
@@ -686,18 +706,6 @@ msgctxt "multiplier"
 msgid "%1×"
 msgstr "%1×"
 
-msgid "Wake up only as often as needed"
-msgstr "Mosties tikai tad, kad vajag"
-
-msgid "Matches Konway's internal timer to the speed you chose. Best left on."
-msgstr "Saskaņo Konway iekšējo taimeri ar izvēlēto ātrumu. Vislabāk atstāt ieslēgtu."
-
-msgid "Timer rate"
-msgstr "Taimera biežums"
-
-msgid "How many times per second Konway checks whether a step is due."
-msgstr "Cik reižu sekundē Konway pārbauda, vai laiks spert soli."
-
 msgid "Show technical details on the desktop"
 msgstr "Rādīt tehniskas detaļas uz darbvirsmas"
 
@@ -819,6 +827,20 @@ msgstr "Šūna, kurai pieskaras mednieki, pievienojas viņu ģimenei."
 msgid "New cells on the border between two families join the hunters."
 msgstr "Jaunas šūnas uz robežas starp divām ģimenēm pievienojas medniekiem."
 
+msgid "Choose a rule"
+msgstr "Izvēlieties kārtulu"
+
+msgctxt "%1 is the name of a rule"
+msgid "%1 in words"
+msgstr "%1 vārdiem"
+
+msgid "Your own rule in words"
+msgstr "Jūsu kārtula vārdiem"
+
+msgctxt "%1 is a sentence about how a rule behaves"
+msgid "What to expect: %1"
+msgstr "Ko gaidīt: %1"
+
 msgid "How the world works"
 msgstr "Kā pasaule darbojas"
 
@@ -842,20 +864,6 @@ msgstr "Pārāk vientuļi vai pārāk šauri, un tā mirst."
 
 msgid "In every step, each cell counts how many of the 8 cells around it are alive. A rule is simply a list of which numbers mean birth and which mean staying alive. The pictures show Classic Life."
 msgstr "Katrā solī katra šūna saskaita, cik no 8 šūnām ap to ir dzīvas. Kārtula ir vienkārši saraksts, kuri skaitļi nozīmē dzimšanu un kuri izdzīvošanu. Attēlos redzama klasiskā dzīvība."
-
-msgid "Choose a rule"
-msgstr "Izvēlieties kārtulu"
-
-msgctxt "%1 is the name of a rule"
-msgid "%1 in words"
-msgstr "%1 vārdiem"
-
-msgid "Your own rule in words"
-msgstr "Jūsu kārtula vārdiem"
-
-msgctxt "%1 is a sentence about how a rule behaves"
-msgid "What to expect: %1"
-msgstr "Ko gaidīt: %1"
 
 msgid "Make your own rule"
 msgstr "Izveidojiet savu kārtulu"

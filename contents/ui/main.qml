@@ -62,18 +62,16 @@ WallpaperItem {
     property int clockRegionW: 0
     property int clockRegionH: 0
     property int clockLastMinuteToken: -1
-    // The clock is a block of cells, see lib/clockFace.js. Its texture holds two
-    // times: a new one is painted over the one that is out of sight, then the looks change
-    // from side to side.
-    property var clockSides: [null, null]
-    property int clockSide: 0
-    property bool clockTurnPending: false
-    property bool clockTurnInstant: false
+    // The clock is a block of cells, see lib/clockFace.js. When the time changes, its cells
+    // walk to their new places; until they are there, what is shown differs from clockArea.
+    property var clockArea: null
+    property var clockOnScreen: null
+    property var clockWalk: null
     property real clockTurnProgress: 1.0
     readonly property int clockTurnMs: 1800
-    readonly property int clockBarrierPadding: 2
+    // Life may come right up to the clock.
+    readonly property int clockBarrierPadding: 0
     readonly property bool clockShown: clockModeEnabled && clockRegionValid && (renderRunning || cfgClockWhilePaused)
-    readonly property vector3d clockTurn: Qt.vector3d(clockTurnProgress, clockSide, clockShown ? 1 : 0)
 
     property string lastPreviewSeedRequest: ""
     property string lastReseedRequest: ""
@@ -90,6 +88,8 @@ WallpaperItem {
 
     property int cfgCellSize: cfgInt("cellSize", 10, 2, 64)
     property int cfgTps: cfgInt("tps", 3, 1, 20)
+    property bool cfgSlowPace: cfgBool("slowPace", false)
+    property real cfgSlowStepSeconds: cfgReal("slowStepSeconds", 2.0, 1.5, 10.0)
     property bool cfgWrapEdges: cfgBool("wrapEdges", true)
     property string cfgRuleString: cfgString("ruleString", "B3/S23")
     // Startup seeding intensity dial (0.05..1.00). Mapped to effective alive-cell coverage.
@@ -123,23 +123,23 @@ WallpaperItem {
     property int cfgDyingFadeTicks: cfgInt("dyingFadeTicks", 1, 1, 8)
     property string cfgVisualStyle: Looks.normalizeStyle(cfgString("visualStyle", "Classic"))
     property string cfgFlowColorSource: cfgString("flowColorSource", "Place")
-    property string cfgKilimDye: cfgString("kilimDye", "Madder")
+    property string cfgFlowPalette: Looks.chosen(cfgString("flowPalette", "Aurora"), cfgString("flowColors", ""), systemColors.list)
+    property string cfgKilimDye: Looks.chosen(cfgString("kilimDye", "Madder"), cfgString("kilimColors", ""), systemColors.list)
+    property string cfgFamilyColors: cfgString("familyColors", "")
     property string cfgKilimPattern: cfgString("kilimPattern", "Diamond")
     property bool cfgSmoothMotion: cfgBool("smoothMotion", true)
     // Flow and Kilim colour cells by lineage, which the step shader only tracks on request.
     property bool livingLook: cfgVisualStyle !== "Classic"
-    property var livingLookColors: Looks.overlayColors(cfgVisualStyle, cfgKilimDye)
+    property var livingLookColors: Looks.overlayColors(cfgVisualStyle, cfgKilimDye, cfgFlowPalette)
+    SystemColors { id: systemColors }
+    readonly property var familyColors: Looks.familyColors(cfgFamilyColors, cfgVisualStyle, cfgKilimDye, cfgFlowPalette, cfgAliveColor, cfgDeadColor)
     property color worldGroundColor: livingLook ? livingLookColors.ground : cfgBackgroundColor
 
     property bool cfgPhotoSafe: cfgBool("photosensitiveSafe", false)
-    property real cfgSafeContrast: cfgReal("safeContrast", 0.78, 0.4, 1.0)
-    property real cfgSafeSaturation: cfgReal("safeSaturation", 0.50, 0.0, 1.0)
-    property bool cfgSafeUltraLowTpsEnabled: cfgBool("safeUltraLowTpsEnabled", false)
-    property real cfgSafeUltraLowTps: cfgReal("safeUltraLowTps", 0.5, 0.1, 0.99)
+    property real cfgSafeContrast: cfgReal("safeContrast", 0.50, 0.0, 1.0)
+    property real cfgSafeSaturation: cfgReal("safeSaturation", 0.90, 0.0, 1.0)
 
     property int cfgSimDownscale: cfgInt("simDownscale", 1, 1, 12)
-    property bool cfgSyncFpsWithTps: cfgBool("syncFpsWithTps", true)
-    property int cfgMaxFps: cfgInt("maxFps", 60, 10, 240)
     property bool cfgPauseWhenHidden: cfgBool("pauseWhenHidden", false)
     property bool cfgPauseWhenCovered: cfgBool("pauseWhenCovered", true)
     property int cfgPauseCoverPercent: cfgInt("pauseCoverPercent", 90, 5, 100)
@@ -160,30 +160,26 @@ WallpaperItem {
     property int effectiveDyingFadeTicks: chillFadeActive ? Math.max(cfgDyingFadeTicks, 4) : cfgDyingFadeTicks
 
     property int effectiveCellSize: cfgCellSize
-    property real effectiveTps: cfgPhotoSafe
-        ? Math.max(
-            0.1,
-            Math.min(
-                12.0,
-                cfgTps * (cfgSafeUltraLowTpsEnabled ? cfgSafeUltraLowTps : 1.0) * chillTempoActive
-            )
-        )
-        : Math.max(0.1, cfgTps * chillTempoActive)
+    property real effectiveTps: Math.max(0.1, Math.min(cfgPhotoSafe ? 12.0 : 20.0,
+        (cfgSlowPace ? 1.0 / cfgSlowStepSeconds : cfgTps) * chillTempoActive))
     property int simCellBudget: 450000
     property int maxSafetyDownscale: 12
     property int effectiveSimDownscale: safeSimDownscaleForBudget(cfgSimDownscale)
-    // Timer rate behind the simulation. Four checks per generation keep the tempo even.
-    property int effectiveStepRate: Math.max(
-        Math.ceil(effectiveTps),
-        cfgSyncFpsWithTps ? Math.max(2, Math.ceil(effectiveTps * 4.0)) : cfgMaxFps
-    )
     property int effectiveInjectIntervalMs: cfgPhotoSafe ? Math.max(2500, cfgInjectIntervalMs) : cfgInjectIntervalMs
-    property real stepBudget: 0.0
+    // A generation came due before the last one was on screen.
+    property bool stepOverdue: false
+    // Milliseconds of world time until the next look at each of these, see beat().
+    property real timeWait: 0
+    property real probeWait: 0
+    property real injectWait: 0
 
+    // Fewer cells than this cannot live. Below it they are squeezed, so it is as low as possible:
+    // the largest cells still have 16 rows on a full HD screen.
+    readonly property int minGrid: 16
     property int viewportWidthPx: Math.max(1, Math.round(width))
     property int viewportHeightPx: Math.max(1, Math.round(height))
-    property int simGridWidth: Math.max(32, Math.floor(viewportWidthPx / Math.max(1, effectiveCellSize * effectiveSimDownscale)))
-    property int simGridHeight: Math.max(32, Math.floor(viewportHeightPx / Math.max(1, effectiveCellSize * effectiveSimDownscale)))
+    property int simGridWidth: Math.max(minGrid, Math.floor(viewportWidthPx / Math.max(1, effectiveCellSize * effectiveSimDownscale)))
+    property int simGridHeight: Math.max(minGrid, Math.floor(viewportHeightPx / Math.max(1, effectiveCellSize * effectiveSimDownscale)))
 
     // Some multi-monitor setups report `visible` unreliably per wallpaper instance.
     // Use geometry-based readiness instead of item visibility for simulation gating.
@@ -226,7 +222,8 @@ WallpaperItem {
     property bool adaptiveWanted: cfgAutoInject && cfgInjectionStyle !== "Classic"
     property bool adaptiveInjectionActive: adaptiveWanted && tileProbeHealthy
     property real effectiveLiveliness: cfgPhotoSafe ? Math.min(cfgLiveliness, 0.45) : cfgLiveliness
-    property int adaptiveTickMs: Math.max(700, Math.min(4000, Math.round(6000 / Math.max(0.5, effectiveTps))))
+    // New life comes at most once per generation, also at the slowest pace.
+    property int adaptiveTickMs: Math.max(700, 1000 / effectiveTps, Math.min(4000, Math.round(6000 / Math.max(0.5, effectiveTps))))
     property int tileProbeIntervalMs: Math.max(600, Math.min(3000, Math.round(2400 / Math.max(0.5, effectiveTps))))
 
     function cfgValue(name, fallback) {
@@ -301,14 +298,14 @@ WallpaperItem {
         const viewportW = Math.max(1, Math.round(width));
         const viewportH = Math.max(1, Math.round(height));
 
-        let gridW = Math.max(32, Math.floor(viewportW / Math.max(1, cellSize * downscale)));
-        let gridH = Math.max(32, Math.floor(viewportH / Math.max(1, cellSize * downscale)));
+        let gridW = Math.max(minGrid, Math.floor(viewportW / Math.max(1, cellSize * downscale)));
+        let gridH = Math.max(minGrid, Math.floor(viewportH / Math.max(1, cellSize * downscale)));
         let cells = gridW * gridH;
 
         while (cells > simCellBudget && downscale < maxSafetyDownscale) {
             downscale += 1;
-            gridW = Math.max(32, Math.floor(viewportW / Math.max(1, cellSize * downscale)));
-            gridH = Math.max(32, Math.floor(viewportH / Math.max(1, cellSize * downscale)));
+            gridW = Math.max(minGrid, Math.floor(viewportW / Math.max(1, cellSize * downscale)));
+            gridH = Math.max(minGrid, Math.floor(viewportH / Math.max(1, cellSize * downscale)));
             cells = gridW * gridH;
         }
 
@@ -379,8 +376,8 @@ WallpaperItem {
     function setClockRegion(x, y, w, h) {
         clockRegionX = Math.max(0, Math.floor(x));
         clockRegionY = Math.max(0, Math.floor(y));
-        clockRegionW = Math.max(1, Math.floor(w));
-        clockRegionH = Math.max(1, Math.floor(h));
+        clockRegionW = Math.max(0, Math.floor(w));
+        clockRegionH = Math.max(0, Math.floor(h));
         clockRegionValid = true;
     }
 
@@ -431,7 +428,11 @@ WallpaperItem {
 
     function resetClockState() {
         clockLastMinuteToken = -1;
-        clockSides = [null, null];
+        clockTurnAnimation.stop();
+        clockTurnProgress = 1.0;
+        clockWalk = null;
+        clockArea = null;
+        clockOnScreen = null;
         clearClockRegion();
     }
 
@@ -449,36 +450,33 @@ WallpaperItem {
         };
     }
 
-    // Keeps life out of the cells of `face`, centred in the world, and paints it.
-    function showClockFace(face, instant) {
-        const area = ClockFace.placed(face, simGridWidth, simGridHeight);
-        const old = instant ? null : clockSides[clockSide];
-        // While the old time is still in sight, its cells must stay free as well.
-        const x = old ? Math.min(old.x, area.x) : area.x;
-        const y = old ? Math.min(old.y, area.y) : area.y;
-        setClockRegion(x, y,
-            Math.max(area.x + area.w, old ? old.x + old.w : 0) - x,
-            Math.max(area.y + area.h, old ? old.y + old.h : 0) - y);
-
-        const sides = clockSides.slice();
-        sides[1 - clockSide] = area;
-        clockTurnInstant = instant;
-        clockTurnPending = true;
-        clockSides = sides;
+    function keepClockFree(area, woven) {
+        const region = ClockFace.covered(area, woven);
+        setClockRegion(region.x, region.y, region.w, region.h);
     }
 
-    function startClockTurn() {
-        if (!clockTurnPending) {
+    // Keeps life out of the cells of `face`, centred in the world, and shows it.
+    function showClockFace(face, instant) {
+        const area = ClockFace.placed(face, simGridWidth, simGridHeight);
+        clockWalk = instant ? null : ClockFace.walk(clockArea, area);
+        clockArea = area;
+        if (!clockWalk) {
+            finishClockTurn();
             return;
         }
-        clockTurnPending = false;
+        // A woven border hides the life it moves over, so there the narrower one is enough.
+        const before = clockWalk.before;
+        keepClockFree(!face.woven ? ClockFace.around(before, area) : (before.w < area.w ? before : area), face.woven);
+        clockTurnProgress = 0.0;
+        clockTurnAnimation.begin();
+    }
+
+    function finishClockTurn() {
         clockTurnAnimation.stop();
-        clockSide = 1 - clockSide;
-        clockTurnProgress = clockTurnInstant ? 1.0 : 0.0;
-        if (!clockTurnInstant) {
-            clockTurnAnimation.begin();
-        }
-        clockTurnInstant = false;
+        clockTurnProgress = 1.0;
+        clockWalk = null;
+        clockOnScreen = clockArea;
+        keepClockFree(clockArea, clockArea.face.woven);
     }
 
     function refreshClock(instant) {
@@ -490,13 +488,13 @@ WallpaperItem {
             return;
         }
         const face = ClockFace.faceFor(snapshot.text, snapshot.suffix, cfgClockScale,
-            cfgVisualStyle === "Kilim", simGridWidth, simGridHeight);
+            cfgVisualStyle === "Kilim", simGridWidth, simGridHeight, width / simGridWidth);
         if (!face) {
             clearClockRegion();
             return;
         }
         clockLastMinuteToken = snapshot.minuteToken;
-        showClockFace(face, instant || !renderRunning || !cfgSmoothMotion);
+        showClockFace(face, instant || !worldMoving || !cfgSmoothMotion);
     }
 
     function rebuildClockNow() {
@@ -1169,6 +1167,49 @@ WallpaperItem {
         }
     }
 
+    function injectEveryMs() {
+        return adaptiveInjectionActive ? adaptiveTickMs : effectiveInjectIntervalMs;
+    }
+
+    // The one regular wake-up while the world moves: a generation, and with it every check
+    // that is due, so that none of them needs a timer, or a frame, of its own.
+    function beat() {
+        const passed = stepTimer.interval;
+        if (framePending) {
+            stepOverdue = true;
+        } else {
+            runOneStep();
+        }
+
+        timeWait -= passed;
+        if (timeWait <= 0) {
+            // About once a second, or with every generation if those are slower.
+            timeWait = 1000 - passed / 2;
+            checkTime();
+        }
+        if (!cfgAutoInject || !simulationInitialized) {
+            return;
+        }
+        // The waits are capped, so that a shorter interval applies at once.
+        // While unhealthy the classic injector covers for us; keep retrying slowly.
+        const probeEvery = tileProbeHealthy ? tileProbeIntervalMs : 10000;
+        probeWait = Math.min(probeWait, probeEvery) - passed;
+        if (probeWait <= 0) {
+            probeWait = Math.max(0, probeWait + probeEvery);
+            requestTileProbe();
+        }
+        // The classic injector may be set to act more often than the world steps.
+        for (injectWait = Math.min(injectWait, injectEveryMs()) - passed; injectWait <= 0; injectWait += injectEveryMs()) {
+            runInjectorTick();
+        }
+    }
+
+    // What follows the time of day.
+    function checkTime() {
+        updateChillState();
+        refreshClock(false);
+    }
+
     // ---- Chill mode --------------------------------------------------------------------
     function updateChillState() {
         const now = new Date();
@@ -1184,9 +1225,11 @@ WallpaperItem {
 
         let dim = 0.0;
         if (cfgChillMode && cfgChillDimEnabled) {
-            dim = Chill.dimFraction(now.getHours(), now.getMinutes(), cfgChillDimStart, cfgChillDimEnd, 45) * cfgChillDimLevel;
+            dim = Chill.dimFraction(now.getHours(), now.getMinutes() + now.getSeconds() / 60, cfgChillDimStart, cfgChillDimEnd, 45) * cfgChillDimLevel;
         }
-        if (Math.abs(dim - chillDimAmount) > 0.002) {
+        if (Math.abs(dim - chillDimAmount) > 0.002 || (dim === 0.0 && chillDimAmount > 0.0)) {
+            // The steps of the evening ramp are too small to see. Only a setting makes a large one.
+            chillDimOverlay.soften = Math.abs(dim - chillDimAmount) > 0.03;
             chillDimAmount = dim;
         }
     }
@@ -1254,7 +1297,10 @@ WallpaperItem {
         inactivityCounter = 0;
         stepsSincePatternInjection = 0;
         rescueCooldownSteps = 0;
-        stepBudget = 0.0;
+        stepOverdue = false;
+        timeWait = 0;
+        probeWait = tileProbeIntervalMs;
+        injectWait = injectEveryMs();
         resetActivityModel();
 
         // Both ping-pong targets start from the same random world.
@@ -1394,8 +1440,10 @@ WallpaperItem {
     Canvas {
         id: stampCanvas
         visible: false
-        width: simGridWidth
-        height: simGridHeight
+        // As in ClockTexture: larger blocks stay whole on screens scaled by 125% or 150%.
+        readonly property int block: 3
+        width: simGridWidth * block
+        height: simGridHeight * block
         renderStrategy: Canvas.Cooperative
 
         property var pendingCells: []
@@ -1415,11 +1463,11 @@ WallpaperItem {
             ctx.fillStyle = "#0000ff";
             for (let j = 0; j < pendingClears.length; ++j) {
                 const area = pendingClears[j].area;
-                ctx.fillRect(area.x, area.y, area.width, area.height);
+                ctx.fillRect(area.x * block, area.y * block, area.width * block, area.height * block);
             }
             ctx.fillStyle = "#ffffff";
             for (let i = 0; i < pendingCells.length; ++i) {
-                ctx.fillRect(pendingCells[i].x, pendingCells[i].y, 1, 1);
+                ctx.fillRect(pendingCells[i].x * block, pendingCells[i].y * block, block, block);
             }
         }
 
@@ -1442,23 +1490,14 @@ WallpaperItem {
 
     ClockTexture {
         id: clockCells
-        columns: clockModeEnabled ? simGridWidth : 1
-        rows: clockModeEnabled ? simGridHeight : 1
-        sides: root.clockSides
-        onPainted: clockTurnStart.restart()
-    }
-
-    // The texture is drawn with the next frame; the change must not start before that.
-    Timer {
-        id: clockTurnStart
-        interval: 80
-        onTriggered: root.startClockTurn()
+        shown: root.clockOnScreen
+        room: root.clockWalk ? ClockFace.around(root.clockWalk.before, root.clockWalk.after) : null
     }
 
     Timer {
         id: clockTurnAnimation
         property real started: 0
-        interval: 50
+        interval: 40
         repeat: true
         function begin() {
             started = Date.now();
@@ -1466,9 +1505,12 @@ WallpaperItem {
         }
         onTriggered: {
             const progress = (Date.now() - started) / clockTurnMs;
-            clockTurnProgress = progress >= 0 && progress < 1 && renderRunning ? progress : 1.0;
-            if (clockTurnProgress >= 1.0) {
-                stop();
+            // A clock set backwards must not leave the cells on their way.
+            if (progress >= 0 && progress < 1 && renderRunning) {
+                clockTurnProgress = progress;
+                clockOnScreen = ClockFace.onTheWay(clockWalk, progress);
+            } else {
+                root.finishClockTurn();
             }
         }
     }
@@ -1553,6 +1595,7 @@ WallpaperItem {
         gridSize: Qt.vector2d(simGridWidth, simGridHeight)
         rule: activeRule
         aliveColor: cfgAliveColor
+        familyColors: root.familyColors
         deadColor: cfgDeadColor
         backgroundColor: cfgBackgroundColor
         cellShape: cfgCellShape
@@ -1562,7 +1605,9 @@ WallpaperItem {
         safeContrast: cfgSafeContrast
         safeSaturation: cfgSafeSaturation
         clockTexture: clockCells.texture
-        clockTurn: root.clockTurn
+        clockArea: clockCells.area
+        clockPitch: clockCells.pitch
+        clockOn: root.clockShown
     }
 
     LivingSurface {
@@ -1574,15 +1619,18 @@ WallpaperItem {
         stateTexture: currentStateIsA ? stateATexture : stateBTexture
         gridSize: Qt.vector2d(simGridWidth, simGridHeight)
         colorFromKin: cfgFlowColorSource === "Family" || activeRule.families
+        flowPalette: cfgFlowPalette
         dye: cfgKilimDye
+        familyColors: activeRule.families ? root.familyColors : []
         pattern: cfgKilimPattern
         smoothMotion: cfgSmoothMotion
         stepsPerSecond: effectiveTps
         contrast: cfgPhotoSafe ? cfgSafeContrast : 1.0
         saturation: cfgPhotoSafe ? cfgSafeSaturation : 1.0
         clockTexture: clockCells.texture
-        clockTurn: root.clockTurn
-        clockRows: Qt.vector2d(clockRegionY, clockRegionH)
+        clockArea: clockCells.area
+        clockPitch: clockCells.pitch
+        clockOn: root.clockShown
     }
 
     Rectangle {
@@ -1590,9 +1638,10 @@ WallpaperItem {
         anchors.fill: parent
         z: 18
         color: Qt.darker(worldGroundColor, 3.0)
+        property bool soften: false
         opacity: chillDimAmount
-        visible: chillDimAmount > 0.002
-        Behavior on opacity { NumberAnimation { duration: 1500 } }
+        visible: opacity > 0
+        Behavior on opacity { enabled: chillDimOverlay.soften; NumberAnimation { duration: 1500 } }
     }
 
     DesktopPointer {
@@ -1638,6 +1687,10 @@ WallpaperItem {
             if (root.stampQueuedSeq > root.stampPaintedSeq) {
                 stampCanvas.requestPaint();
             }
+            if (root.stepOverdue && root.worldMoving) {
+                root.stepOverdue = false;
+                root.runOneStep();
+            }
         }
         // The simulation lives in textures, which are lost with the graphics context.
         function onSceneGraphInvalidated() {
@@ -1654,6 +1707,8 @@ WallpaperItem {
         onTriggered: {
             root.frameStalled = true;
             root.awaitFrame();
+            // Nothing else runs now, and the time must be right when the screen comes back.
+            root.checkTime();
         }
     }
 
@@ -1677,8 +1732,6 @@ WallpaperItem {
         text: "Konway | gen=" + generation
             + " | sim=" + simGridWidth + "x" + simGridHeight
             + " | tps=" + Number(effectiveTps).toFixed(effectiveTps < 1.0 ? 2 : 1)
-            + " | driverHz=" + effectiveStepRate
-            + (cfgSyncFpsWithTps ? " (sync)" : " (manual)")
             + " | covered=" + Math.round(coveredFraction * 100) + "%"
             + (adaptiveInjectionActive
                 ? " | adaptive occ=" + Number(activityInfo.occupancy).toFixed(2)
@@ -1694,32 +1747,9 @@ WallpaperItem {
     Timer {
         id: stepTimer
         repeat: true
-        running: renderRunning
-        interval: Math.max(8, Math.round(1000 / effectiveStepRate))
-        onTriggered: {
-            // Capped, so a stall is never followed by a burst of generations.
-            stepBudget = Math.min(1.5, stepBudget + effectiveTps / effectiveStepRate);
-            if (stepBudget >= 0.999 && root.runOneStep()) {
-                stepBudget = Math.max(0.0, stepBudget - 1.0);
-            }
-        }
-    }
-
-    Timer {
-        id: injectorTimer
-        repeat: true
-        running: worldMoving && cfgAutoInject
-        interval: adaptiveInjectionActive ? adaptiveTickMs : effectiveInjectIntervalMs
-        onTriggered: root.runInjectorTick()
-    }
-
-    Timer {
-        id: tileProbeTimer
-        repeat: true
-        // While unhealthy the classic injector covers for us; keep retrying slowly.
-        running: worldMoving && simulationInitialized && cfgAutoInject
-        interval: tileProbeHealthy ? tileProbeIntervalMs : 10000
-        onTriggered: root.requestTileProbe()
+        running: worldMoving
+        interval: Math.max(8, Math.round(1000 / effectiveTps))
+        onTriggered: root.beat()
     }
 
     Timer {
@@ -1736,21 +1766,26 @@ WallpaperItem {
         }
     }
 
-    Timer {
-        id: chillTimer
-        repeat: true
-        running: cfgChillMode
-        triggeredOnStart: true
-        interval: renderRunning ? 1000 : 60000
-        onTriggered: root.updateChillState()
-    }
-
+    // Keeps the time while no generation does, or only every few seconds.
     Timer {
         id: clockTimer
+        readonly property bool clockShown: clockModeEnabled && simulationInitialized
+            && (renderRunning || cfgClockWhilePaused)
+        // Until just after the full minute. The clock looks earlier than that, or it would be
+        // wrong for up to a minute after the computer slept or its time was set.
+        function untilNext() {
+            const minute = 60000 - Date.now() % 60000 + 20;
+            return clockShown ? Math.min(10000, minute) : minute;
+        }
         repeat: true
-        running: clockModeEnabled && simulationInitialized && (renderRunning || cfgClockWhilePaused)
-        interval: 1000
-        onTriggered: root.refreshClock(false)
+        running: (clockShown || (cfgChillMode && cfgChillDimEnabled)) && !frameStalled
+            && !(worldMoving && stepTimer.interval <= 1000)
+        onRunningChanged: interval = untilNext()
+        onClockShownChanged: interval = untilNext()
+        onTriggered: {
+            root.checkTime();
+            interval = untilNext();
+        }
     }
 
     Timer {
@@ -1759,24 +1794,6 @@ WallpaperItem {
         interval: 45
         property string reason: "unspecified"
         onTriggered: root.resetSimulation(reason)
-    }
-
-    Timer {
-        id: resetPumpTimer
-        repeat: true
-        running: pendingResetRequested
-        interval: 180
-        onTriggered: {
-            if (!pendingResetRequested || !renderRunning) {
-                return;
-            }
-            if (!resetTimer.running) {
-                resetTimer.reason = pendingResetReason.length > 0 ? pendingResetReason : "pump reset";
-                if (canResetNow()) {
-                    resetTimer.restart();
-                }
-            }
-        }
     }
 
     onViewportWidthPxChanged: requestReset("size changed")
@@ -1795,8 +1812,6 @@ WallpaperItem {
     onCfgRuleStringChanged: requestReset("rule changed")
     onCfgInitialDensityChanged: requestReset("startup intensity changed")
     onCfgSimDownscaleChanged: requestReset("downscale changed")
-    onCfgSyncFpsWithTpsChanged: stepBudget = 0.0
-    onCfgMaxFpsChanged: stepBudget = 0.0
     onEffectiveSimDownscaleChanged: {
         if (effectiveSimDownscale > cfgSimDownscale) {
             logDebug("sim downscale safety clamp requested=" + cfgSimDownscale
@@ -1804,10 +1819,6 @@ WallpaperItem {
                 + " budget=" + simCellBudget);
         }
     }
-    onCfgTpsChanged: stepBudget = 0.0
-    onCfgSafeUltraLowTpsEnabledChanged: stepBudget = 0.0
-    onCfgSafeUltraLowTpsChanged: stepBudget = 0.0
-    onCfgPhotoSafeChanged: stepBudget = 0.0
     onCfgDyingFadeTicksChanged: logDebug("dying fade ticks=" + cfgDyingFadeTicks)
     onCfgPreviewSeedRequestChanged: checkPreviewSeedRequest()
     onCfgReseedRequestChanged: checkReseedRequest()
@@ -1825,7 +1836,7 @@ WallpaperItem {
             + " locked=" + pausedByLock
             + " covered=" + coveredFraction.toFixed(2)
             + " pauseWhenHidden=" + cfgPauseWhenHidden);
-        stepBudget = 0.0;
+        stepOverdue = false;
         if (renderRunning) {
             if (pendingResetRequested) {
                 resetTimer.reason = pendingResetReason.length > 0 ? pendingResetReason : "deferred reset";
@@ -1866,14 +1877,12 @@ WallpaperItem {
         lastPreviewSeedRequest = cfgPreviewSeedRequest;
         lastReseedRequest = cfgReseedRequest;
         requestReset("startup");
+        updateChillState();
     }
 
     Component.onDestruction: {
         stepTimer.running = false;
-        injectorTimer.running = false;
-        tileProbeTimer.running = false;
         tileProbeTimeout.running = false;
-        chillTimer.running = false;
         clockTimer.running = false;
         resetTimer.running = false;
     }

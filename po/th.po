@@ -8,8 +8,36 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
+msgid "Family colors"
+msgstr "สีของครอบครัว"
+
+msgid "Click a color, or type its hex code."
+msgstr "คลิกที่สี หรือพิมพ์รหัสเลขฐานสิบหกของสีนั้น"
+
+msgid "The three families take colors that fit the look."
+msgstr "ทั้งสามครอบครัวใช้สีที่เข้ากับรูปลักษณ์"
+
+msgid "Family %1"
+msgstr "ครอบครัว %1"
+
+msgid "Automatic"
+msgstr "อัตโนมัติ"
+
+msgid "Custom"
+msgstr "กำหนดเอง"
+
 msgid "Konway needs hardware-accelerated graphics (OpenGL or Vulkan), but Plasma is using software rendering on this system."
 msgstr "Konway ต้องใช้กราฟิกที่เร่งด้วยฮาร์ดแวร์ (OpenGL หรือ Vulkan) แต่ Plasma บนระบบนี้กำลังใช้การแสดงผลด้วยซอฟต์แวร์"
+
+msgctxt "palette that follows the colors of the desktop"
+msgid "System"
+msgstr "ระบบ"
+
+msgid "Show All %1 Palettes"
+msgstr "แสดงชุดสีทั้ง %1 ชุด"
+
+msgid "Show Fewer"
+msgstr "แสดงน้อยลง"
 
 msgid "Hide Live Preview"
 msgstr "ซ่อนตัวอย่าง"
@@ -30,12 +58,12 @@ msgid "Look"
 msgstr "รูปลักษณ์"
 
 msgctxt "@title:tab"
-msgid "Life"
-msgstr "ชีวิต"
-
-msgctxt "@title:tab"
 msgid "Rules"
 msgstr "กฎ"
+
+msgctxt "@title:tab"
+msgid "Life"
+msgstr "ชีวิต"
 
 msgctxt "@title:tab"
 msgid "Comfort"
@@ -141,6 +169,16 @@ msgctxt "speed"
 msgid "Fast"
 msgstr "เร็ว"
 
+msgid "Slower than one step per second"
+msgstr "ช้ากว่าหนึ่งก้าวต่อวินาที"
+
+msgid "Time between steps"
+msgstr "เวลาระหว่างก้าว"
+
+msgctxt "seconds"
+msgid "%1 s"
+msgstr "%1 วิ"
+
 msgid "Keeping the world alive"
 msgstr "ทำให้โลกมีชีวิตต่อไป"
 
@@ -181,10 +219,6 @@ msgstr "ที่ใดก็ได้"
 
 msgid "Check every"
 msgstr "ตรวจทุก"
-
-msgctxt "seconds"
-msgid "%1 s"
-msgstr "%1 วิ"
 
 msgid "Refill below"
 msgstr "เติมเมื่อต่ำกว่า"
@@ -319,6 +353,22 @@ msgctxt "undyed light wool"
 msgid "Wool"
 msgstr "ขนแกะ"
 
+msgctxt "brown natural dye"
+msgid "Walnut"
+msgstr "วอลนัต"
+
+msgctxt "yellow natural dye"
+msgid "Saffron"
+msgstr "หญ้าฝรั่น"
+
+msgctxt "green natural dye"
+msgid "Olive"
+msgstr "มะกอก"
+
+msgctxt "color of wool"
+msgid "Turquoise"
+msgstr "เทอร์ควอยซ์"
+
 msgctxt "woven pattern"
 msgid "Diamonds"
 msgstr "ข้าวหลามตัด"
@@ -355,8 +405,26 @@ msgctxt "woven pattern"
 msgid "Plain"
 msgstr "เรียบ"
 
+msgid "Ground"
+msgstr "พื้น"
+
 msgid "Look"
 msgstr "รูปลักษณ์"
+
+msgid "Colors"
+msgstr "สี"
+
+msgid "Your own colors"
+msgstr "สีของคุณเอง"
+
+msgid "Empty"
+msgstr "ว่าง"
+
+msgid "Living"
+msgstr "มีชีวิต"
+
+msgid "Color %1"
+msgstr "สี %1"
 
 msgid "Color comes from"
 msgstr "สีมาจาก"
@@ -375,59 +443,11 @@ msgctxt "color comes from"
 msgid "Family"
 msgstr "ครอบครัว"
 
-msgid "Dye"
-msgstr "สีย้อม"
-
-msgid "The natural dye that sets the ground and yarn colors."
-msgstr "สีย้อมธรรมชาติที่กำหนดสีพื้นและสีเส้นด้าย"
-
 msgid "Pattern"
 msgstr "ลวดลาย"
 
 msgid "The motif woven into the ground. It stays still while the cells live on top of it."
 msgstr "ลายที่ทอลงบนพื้น ลายอยู่นิ่ง ส่วนเซลล์มีชีวิตอยู่ด้านบน"
-
-msgid "Smooth changes"
-msgstr "เปลี่ยนแปลงอย่างนุ่มนวล"
-
-msgid "Cells grow and fade instead of switching at once. Turn it off to save power."
-msgstr "เซลล์ค่อย ๆ โตและจางลงแทนการสลับทันที ปิดเพื่อประหยัดพลังงาน"
-
-msgid "Colors"
-msgstr "สี"
-
-msgid "Show All %1 Palettes"
-msgstr "แสดงชุดสีทั้ง %1 ชุด"
-
-msgid "Show Fewer"
-msgstr "แสดงน้อยลง"
-
-msgid "Your own colors"
-msgstr "สีของคุณเอง"
-
-msgid "Change any of the three to make your own palette."
-msgstr "เปลี่ยนสีใดก็ได้ในสามสีเพื่อสร้างชุดสีของคุณเอง"
-
-msgid "You are using your own palette."
-msgstr "คุณกำลังใช้ชุดสีของคุณเอง"
-
-msgid "Color of living cells"
-msgstr "สีของเซลล์มีชีวิต"
-
-msgid "Living"
-msgstr "มีชีวิต"
-
-msgid "Color of empty cells"
-msgstr "สีของเซลล์ว่าง"
-
-msgid "Empty"
-msgstr "ว่าง"
-
-msgid "Color behind the cells"
-msgstr "สีด้านหลังเซลล์"
-
-msgid "Ground"
-msgstr "พื้น"
 
 msgid "Cells"
 msgstr "เซลล์"
@@ -475,6 +495,12 @@ msgid "%1 step"
 msgid_plural "%1 steps"
 msgstr[0] "%1 ก้าว"
 
+msgid "Smooth changes"
+msgstr "เปลี่ยนแปลงอย่างนุ่มนวล"
+
+msgid "Cells grow and fade instead of switching at once. Turn it off to save power."
+msgstr "เซลล์ค่อย ๆ โตและจางลงแทนการสลับทันที ปิดเพื่อประหยัดพลังงาน"
+
 msgid "Off"
 msgstr "ปิด"
 
@@ -514,8 +540,8 @@ msgstr "ส่วนใหญ่เป็นเครื่องร่อนท
 msgid "Dim in the evening"
 msgstr "หรี่แสงตอนเย็น"
 
-msgid "Darkens the wallpaper during the hours you choose."
-msgstr "ทำให้ภาพพื้นหลังมืดลงในช่วงเวลาที่คุณเลือก"
+msgid "Darkens the wallpaper during the hours you choose. The change is gradual and takes 45 minutes."
+msgstr "ทำให้ภาพพื้นหลังมืดลงในช่วงเวลาที่คุณเลือก การเปลี่ยนจะค่อยเป็นค่อยไปและใช้เวลา 45 นาที"
 
 msgid "How dark"
 msgstr "มืดแค่ไหน"
@@ -549,12 +575,6 @@ msgstr "ความต่างของสี"
 
 msgid "Color strength"
 msgstr "ความเข้มของสี"
-
-msgid "Slow it down further"
-msgstr "ทำให้ช้าลงอีก"
-
-msgid "Share of normal speed"
-msgstr "สัดส่วนของความเร็วปกติ"
 
 msgid "Slow and soft, with large cells. For a calm background."
 msgstr "ช้าและนุ่มนวล มีเซลล์ขนาดใหญ่ เหมาะเป็นพื้นหลังที่สงบ"
@@ -682,18 +702,6 @@ msgctxt "multiplier"
 msgid "%1×"
 msgstr "%1×"
 
-msgid "Wake up only as often as needed"
-msgstr "ตื่นเฉพาะเมื่อจำเป็น"
-
-msgid "Matches Konway's internal timer to the speed you chose. Best left on."
-msgstr "ปรับตัวจับเวลาภายในของ Konway ให้ตรงกับความเร็วที่คุณเลือก ควรเปิดไว้"
-
-msgid "Timer rate"
-msgstr "ความถี่ของตัวจับเวลา"
-
-msgid "How many times per second Konway checks whether a step is due."
-msgstr "จำนวนครั้งต่อวินาทีที่ Konway ตรวจว่าถึงเวลาก้าวหรือยัง"
-
 msgid "Show technical details on the desktop"
 msgstr "แสดงรายละเอียดทางเทคนิคบนพื้นที่ทำงาน"
 
@@ -815,6 +823,20 @@ msgstr "เซลล์ที่นักล่าสัมผัสจะเข
 msgid "New cells on the border between two families join the hunters."
 msgstr "เซลล์ใหม่ที่เกิดตรงแนวเขตของสองครอบครัวจะเข้าร่วมกับนักล่า"
 
+msgid "Choose a rule"
+msgstr "เลือกกฎ"
+
+msgctxt "%1 is the name of a rule"
+msgid "%1 in words"
+msgstr "%1 เป็นคำพูด"
+
+msgid "Your own rule in words"
+msgstr "กฎของคุณเป็นคำพูด"
+
+msgctxt "%1 is a sentence about how a rule behaves"
+msgid "What to expect: %1"
+msgstr "สิ่งที่คาดได้: %1"
+
 msgid "How the world works"
 msgstr "โลกทำงานอย่างไร"
 
@@ -838,20 +860,6 @@ msgstr "เหงาเกินไปหรือแออัดเกินไ
 
 msgid "In every step, each cell counts how many of the 8 cells around it are alive. A rule is simply a list of which numbers mean birth and which mean staying alive. The pictures show Classic Life."
 msgstr "ในแต่ละก้าว ทุกเซลล์จะนับว่า 8 เซลล์รอบตัวมีชีวิตอยู่กี่เซลล์ กฎก็คือรายการที่บอกว่าจำนวนใดหมายถึงการเกิด และจำนวนใดหมายถึงการอยู่รอด ภาพเหล่านี้แสดงชีวิตคลาสสิก"
-
-msgid "Choose a rule"
-msgstr "เลือกกฎ"
-
-msgctxt "%1 is the name of a rule"
-msgid "%1 in words"
-msgstr "%1 เป็นคำพูด"
-
-msgid "Your own rule in words"
-msgstr "กฎของคุณเป็นคำพูด"
-
-msgctxt "%1 is a sentence about how a rule behaves"
-msgid "What to expect: %1"
-msgstr "สิ่งที่คาดได้: %1"
 
 msgid "Make your own rule"
 msgstr "สร้างกฎของคุณเอง"

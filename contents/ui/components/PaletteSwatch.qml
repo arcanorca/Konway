@@ -3,13 +3,16 @@ import QtQuick.Controls as QQC2
 import QtQuick.Layouts
 import org.kde.kirigami as Kirigami
 
-// Palette chip: a glider in the palette's own colors.
+// Palette chip: a glider in the palette's own colors, or simply `colors` in a row.
 QQC2.AbstractButton {
     id: swatch
 
     property color bgColor: "#1A1A1A"
     property color deadColor: "#1A1A1A"
     property color aliveColor: "#50C878"
+    property var colors: []
+    // Dots as in Flow, or square as the knots of Kilim.
+    property bool dots: true
     property bool selected: false
 
     readonly property var glider: [0, 1, 0, 0, 0, 0, 1, 0, 1, 1, 1, 0]
@@ -44,8 +47,24 @@ QQC2.AbstractButton {
             radius: 5
             color: swatch.bgColor
 
+            Row {
+                anchors.centerIn: parent
+                spacing: swatch.dots ? 2 : 0
+                Repeater {
+                    model: swatch.colors
+                    delegate: Rectangle {
+                        required property var modelData
+                        width: Math.round(Kirigami.Units.gridUnit * 0.75)
+                        height: swatch.dots ? width : Math.round(Kirigami.Units.gridUnit * 0.9)
+                        radius: swatch.dots ? width / 2 : 0
+                        color: modelData
+                    }
+                }
+            }
+
             Grid {
                 anchors.centerIn: parent
+                visible: swatch.colors.length === 0
                 columns: 4
                 spacing: 2
                 Repeater {

@@ -8,8 +8,36 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
+msgid "Family colors"
+msgstr "رنگ خانواده‌ها"
+
+msgid "Click a color, or type its hex code."
+msgstr "روی یک رنگ کلیک کنید یا کد هگز آن را بنویسید."
+
+msgid "The three families take colors that fit the look."
+msgstr "سه خانواده رنگ‌هایی می‌گیرند که با ظاهر هماهنگ است."
+
+msgid "Family %1"
+msgstr "خانوادهٔ %1"
+
+msgid "Automatic"
+msgstr "خودکار"
+
+msgid "Custom"
+msgstr "سفارشی"
+
 msgid "Konway needs hardware-accelerated graphics (OpenGL or Vulkan), but Plasma is using software rendering on this system."
 msgstr "Konway به گرافیک با شتاب سخت‌افزاری (OpenGL یا Vulkan) نیاز دارد، اما پلاسما در این سامانه از پرداخت نرم‌افزاری استفاده می‌کند."
+
+msgctxt "palette that follows the colors of the desktop"
+msgid "System"
+msgstr "سیستم"
+
+msgid "Show All %1 Palettes"
+msgstr "نمایش هر %1 تخته‌رنگ"
+
+msgid "Show Fewer"
+msgstr "نمایش کمتر"
 
 msgid "Hide Live Preview"
 msgstr "پنهان کردن پیش‌نمایش"
@@ -30,12 +58,12 @@ msgid "Look"
 msgstr "ظاهر"
 
 msgctxt "@title:tab"
-msgid "Life"
-msgstr "زندگی"
-
-msgctxt "@title:tab"
 msgid "Rules"
 msgstr "قاعده‌ها"
+
+msgctxt "@title:tab"
+msgid "Life"
+msgstr "زندگی"
 
 msgctxt "@title:tab"
 msgid "Comfort"
@@ -141,6 +169,16 @@ msgctxt "speed"
 msgid "Fast"
 msgstr "تند"
 
+msgid "Slower than one step per second"
+msgstr "کندتر از یک گام در ثانیه"
+
+msgid "Time between steps"
+msgstr "زمان بین گام‌ها"
+
+msgctxt "seconds"
+msgid "%1 s"
+msgstr "%1 ثانیه"
+
 msgid "Keeping the world alive"
 msgstr "زنده نگه داشتن جهان"
 
@@ -181,10 +219,6 @@ msgstr "هر جا"
 
 msgid "Check every"
 msgstr "بررسی هر"
-
-msgctxt "seconds"
-msgid "%1 s"
-msgstr "%1 ثانیه"
 
 msgid "Refill below"
 msgstr "پر کردن در کمتر از"
@@ -319,6 +353,22 @@ msgctxt "undyed light wool"
 msgid "Wool"
 msgstr "پشم"
 
+msgctxt "brown natural dye"
+msgid "Walnut"
+msgstr "گردویی"
+
+msgctxt "yellow natural dye"
+msgid "Saffron"
+msgstr "زعفرانی"
+
+msgctxt "green natural dye"
+msgid "Olive"
+msgstr "زیتونی"
+
+msgctxt "color of wool"
+msgid "Turquoise"
+msgstr "فیروزه‌ای"
+
 msgctxt "woven pattern"
 msgid "Diamonds"
 msgstr "لوزی"
@@ -355,8 +405,26 @@ msgctxt "woven pattern"
 msgid "Plain"
 msgstr "ساده"
 
+msgid "Ground"
+msgstr "زمینه"
+
 msgid "Look"
 msgstr "ظاهر"
+
+msgid "Colors"
+msgstr "رنگ‌ها"
+
+msgid "Your own colors"
+msgstr "رنگ‌های خودتان"
+
+msgid "Empty"
+msgstr "خالی"
+
+msgid "Living"
+msgstr "زنده"
+
+msgid "Color %1"
+msgstr "رنگ %1"
 
 msgid "Color comes from"
 msgstr "رنگ از کجا می‌آید"
@@ -375,59 +443,11 @@ msgctxt "color comes from"
 msgid "Family"
 msgstr "خانواده"
 
-msgid "Dye"
-msgstr "رنگینه"
-
-msgid "The natural dye that sets the ground and yarn colors."
-msgstr "رنگینهٔ طبیعی که رنگ زمینه و نخ‌ها را تعیین می‌کند."
-
 msgid "Pattern"
 msgstr "نقش"
 
 msgid "The motif woven into the ground. It stays still while the cells live on top of it."
 msgstr "نقشی که در زمینه بافته شده است. نقش ثابت می‌ماند و یاخته‌ها روی آن زندگی می‌کنند."
-
-msgid "Smooth changes"
-msgstr "تغییرات نرم"
-
-msgid "Cells grow and fade instead of switching at once. Turn it off to save power."
-msgstr "یاخته‌ها به‌جای تغییر ناگهانی، رشد می‌کنند و محو می‌شوند. برای صرفه‌جویی در انرژی خاموشش کنید."
-
-msgid "Colors"
-msgstr "رنگ‌ها"
-
-msgid "Show All %1 Palettes"
-msgstr "نمایش هر %1 تخته‌رنگ"
-
-msgid "Show Fewer"
-msgstr "نمایش کمتر"
-
-msgid "Your own colors"
-msgstr "رنگ‌های خودتان"
-
-msgid "Change any of the three to make your own palette."
-msgstr "یکی از این سه را تغییر دهید تا تخته‌رنگ خودتان را بسازید."
-
-msgid "You are using your own palette."
-msgstr "دارید از تخته‌رنگ خودتان استفاده می‌کنید."
-
-msgid "Color of living cells"
-msgstr "رنگ یاخته‌های زنده"
-
-msgid "Living"
-msgstr "زنده"
-
-msgid "Color of empty cells"
-msgstr "رنگ یاخته‌های خالی"
-
-msgid "Empty"
-msgstr "خالی"
-
-msgid "Color behind the cells"
-msgstr "رنگ پشت یاخته‌ها"
-
-msgid "Ground"
-msgstr "زمینه"
 
 msgid "Cells"
 msgstr "یاخته‌ها"
@@ -476,6 +496,12 @@ msgid_plural "%1 steps"
 msgstr[0] "%1 گام"
 msgstr[1] "%1 گام"
 
+msgid "Smooth changes"
+msgstr "تغییرات نرم"
+
+msgid "Cells grow and fade instead of switching at once. Turn it off to save power."
+msgstr "یاخته‌ها به‌جای تغییر ناگهانی، رشد می‌کنند و محو می‌شوند. برای صرفه‌جویی در انرژی خاموشش کنید."
+
 msgid "Off"
 msgstr "خاموش"
 
@@ -515,8 +541,8 @@ msgstr "بیشتر گلایدرهای شناور به‌جای جمعیت‌ها
 msgid "Dim in the evening"
 msgstr "تاریک کردن در شب"
 
-msgid "Darkens the wallpaper during the hours you choose."
-msgstr "در ساعت‌هایی که انتخاب می‌کنید کاغذدیواری را تیره می‌کند."
+msgid "Darkens the wallpaper during the hours you choose. The change is gradual and takes 45 minutes."
+msgstr "در ساعت‌هایی که انتخاب می‌کنید کاغذدیواری را تیره می‌کند. این تغییر تدریجی است و ۴۵ دقیقه طول می‌کشد."
 
 msgid "How dark"
 msgstr "چه‌قدر تاریک"
@@ -550,12 +576,6 @@ msgstr "تضاد"
 
 msgid "Color strength"
 msgstr "شدت رنگ"
-
-msgid "Slow it down further"
-msgstr "باز هم آهسته‌تر"
-
-msgid "Share of normal speed"
-msgstr "سهمی از سرعت عادی"
 
 msgid "Slow and soft, with large cells. For a calm background."
 msgstr "آهسته و نرم، با یاخته‌های بزرگ. برای پس‌زمینه‌ای آرام."
@@ -684,18 +704,6 @@ msgctxt "multiplier"
 msgid "%1×"
 msgstr "%1×"
 
-msgid "Wake up only as often as needed"
-msgstr "فقط هر وقت لازم است بیدار شو"
-
-msgid "Matches Konway's internal timer to the speed you chose. Best left on."
-msgstr "زمان‌سنج درونی Konway را با سرعت انتخابی شما هماهنگ می‌کند. بهتر است روشن بماند."
-
-msgid "Timer rate"
-msgstr "نرخ زمان‌سنج"
-
-msgid "How many times per second Konway checks whether a step is due."
-msgstr "Konway در هر ثانیه چند بار بررسی می‌کند که وقت گام بعدی رسیده یا نه."
-
 msgid "Show technical details on the desktop"
 msgstr "نمایش جزئیات فنی روی میزکار"
 
@@ -817,6 +825,20 @@ msgstr "یاخته‌ای که شکارچی‌ها لمسش کنند به خان
 msgid "New cells on the border between two families join the hunters."
 msgstr "یاخته‌های تازه در مرز دو خانواده به شکارچی‌ها می‌پیوندند."
 
+msgid "Choose a rule"
+msgstr "یک قاعده انتخاب کنید"
+
+msgctxt "%1 is the name of a rule"
+msgid "%1 in words"
+msgstr "%1 به زبان ساده"
+
+msgid "Your own rule in words"
+msgstr "قاعدهٔ خودتان به زبان ساده"
+
+msgctxt "%1 is a sentence about how a rule behaves"
+msgid "What to expect: %1"
+msgstr "چه انتظاری داشته باشید: %1"
+
 msgid "How the world works"
 msgstr "جهان چگونه کار می‌کند"
 
@@ -840,20 +862,6 @@ msgstr "خیلی تنها یا خیلی شلوغ که باشد، می‌میرد
 
 msgid "In every step, each cell counts how many of the 8 cells around it are alive. A rule is simply a list of which numbers mean birth and which mean staying alive. The pictures show Classic Life."
 msgstr "در هر گام، هر یاخته می‌شمارد چند تا از ۸ یاختهٔ دورش زنده‌اند. قاعده فقط فهرستی است از این‌که کدام عددها یعنی تولد و کدام یعنی زنده ماندن. تصویرها زندگی کلاسیک را نشان می‌دهند."
-
-msgid "Choose a rule"
-msgstr "یک قاعده انتخاب کنید"
-
-msgctxt "%1 is the name of a rule"
-msgid "%1 in words"
-msgstr "%1 به زبان ساده"
-
-msgid "Your own rule in words"
-msgstr "قاعدهٔ خودتان به زبان ساده"
-
-msgctxt "%1 is a sentence about how a rule behaves"
-msgid "What to expect: %1"
-msgstr "چه انتظاری داشته باشید: %1"
 
 msgid "Make your own rule"
 msgstr "قاعدهٔ خودتان را بسازید"

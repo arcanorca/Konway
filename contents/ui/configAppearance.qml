@@ -2,7 +2,6 @@ import QtQuick
 import QtQuick.Controls as QQC2
 import QtQuick.Layouts
 import org.kde.kirigami as Kirigami
-import org.kde.kquickcontrols as KQuickControls
 import "components"
 import "lib/looks.js" as Looks
 import "lib/mainConstants.js" as MainConstants
@@ -18,6 +17,8 @@ PageScroll {
     ]
     readonly property var palettes: MainConstants.paletteDefaults
     property bool showAllPalettes: false
+    // Own colors of Classic: open as soon as they differ from every palette, or on request.
+    readonly property bool ownPalette: cfg.ownPaletteOpen || activePalette.length === 0
 
     readonly property string look: Looks.normalizeStyle(cfg.cfg_visualStyle)
     readonly property var lookText: ({
@@ -28,7 +29,11 @@ PageScroll {
     readonly property var dyeNames: ({
         "Madder": L10n.trc("dark red natural dye", "Madder"),
         "Indigo": L10n.trc("dark blue natural dye", "Indigo"),
-        "Wool": L10n.trc("undyed light wool", "Wool")
+        "Wool": L10n.trc("undyed light wool", "Wool"),
+        "Walnut": L10n.trc("brown natural dye", "Walnut"),
+        "Saffron": L10n.trc("yellow natural dye", "Saffron"),
+        "Olive": L10n.trc("green natural dye", "Olive"),
+        "Turquoise": L10n.trc("color of wool", "Turquoise")
     })
     readonly property var patternNames: ({
         "Diamond": L10n.trc("woven pattern", "Diamonds"),
@@ -68,7 +73,8 @@ PageScroll {
         if (showAllPalettes) {
             return paletteOrder;
         }
-        const first = paletteOrder.slice(0, paletteGrid.columns * 2);
+        // The last place is for the user's own colors.
+        const first = paletteOrder.slice(0, paletteGrid.columns * 2 - 1);
         if (activePalette.length > 0 && first.indexOf(activePalette) < 0) {
             first[first.length - 1] = activePalette;
         }
@@ -77,10 +83,37 @@ PageScroll {
 
     function applyPalette(name) {
         const p = palettes[name];
+        cfg.ownPaletteOpen = false;
         cfg.cfg_palette = name;
         cfg.cfg_backgroundColor = p.bg;
         cfg.cfg_deadColor = p.dead;
         cfg.cfg_aliveColor = p.alive;
+    }
+
+    readonly property string groundName: L10n.tr("Ground")
+
+    // The colors that the look draws with now, ground first.
+    readonly property var kilimColors: {
+        const set = Looks.dyeSet(cfg.kilimDye);
+        return [set.ground].concat(set.yarns);
+    }
+    readonly property var flowColors: {
+        const set = Looks.flowSet(cfg.flowPalette) || Looks.aurora;
+        return [set.ground].concat(set.lights);
+    }
+
+    // Own colors start as those in use, and are kept when a ready-made set is chosen again.
+    function useOwn(nameKey, colorsKey, colors) {
+        if (Looks.colorList(cfg[colorsKey], colors.length) === null) {
+            cfg[colorsKey] = Looks.joinColors(colors);
+        }
+        cfg[nameKey] = Looks.CUSTOM;
+    }
+
+    function withColor(colors, index, code) {
+        const changed = colors.slice();
+        changed[index] = code;
+        return Looks.joinColors(changed);
     }
 
     SettingGroup {
@@ -106,7 +139,8 @@ PageScroll {
                         anchors.fill: parent
                         look: lookCard.modelData
                         colorFromKin: page.cfg.cfg_flowColorSource === "Family"
-                        dye: page.cfg.cfg_kilimDye
+                        flowPalette: page.cfg.flowPalette
+                        dye: page.cfg.kilimDye
                         pattern: page.cfg.cfg_kilimPattern
                         aliveColor: page.cfg.cfg_aliveColor
                         deadColor: page.cfg.cfg_deadColor
@@ -116,9 +150,109 @@ PageScroll {
                 }
             }
         }
+    }
+
+    SettingGroup {
+        title: L10n.tr("Colors")
+
+        GridLayout {
+            id: paletteGrid
+            visible: page.look === "Classic"
+            Layout.fillWidth: true
+            columns: page.narrow ? 3 : (page.availableWidth < Kirigami.Units.gridUnit * 42 ? 6 : 8)
+            columnSpacing: Kirigami.Units.smallSpacing
+            rowSpacing: Kirigami.Units.smallSpacing
+
+            Repeater {
+                model: page.shownPalettes
+                delegate: PaletteSwatch {
+                    required property string modelData
+                    text: modelData
+                    bgColor: page.palettes[modelData].bg
+                    deadColor: page.palettes[modelData].dead
+                    aliveColor: page.palettes[modelData].alive
+                    selected: !page.ownPalette && page.activePalette === modelData
+                    onClicked: page.applyPalette(modelData)
+                }
+            }
+
+            PaletteSwatch {
+                text: L10n.tr("Custom")
+                bgColor: page.cfg.cfg_backgroundColor
+                deadColor: page.cfg.cfg_deadColor
+                aliveColor: page.cfg.cfg_aliveColor
+                selected: page.ownPalette
+                onClicked: page.cfg.ownPaletteOpen = true
+            }
+        }
+
+        QQC2.Button {
+            visible: page.look === "Classic"
+            Layout.alignment: Qt.AlignHCenter
+            flat: true
+            text: page.showAllPalettes ? L10n.tr("Show Fewer") : L10n.tr("Show All %1 Palettes", page.paletteOrder.length)
+            icon.name: page.showAllPalettes ? "arrow-up" : "arrow-down"
+            onClicked: page.showAllPalettes = !page.showAllPalettes
+        }
+
+        PaletteGrid {
+            visible: page.look === "Flow"
+            look: "Flow"
+            narrow: page.narrow
+            names: page.dyeNames
+            systemColors: page.cfg.systemColors
+            current: page.cfg.cfg_flowPalette
+            ownColors: Looks.colorList(page.cfg.cfg_flowColors, page.flowColors.length) || page.flowColors
+            onPicked: name => page.cfg.cfg_flowPalette = name
+            onOwnPicked: page.useOwn("cfg_flowPalette", "cfg_flowColors", page.flowColors)
+        }
+
+        PaletteGrid {
+            visible: page.look === "Kilim"
+            look: "Kilim"
+            narrow: page.narrow
+            names: page.dyeNames
+            systemColors: page.cfg.systemColors
+            current: page.cfg.cfg_kilimDye
+            ownColors: Looks.colorList(page.cfg.cfg_kilimColors, page.kilimColors.length) || page.kilimColors
+            onPicked: name => page.cfg.cfg_kilimDye = name
+            onOwnPicked: page.useOwn("cfg_kilimDye", "cfg_kilimColors", page.kilimColors)
+        }
 
         SettingRow {
-            visible: page.look === "Flow"
+            visible: page.look === "Classic" ? page.ownPalette
+                : (page.look === "Flow" ? page.cfg.cfg_flowPalette : page.cfg.cfg_kilimDye) === Looks.CUSTOM
+            title: L10n.tr("Your own colors")
+            description: L10n.tr("Click a color, or type its hex code.")
+
+            ColorWells {
+                visible: page.look === "Classic"
+                names: [L10n.tr("Living"), L10n.tr("Empty"), page.groundName]
+                colors: [page.cfg.cfg_aliveColor, page.cfg.cfg_deadColor, page.cfg.cfg_backgroundColor]
+                onEdited: (index, code) => {
+                    page.cfg.ownPaletteOpen = true;
+                    page.cfg[["cfg_aliveColor", "cfg_deadColor", "cfg_backgroundColor"][index]] = code;
+                }
+            }
+
+            ColorWells {
+                visible: page.look === "Flow"
+                names: [page.groundName].concat([1, 2, 3, 4].map(n => L10n.tr("Color %1", n)))
+                colors: page.flowColors
+                onEdited: (index, code) => page.cfg.cfg_flowColors = page.withColor(page.flowColors, index, code)
+            }
+
+            ColorWells {
+                visible: page.look === "Kilim"
+                names: [page.groundName].concat([1, 2, 3, 4, 5].map(n => L10n.tr("Color %1", n)))
+                colors: page.kilimColors
+                onEdited: (index, code) => page.cfg.cfg_kilimColors = page.withColor(page.kilimColors, index, code)
+            }
+        }
+
+        SettingRow {
+            // Rival families always wear their own colors.
+            visible: page.look === "Flow" && !page.cfg.rule.families
             title: L10n.tr("Color comes from")
             description: page.cfg.cfg_flowColorSource === "Family"
                 ? L10n.tr("Each cell inherits the color of the cells it was born from, so groups stay recognizable.")
@@ -134,121 +268,32 @@ PageScroll {
             }
         }
 
-        SettingRow {
-            visible: page.look === "Kilim"
-            title: L10n.tr("Dye")
-            description: L10n.tr("The natural dye that sets the ground and yarn colors.")
-
-            Segmented {
-                options: Object.keys(Looks.kilimDyes).map(id => ({ id: id, label: page.dyeNames[id] || id }))
-                current: page.cfg.cfg_kilimDye
-                onPicked: id => page.cfg.cfg_kilimDye = id
-            }
-        }
-
-        SettingRow {
-            visible: page.look === "Kilim"
-            stacked: true
-            title: L10n.tr("Pattern")
-            description: L10n.tr("The motif woven into the ground. It stays still while the cells live on top of it.")
-
-            GridLayout {
-                Layout.fillWidth: true
-                columns: page.narrow ? 3 : (page.availableWidth < Kirigami.Units.gridUnit * 60 ? 5 : 9)
-                columnSpacing: Kirigami.Units.smallSpacing
-                rowSpacing: Kirigami.Units.smallSpacing
-
-                Repeater {
-                    model: Looks.kilimPatterns
-                    delegate: PatternSwatch {
-                        required property string modelData
-                        text: page.patternNames[modelData] || modelData
-                        pattern: modelData
-                        dye: page.cfg.cfg_kilimDye
-                        selected: page.kilimPattern === modelData
-                        onClicked: page.cfg.cfg_kilimPattern = modelData
-                    }
-                }
-            }
-        }
-
-        SwitchRow {
-            visible: page.look !== "Classic"
-            title: L10n.tr("Smooth changes")
-            description: L10n.tr("Cells grow and fade instead of switching at once. Turn it off to save power.")
-            checked: page.cfg.cfg_smoothMotion
-            onToggled: on => page.cfg.cfg_smoothMotion = on
+        FamilyColors {
+            visible: page.cfg.rule.families
+            cfg: page.cfg
         }
     }
 
     SettingGroup {
-        visible: page.look === "Classic"
-        title: L10n.tr("Colors")
+        visible: page.look === "Kilim"
+        title: L10n.tr("Pattern")
+        description: L10n.tr("The motif woven into the ground. It stays still while the cells live on top of it.")
 
         GridLayout {
-            id: paletteGrid
             Layout.fillWidth: true
-            columns: page.narrow ? 3 : (page.availableWidth < Kirigami.Units.gridUnit * 42 ? 6 : 8)
+            columns: page.narrow ? 3 : (page.availableWidth < Kirigami.Units.gridUnit * 60 ? 5 : 9)
             columnSpacing: Kirigami.Units.smallSpacing
             rowSpacing: Kirigami.Units.smallSpacing
 
             Repeater {
-                model: page.shownPalettes
-                delegate: PaletteSwatch {
+                model: Looks.kilimPatterns
+                delegate: PatternSwatch {
                     required property string modelData
-                    text: modelData
-                    bgColor: page.palettes[modelData].bg
-                    deadColor: page.palettes[modelData].dead
-                    aliveColor: page.palettes[modelData].alive
-                    selected: page.activePalette === modelData
-                    onClicked: page.applyPalette(modelData)
-                }
-            }
-        }
-
-        QQC2.Button {
-            Layout.alignment: Qt.AlignHCenter
-            flat: true
-            text: page.showAllPalettes ? L10n.tr("Show Fewer") : L10n.tr("Show All %1 Palettes", page.paletteOrder.length)
-            icon.name: page.showAllPalettes ? "arrow-up" : "arrow-down"
-            onClicked: page.showAllPalettes = !page.showAllPalettes
-        }
-
-        SettingRow {
-            title: L10n.tr("Your own colors")
-            description: page.activePalette.length > 0
-                ? L10n.tr("Change any of the three to make your own palette.")
-                : L10n.tr("You are using your own palette.")
-
-            Repeater {
-                model: [
-                    { key: "cfg_aliveColor", label: L10n.tr("Living"), dialogTitle: L10n.tr("Color of living cells") },
-                    { key: "cfg_deadColor", label: L10n.tr("Empty"), dialogTitle: L10n.tr("Color of empty cells") },
-                    { key: "cfg_backgroundColor", label: L10n.tr("Ground"), dialogTitle: L10n.tr("Color behind the cells") }
-                ]
-                delegate: ColumnLayout {
-                    id: colorChoice
-                    required property var modelData
-                    spacing: 0
-
-                    KQuickControls.ColorButton {
-                        id: colorButton
-                        Layout.alignment: Qt.AlignHCenter
-                        dialogTitle: colorChoice.modelData.dialogTitle
-                        showAlphaChannel: false
-                        color: page.cfg[colorChoice.modelData.key]
-                        Accessible.name: dialogTitle
-                        onAccepted: {
-                            page.cfg[colorChoice.modelData.key] = color;
-                            // The dialog replaced the binding; restore it so palettes show up here.
-                            color = Qt.binding(() => page.cfg[colorChoice.modelData.key]);
-                        }
-                    }
-                    QQC2.Label {
-                        Layout.alignment: Qt.AlignHCenter
-                        text: colorChoice.modelData.label
-                        font: Kirigami.Theme.smallFont
-                    }
+                    text: page.patternNames[modelData] || modelData
+                    pattern: modelData
+                    dye: page.cfg.kilimDye
+                    selected: page.kilimPattern === modelData
+                    onClicked: page.cfg.cfg_kilimPattern = modelData
                 }
             }
         }
@@ -271,6 +316,7 @@ PageScroll {
         }
 
         SettingRow {
+            id: shapeRow
             visible: page.look === "Classic"
             title: L10n.tr("Shape")
 
@@ -288,6 +334,7 @@ PageScroll {
         SwitchRow {
             visible: page.look === "Classic"
             title: L10n.tr("Leave a trail")
+            controlWidth: shapeRow.contentWidth
             description: L10n.tr("Cells fade away when they die instead of vanishing.")
             checked: page.cfg.cfg_dyingFadeEnabled
             onToggled: on => page.cfg.cfg_dyingFadeEnabled = on
@@ -302,6 +349,14 @@ PageScroll {
             value: page.cfg.cfg_dyingFadeTicks
             formatter: v => L10n.trp("%1 step", "%1 steps", Math.round(v))
             onValueEdited: v => page.cfg.cfg_dyingFadeTicks = Math.round(v)
+        }
+
+        SwitchRow {
+            visible: page.look !== "Classic"
+            title: L10n.tr("Smooth changes")
+            description: L10n.tr("Cells grow and fade instead of switching at once. Turn it off to save power.")
+            checked: page.cfg.cfg_smoothMotion
+            onToggled: on => page.cfg.cfg_smoothMotion = on
         }
     }
 }

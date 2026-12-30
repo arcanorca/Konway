@@ -8,8 +8,36 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
+msgid "Family colors"
+msgstr "가족 색"
+
+msgid "Click a color, or type its hex code."
+msgstr "색을 클릭하거나 16진수 코드를 입력하세요."
+
+msgid "The three families take colors that fit the look."
+msgstr "세 가족이 모양새에 어울리는 색을 씁니다."
+
+msgid "Family %1"
+msgstr "가족 %1"
+
+msgid "Automatic"
+msgstr "자동"
+
+msgid "Custom"
+msgstr "사용자 지정"
+
 msgid "Konway needs hardware-accelerated graphics (OpenGL or Vulkan), but Plasma is using software rendering on this system."
 msgstr "Konway에는 하드웨어 가속 그래픽(OpenGL 또는 Vulkan)이 필요하지만, 이 시스템의 Plasma는 소프트웨어 렌더링을 사용하고 있습니다."
+
+msgctxt "palette that follows the colors of the desktop"
+msgid "System"
+msgstr "시스템"
+
+msgid "Show All %1 Palettes"
+msgstr "팔레트 %1개 모두 표시"
+
+msgid "Show Fewer"
+msgstr "간단히 표시"
 
 msgid "Hide Live Preview"
 msgstr "미리 보기 숨기기"
@@ -30,12 +58,12 @@ msgid "Look"
 msgstr "모양"
 
 msgctxt "@title:tab"
-msgid "Life"
-msgstr "생명"
-
-msgctxt "@title:tab"
 msgid "Rules"
 msgstr "규칙"
+
+msgctxt "@title:tab"
+msgid "Life"
+msgstr "생명"
 
 msgctxt "@title:tab"
 msgid "Comfort"
@@ -141,6 +169,16 @@ msgctxt "speed"
 msgid "Fast"
 msgstr "빠름"
 
+msgid "Slower than one step per second"
+msgstr "초당 한 단계보다 느리게"
+
+msgid "Time between steps"
+msgstr "단계 사이의 시간"
+
+msgctxt "seconds"
+msgid "%1 s"
+msgstr "%1초"
+
 msgid "Keeping the world alive"
 msgstr "세계를 살아 있게 하기"
 
@@ -181,10 +219,6 @@ msgstr "아무 곳이나"
 
 msgid "Check every"
 msgstr "확인 간격"
-
-msgctxt "seconds"
-msgid "%1 s"
-msgstr "%1초"
 
 msgid "Refill below"
 msgstr "다음보다 적으면 채우기"
@@ -319,6 +353,22 @@ msgctxt "undyed light wool"
 msgid "Wool"
 msgstr "양털"
 
+msgctxt "brown natural dye"
+msgid "Walnut"
+msgstr "호두"
+
+msgctxt "yellow natural dye"
+msgid "Saffron"
+msgstr "사프란"
+
+msgctxt "green natural dye"
+msgid "Olive"
+msgstr "올리브"
+
+msgctxt "color of wool"
+msgid "Turquoise"
+msgstr "청록"
+
 msgctxt "woven pattern"
 msgid "Diamonds"
 msgstr "마름모"
@@ -355,8 +405,26 @@ msgctxt "woven pattern"
 msgid "Plain"
 msgstr "민무늬"
 
+msgid "Ground"
+msgstr "바탕"
+
 msgid "Look"
 msgstr "모양"
+
+msgid "Colors"
+msgstr "색"
+
+msgid "Your own colors"
+msgstr "나만의 색"
+
+msgid "Empty"
+msgstr "빈칸"
+
+msgid "Living"
+msgstr "생존"
+
+msgid "Color %1"
+msgstr "색 %1"
 
 msgid "Color comes from"
 msgstr "색의 출처"
@@ -375,59 +443,11 @@ msgctxt "color comes from"
 msgid "Family"
 msgstr "가족"
 
-msgid "Dye"
-msgstr "염료"
-
-msgid "The natural dye that sets the ground and yarn colors."
-msgstr "바탕과 실의 색을 정하는 천연 염료입니다."
-
 msgid "Pattern"
 msgstr "무늬"
 
 msgid "The motif woven into the ground. It stays still while the cells live on top of it."
 msgstr "바탕에 짜 넣은 무늬입니다. 무늬는 움직이지 않고 세포가 그 위에서 살아갑니다."
-
-msgid "Smooth changes"
-msgstr "부드러운 변화"
-
-msgid "Cells grow and fade instead of switching at once. Turn it off to save power."
-msgstr "세포가 한순간에 바뀌지 않고 자라나고 희미해집니다. 전력을 아끼려면 끄세요."
-
-msgid "Colors"
-msgstr "색"
-
-msgid "Show All %1 Palettes"
-msgstr "팔레트 %1개 모두 표시"
-
-msgid "Show Fewer"
-msgstr "간단히 표시"
-
-msgid "Your own colors"
-msgstr "나만의 색"
-
-msgid "Change any of the three to make your own palette."
-msgstr "세 가지 중 하나를 바꾸면 나만의 팔레트가 됩니다."
-
-msgid "You are using your own palette."
-msgstr "나만의 팔레트를 사용하고 있습니다."
-
-msgid "Color of living cells"
-msgstr "살아 있는 세포의 색"
-
-msgid "Living"
-msgstr "생존"
-
-msgid "Color of empty cells"
-msgstr "빈 세포의 색"
-
-msgid "Empty"
-msgstr "빈칸"
-
-msgid "Color behind the cells"
-msgstr "세포 뒤의 색"
-
-msgid "Ground"
-msgstr "바탕"
 
 msgid "Cells"
 msgstr "세포"
@@ -475,6 +495,12 @@ msgid "%1 step"
 msgid_plural "%1 steps"
 msgstr[0] "%1단계"
 
+msgid "Smooth changes"
+msgstr "부드러운 변화"
+
+msgid "Cells grow and fade instead of switching at once. Turn it off to save power."
+msgstr "세포가 한순간에 바뀌지 않고 자라나고 희미해집니다. 전력을 아끼려면 끄세요."
+
 msgid "Off"
 msgstr "끔"
 
@@ -514,8 +540,8 @@ msgstr "갑작스러운 무리 대신 주로 떠다니는 글라이더가 나타
 msgid "Dim in the evening"
 msgstr "저녁에 어둡게"
 
-msgid "Darkens the wallpaper during the hours you choose."
-msgstr "선택한 시간 동안 배경 화면을 어둡게 합니다."
+msgid "Darkens the wallpaper during the hours you choose. The change is gradual and takes 45 minutes."
+msgstr "선택한 시간 동안 배경 화면을 어둡게 합니다. 45분에 걸쳐 서서히 바뀝니다."
 
 msgid "How dark"
 msgstr "어두운 정도"
@@ -549,12 +575,6 @@ msgstr "대비"
 
 msgid "Color strength"
 msgstr "색 강도"
-
-msgid "Slow it down further"
-msgstr "더 느리게"
-
-msgid "Share of normal speed"
-msgstr "보통 속도에 대한 비율"
 
 msgid "Slow and soft, with large cells. For a calm background."
 msgstr "큰 세포로 느리고 부드럽게. 차분한 배경에 좋습니다."
@@ -682,18 +702,6 @@ msgctxt "multiplier"
 msgid "%1×"
 msgstr "%1×"
 
-msgid "Wake up only as often as needed"
-msgstr "필요할 때만 깨어나기"
-
-msgid "Matches Konway's internal timer to the speed you chose. Best left on."
-msgstr "Konway의 내부 타이머를 선택한 속도에 맞춥니다. 켜 두는 것이 가장 좋습니다."
-
-msgid "Timer rate"
-msgstr "타이머 빈도"
-
-msgid "How many times per second Konway checks whether a step is due."
-msgstr "다음 단계로 갈 때인지 Konway가 초당 몇 번 확인하는지 정합니다."
-
 msgid "Show technical details on the desktop"
 msgstr "바탕 화면에 기술 정보 표시"
 
@@ -815,6 +823,20 @@ msgstr "사냥꾼이 닿은 세포는 그 가족이 됩니다."
 msgid "New cells on the border between two families join the hunters."
 msgstr "두 가족의 경계에 태어나는 새 세포는 사냥꾼 편에 듭니다."
 
+msgid "Choose a rule"
+msgstr "규칙 선택"
+
+msgctxt "%1 is the name of a rule"
+msgid "%1 in words"
+msgstr "말로 풀어 보기: %1"
+
+msgid "Your own rule in words"
+msgstr "나만의 규칙을 말로 풀어 보기"
+
+msgctxt "%1 is a sentence about how a rule behaves"
+msgid "What to expect: %1"
+msgstr "예상되는 모습: %1"
+
 msgid "How the world works"
 msgstr "세계의 원리"
 
@@ -838,20 +860,6 @@ msgstr "너무 외롭거나 너무 붐비면 세포는 죽습니다."
 
 msgid "In every step, each cell counts how many of the 8 cells around it are alive. A rule is simply a list of which numbers mean birth and which mean staying alive. The pictures show Classic Life."
 msgstr "단계마다 각 세포는 주위 8개 세포 중 몇 개가 살아 있는지 셉니다. 규칙은 어떤 수가 탄생을, 어떤 수가 생존을 뜻하는지 적은 목록일 뿐입니다. 그림은 클래식 라이프를 보여 줍니다."
-
-msgid "Choose a rule"
-msgstr "규칙 선택"
-
-msgctxt "%1 is the name of a rule"
-msgid "%1 in words"
-msgstr "말로 풀어 보기: %1"
-
-msgid "Your own rule in words"
-msgstr "나만의 규칙을 말로 풀어 보기"
-
-msgctxt "%1 is a sentence about how a rule behaves"
-msgid "What to expect: %1"
-msgstr "예상되는 모습: %1"
 
 msgid "Make your own rule"
 msgstr "나만의 규칙 만들기"

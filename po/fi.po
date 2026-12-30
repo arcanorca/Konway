@@ -8,8 +8,36 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
+msgid "Family colors"
+msgstr "Sukujen värit"
+
+msgid "Click a color, or type its hex code."
+msgstr "Napsauta väriä tai kirjoita sen heksakoodi."
+
+msgid "The three families take colors that fit the look."
+msgstr "Kolme sukua saavat ulkoasuun sopivat värit."
+
+msgid "Family %1"
+msgstr "Suku %1"
+
+msgid "Automatic"
+msgstr "Automaattinen"
+
+msgid "Custom"
+msgstr "Mukautettu"
+
 msgid "Konway needs hardware-accelerated graphics (OpenGL or Vulkan), but Plasma is using software rendering on this system."
 msgstr "Konway tarvitsee laitteistokiihdytetyn grafiikan (OpenGL tai Vulkan), mutta Plasma käyttää tässä järjestelmässä ohjelmistopiirtoa."
+
+msgctxt "palette that follows the colors of the desktop"
+msgid "System"
+msgstr "Järjestelmä"
+
+msgid "Show All %1 Palettes"
+msgstr "Näytä kaikki %1 palettia"
+
+msgid "Show Fewer"
+msgstr "Näytä vähemmän"
 
 msgid "Hide Live Preview"
 msgstr "Piilota esikatselu"
@@ -30,12 +58,12 @@ msgid "Look"
 msgstr "Ulkoasu"
 
 msgctxt "@title:tab"
-msgid "Life"
-msgstr "Elämä"
-
-msgctxt "@title:tab"
 msgid "Rules"
 msgstr "Säännöt"
+
+msgctxt "@title:tab"
+msgid "Life"
+msgstr "Elämä"
 
 msgctxt "@title:tab"
 msgid "Comfort"
@@ -141,6 +169,16 @@ msgctxt "speed"
 msgid "Fast"
 msgstr "Nopea"
 
+msgid "Slower than one step per second"
+msgstr "Hitaammin kuin yksi askel sekunnissa"
+
+msgid "Time between steps"
+msgstr "Askelten väli"
+
+msgctxt "seconds"
+msgid "%1 s"
+msgstr "%1 s"
+
 msgid "Keeping the world alive"
 msgstr "Maailman pitäminen elossa"
 
@@ -181,10 +219,6 @@ msgstr "Missä tahansa"
 
 msgid "Check every"
 msgstr "Tarkistusväli"
-
-msgctxt "seconds"
-msgid "%1 s"
-msgstr "%1 s"
 
 msgid "Refill below"
 msgstr "Täydennä, kun alle"
@@ -319,6 +353,22 @@ msgctxt "undyed light wool"
 msgid "Wool"
 msgstr "Villa"
 
+msgctxt "brown natural dye"
+msgid "Walnut"
+msgstr "Pähkinä"
+
+msgctxt "yellow natural dye"
+msgid "Saffron"
+msgstr "Sahrami"
+
+msgctxt "green natural dye"
+msgid "Olive"
+msgstr "Oliivi"
+
+msgctxt "color of wool"
+msgid "Turquoise"
+msgstr "Turkoosi"
+
 msgctxt "woven pattern"
 msgid "Diamonds"
 msgstr "Vinoneliöt"
@@ -355,8 +405,26 @@ msgctxt "woven pattern"
 msgid "Plain"
 msgstr "Yksivärinen"
 
+msgid "Ground"
+msgstr "Pohja"
+
 msgid "Look"
 msgstr "Ulkoasu"
+
+msgid "Colors"
+msgstr "Värit"
+
+msgid "Your own colors"
+msgstr "Omat värisi"
+
+msgid "Empty"
+msgstr "Tyhjä"
+
+msgid "Living"
+msgstr "Elävä"
+
+msgid "Color %1"
+msgstr "Väri %1"
 
 msgid "Color comes from"
 msgstr "Väri tulee"
@@ -375,59 +443,11 @@ msgctxt "color comes from"
 msgid "Family"
 msgstr "Suvusta"
 
-msgid "Dye"
-msgstr "Väriaine"
-
-msgid "The natural dye that sets the ground and yarn colors."
-msgstr "Luonnonväri, joka määrää pohjan ja lankojen värit."
-
 msgid "Pattern"
 msgstr "Kuvio"
 
 msgid "The motif woven into the ground. It stays still while the cells live on top of it."
 msgstr "Pohjaan kudottu kuvio. Se pysyy paikallaan, ja solut elävät sen päällä."
-
-msgid "Smooth changes"
-msgstr "Pehmeät muutokset"
-
-msgid "Cells grow and fade instead of switching at once. Turn it off to save power."
-msgstr "Solut kasvavat ja haalistuvat eivätkä vaihdu kerralla. Säästä virtaa poistamalla käytöstä."
-
-msgid "Colors"
-msgstr "Värit"
-
-msgid "Show All %1 Palettes"
-msgstr "Näytä kaikki %1 palettia"
-
-msgid "Show Fewer"
-msgstr "Näytä vähemmän"
-
-msgid "Your own colors"
-msgstr "Omat värisi"
-
-msgid "Change any of the three to make your own palette."
-msgstr "Luo oma paletti muuttamalla mitä tahansa kolmesta."
-
-msgid "You are using your own palette."
-msgstr "Käytät omaa palettiasi."
-
-msgid "Color of living cells"
-msgstr "Elävien solujen väri"
-
-msgid "Living"
-msgstr "Elävä"
-
-msgid "Color of empty cells"
-msgstr "Tyhjien solujen väri"
-
-msgid "Empty"
-msgstr "Tyhjä"
-
-msgid "Color behind the cells"
-msgstr "Solujen takana oleva väri"
-
-msgid "Ground"
-msgstr "Pohja"
 
 msgid "Cells"
 msgstr "Solut"
@@ -476,6 +496,12 @@ msgid_plural "%1 steps"
 msgstr[0] "%1 askel"
 msgstr[1] "%1 askelta"
 
+msgid "Smooth changes"
+msgstr "Pehmeät muutokset"
+
+msgid "Cells grow and fade instead of switching at once. Turn it off to save power."
+msgstr "Solut kasvavat ja haalistuvat eivätkä vaihdu kerralla. Säästä virtaa poistamalla käytöstä."
+
 msgid "Off"
 msgstr "Ei käytössä"
 
@@ -515,8 +541,8 @@ msgstr "Enimmäkseen ajelehtivia liitäjiä äkillisten väkijoukkojen sijaan."
 msgid "Dim in the evening"
 msgstr "Himmennä illalla"
 
-msgid "Darkens the wallpaper during the hours you choose."
-msgstr "Tummentaa taustakuvaa valitsemiesi tuntien ajan."
+msgid "Darkens the wallpaper during the hours you choose. The change is gradual and takes 45 minutes."
+msgstr "Tummentaa taustakuvaa valitsemiesi tuntien ajan. Muutos on vähittäinen ja kestää 45 minuuttia."
 
 msgid "How dark"
 msgstr "Kuinka tumma"
@@ -550,12 +576,6 @@ msgstr "Kontrasti"
 
 msgid "Color strength"
 msgstr "Värien voimakkuus"
-
-msgid "Slow it down further"
-msgstr "Hidasta vielä lisää"
-
-msgid "Share of normal speed"
-msgstr "Osuus normaalista nopeudesta"
 
 msgid "Slow and soft, with large cells. For a calm background."
 msgstr "Hidas ja pehmeä, suuret solut. Rauhalliseksi taustaksi."
@@ -684,18 +704,6 @@ msgctxt "multiplier"
 msgid "%1×"
 msgstr "%1×"
 
-msgid "Wake up only as often as needed"
-msgstr "Herää vain niin usein kuin tarpeen"
-
-msgid "Matches Konway's internal timer to the speed you chose. Best left on."
-msgstr "Sovittaa Konwayn sisäisen ajastimen valitsemaasi nopeuteen. Kannattaa pitää käytössä."
-
-msgid "Timer rate"
-msgstr "Ajastimen taajuus"
-
-msgid "How many times per second Konway checks whether a step is due."
-msgstr "Kuinka monta kertaa sekunnissa Konway tarkistaa, onko askeleen aika."
-
 msgid "Show technical details on the desktop"
 msgstr "Näytä tekniset tiedot työpöydällä"
 
@@ -817,6 +825,20 @@ msgstr "Solu, johon metsästäjät koskevat, liittyy niiden sukuun."
 msgid "New cells on the border between two families join the hunters."
 msgstr "Kahden suvun rajalle syntyvät uudet solut liittyvät metsästäjiin."
 
+msgid "Choose a rule"
+msgstr "Valitse sääntö"
+
+msgctxt "%1 is the name of a rule"
+msgid "%1 in words"
+msgstr "%1 sanoin"
+
+msgid "Your own rule in words"
+msgstr "Oma sääntösi sanoin"
+
+msgctxt "%1 is a sentence about how a rule behaves"
+msgid "What to expect: %1"
+msgstr "Mitä odottaa: %1"
+
 msgid "How the world works"
 msgstr "Miten maailma toimii"
 
@@ -840,20 +862,6 @@ msgstr "Liian yksin tai liian ahtaalla solu kuolee."
 
 msgid "In every step, each cell counts how many of the 8 cells around it are alive. A rule is simply a list of which numbers mean birth and which mean staying alive. The pictures show Classic Life."
 msgstr "Joka askeleella jokainen solu laskee, kuinka moni sen 8 ympäröivästä solusta on elossa. Sääntö on vain luettelo siitä, mitkä luvut merkitsevät syntymää ja mitkä eloonjäämistä. Kuvat esittävät perinteistä elämää."
-
-msgid "Choose a rule"
-msgstr "Valitse sääntö"
-
-msgctxt "%1 is the name of a rule"
-msgid "%1 in words"
-msgstr "%1 sanoin"
-
-msgid "Your own rule in words"
-msgstr "Oma sääntösi sanoin"
-
-msgctxt "%1 is a sentence about how a rule behaves"
-msgid "What to expect: %1"
-msgstr "Mitä odottaa: %1"
 
 msgid "Make your own rule"
 msgstr "Tee oma sääntö"

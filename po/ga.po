@@ -8,8 +8,36 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=5; plural=(n==1 ? 0 : n==2 ? 1 : n<7 ? 2 : n<11 ? 3 : 4);\n"
 
+msgid "Family colors"
+msgstr "Dathanna na dteaghlach"
+
+msgid "Click a color, or type its hex code."
+msgstr "Cliceáil ar dhath, nó clóscríobh a chód heicsidheachúlach."
+
+msgid "The three families take colors that fit the look."
+msgstr "Glacann na trí theaghlach dathanna a oireann don chuma."
+
+msgid "Family %1"
+msgstr "Teaghlach %1"
+
+msgid "Automatic"
+msgstr "Uathoibríoch"
+
+msgid "Custom"
+msgstr "Saincheaptha"
+
 msgid "Konway needs hardware-accelerated graphics (OpenGL or Vulkan), but Plasma is using software rendering on this system."
 msgstr "Teastaíonn grafaic luasghéaraithe ag crua-earraí (OpenGL nó Vulkan) ó Konway, ach tá Plasma ag úsáid rindreáil bogearraí ar an gcóras seo."
+
+msgctxt "palette that follows the colors of the desktop"
+msgid "System"
+msgstr "Córas"
+
+msgid "Show All %1 Palettes"
+msgstr "Taispeáin gach ceann den %1 pailéad"
+
+msgid "Show Fewer"
+msgstr "Taispeáin níos lú"
 
 msgid "Hide Live Preview"
 msgstr "Folaigh an réamhamharc"
@@ -30,12 +58,12 @@ msgid "Look"
 msgstr "Cuma"
 
 msgctxt "@title:tab"
-msgid "Life"
-msgstr "Beatha"
-
-msgctxt "@title:tab"
 msgid "Rules"
 msgstr "Rialacha"
+
+msgctxt "@title:tab"
+msgid "Life"
+msgstr "Beatha"
 
 msgctxt "@title:tab"
 msgid "Comfort"
@@ -141,6 +169,16 @@ msgctxt "speed"
 msgid "Fast"
 msgstr "Tapa"
 
+msgid "Slower than one step per second"
+msgstr "Níos moille ná céim amháin sa soicind"
+
+msgid "Time between steps"
+msgstr "Am idir céimeanna"
+
+msgctxt "seconds"
+msgid "%1 s"
+msgstr "%1 s"
+
 msgid "Keeping the world alive"
 msgstr "An domhan a choinneáil beo"
 
@@ -181,10 +219,6 @@ msgstr "Áit ar bith"
 
 msgid "Check every"
 msgstr "Seiceáil gach"
-
-msgctxt "seconds"
-msgid "%1 s"
-msgstr "%1 s"
 
 msgid "Refill below"
 msgstr "Líon nuair atá níos lú ná"
@@ -319,6 +353,22 @@ msgctxt "undyed light wool"
 msgid "Wool"
 msgstr "Olann"
 
+msgctxt "brown natural dye"
+msgid "Walnut"
+msgstr "Gallchnó"
+
+msgctxt "yellow natural dye"
+msgid "Saffron"
+msgstr "Cróch"
+
+msgctxt "green natural dye"
+msgid "Olive"
+msgstr "Ológ"
+
+msgctxt "color of wool"
+msgid "Turquoise"
+msgstr "Turcaid"
+
 msgctxt "woven pattern"
 msgid "Diamonds"
 msgstr "Muileataí"
@@ -355,8 +405,26 @@ msgctxt "woven pattern"
 msgid "Plain"
 msgstr "Simplí"
 
+msgid "Ground"
+msgstr "Cúlra"
+
 msgid "Look"
 msgstr "Stíl"
+
+msgid "Colors"
+msgstr "Dathanna"
+
+msgid "Your own colors"
+msgstr "Do dhathanna féin"
+
+msgid "Empty"
+msgstr "Folamh"
+
+msgid "Living"
+msgstr "Beo"
+
+msgid "Color %1"
+msgstr "Dath %1"
 
 msgid "Color comes from"
 msgstr "Foinse an datha"
@@ -375,59 +443,11 @@ msgctxt "color comes from"
 msgid "Family"
 msgstr "Teaghlach"
 
-msgid "Dye"
-msgstr "Ruaim"
-
-msgid "The natural dye that sets the ground and yarn colors."
-msgstr "An ruaim nádúrtha a shocraíonn dathanna an chúlra agus na snáithí."
-
 msgid "Pattern"
 msgstr "Patrún"
 
 msgid "The motif woven into the ground. It stays still while the cells live on top of it."
 msgstr "An móitíf atá fite sa chúlra. Fanann sé socair agus maireann na cealla os a chionn."
-
-msgid "Smooth changes"
-msgstr "Athruithe míne"
-
-msgid "Cells grow and fade instead of switching at once. Turn it off to save power."
-msgstr "Fásann agus céimníonn cealla seachas athrú de phreab. Múch é seo chun cumhacht a shábháil."
-
-msgid "Colors"
-msgstr "Dathanna"
-
-msgid "Show All %1 Palettes"
-msgstr "Taispeáin gach ceann den %1 pailéad"
-
-msgid "Show Fewer"
-msgstr "Taispeáin níos lú"
-
-msgid "Your own colors"
-msgstr "Do dhathanna féin"
-
-msgid "Change any of the three to make your own palette."
-msgstr "Athraigh aon cheann den trí cinn chun do phailéad féin a dhéanamh."
-
-msgid "You are using your own palette."
-msgstr "Tá do phailéad féin in úsáid agat."
-
-msgid "Color of living cells"
-msgstr "Dath na gceall beo"
-
-msgid "Living"
-msgstr "Beo"
-
-msgid "Color of empty cells"
-msgstr "Dath na gceall folamh"
-
-msgid "Empty"
-msgstr "Folamh"
-
-msgid "Color behind the cells"
-msgstr "Dath taobh thiar de na cealla"
-
-msgid "Ground"
-msgstr "Cúlra"
 
 msgid "Cells"
 msgstr "Cealla"
@@ -479,6 +499,12 @@ msgstr[2] "%1 chéim"
 msgstr[3] "%1 gcéim"
 msgstr[4] "%1 céim"
 
+msgid "Smooth changes"
+msgstr "Athruithe míne"
+
+msgid "Cells grow and fade instead of switching at once. Turn it off to save power."
+msgstr "Fásann agus céimníonn cealla seachas athrú de phreab. Múch é seo chun cumhacht a shábháil."
+
 msgid "Off"
 msgstr "As"
 
@@ -518,8 +544,8 @@ msgstr "Faoileoirí ar foluain den chuid is mó, seachas sluaite tobanna."
 msgid "Dim in the evening"
 msgstr "Maolaigh sa tráthnóna"
 
-msgid "Darkens the wallpaper during the hours you choose."
-msgstr "Dorchaíonn sé seo an cúlbhrat le linn na n-uaireanta a roghnaíonn tú."
+msgid "Darkens the wallpaper during the hours you choose. The change is gradual and takes 45 minutes."
+msgstr "Dorchaíonn sé seo an cúlbhrat le linn na n-uaireanta a roghnaíonn tú. Tarlaíonn an t-athrú de réir a chéile agus tógann sé 45 nóiméad."
 
 msgid "How dark"
 msgstr "Cé chomh dorcha"
@@ -553,12 +579,6 @@ msgstr "Codarsnacht"
 
 msgid "Color strength"
 msgstr "Neart na ndathanna"
-
-msgid "Slow it down further"
-msgstr "Moilligh níos mó"
-
-msgid "Share of normal speed"
-msgstr "Sciar den ghnáthluas"
 
 msgid "Slow and soft, with large cells. For a calm background."
 msgstr "Mall agus bog, le cealla móra. Do chúlra ciúin."
@@ -690,18 +710,6 @@ msgctxt "multiplier"
 msgid "%1×"
 msgstr "%1×"
 
-msgid "Wake up only as often as needed"
-msgstr "Ná dúisigh ach nuair is gá"
-
-msgid "Matches Konway's internal timer to the speed you chose. Best left on."
-msgstr "Meaitseálann sé seo amadóir inmheánach Konway leis an luas a roghnaigh tú. Is fearr é a fhágáil air."
-
-msgid "Timer rate"
-msgstr "Ráta an amadóra"
-
-msgid "How many times per second Konway checks whether a step is due."
-msgstr "Cé mhéad uair sa soicind a sheiceálann Konway an bhfuil céim le tógáil."
-
 msgid "Show technical details on the desktop"
 msgstr "Taispeáin sonraí teicniúla ar an deasc"
 
@@ -823,6 +831,20 @@ msgstr "Téann cill a dteagmhaíonn sealgairí léi isteach ina dteaghlach."
 msgid "New cells on the border between two families join the hunters."
 msgstr "Téann cealla nua ar an teorainn idir dhá theaghlach leis na sealgairí."
 
+msgid "Choose a rule"
+msgstr "Roghnaigh riail"
+
+msgctxt "%1 is the name of a rule"
+msgid "%1 in words"
+msgstr "%1, i bhfocail"
+
+msgid "Your own rule in words"
+msgstr "Do riail féin, i bhfocail"
+
+msgctxt "%1 is a sentence about how a rule behaves"
+msgid "What to expect: %1"
+msgstr "Lena bhfuil súil: %1"
+
 msgid "How the world works"
 msgstr "Conas a oibríonn an domhan"
 
@@ -846,20 +868,6 @@ msgstr "Má tá sí ró-uaigneach nó róphlódaithe, faigheann sí bás."
 
 msgid "In every step, each cell counts how many of the 8 cells around it are alive. A rule is simply a list of which numbers mean birth and which mean staying alive. The pictures show Classic Life."
 msgstr "Ag gach céim, comhaireann gach cill cé mhéad de na 8 gcill timpeall uirthi atá beo. Níl i riail ach an liosta de na líonta a chiallaíonn breith agus na líonta a chiallaíonn marthanas. Taispeánann na pictiúir Beatha chlasaiceach."
-
-msgid "Choose a rule"
-msgstr "Roghnaigh riail"
-
-msgctxt "%1 is the name of a rule"
-msgid "%1 in words"
-msgstr "%1, i bhfocail"
-
-msgid "Your own rule in words"
-msgstr "Do riail féin, i bhfocail"
-
-msgctxt "%1 is a sentence about how a rule behaves"
-msgid "What to expect: %1"
-msgstr "Lena bhfuil súil: %1"
 
 msgid "Make your own rule"
 msgstr "Cum do riail féin"

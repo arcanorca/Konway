@@ -8,8 +8,36 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
 
+msgid "Family colors"
+msgstr "Колеры сем'яў"
+
+msgid "Click a color, or type its hex code."
+msgstr "Націсніце на колер або ўвядзіце яго шаснаццатковы код."
+
+msgid "The three families take colors that fit the look."
+msgstr "Тры сям'і атрымліваюць колеры, якія пасуюць да выгляду."
+
+msgid "Family %1"
+msgstr "Сям'я %1"
+
+msgid "Automatic"
+msgstr "Аўтаматычна"
+
+msgid "Custom"
+msgstr "Уласныя"
+
 msgid "Konway needs hardware-accelerated graphics (OpenGL or Vulkan), but Plasma is using software rendering on this system."
 msgstr "Konway патрабуе графікі з апаратным паскарэннем (OpenGL або Vulkan), але Plasma ў гэтай сістэме выкарыстоўвае праграмную адмалёўку."
+
+msgctxt "palette that follows the colors of the desktop"
+msgid "System"
+msgstr "Сістэма"
+
+msgid "Show All %1 Palettes"
+msgstr "Паказаць усе палітры (%1)"
+
+msgid "Show Fewer"
+msgstr "Паказаць менш"
 
 msgid "Hide Live Preview"
 msgstr "Схаваць прагляд"
@@ -30,12 +58,12 @@ msgid "Look"
 msgstr "Выгляд"
 
 msgctxt "@title:tab"
-msgid "Life"
-msgstr "Жыццё"
-
-msgctxt "@title:tab"
 msgid "Rules"
 msgstr "Правілы"
+
+msgctxt "@title:tab"
+msgid "Life"
+msgstr "Жыццё"
 
 msgctxt "@title:tab"
 msgid "Comfort"
@@ -141,6 +169,16 @@ msgctxt "speed"
 msgid "Fast"
 msgstr "Хутка"
 
+msgid "Slower than one step per second"
+msgstr "Павольней за адзін крок у секунду"
+
+msgid "Time between steps"
+msgstr "Час паміж крокамі"
+
+msgctxt "seconds"
+msgid "%1 s"
+msgstr "%1 с"
+
 msgid "Keeping the world alive"
 msgstr "Падтрыманне жыцця свету"
 
@@ -181,10 +219,6 @@ msgstr "Дзе заўгодна"
 
 msgid "Check every"
 msgstr "Правяраць кожныя"
-
-msgctxt "seconds"
-msgid "%1 s"
-msgstr "%1 с"
 
 msgid "Refill below"
 msgstr "Папаўняць, калі менш за"
@@ -319,6 +353,22 @@ msgctxt "undyed light wool"
 msgid "Wool"
 msgstr "Воўна"
 
+msgctxt "brown natural dye"
+msgid "Walnut"
+msgstr "Арэх"
+
+msgctxt "yellow natural dye"
+msgid "Saffron"
+msgstr "Шафран"
+
+msgctxt "green natural dye"
+msgid "Olive"
+msgstr "Аліва"
+
+msgctxt "color of wool"
+msgid "Turquoise"
+msgstr "Бірузовы"
+
 msgctxt "woven pattern"
 msgid "Diamonds"
 msgstr "Ромбы"
@@ -355,8 +405,26 @@ msgctxt "woven pattern"
 msgid "Plain"
 msgstr "Без узору"
 
+msgid "Ground"
+msgstr "Аснова"
+
 msgid "Look"
 msgstr "Выгляд"
+
+msgid "Colors"
+msgstr "Колеры"
+
+msgid "Your own colors"
+msgstr "Вашы ўласныя колеры"
+
+msgid "Empty"
+msgstr "Пустыя"
+
+msgid "Living"
+msgstr "Жывыя"
+
+msgid "Color %1"
+msgstr "Колер %1"
 
 msgid "Color comes from"
 msgstr "Колер вызначаецца"
@@ -375,59 +443,11 @@ msgctxt "color comes from"
 msgid "Family"
 msgstr "Сям'ёй"
 
-msgid "Dye"
-msgstr "Фарбавальнік"
-
-msgid "The natural dye that sets the ground and yarn colors."
-msgstr "Прыродны фарбавальнік, які задае колеры асновы і пражы."
-
 msgid "Pattern"
 msgstr "Узор"
 
 msgid "The motif woven into the ground. It stays still while the cells live on top of it."
 msgstr "Матыў, вытканы на фоне. Ён нерухомы, а клеткі жывуць паверх яго."
-
-msgid "Smooth changes"
-msgstr "Плаўныя змены"
-
-msgid "Cells grow and fade instead of switching at once. Turn it off to save power."
-msgstr "Клеткі растуць і згасаюць, а не пераключаюцца адразу. Адключыце, каб зберагчы энергію."
-
-msgid "Colors"
-msgstr "Колеры"
-
-msgid "Show All %1 Palettes"
-msgstr "Паказаць усе палітры (%1)"
-
-msgid "Show Fewer"
-msgstr "Паказаць менш"
-
-msgid "Your own colors"
-msgstr "Вашы ўласныя колеры"
-
-msgid "Change any of the three to make your own palette."
-msgstr "Змяніце любы з трох, каб стварыць уласную палітру."
-
-msgid "You are using your own palette."
-msgstr "Вы карыстаецеся ўласнай палітрай."
-
-msgid "Color of living cells"
-msgstr "Колер жывых клетак"
-
-msgid "Living"
-msgstr "Жывыя"
-
-msgid "Color of empty cells"
-msgstr "Колер пустых клетак"
-
-msgid "Empty"
-msgstr "Пустыя"
-
-msgid "Color behind the cells"
-msgstr "Колер за клеткамі"
-
-msgid "Ground"
-msgstr "Аснова"
 
 msgid "Cells"
 msgstr "Клеткі"
@@ -477,6 +497,12 @@ msgstr[0] "%1 крок"
 msgstr[1] "%1 крокі"
 msgstr[2] "%1 крокаў"
 
+msgid "Smooth changes"
+msgstr "Плаўныя змены"
+
+msgid "Cells grow and fade instead of switching at once. Turn it off to save power."
+msgstr "Клеткі растуць і згасаюць, а не пераключаюцца адразу. Адключыце, каб зберагчы энергію."
+
 msgid "Off"
 msgstr "Адключана"
 
@@ -516,8 +542,8 @@ msgstr "Пераважна планёры, якія плывуць, замест
 msgid "Dim in the evening"
 msgstr "Зацямняць увечары"
 
-msgid "Darkens the wallpaper during the hours you choose."
-msgstr "Зацямняе шпалеры ў выбраныя гадзіны."
+msgid "Darkens the wallpaper during the hours you choose. The change is gradual and takes 45 minutes."
+msgstr "Зацямняе шпалеры ў выбраныя гадзіны. Змена адбываецца паступова і займае 45 хвілін."
 
 msgid "How dark"
 msgstr "Наколькі цёмна"
@@ -551,12 +577,6 @@ msgstr "Кантраст"
 
 msgid "Color strength"
 msgstr "Насычанасць колераў"
-
-msgid "Slow it down further"
-msgstr "Запаволіць яшчэ больш"
-
-msgid "Share of normal speed"
-msgstr "Доля звычайнай хуткасці"
 
 msgid "Slow and soft, with large cells. For a calm background."
 msgstr "Павольна і мякка, з вялікімі клеткамі. Для спакойнага фону."
@@ -686,18 +706,6 @@ msgctxt "multiplier"
 msgid "%1×"
 msgstr "%1×"
 
-msgid "Wake up only as often as needed"
-msgstr "Прачынацца толькі па неабходнасці"
-
-msgid "Matches Konway's internal timer to the speed you chose. Best left on."
-msgstr "Падладжвае ўнутраны таймер Konway пад выбраную хуткасць. Лепш пакінуць уключаным."
-
-msgid "Timer rate"
-msgstr "Частата таймера"
-
-msgid "How many times per second Konway checks whether a step is due."
-msgstr "Колькі разоў у секунду Konway правярае, ці час рабіць крок."
-
 msgid "Show technical details on the desktop"
 msgstr "Паказваць тэхнічныя падрабязнасці на працоўным стале"
 
@@ -819,6 +827,20 @@ msgstr "Клетка, якой дакрануліся паляўнічыя, пе
 msgid "New cells on the border between two families join the hunters."
 msgstr "Новыя клеткі на мяжы дзвюх сем'яў пераходзяць да паляўнічых."
 
+msgid "Choose a rule"
+msgstr "Выберыце правіла"
+
+msgctxt "%1 is the name of a rule"
+msgid "%1 in words"
+msgstr "%1 словамі"
+
+msgid "Your own rule in words"
+msgstr "Ваша правіла словамі"
+
+msgctxt "%1 is a sentence about how a rule behaves"
+msgid "What to expect: %1"
+msgstr "Чаго чакаць: %1"
+
 msgid "How the world works"
 msgstr "Як уладкаваны свет"
 
@@ -842,20 +864,6 @@ msgstr "Занадта самотна або занадта цесна — і к
 
 msgid "In every step, each cell counts how many of the 8 cells around it are alive. A rule is simply a list of which numbers mean birth and which mean staying alive. The pictures show Classic Life."
 msgstr "На кожным кроку кожная клетка лічыць, колькі з 8 клетак вакол яе жывыя. Правіла — гэта проста спіс лікаў, якія азначаюць нараджэнне, і лікаў, якія азначаюць выжыванне. На малюнках паказана класічнае жыццё."
-
-msgid "Choose a rule"
-msgstr "Выберыце правіла"
-
-msgctxt "%1 is the name of a rule"
-msgid "%1 in words"
-msgstr "%1 словамі"
-
-msgid "Your own rule in words"
-msgstr "Ваша правіла словамі"
-
-msgctxt "%1 is a sentence about how a rule behaves"
-msgid "What to expect: %1"
-msgstr "Чаго чакаць: %1"
 
 msgid "Make your own rule"
 msgstr "Стварыце ўласнае правіла"

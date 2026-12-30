@@ -8,8 +8,36 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
+msgid "Family colors"
+msgstr "Koloroj de la familioj"
+
+msgid "Click a color, or type its hex code."
+msgstr "Klaku koloron aŭ tajpu ĝian deksesuman kodon."
+
+msgid "The three families take colors that fit the look."
+msgstr "La tri familioj ricevas kolorojn, kiuj kongruas kun la aspekto."
+
+msgid "Family %1"
+msgstr "Familio %1"
+
+msgid "Automatic"
+msgstr "Aŭtomate"
+
+msgid "Custom"
+msgstr "Propra"
+
 msgid "Konway needs hardware-accelerated graphics (OpenGL or Vulkan), but Plasma is using software rendering on this system."
 msgstr "Konway bezonas aparatare akcelatan grafikon (OpenGL aŭ Vulkan), sed Plasma uzas programan bildigon en ĉi tiu sistemo."
+
+msgctxt "palette that follows the colors of the desktop"
+msgid "System"
+msgstr "Sistemo"
+
+msgid "Show All %1 Palettes"
+msgstr "Montri ĉiujn %1 paletrojn"
+
+msgid "Show Fewer"
+msgstr "Montri malpli"
 
 msgid "Hide Live Preview"
 msgstr "Kaŝi la antaŭrigardon"
@@ -30,12 +58,12 @@ msgid "Look"
 msgstr "Aspekto"
 
 msgctxt "@title:tab"
-msgid "Life"
-msgstr "Vivo"
-
-msgctxt "@title:tab"
 msgid "Rules"
 msgstr "Reguloj"
+
+msgctxt "@title:tab"
+msgid "Life"
+msgstr "Vivo"
 
 msgctxt "@title:tab"
 msgid "Comfort"
@@ -141,6 +169,16 @@ msgctxt "speed"
 msgid "Fast"
 msgstr "Rapide"
 
+msgid "Slower than one step per second"
+msgstr "Malpli rapide ol unu paŝo en sekundo"
+
+msgid "Time between steps"
+msgstr "Tempo inter paŝoj"
+
+msgctxt "seconds"
+msgid "%1 s"
+msgstr "%1 s"
+
 msgid "Keeping the world alive"
 msgstr "Teni la mondon viva"
 
@@ -181,10 +219,6 @@ msgstr "Ie ajn"
 
 msgid "Check every"
 msgstr "Kontroli ĉiujn"
-
-msgctxt "seconds"
-msgid "%1 s"
-msgstr "%1 s"
 
 msgid "Refill below"
 msgstr "Replenigi sub"
@@ -319,6 +353,22 @@ msgctxt "undyed light wool"
 msgid "Wool"
 msgstr "Lano"
 
+msgctxt "brown natural dye"
+msgid "Walnut"
+msgstr "Juglando"
+
+msgctxt "yellow natural dye"
+msgid "Saffron"
+msgstr "Safrano"
+
+msgctxt "green natural dye"
+msgid "Olive"
+msgstr "Olivo"
+
+msgctxt "color of wool"
+msgid "Turquoise"
+msgstr "Turkiso"
+
 msgctxt "woven pattern"
 msgid "Diamonds"
 msgstr "Romboj"
@@ -355,8 +405,26 @@ msgctxt "woven pattern"
 msgid "Plain"
 msgstr "Sen desegno"
 
+msgid "Ground"
+msgstr "Fono"
+
 msgid "Look"
 msgstr "Aspekto"
+
+msgid "Colors"
+msgstr "Koloroj"
+
+msgid "Your own colors"
+msgstr "Viaj propraj koloroj"
+
+msgid "Empty"
+msgstr "Malplenaj"
+
+msgid "Living"
+msgstr "Vivaj"
+
+msgid "Color %1"
+msgstr "Koloro %1"
 
 msgid "Color comes from"
 msgstr "Koloro venas de"
@@ -375,59 +443,11 @@ msgctxt "color comes from"
 msgid "Family"
 msgstr "Familio"
 
-msgid "Dye"
-msgstr "Tinkturo"
-
-msgid "The natural dye that sets the ground and yarn colors."
-msgstr "La natura tinkturo, kiu difinas la kolorojn de fono kaj fadenoj."
-
 msgid "Pattern"
 msgstr "Desegno"
 
 msgid "The motif woven into the ground. It stays still while the cells live on top of it."
 msgstr "La motivo teksita en la fonon. Ĝi restas senmova, dum la ĉeloj vivas sur ĝi."
-
-msgid "Smooth changes"
-msgstr "Glataj ŝanĝoj"
-
-msgid "Cells grow and fade instead of switching at once. Turn it off to save power."
-msgstr "Ĉeloj kreskas kaj paliĝas anstataŭ ŝanĝiĝi subite. Malŝaltu ĝin por ŝpari energion."
-
-msgid "Colors"
-msgstr "Koloroj"
-
-msgid "Show All %1 Palettes"
-msgstr "Montri ĉiujn %1 paletrojn"
-
-msgid "Show Fewer"
-msgstr "Montri malpli"
-
-msgid "Your own colors"
-msgstr "Viaj propraj koloroj"
-
-msgid "Change any of the three to make your own palette."
-msgstr "Ŝanĝu iun ajn el la tri por fari vian propran paletron."
-
-msgid "You are using your own palette."
-msgstr "Vi uzas vian propran paletron."
-
-msgid "Color of living cells"
-msgstr "Koloro de vivaj ĉeloj"
-
-msgid "Living"
-msgstr "Vivaj"
-
-msgid "Color of empty cells"
-msgstr "Koloro de malplenaj ĉeloj"
-
-msgid "Empty"
-msgstr "Malplenaj"
-
-msgid "Color behind the cells"
-msgstr "Koloro malantaŭ la ĉeloj"
-
-msgid "Ground"
-msgstr "Fono"
 
 msgid "Cells"
 msgstr "Ĉeloj"
@@ -476,6 +496,12 @@ msgid_plural "%1 steps"
 msgstr[0] "%1 paŝo"
 msgstr[1] "%1 paŝoj"
 
+msgid "Smooth changes"
+msgstr "Glataj ŝanĝoj"
+
+msgid "Cells grow and fade instead of switching at once. Turn it off to save power."
+msgstr "Ĉeloj kreskas kaj paliĝas anstataŭ ŝanĝiĝi subite. Malŝaltu ĝin por ŝpari energion."
+
 msgid "Off"
 msgstr "Malŝaltita"
 
@@ -515,8 +541,8 @@ msgstr "Plejparte drivantaj glisiloj anstataŭ subitaj amasoj."
 msgid "Dim in the evening"
 msgstr "Malheligi vespere"
 
-msgid "Darkens the wallpaper during the hours you choose."
-msgstr "Malheligas la fonbildon dum la horoj, kiujn vi elektas."
+msgid "Darkens the wallpaper during the hours you choose. The change is gradual and takes 45 minutes."
+msgstr "Malheligas la fonbildon dum la horoj, kiujn vi elektas. La ŝanĝo estas iom-post-ioma kaj daŭras 45 minutojn."
 
 msgid "How dark"
 msgstr "Kiom malhele"
@@ -550,12 +576,6 @@ msgstr "Kontrasto"
 
 msgid "Color strength"
 msgstr "Forteco de koloroj"
-
-msgid "Slow it down further"
-msgstr "Eĉ pli malrapidigi"
-
-msgid "Share of normal speed"
-msgstr "Parto de la normala rapido"
 
 msgid "Slow and soft, with large cells. For a calm background."
 msgstr "Malrapida kaj mola, kun grandaj ĉeloj. Por trankvila fono."
@@ -684,18 +704,6 @@ msgctxt "multiplier"
 msgid "%1×"
 msgstr "%1×"
 
-msgid "Wake up only as often as needed"
-msgstr "Vekiĝi nur tiom ofte, kiom necesas"
-
-msgid "Matches Konway's internal timer to the speed you chose. Best left on."
-msgstr "Adaptas la internan tempumilon de Konway al la elektita rapido. Prefere lasu ĝin ŝaltita."
-
-msgid "Timer rate"
-msgstr "Ofteco de la tempumilo"
-
-msgid "How many times per second Konway checks whether a step is due."
-msgstr "Kiom da fojoj en sekundo Konway kontrolas, ĉu estas tempo por paŝo."
-
 msgid "Show technical details on the desktop"
 msgstr "Montri teknikajn detalojn sur la labortablo"
 
@@ -817,6 +825,20 @@ msgstr "Ĉelo tuŝita de ĉasantoj aliĝas al ilia familio."
 msgid "New cells on the border between two families join the hunters."
 msgstr "Novaj ĉeloj ĉe la limo inter du familioj aliĝas al la ĉasantoj."
 
+msgid "Choose a rule"
+msgstr "Elektu regulon"
+
+msgctxt "%1 is the name of a rule"
+msgid "%1 in words"
+msgstr "%1 per vortoj"
+
+msgid "Your own rule in words"
+msgstr "Via propra regulo per vortoj"
+
+msgctxt "%1 is a sentence about how a rule behaves"
+msgid "What to expect: %1"
+msgstr "Kion atendi: %1"
+
 msgid "How the world works"
 msgstr "Kiel la mondo funkcias"
 
@@ -840,20 +862,6 @@ msgstr "Tro sola aŭ tro premata, kaj ĝi mortas."
 
 msgid "In every step, each cell counts how many of the 8 cells around it are alive. A rule is simply a list of which numbers mean birth and which mean staying alive. The pictures show Classic Life."
 msgstr "En ĉiu paŝo ĉiu ĉelo kalkulas, kiom el la 8 ĉeloj ĉirkaŭ ĝi vivas. Regulo estas simple listo de nombroj, kiuj signifas naskiĝon, kaj nombroj, kiuj signifas travivadon. La bildoj montras klasikan vivon."
-
-msgid "Choose a rule"
-msgstr "Elektu regulon"
-
-msgctxt "%1 is the name of a rule"
-msgid "%1 in words"
-msgstr "%1 per vortoj"
-
-msgid "Your own rule in words"
-msgstr "Via propra regulo per vortoj"
-
-msgctxt "%1 is a sentence about how a rule behaves"
-msgid "What to expect: %1"
-msgstr "Kion atendi: %1"
 
 msgid "Make your own rule"
 msgstr "Faru vian propran regulon"

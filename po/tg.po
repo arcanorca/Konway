@@ -8,8 +8,36 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
+msgid "Family colors"
+msgstr "Рангҳои оилаҳо"
+
+msgid "Click a color, or type its hex code."
+msgstr "Ба ранг пахш кунед ё рамзи шонздаҳии онро нависед."
+
+msgid "The three families take colors that fit the look."
+msgstr "Се оила рангҳои ба намуд мувофиқро мегиранд."
+
+msgid "Family %1"
+msgstr "Оилаи %1"
+
+msgid "Automatic"
+msgstr "Худкор"
+
+msgid "Custom"
+msgstr "Фармоишӣ"
+
 msgid "Konway needs hardware-accelerated graphics (OpenGL or Vulkan), but Plasma is using software rendering on this system."
 msgstr "Konway графикаи шитобонидашудаи сахтафзорӣ (OpenGL ё Vulkan)-ро талаб мекунад, аммо Plasma дар ин система тасвири нармафзориро истифода мебарад."
+
+msgctxt "palette that follows the colors of the desktop"
+msgid "System"
+msgstr "Система"
+
+msgid "Show All %1 Palettes"
+msgstr "Нишон додани ҳамаи %1 палитра"
+
+msgid "Show Fewer"
+msgstr "Камтар нишон додан"
 
 msgid "Hide Live Preview"
 msgstr "Пинҳон кардани пешнамоиш"
@@ -30,12 +58,12 @@ msgid "Look"
 msgstr "Намуд"
 
 msgctxt "@title:tab"
-msgid "Life"
-msgstr "Ҳаёт"
-
-msgctxt "@title:tab"
 msgid "Rules"
 msgstr "Қоидаҳо"
+
+msgctxt "@title:tab"
+msgid "Life"
+msgstr "Ҳаёт"
 
 msgctxt "@title:tab"
 msgid "Comfort"
@@ -141,6 +169,16 @@ msgctxt "speed"
 msgid "Fast"
 msgstr "Тез"
 
+msgid "Slower than one step per second"
+msgstr "Сусттар аз як қадам дар сония"
+
+msgid "Time between steps"
+msgstr "Вақти байни қадамҳо"
+
+msgctxt "seconds"
+msgid "%1 s"
+msgstr "%1 с"
+
 msgid "Keeping the world alive"
 msgstr "Зинда нигоҳ доштани ҷаҳон"
 
@@ -181,10 +219,6 @@ msgstr "Дар ҳар ҷо"
 
 msgid "Check every"
 msgstr "Фосилаи санҷиш"
-
-msgctxt "seconds"
-msgid "%1 s"
-msgstr "%1 с"
 
 msgid "Refill below"
 msgstr "Пур кардан, агар камтар бошад"
@@ -319,6 +353,22 @@ msgctxt "undyed light wool"
 msgid "Wool"
 msgstr "Пашм"
 
+msgctxt "brown natural dye"
+msgid "Walnut"
+msgstr "Чормағз"
+
+msgctxt "yellow natural dye"
+msgid "Saffron"
+msgstr "Заъфарон"
+
+msgctxt "green natural dye"
+msgid "Olive"
+msgstr "Зайтун"
+
+msgctxt "color of wool"
+msgid "Turquoise"
+msgstr "Фирӯза"
+
 msgctxt "woven pattern"
 msgid "Diamonds"
 msgstr "Ромбҳо"
@@ -355,8 +405,26 @@ msgctxt "woven pattern"
 msgid "Plain"
 msgstr "Содда"
 
+msgid "Ground"
+msgstr "Замина"
+
 msgid "Look"
 msgstr "Намуд"
+
+msgid "Colors"
+msgstr "Рангҳо"
+
+msgid "Your own colors"
+msgstr "Рангҳои худи шумо"
+
+msgid "Empty"
+msgstr "Холӣ"
+
+msgid "Living"
+msgstr "Зинда"
+
+msgid "Color %1"
+msgstr "Ранги %1"
 
 msgid "Color comes from"
 msgstr "Ранг аз куҷост"
@@ -375,59 +443,11 @@ msgctxt "color comes from"
 msgid "Family"
 msgstr "Оила"
 
-msgid "Dye"
-msgstr "Ранги табиӣ"
-
-msgid "The natural dye that sets the ground and yarn colors."
-msgstr "Рангубори табиие, ки ранги замина ва риштаҳоро муайян мекунад."
-
 msgid "Pattern"
 msgstr "Нақш"
 
 msgid "The motif woven into the ground. It stays still while the cells live on top of it."
 msgstr "Нақше, ки дар замина бофта шудааст. Он беҳаракат мемонад ва ҳуҷайраҳо рӯйи он зиндагӣ мекунанд."
-
-msgid "Smooth changes"
-msgstr "Гузаришҳои мулоим"
-
-msgid "Cells grow and fade instead of switching at once. Turn it off to save power."
-msgstr "Ҳуҷайраҳо якбора иваз нашуда, меафзоянд ва хира мешаванд. Барои сарфаи барқ хомӯш кунед."
-
-msgid "Colors"
-msgstr "Рангҳо"
-
-msgid "Show All %1 Palettes"
-msgstr "Нишон додани ҳамаи %1 палитра"
-
-msgid "Show Fewer"
-msgstr "Камтар нишон додан"
-
-msgid "Your own colors"
-msgstr "Рангҳои худи шумо"
-
-msgid "Change any of the three to make your own palette."
-msgstr "Барои сохтани палитраи худ яке аз сетоашро иваз кунед."
-
-msgid "You are using your own palette."
-msgstr "Шумо палитраи худро истифода мебаред."
-
-msgid "Color of living cells"
-msgstr "Ранги ҳуҷайраҳои зинда"
-
-msgid "Living"
-msgstr "Зинда"
-
-msgid "Color of empty cells"
-msgstr "Ранги ҳуҷайраҳои холӣ"
-
-msgid "Empty"
-msgstr "Холӣ"
-
-msgid "Color behind the cells"
-msgstr "Ранги паси ҳуҷайраҳо"
-
-msgid "Ground"
-msgstr "Замина"
 
 msgid "Cells"
 msgstr "Ҳуҷайраҳо"
@@ -476,6 +496,12 @@ msgid_plural "%1 steps"
 msgstr[0] "%1 қадам"
 msgstr[1] "%1 қадам"
 
+msgid "Smooth changes"
+msgstr "Гузаришҳои мулоим"
+
+msgid "Cells grow and fade instead of switching at once. Turn it off to save power."
+msgstr "Ҳуҷайраҳо якбора иваз нашуда, меафзоянд ва хира мешаванд. Барои сарфаи барқ хомӯш кунед."
+
 msgid "Off"
 msgstr "Хомӯш"
 
@@ -515,8 +541,8 @@ msgstr "Бештар глайдерҳои шинокунанда ба ҷойи �
 msgid "Dim in the evening"
 msgstr "Бегоҳӣ хира кардан"
 
-msgid "Darkens the wallpaper during the hours you choose."
-msgstr "Дар соатҳои интихобкардаи шумо тасвири заминаро тира мекунад."
+msgid "Darkens the wallpaper during the hours you choose. The change is gradual and takes 45 minutes."
+msgstr "Дар соатҳои интихобкардаи шумо тасвири заминаро тира мекунад. Тағйирот тадриҷан мешавад ва 45 дақиқа давом мекунад."
 
 msgid "How dark"
 msgstr "Чӣ қадар тира"
@@ -550,12 +576,6 @@ msgstr "Тазод"
 
 msgid "Color strength"
 msgstr "Қувваи ранг"
-
-msgid "Slow it down further"
-msgstr "Боз ҳам оҳистатар кардан"
-
-msgid "Share of normal speed"
-msgstr "Ҳиссаи суръати муқаррарӣ"
 
 msgid "Slow and soft, with large cells. For a calm background."
 msgstr "Оҳиста ва мулоим, бо ҳуҷайраҳои калон. Барои заминаи ором."
@@ -684,18 +704,6 @@ msgctxt "multiplier"
 msgid "%1×"
 msgstr "%1×"
 
-msgid "Wake up only as often as needed"
-msgstr "Танҳо ҳангоми зарурат бедор шудан"
-
-msgid "Matches Konway's internal timer to the speed you chose. Best left on."
-msgstr "Вақтсанҷи дохилии Konway-ро ба суръати интихобкардаи шумо мувофиқ мекунад. Беҳтар аст фаъол монад."
-
-msgid "Timer rate"
-msgstr "Басомади вақтсанҷ"
-
-msgid "How many times per second Konway checks whether a step is due."
-msgstr "Konway дар як сония чанд маротиба месанҷад, ки вақти қадам расидааст ё не."
-
 msgid "Show technical details on the desktop"
 msgstr "Нишон додани тафсилоти техникӣ дар мизи корӣ"
 
@@ -817,6 +825,20 @@ msgstr "Ҳуҷайрае, ки шикорчиён ба он мерасанд, б
 msgid "New cells on the border between two families join the hunters."
 msgstr "Ҳуҷайраҳои нав дар сарҳади ду оила ба шикорчиён ҳамроҳ мешаванд."
 
+msgid "Choose a rule"
+msgstr "Қоидаро интихоб кунед"
+
+msgctxt "%1 is the name of a rule"
+msgid "%1 in words"
+msgstr "%1 бо калимаҳо"
+
+msgid "Your own rule in words"
+msgstr "Қоидаи худи шумо бо калимаҳо"
+
+msgctxt "%1 is a sentence about how a rule behaves"
+msgid "What to expect: %1"
+msgstr "Чиро интизор шудан мумкин: %1"
+
 msgid "How the world works"
 msgstr "Ҷаҳон чӣ тавр кор мекунад"
 
@@ -840,20 +862,6 @@ msgstr "Агар хеле танҳо ё хеле дар танг бошад, м�
 
 msgid "In every step, each cell counts how many of the 8 cells around it are alive. A rule is simply a list of which numbers mean birth and which mean staying alive. The pictures show Classic Life."
 msgstr "Дар ҳар қадам ҳар ҳуҷайра мешуморад, ки аз 8 ҳуҷайраи гирдаш чандтоаш зинда аст. Қоида танҳо рӯйхатест, ки кадом шумораҳо таваллуд ва кадомаш зинда мондан аст. Тасвирҳо Ҳаёти классикиро нишон медиҳанд."
-
-msgid "Choose a rule"
-msgstr "Қоидаро интихоб кунед"
-
-msgctxt "%1 is the name of a rule"
-msgid "%1 in words"
-msgstr "%1 бо калимаҳо"
-
-msgid "Your own rule in words"
-msgstr "Қоидаи худи шумо бо калимаҳо"
-
-msgctxt "%1 is a sentence about how a rule behaves"
-msgid "What to expect: %1"
-msgstr "Чиро интизор шудан мумкин: %1"
 
 msgid "Make your own rule"
 msgstr "Қоидаи худро созед"
