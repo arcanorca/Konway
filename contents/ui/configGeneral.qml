@@ -107,6 +107,11 @@ PageScroll {
                 Layout.alignment: Qt.AlignHCenter | Qt.AlignTop
                 screenColor: page.cfg.groundColor
                 inkColor: page.cfg.inkColor
+                deadColor: page.cfg.cfg_deadColor
+                look: page.cfg.classicLook ? "Classic" : page.cfg.cfg_visualStyle
+                colorFromKin: page.cfg.cfg_flowColorSource === "Family"
+                dye: page.cfg.cfg_kilimDye
+                pattern: page.cfg.cfg_kilimPattern
                 clockScale: page.clockSizes[page.clockSizeIndex(page.cfg.cfg_clockScale)]
                 cellSize: page.cfg.cfg_cellSize * page.cfg.cfg_simDownscale
                 time: ClockFormat.formatClock(new Date(2026, 0, 1, 21, 5), {

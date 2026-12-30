@@ -397,13 +397,88 @@ def test_quick_drag_leaves_no_gaps():
     assert world.js("stampCanvas.pendingCells.length") == 31
 
 
-def test_clock_area_stays_empty():
-    world = Wallpaper(clockMode="Hybrid Local Time", clockScale=0.35, initialDensity=0.8)
-    world.wait("simulationInitialized && generation > 5")
+CLOCK = {"clockMode": "Hybrid Local Time", "clockScale": 0.55, "initialDensity": 0.3}
+
+
+def clock_cells(world):
+    """What the clock should show in its area now, and where that area is."""
+    # Read as text: the engine hands out arrays as wrapped values.
+    import json
+    area = json.loads(world.js("JSON.stringify(clockSides[clockSide])"))
+    area["ink"] = {(area["x"] + i % area["w"], area["y"] + i // area["w"])
+                   for i, role in enumerate(area["face"]["roles"]) if role >= 8}
+    return area
+
+
+def in_clock(world, cells):
+    x, y, w, h = (int(world.js("clockRegion" + side)) for side in "XYWH")
+    return {c for c in cells if x <= c[0] < x + w and y <= c[1] < y + h}
+
+
+def test_clock_is_drawn_from_whole_cells():
+    # A bright cell of the clock is as wide as any living cell, and nothing else is bright.
+    for look in ("Classic", "Flow"):
+        world = Wallpaper(visualStyle=look, smoothMotion=False, **CLOCK)
+        world.wait("worldSettled && !clockTurnPending && clockSides[clockSide]")
+        world.hold()
+        world.spin(0.2)
+        ink = clock_cells(world)["ink"]
+        assert len(ink) > 40 and in_clock(world, world.cells()) == ink, look
+        assert not world.warnings, world.warnings
+        world.view.close()
+
+
+def test_clock_area_is_kept_free():
+    world = Wallpaper(**CLOCK)
+    world.wait("simulationInitialized && clockRegionValid")
     x, y = int(world.js("clockRegionX")), int(world.js("clockRegionY"))
-    assert world.js("clockRegionValid && clockCurrentCells.length > 0")
-    world.set(clockMode="Hybrid Local Time")
     assert not world.js(f"filterStampCells([{{x:{x},y:{y}}}]).length")
+    assert world.js("filterStampCells([{x:1,y:1}]).length") == 1
+
+
+def test_clock_changes_to_the_next_time():
+    show = "showClockFace(ClockFace.faceFor('{}', '', cfgClockScale, false, simGridWidth, simGridHeight), false)"
+    world = Wallpaper(**CLOCK)
+    world.wait("worldSettled && !clockTurnPending && clockSides[clockSide]")
+    world.hold()
+    world.js("clockTimer.stop()")
+    for time_shown in ("23:59", "0:00", "10:47"):
+        world.js(show.format(time_shown))
+        world.wait("!clockTurnPending")
+        assert world.js("clockTurnProgress") < 1, "the change should be gradual"
+        world.wait("clockTurnProgress === 1")
+        world.spin(0.2)
+        assert in_clock(world, world.cells()) == clock_cells(world)["ink"], time_shown
+
+
+def test_clock_keeps_time_while_paused():
+    world = Wallpaper(pauseWhenHidden=True, **CLOCK)
+    world.wait("worldSettled && !renderRunning && !clockTurnPending")
+    generation = world.js("generation")
+    side = world.js("clockSide")
+    world.js("clockLastMinuteToken = -1")
+    world.wait(f"clockSide !== {int(side)}")
+    world.spin(0.3)
+    assert world.js("generation") == generation and world.js("clockTurnProgress") == 1
+    assert in_clock(world, world.cells()) == clock_cells(world)["ink"]
+    world.set(clockWhilePaused=False)
+    world.spin(0.3)
+    assert not in_clock(world, world.cells())
+
+
+def test_kilim_weaves_the_clock():
+    # The digits get the wool relief of the cells around them instead of one flat colour.
+    world = Wallpaper(visualStyle="Kilim", smoothMotion=False, **CLOCK)
+    world.wait("worldSettled && !clockTurnPending && clockSides[clockSide]")
+    world.hold()
+    world.spin(0.2)
+    image = world.image()
+    area = clock_cells(world)
+    shades = [image.pixelColor(x * CELL + dx, y * CELL + dy).lightness()
+              for x, y in area["ink"] for dx in (3, 5, 7) for dy in (3, 5, 7)]
+    assert len(set(shades)) > 30, f"only {len(set(shades))} shades"
+    assert sum(shades) / len(shades) > 150, "the digits should be pale yarn"
+    assert not world.warnings, world.warnings
 
 
 def test_no_categories_means_none():

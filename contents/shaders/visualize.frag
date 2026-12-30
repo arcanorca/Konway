@@ -16,10 +16,12 @@ layout(std140, binding = 0) uniform buf {
     vec2 texSize;
     float cellShapeMode;
     float goBoardGrid;
+    vec3 clockTurn;
 } ubuf;
 
 layout(binding = 1) uniform sampler2D stateTexture;
 layout(binding = 2) uniform sampler2D prevStateTexture;
+layout(binding = 3) uniform sampler2D clockTexture;
 
 void main()
 {
@@ -30,6 +32,18 @@ void main()
     float instantDying = (1.0 - alive) * prevAlive;
     float dying = max(dyingTrail, instantDying) * clamp(ubuf.dyingPower, 0.0, 1.0);
     float activity = max(alive, dying);
+
+    if (ubuf.clockTurn.z > 0.5) {
+        vec2 roles = floor(texture(clockTexture, qt_TexCoord0).rg * 15.0 + 0.5);
+        if (roles.x + roles.y > 0.5) {
+            // The digits are living cells, see ../ui/lib/clockFace.js. A new time flips each
+            // cell in its own moment.
+            vec2 change = ubuf.clockTurn.y > 0.5 ? roles : roles.yx;
+            vec2 cellIndex = floor(qt_TexCoord0 * ubuf.texSize);
+            float moment = fract(52.9829189 * fract(dot(cellIndex, vec2(0.06711056, 0.00583715))));
+            activity = step(7.5, ubuf.clockTurn.x > moment ? change.y : change.x);
+        }
+    }
 
     vec2 cellUv = fract(qt_TexCoord0 * ubuf.texSize);
     vec2 centeredUv = cellUv - vec2(0.5);

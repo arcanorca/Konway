@@ -20,6 +20,7 @@ layout(std140, binding = 0) uniform buf {
     float colorFromKin;
     float contrast;
     float saturation;
+    vec3 clockTurn;
 } ubuf;
 
 // OKLCH to sRGB. The hue is in turns.

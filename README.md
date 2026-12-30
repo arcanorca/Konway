@@ -85,10 +85,11 @@ This needs the desktop layout **Desktop**. In **Folder View**, Plasma's default,
 
 ## Read the time
 
-An optional clock is drawn from cells. Life flows around it and never covers it.
+An optional clock is made of the same cells as the world around it: woven with its own border in Kilim, points of light in Flow, plain cells in Classic. Life flows around it and never covers it.
 
 <p align="center">
-  <img src="assets/flow_clock.jpg" alt="The clock in the middle of a Flow desktop" width="800">
+  <img src="assets/kilim_clock.jpg" alt="The clock woven into a Kilim desktop" width="49%">
+  <img src="assets/flow_clock.jpg" alt="The clock in the middle of a Flow desktop" width="49%">
 </p>
 
 ## Settings

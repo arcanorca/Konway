@@ -28,7 +28,7 @@ function patternFile(pattern) {
     return "motif-" + known.toLowerCase() + ".png";
 }
 
-// Two plain colors for the things QML draws itself: clock, backdrop, evening dim.
+// Two plain colors for the things QML draws itself: backdrop, evening dim, little pictures.
 function overlayColors(style, dye) {
     if (style === "Kilim") {
         const set = dyeSet(dye);

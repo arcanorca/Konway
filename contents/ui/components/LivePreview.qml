@@ -186,6 +186,8 @@ Rectangle {
 
             property var stateTexture: world
             property var prevStateTexture: world
+            property var clockTexture: world
+            property vector3d clockTurn: Qt.vector3d(1, 0, 0)
             property color aliveColor: preview.aliveColor
             property color deadColor: preview.deadColor
             property color backgroundColor: preview.groundColor

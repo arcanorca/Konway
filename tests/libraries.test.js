@@ -31,6 +31,7 @@ const miniLife = load("contents/ui/lib/miniLife.js", ["createWorld", "sprinkle",
 const ruleBook = load("contents/ui/lib/ruleBook.js", ["presets", "presetFor"]);
 const presets = load("contents/ui/lib/presets.js", ["defaults", "practicalPresets", "practicalPresetOrder"]);
 const languages = load("contents/ui/lib/languages.js", ["list", "rightToLeft", "codeFor", "systemLanguage"]);
+const clock = load("contents/ui/lib/clockFace.js", ["sizes", "digitRows", "build", "faceFor", "LINE", "TOOTH", "GAP", "KNOT"]);
 const patterns = load("contents/patterns/patternData.js", ["patternIndex", "patternCellsById"]);
 
 test("rules: common forms mean the same", () => {
@@ -193,6 +194,45 @@ test("window coverage matches a pixel count", () => {
         assert.ok(Math.abs(coverage.coveredFraction(windows, screen) - hit / 2400) < 1e-9, JSON.stringify(windows));
     }
     assert.strictEqual(coverage.coveredFraction([screen], { x: 0, y: 0, width: 0, height: 0 }), 0);
+});
+
+test("clock: ten different digits in every size, each filling its box", () => {
+    for (const size of clock.sizes) {
+        const drawn = [..."0123456789"].map((ch) => clock.digitRows(ch, size));
+        assert.strictEqual(new Set(drawn.map(String)).size, 10, "size " + size.scale);
+        for (const rows of drawn) {
+            assert.strictEqual(rows.length, size.h);
+            assert.ok(rows.every((row) => row.length === size.w));
+            assert.ok(rows[0].includes("1") && rows[size.h - 1].includes("1"));
+        }
+    }
+});
+
+test("clock: the woven border is unbroken and mirrored", () => {
+    const border = [clock.LINE, clock.TOOTH, clock.GAP, clock.KNOT];
+    for (let index = 0; index < clock.sizes.length; ++index) {
+        for (const time of [["9:41", ""], ["10:08", "PM"]]) {
+            const { w, h, roles } = clock.build(time[0], time[1], index, true);
+            assert.strictEqual(roles.length, w * h);
+            for (let i = 0; i < roles.length; ++i) {
+                const x = i % w;
+                const y = Math.floor(i / w);
+                const edge = x === 0 || y === 0 || x === w - 1 || y === h - 1;
+                assert.ok(!edge || border.includes(roles[i]));
+                if (border.includes(roles[i]) && index > 1) {
+                    assert.strictEqual(roles[y * w + w - 1 - x], roles[i]);
+                    assert.strictEqual(roles[(h - 1 - y) * w + x], roles[i]);
+                }
+            }
+        }
+    }
+});
+
+test("clock: takes a smaller size where the chosen one does not fit", () => {
+    const large = clock.faceFor("12:34", "", 2, true, 192, 108);
+    const small = clock.faceFor("12:34", "", 2, true, 64, 36);
+    assert.ok(small.w < large.w && small.w < 64 && small.h < 36);
+    assert.strictEqual(clock.faceFor("12:34", "", 2, true, 20, 12), null);
 });
 
 test("adaptive injector respects the allowed categories", () => {
