@@ -475,6 +475,14 @@ test("pattern data is complete and uses normalized rules", () => {
     }
 });
 
+// Rounding can leave a mix of colors just below 0. AMD GPUs then draw black, software does not.
+test("shaders never take the root of a mix that may be negative", () => {
+    const folder = path.join(root, "contents/shaders");
+    for (const name of fs.readdirSync(folder).filter(n => /\.(frag|vert)$/.test(n))) {
+        assert.ok(!/(sqrt|pow)\(\s*mix\(/.test(read("contents/shaders/" + name)), name);
+    }
+});
+
 test("package metadata is publishable", () => {
     const meta = JSON.parse(read("metadata.json"));
     assert.strictEqual(meta.KPlugin.License, "GPL-3.0-or-later");

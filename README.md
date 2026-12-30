@@ -223,6 +223,7 @@ Bug reports, ideas and patches are welcome in the [issues](https://github.com/ar
 - The clock keeps its size, and stays readable, whatever the cell size: large cells no longer make it large or hide it.
 - Fixed: on screens scaled by 125% or 150% the clock was garbled, and drawing by mouse or touch missed cells.
 - Fixed: once Ram's Horns had filled the screen, colors snapped from one family to the next. They now change smoothly in Kilim and Flow, also in Tribes and Rival Mazes.
+- Fixed: on some graphics cards, colors without any red, green or blue turned cells black in Kilim.
 - Fixed: very large cells were squeezed flat on smaller screens.
 - New rules that never come to rest: Restless Life, Endless Maze, Comets, Waves, and three with rival families, Rival Mazes, Tribes and Ram's Horns. Day & Night, Maze, Lace and Sparks left the cards, because they fill up and freeze or flicker strongly. Their codes still work.
 - Own colors everywhere, by color dialog or hex code: custom palettes for Kilim and Flow, and a color for each rival family in every look.
