@@ -266,11 +266,11 @@
     </entry>
     <entry name="safeContrast" type="Double">
       <label>Contrast level while safe mode is enabled</label>
-      <default>0.78</default>
+      <default>0.50</default>
     </entry>
     <entry name="safeSaturation" type="Double">
       <label>Color saturation level while safe mode is enabled</label>
-      <default>0.50</default>
+      <default>0.90</default>
     </entry>
   </group>
 

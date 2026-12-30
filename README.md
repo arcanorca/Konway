@@ -218,7 +218,8 @@ Bug reports, ideas and patches are welcome in the [issues](https://github.com/ar
 - Fixed: cells could appear late, or get lost, while the mouse was still moving.
 - Fixed: a paused wallpaper could miss a change of rule or cell size until it ran again.
 - Drawing works on touchscreens ([#5](https://github.com/arcanorca/Konway/issues/5)).
-- The clock is drawn with the cells of each look: woven into the cloth in Kilim, points of light in Flow. Its digits are redrawn in all seven sizes.
+- The clock is drawn with the cells of each look: woven into the cloth in Kilim, points of light in Flow. Its digits are redrawn in all seven sizes. When the time changes, the cells of the old digits walk to their places in the new ones.
+- Life comes right up to the clock, without an empty strip around it.
 - The clock keeps its size, and stays readable, whatever the cell size: large cells no longer make it large or hide it.
 - Fixed: on screens scaled by 125% or 150% the clock was garbled, and drawing by mouse or touch missed cells.
 - Fixed: once Ram's Horns had filled the screen, colors snapped from one family to the next. They now change smoothly in Kilim and Flow, also in Tribes and Rival Mazes.
@@ -226,6 +227,7 @@ Bug reports, ideas and patches are welcome in the [issues](https://github.com/ar
 - New rules that never come to rest: Restless Life, Endless Maze, Comets, Waves, and three with rival families, Rival Mazes, Tribes and Ram's Horns. Day & Night, Maze, Lace and Sparks left the cards, because they fill up and freeze or flicker strongly. Their codes still work.
 - Own colors everywhere, by color dialog or hex code: custom palettes for Kilim and Flow, and a color for each rival family in every look.
 - Speeds down to one step in ten seconds, beside the normal speed on the Life tab. They replace “Slow it down further”, which needed reduced contrast; if you used it, set the slow speed again.
+- Reduced contrast starts at 50% with 90% color strength, and the contrast goes down to 0.
 - 17 palettes for Flow and 13 for Kilim, picked for each look and partly based on the themes of [SunReactor](https://github.com/arcanorca/SunReactor), and one that follows the colors of the system.
 - Clearer settings: every look has its colors in one place, own colors open only when chosen, the Rules tab comes before Life and starts with the ready-made rules, and the switch for advanced settings appears only where it does something.
 

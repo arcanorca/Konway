@@ -25,13 +25,12 @@ ScreenPicture {
     readonly property int rows: Math.max(16, Math.floor(Screen.height / Math.max(1, cellSize)))
     readonly property var area: ClockFace.placed(ClockFace.faceFor(time.text, time.suffix, clockScale,
         look === "Kilim", columns, rows, Screen.width / columns), columns, rows)
-    readonly property vector3d shown: Qt.vector3d(1, 0, area ? 1 : 0)
 
     implicitWidth: Kirigami.Units.gridUnit * 18
 
     ClockTexture {
         id: clockCells
-        sides: [picture.area, null]
+        shown: picture.area
     }
 
     // A world without life.
@@ -64,7 +63,7 @@ ScreenPicture {
         clockTexture: clockCells.texture
         clockArea: clockCells.area
         clockPitch: clockCells.pitch
-        clockTurn: picture.shown
+        clockOn: picture.area !== null
     }
 
     LivingSurface {
@@ -82,6 +81,6 @@ ScreenPicture {
         clockTexture: clockCells.texture
         clockArea: clockCells.area
         clockPitch: clockCells.pitch
-        clockTurn: picture.shown
+        clockOn: picture.area !== null
     }
 }

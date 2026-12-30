@@ -129,8 +129,6 @@ PageScroll {
         SliderRow {
             visible: page.gentle
             title: L10n.tr("Contrast")
-            from: 0.40
-            to: 1
             value: page.cfg.cfg_safeContrast
             onValueEdited: v => page.cfg.cfg_safeContrast = v
         }
