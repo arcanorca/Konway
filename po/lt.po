@@ -169,6 +169,16 @@ msgctxt "speed"
 msgid "Fast"
 msgstr "Greitai"
 
+msgid "Slower than one step per second"
+msgstr "Lėčiau nei vienas žingsnis per sekundę"
+
+msgid "Time between steps"
+msgstr "Laikas tarp žingsnių"
+
+msgctxt "seconds"
+msgid "%1 s"
+msgstr "%1 s"
+
 msgid "Keeping the world alive"
 msgstr "Pasaulio gyvybės palaikymas"
 
@@ -209,10 +219,6 @@ msgstr "Bet kur"
 
 msgid "Check every"
 msgstr "Tikrinti kas"
-
-msgctxt "seconds"
-msgid "%1 s"
-msgstr "%1 s"
 
 msgid "Refill below"
 msgstr "Papildyti, kai mažiau nei"
@@ -346,6 +352,22 @@ msgstr "Indigas"
 msgctxt "undyed light wool"
 msgid "Wool"
 msgstr "Vilna"
+
+msgctxt "brown natural dye"
+msgid "Walnut"
+msgstr "Riešutas"
+
+msgctxt "yellow natural dye"
+msgid "Saffron"
+msgstr "Šafranas"
+
+msgctxt "green natural dye"
+msgid "Olive"
+msgstr "Alyvuogė"
+
+msgctxt "color of wool"
+msgid "Turquoise"
+msgstr "Turkis"
 
 msgctxt "woven pattern"
 msgid "Diamonds"
@@ -555,12 +577,6 @@ msgstr "Kontrastas"
 
 msgid "Color strength"
 msgstr "Spalvų stiprumas"
-
-msgid "Slow it down further"
-msgstr "Dar labiau sulėtinti"
-
-msgid "Share of normal speed"
-msgstr "Įprasto greičio dalis"
 
 msgid "Slow and soft, with large cells. For a calm background."
 msgstr "Lėta ir švelnu, su didelėmis ląstelėmis. Ramiam fonui."

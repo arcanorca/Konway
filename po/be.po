@@ -169,6 +169,16 @@ msgctxt "speed"
 msgid "Fast"
 msgstr "Хутка"
 
+msgid "Slower than one step per second"
+msgstr "Павольней за адзін крок у секунду"
+
+msgid "Time between steps"
+msgstr "Час паміж крокамі"
+
+msgctxt "seconds"
+msgid "%1 s"
+msgstr "%1 с"
+
 msgid "Keeping the world alive"
 msgstr "Падтрыманне жыцця свету"
 
@@ -209,10 +219,6 @@ msgstr "Дзе заўгодна"
 
 msgid "Check every"
 msgstr "Правяраць кожныя"
-
-msgctxt "seconds"
-msgid "%1 s"
-msgstr "%1 с"
 
 msgid "Refill below"
 msgstr "Папаўняць, калі менш за"
@@ -346,6 +352,22 @@ msgstr "Індыга"
 msgctxt "undyed light wool"
 msgid "Wool"
 msgstr "Воўна"
+
+msgctxt "brown natural dye"
+msgid "Walnut"
+msgstr "Арэх"
+
+msgctxt "yellow natural dye"
+msgid "Saffron"
+msgstr "Шафран"
+
+msgctxt "green natural dye"
+msgid "Olive"
+msgstr "Аліва"
+
+msgctxt "color of wool"
+msgid "Turquoise"
+msgstr "Бірузовы"
 
 msgctxt "woven pattern"
 msgid "Diamonds"
@@ -555,12 +577,6 @@ msgstr "Кантраст"
 
 msgid "Color strength"
 msgstr "Насычанасць колераў"
-
-msgid "Slow it down further"
-msgstr "Запаволіць яшчэ больш"
-
-msgid "Share of normal speed"
-msgstr "Доля звычайнай хуткасці"
 
 msgid "Slow and soft, with large cells. For a calm background."
 msgstr "Павольна і мякка, з вялікімі клеткамі. Для спакойнага фону."

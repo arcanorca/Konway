@@ -169,6 +169,16 @@ msgctxt "speed"
 msgid "Fast"
 msgstr "शीघ्रम्"
 
+msgid "Slower than one step per second"
+msgstr "प्रतिक्षणम् एकस्मात् पदात् मन्दतरम्"
+
+msgid "Time between steps"
+msgstr "पदयोः मध्ये कालः"
+
+msgctxt "seconds"
+msgid "%1 s"
+msgstr "%1 क्ष"
+
 msgid "Keeping the world alive"
 msgstr "लोकस्य जीवितरक्षणम्"
 
@@ -209,10 +219,6 @@ msgstr "यत्रकुत्रापि"
 
 msgid "Check every"
 msgstr "परीक्षणान्तरालः"
-
-msgctxt "seconds"
-msgid "%1 s"
-msgstr "%1 क्ष"
 
 msgid "Refill below"
 msgstr "अस्मात् न्यूने पूरयतु"
@@ -346,6 +352,22 @@ msgstr "नीली"
 msgctxt "undyed light wool"
 msgid "Wool"
 msgstr "ऊर्णा"
+
+msgctxt "brown natural dye"
+msgid "Walnut"
+msgstr "अक्षोटम्"
+
+msgctxt "yellow natural dye"
+msgid "Saffron"
+msgstr "कुङ्कुमम्"
+
+msgctxt "green natural dye"
+msgid "Olive"
+msgstr "जितवृक्षम्"
+
+msgctxt "color of wool"
+msgid "Turquoise"
+msgstr "पेरोजम्"
 
 msgctxt "woven pattern"
 msgid "Diamonds"
@@ -554,12 +576,6 @@ msgstr "वैषम्यम्"
 
 msgid "Color strength"
 msgstr "वर्णतीव्रता"
-
-msgid "Slow it down further"
-msgstr "इतोऽपि मन्दयतु"
-
-msgid "Share of normal speed"
-msgstr "सामान्यवेगस्य भागः"
 
 msgid "Slow and soft, with large cells. For a calm background."
 msgstr "मन्दं मृदु च, बृहतीभिः कोशिकाभिः सह। शान्तपृष्ठभूमये।"

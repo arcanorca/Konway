@@ -141,21 +141,5 @@ PageScroll {
             value: page.cfg.cfg_safeSaturation
             onValueEdited: v => page.cfg.cfg_safeSaturation = v
         }
-
-        SwitchRow {
-            visible: page.gentle
-            title: L10n.tr("Slow it down further")
-            checked: page.cfg.cfg_safeUltraLowTpsEnabled
-            onToggled: on => page.cfg.cfg_safeUltraLowTpsEnabled = on
-        }
-
-        SliderRow {
-            visible: page.gentle && page.cfg.cfg_safeUltraLowTpsEnabled
-            title: L10n.tr("Share of normal speed")
-            from: 0.10
-            to: 0.95
-            value: page.cfg.cfg_safeUltraLowTps
-            onValueEdited: v => page.cfg.cfg_safeUltraLowTps = v
-        }
     }
 }

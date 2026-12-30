@@ -169,6 +169,16 @@ msgctxt "speed"
 msgid "Fast"
 msgstr "빠름"
 
+msgid "Slower than one step per second"
+msgstr "초당 한 단계보다 느리게"
+
+msgid "Time between steps"
+msgstr "단계 사이의 시간"
+
+msgctxt "seconds"
+msgid "%1 s"
+msgstr "%1초"
+
 msgid "Keeping the world alive"
 msgstr "세계를 살아 있게 하기"
 
@@ -209,10 +219,6 @@ msgstr "아무 곳이나"
 
 msgid "Check every"
 msgstr "확인 간격"
-
-msgctxt "seconds"
-msgid "%1 s"
-msgstr "%1초"
 
 msgid "Refill below"
 msgstr "다음보다 적으면 채우기"
@@ -346,6 +352,22 @@ msgstr "쪽빛"
 msgctxt "undyed light wool"
 msgid "Wool"
 msgstr "양털"
+
+msgctxt "brown natural dye"
+msgid "Walnut"
+msgstr "호두"
+
+msgctxt "yellow natural dye"
+msgid "Saffron"
+msgstr "사프란"
+
+msgctxt "green natural dye"
+msgid "Olive"
+msgstr "올리브"
+
+msgctxt "color of wool"
+msgid "Turquoise"
+msgstr "청록"
 
 msgctxt "woven pattern"
 msgid "Diamonds"
@@ -553,12 +575,6 @@ msgstr "대비"
 
 msgid "Color strength"
 msgstr "색 강도"
-
-msgid "Slow it down further"
-msgstr "더 느리게"
-
-msgid "Share of normal speed"
-msgstr "보통 속도에 대한 비율"
 
 msgid "Slow and soft, with large cells. For a calm background."
 msgstr "큰 세포로 느리고 부드럽게. 차분한 배경에 좋습니다."

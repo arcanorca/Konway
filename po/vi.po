@@ -169,6 +169,16 @@ msgctxt "speed"
 msgid "Fast"
 msgstr "Nhanh"
 
+msgid "Slower than one step per second"
+msgstr "Chậm hơn một bước mỗi giây"
+
+msgid "Time between steps"
+msgstr "Thời gian giữa các bước"
+
+msgctxt "seconds"
+msgid "%1 s"
+msgstr "%1 giây"
+
 msgid "Keeping the world alive"
 msgstr "Giữ cho thế giới sống"
 
@@ -209,10 +219,6 @@ msgstr "Bất cứ đâu"
 
 msgid "Check every"
 msgstr "Kiểm tra mỗi"
-
-msgctxt "seconds"
-msgid "%1 s"
-msgstr "%1 giây"
 
 msgid "Refill below"
 msgstr "Thêm khi dưới"
@@ -346,6 +352,22 @@ msgstr "Chàm"
 msgctxt "undyed light wool"
 msgid "Wool"
 msgstr "Len"
+
+msgctxt "brown natural dye"
+msgid "Walnut"
+msgstr "Óc chó"
+
+msgctxt "yellow natural dye"
+msgid "Saffron"
+msgstr "Nghệ tây"
+
+msgctxt "green natural dye"
+msgid "Olive"
+msgstr "Ô liu"
+
+msgctxt "color of wool"
+msgid "Turquoise"
+msgstr "Ngọc lam"
 
 msgctxt "woven pattern"
 msgid "Diamonds"
@@ -553,12 +575,6 @@ msgstr "Tương phản"
 
 msgid "Color strength"
 msgstr "Độ đậm của màu"
-
-msgid "Slow it down further"
-msgstr "Làm chậm hơn nữa"
-
-msgid "Share of normal speed"
-msgstr "Tỉ lệ so với tốc độ thường"
 
 msgid "Slow and soft, with large cells. For a calm background."
 msgstr "Chậm và mềm, với tế bào lớn. Dành cho một nền yên bình."

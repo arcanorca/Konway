@@ -169,6 +169,16 @@ msgctxt "speed"
 msgid "Fast"
 msgstr "Sürətli"
 
+msgid "Slower than one step per second"
+msgstr "Saniyədə bir addımdan yavaş"
+
+msgid "Time between steps"
+msgstr "Addımlar arasındakı vaxt"
+
+msgctxt "seconds"
+msgid "%1 s"
+msgstr "%1 san"
+
 msgid "Keeping the world alive"
 msgstr "Dünyanı canlı saxlamaq"
 
@@ -209,10 +219,6 @@ msgstr "İstənilən yer"
 
 msgid "Check every"
 msgstr "Yoxlama aralığı"
-
-msgctxt "seconds"
-msgid "%1 s"
-msgstr "%1 san"
 
 msgid "Refill below"
 msgstr "Bundan az olanda doldur"
@@ -346,6 +352,22 @@ msgstr "İndiqo"
 msgctxt "undyed light wool"
 msgid "Wool"
 msgstr "Yun"
+
+msgctxt "brown natural dye"
+msgid "Walnut"
+msgstr "Qoz"
+
+msgctxt "yellow natural dye"
+msgid "Saffron"
+msgstr "Zəfəran"
+
+msgctxt "green natural dye"
+msgid "Olive"
+msgstr "Zeytun"
+
+msgctxt "color of wool"
+msgid "Turquoise"
+msgstr "Firuzəyi"
 
 msgctxt "woven pattern"
 msgid "Diamonds"
@@ -554,12 +576,6 @@ msgstr "Kontrast"
 
 msgid "Color strength"
 msgstr "Rəng gücü"
-
-msgid "Slow it down further"
-msgstr "Daha da yavaşlat"
-
-msgid "Share of normal speed"
-msgstr "Adi sürətin payı"
 
 msgid "Slow and soft, with large cells. For a calm background."
 msgstr "Böyük hüceyrələrlə yavaş və yumşaq. Sakit arxa fon üçün."

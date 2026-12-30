@@ -90,6 +90,8 @@ WallpaperItem {
 
     property int cfgCellSize: cfgInt("cellSize", 10, 2, 64)
     property int cfgTps: cfgInt("tps", 3, 1, 20)
+    property bool cfgSlowPace: cfgBool("slowPace", false)
+    property real cfgSlowStepSeconds: cfgReal("slowStepSeconds", 2.0, 1.5, 10.0)
     property bool cfgWrapEdges: cfgBool("wrapEdges", true)
     property string cfgRuleString: cfgString("ruleString", "B3/S23")
     // Startup seeding intensity dial (0.05..1.00). Mapped to effective alive-cell coverage.
@@ -138,8 +140,6 @@ WallpaperItem {
     property bool cfgPhotoSafe: cfgBool("photosensitiveSafe", false)
     property real cfgSafeContrast: cfgReal("safeContrast", 0.78, 0.4, 1.0)
     property real cfgSafeSaturation: cfgReal("safeSaturation", 0.50, 0.0, 1.0)
-    property bool cfgSafeUltraLowTpsEnabled: cfgBool("safeUltraLowTpsEnabled", false)
-    property real cfgSafeUltraLowTps: cfgReal("safeUltraLowTps", 0.5, 0.1, 0.99)
 
     property int cfgSimDownscale: cfgInt("simDownscale", 1, 1, 12)
     property bool cfgSyncFpsWithTps: cfgBool("syncFpsWithTps", true)
@@ -164,15 +164,8 @@ WallpaperItem {
     property int effectiveDyingFadeTicks: chillFadeActive ? Math.max(cfgDyingFadeTicks, 4) : cfgDyingFadeTicks
 
     property int effectiveCellSize: cfgCellSize
-    property real effectiveTps: cfgPhotoSafe
-        ? Math.max(
-            0.1,
-            Math.min(
-                12.0,
-                cfgTps * (cfgSafeUltraLowTpsEnabled ? cfgSafeUltraLowTps : 1.0) * chillTempoActive
-            )
-        )
-        : Math.max(0.1, cfgTps * chillTempoActive)
+    property real effectiveTps: Math.max(0.1, Math.min(cfgPhotoSafe ? 12.0 : 20.0,
+        (cfgSlowPace ? 1.0 / cfgSlowStepSeconds : cfgTps) * chillTempoActive))
     property int simCellBudget: 450000
     property int maxSafetyDownscale: 12
     property int effectiveSimDownscale: safeSimDownscaleForBudget(cfgSimDownscale)
@@ -233,7 +226,8 @@ WallpaperItem {
     property bool adaptiveWanted: cfgAutoInject && cfgInjectionStyle !== "Classic"
     property bool adaptiveInjectionActive: adaptiveWanted && tileProbeHealthy
     property real effectiveLiveliness: cfgPhotoSafe ? Math.min(cfgLiveliness, 0.45) : cfgLiveliness
-    property int adaptiveTickMs: Math.max(700, Math.min(4000, Math.round(6000 / Math.max(0.5, effectiveTps))))
+    // New life comes at most once per generation, also at the slowest pace.
+    property int adaptiveTickMs: Math.max(700, 1000 / effectiveTps, Math.min(4000, Math.round(6000 / Math.max(0.5, effectiveTps))))
     property int tileProbeIntervalMs: Math.max(600, Math.min(3000, Math.round(2400 / Math.max(0.5, effectiveTps))))
 
     function cfgValue(name, fallback) {
@@ -1816,8 +1810,8 @@ WallpaperItem {
         }
     }
     onCfgTpsChanged: stepBudget = 0.0
-    onCfgSafeUltraLowTpsEnabledChanged: stepBudget = 0.0
-    onCfgSafeUltraLowTpsChanged: stepBudget = 0.0
+    onCfgSlowPaceChanged: stepBudget = 0.0
+    onCfgSlowStepSecondsChanged: stepBudget = 0.0
     onCfgPhotoSafeChanged: stepBudget = 0.0
     onCfgDyingFadeTicksChanged: logDebug("dying fade ticks=" + cfgDyingFadeTicks)
     onCfgPreviewSeedRequestChanged: checkPreviewSeedRequest()

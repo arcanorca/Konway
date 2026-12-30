@@ -169,6 +169,16 @@ msgctxt "speed"
 msgid "Fast"
 msgstr "വേഗം"
 
+msgid "Slower than one step per second"
+msgstr "സെക്കൻഡിൽ ഒരു ചുവടിനെക്കാൾ പതുക്കെ"
+
+msgid "Time between steps"
+msgstr "ചുവടുകൾക്കിടയിലെ സമയം"
+
+msgctxt "seconds"
+msgid "%1 s"
+msgstr "%1 സെ"
+
 msgid "Keeping the world alive"
 msgstr "ലോകത്തെ ജീവനോടെ നിലനിർത്തൽ"
 
@@ -209,10 +219,6 @@ msgstr "എവിടെയും"
 
 msgid "Check every"
 msgstr "പരിശോധനയുടെ ഇടവേള"
-
-msgctxt "seconds"
-msgid "%1 s"
-msgstr "%1 സെ"
 
 msgid "Refill below"
 msgstr "ഇതിൽ കുറഞ്ഞാൽ നിറയ്ക്കുക"
@@ -346,6 +352,22 @@ msgstr "നീലം"
 msgctxt "undyed light wool"
 msgid "Wool"
 msgstr "കമ്പിളി"
+
+msgctxt "brown natural dye"
+msgid "Walnut"
+msgstr "വാൽനട്ട്"
+
+msgctxt "yellow natural dye"
+msgid "Saffron"
+msgstr "കുങ്കുമപ്പൂവ്"
+
+msgctxt "green natural dye"
+msgid "Olive"
+msgstr "ഒലിവ്"
+
+msgctxt "color of wool"
+msgid "Turquoise"
+msgstr "ടർക്കോയ്സ്"
 
 msgctxt "woven pattern"
 msgid "Diamonds"
@@ -554,12 +576,6 @@ msgstr "കോൺട്രാസ്റ്റ്"
 
 msgid "Color strength"
 msgstr "നിറത്തിന്റെ തീവ്രത"
-
-msgid "Slow it down further"
-msgstr "ഇനിയും പതുക്കെയാക്കുക"
-
-msgid "Share of normal speed"
-msgstr "സാധാരണ വേഗതയുടെ പങ്ക്"
 
 msgid "Slow and soft, with large cells. For a calm background."
 msgstr "വലിയ കോശങ്ങളോടെ പതുക്കെ, മൃദുവായി. ശാന്തമായ പശ്ചാത്തലത്തിന്."

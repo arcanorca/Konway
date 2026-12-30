@@ -987,6 +987,18 @@ def test_saved_requests_are_not_replayed():
     world.wait("generation < 5")
 
 
+def test_slow_pace_needs_no_other_setting():
+    world = Wallpaper(tps=20, slowPace=True, slowStepSeconds=2.5)
+    world.wait("simulationInitialized")
+    assert abs(world.js("effectiveTps") - 0.4) < 1e-6
+    assert world.js("effectiveStepRate") == 2
+    generation = world.js("generation")
+    world.spin(5.2)
+    assert 1 <= world.js("generation") - generation <= 3
+    world.set(slowPace=False)
+    assert world.js("effectiveTps") == 20
+
+
 def test_software_rendering_explains_itself():
     world = Wallpaper()
     world.spin(1)

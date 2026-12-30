@@ -178,6 +178,16 @@ msgctxt "speed"
 msgid "Fast"
 msgstr ""
 
+msgid "Slower than one step per second"
+msgstr ""
+
+msgid "Time between steps"
+msgstr ""
+
+msgctxt "seconds"
+msgid "%1 s"
+msgstr ""
+
 msgid "Keeping the world alive"
 msgstr ""
 
@@ -217,10 +227,6 @@ msgid "Anywhere"
 msgstr ""
 
 msgid "Check every"
-msgstr ""
-
-msgctxt "seconds"
-msgid "%1 s"
 msgstr ""
 
 msgid "Refill below"
@@ -354,6 +360,22 @@ msgstr ""
 
 msgctxt "undyed light wool"
 msgid "Wool"
+msgstr ""
+
+msgctxt "brown natural dye"
+msgid "Walnut"
+msgstr ""
+
+msgctxt "yellow natural dye"
+msgid "Saffron"
+msgstr ""
+
+msgctxt "green natural dye"
+msgid "Olive"
+msgstr ""
+
+msgctxt "color of wool"
+msgid "Turquoise"
 msgstr ""
 
 msgctxt "woven pattern"
@@ -562,12 +584,6 @@ msgid "Contrast"
 msgstr ""
 
 msgid "Color strength"
-msgstr ""
-
-msgid "Slow it down further"
-msgstr ""
-
-msgid "Share of normal speed"
 msgstr ""
 
 msgid "Slow and soft, with large cells. For a calm background."

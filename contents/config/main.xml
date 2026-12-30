@@ -57,6 +57,14 @@
       <label>Target simulation ticks per second</label>
       <default>3</default>
     </entry>
+    <entry name="slowPace" type="Bool">
+      <label>Use slowStepSeconds instead of tps, for less than one step per second</label>
+      <default>false</default>
+    </entry>
+    <entry name="slowStepSeconds" type="Double">
+      <label>Seconds between two steps while slowPace is on</label>
+      <default>2</default>
+    </entry>
     <entry name="stepsPerFrame" type="Int">
       <label>Unused since 0.3.0, kept so older settings still load</label>
       <default>1</default>
@@ -262,14 +270,6 @@
     </entry>
     <entry name="safeSaturation" type="Double">
       <label>Color saturation level while safe mode is enabled</label>
-      <default>0.50</default>
-    </entry>
-    <entry name="safeUltraLowTpsEnabled" type="Bool">
-      <label>Enable extra ultra-low TPS limiter in safe mode</label>
-      <default>false</default>
-    </entry>
-    <entry name="safeUltraLowTps" type="Double">
-      <label>Speed scale multiplier while safe mode is enabled</label>
       <default>0.50</default>
     </entry>
   </group>

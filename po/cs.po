@@ -169,6 +169,16 @@ msgctxt "speed"
 msgid "Fast"
 msgstr "Rychle"
 
+msgid "Slower than one step per second"
+msgstr "Pomaleji než jeden krok za sekundu"
+
+msgid "Time between steps"
+msgstr "Čas mezi kroky"
+
+msgctxt "seconds"
+msgid "%1 s"
+msgstr "%1 s"
+
 msgid "Keeping the world alive"
 msgstr "Udržování světa při životě"
 
@@ -209,10 +219,6 @@ msgstr "Kdekoli"
 
 msgid "Check every"
 msgstr "Kontrolovat každých"
-
-msgctxt "seconds"
-msgid "%1 s"
-msgstr "%1 s"
 
 msgid "Refill below"
 msgstr "Doplnit při méně než"
@@ -346,6 +352,22 @@ msgstr "Indigo"
 msgctxt "undyed light wool"
 msgid "Wool"
 msgstr "Vlna"
+
+msgctxt "brown natural dye"
+msgid "Walnut"
+msgstr "Ořech"
+
+msgctxt "yellow natural dye"
+msgid "Saffron"
+msgstr "Šafrán"
+
+msgctxt "green natural dye"
+msgid "Olive"
+msgstr "Oliva"
+
+msgctxt "color of wool"
+msgid "Turquoise"
+msgstr "Tyrkys"
 
 msgctxt "woven pattern"
 msgid "Diamonds"
@@ -555,12 +577,6 @@ msgstr "Kontrast"
 
 msgid "Color strength"
 msgstr "Sytost barev"
-
-msgid "Slow it down further"
-msgstr "Ještě více zpomalit"
-
-msgid "Share of normal speed"
-msgstr "Podíl běžné rychlosti"
 
 msgid "Slow and soft, with large cells. For a calm background."
 msgstr "Pomalý a měkký, s velkými buňkami. Pro klidné pozadí."

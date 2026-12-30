@@ -169,6 +169,16 @@ msgctxt "speed"
 msgid "Fast"
 msgstr "வேகமாக"
 
+msgid "Slower than one step per second"
+msgstr "வினாடிக்கு ஒரு படியை விட மெதுவாக"
+
+msgid "Time between steps"
+msgstr "படிகளுக்கு இடையிலான நேரம்"
+
+msgctxt "seconds"
+msgid "%1 s"
+msgstr "%1 வி"
+
 msgid "Keeping the world alive"
 msgstr "உலகை உயிருடன் வைத்திருத்தல்"
 
@@ -209,10 +219,6 @@ msgstr "எங்கேயும்"
 
 msgid "Check every"
 msgstr "சரிபார்க்கும் இடைவெளி"
-
-msgctxt "seconds"
-msgid "%1 s"
-msgstr "%1 வி"
 
 msgid "Refill below"
 msgstr "இதற்குக் கீழ் நிரப்பு"
@@ -346,6 +352,22 @@ msgstr "அவுரி"
 msgctxt "undyed light wool"
 msgid "Wool"
 msgstr "கம்பளி"
+
+msgctxt "brown natural dye"
+msgid "Walnut"
+msgstr "வால்நட்"
+
+msgctxt "yellow natural dye"
+msgid "Saffron"
+msgstr "குங்குமப்பூ"
+
+msgctxt "green natural dye"
+msgid "Olive"
+msgstr "ஆலிவ்"
+
+msgctxt "color of wool"
+msgid "Turquoise"
+msgstr "டர்க்கைஸ்"
 
 msgctxt "woven pattern"
 msgid "Diamonds"
@@ -554,12 +576,6 @@ msgstr "மாறுபாடு"
 
 msgid "Color strength"
 msgstr "நிறச் செறிவு"
-
-msgid "Slow it down further"
-msgstr "மேலும் மெதுவாக்கு"
-
-msgid "Share of normal speed"
-msgstr "வழக்கமான வேகத்தின் பங்கு"
 
 msgid "Slow and soft, with large cells. For a calm background."
 msgstr "பெரிய செல்களுடன் மெதுவாகவும் மென்மையாகவும். அமைதியான பின்னணிக்கு."

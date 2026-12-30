@@ -169,6 +169,16 @@ msgctxt "speed"
 msgid "Fast"
 msgstr "Cepat"
 
+msgid "Slower than one step per second"
+msgstr "Lebih lambat dari satu langkah per detik"
+
+msgid "Time between steps"
+msgstr "Waktu antarlangkah"
+
+msgctxt "seconds"
+msgid "%1 s"
+msgstr "%1 dtk"
+
 msgid "Keeping the world alive"
 msgstr "Menjaga dunia tetap hidup"
 
@@ -209,10 +219,6 @@ msgstr "Di Mana Saja"
 
 msgid "Check every"
 msgstr "Periksa setiap"
-
-msgctxt "seconds"
-msgid "%1 s"
-msgstr "%1 dtk"
 
 msgid "Refill below"
 msgstr "Isi ulang di bawah"
@@ -346,6 +352,22 @@ msgstr "Nila"
 msgctxt "undyed light wool"
 msgid "Wool"
 msgstr "Wol"
+
+msgctxt "brown natural dye"
+msgid "Walnut"
+msgstr "Kenari"
+
+msgctxt "yellow natural dye"
+msgid "Saffron"
+msgstr "Safron"
+
+msgctxt "green natural dye"
+msgid "Olive"
+msgstr "Zaitun"
+
+msgctxt "color of wool"
+msgid "Turquoise"
+msgstr "Pirus"
 
 msgctxt "woven pattern"
 msgid "Diamonds"
@@ -553,12 +575,6 @@ msgstr "Kontras"
 
 msgid "Color strength"
 msgstr "Kekuatan warna"
-
-msgid "Slow it down further"
-msgstr "Perlambat lagi"
-
-msgid "Share of normal speed"
-msgstr "Bagian dari kecepatan normal"
 
 msgid "Slow and soft, with large cells. For a calm background."
 msgstr "Lambat dan lembut, dengan sel besar. Untuk latar yang tenang."

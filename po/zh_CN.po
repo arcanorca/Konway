@@ -169,6 +169,16 @@ msgctxt "speed"
 msgid "Fast"
 msgstr "快"
 
+msgid "Slower than one step per second"
+msgstr "慢于每秒一步"
+
+msgid "Time between steps"
+msgstr "每步间隔"
+
+msgctxt "seconds"
+msgid "%1 s"
+msgstr "%1 秒"
+
 msgid "Keeping the world alive"
 msgstr "让世界保持活力"
 
@@ -209,10 +219,6 @@ msgstr "任意位置"
 
 msgid "Check every"
 msgstr "检查间隔"
-
-msgctxt "seconds"
-msgid "%1 s"
-msgstr "%1 秒"
 
 msgid "Refill below"
 msgstr "低于此值时补充"
@@ -346,6 +352,22 @@ msgstr "靛蓝"
 msgctxt "undyed light wool"
 msgid "Wool"
 msgstr "羊毛白"
+
+msgctxt "brown natural dye"
+msgid "Walnut"
+msgstr "胡桃"
+
+msgctxt "yellow natural dye"
+msgid "Saffron"
+msgstr "藏红花"
+
+msgctxt "green natural dye"
+msgid "Olive"
+msgstr "橄榄"
+
+msgctxt "color of wool"
+msgid "Turquoise"
+msgstr "绿松石"
 
 msgctxt "woven pattern"
 msgid "Diamonds"
@@ -553,12 +575,6 @@ msgstr "对比度"
 
 msgid "Color strength"
 msgstr "色彩浓度"
-
-msgid "Slow it down further"
-msgstr "进一步减速"
-
-msgid "Share of normal speed"
-msgstr "正常速度的比例"
 
 msgid "Slow and soft, with large cells. For a calm background."
 msgstr "缓慢柔和，细胞较大。适合作为平静的背景。"

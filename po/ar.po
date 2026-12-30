@@ -169,6 +169,16 @@ msgctxt "speed"
 msgid "Fast"
 msgstr "سريع"
 
+msgid "Slower than one step per second"
+msgstr "أبطأ من خطوة واحدة في الثانية"
+
+msgid "Time between steps"
+msgstr "الوقت بين الخطوات"
+
+msgctxt "seconds"
+msgid "%1 s"
+msgstr "%1 ث"
+
 msgid "Keeping the world alive"
 msgstr "إبقاء العالم حيًا"
 
@@ -209,10 +219,6 @@ msgstr "أي مكان"
 
 msgid "Check every"
 msgstr "افحص كل"
-
-msgctxt "seconds"
-msgid "%1 s"
-msgstr "%1 ث"
 
 msgid "Refill below"
 msgstr "املأ عند أقل من"
@@ -346,6 +352,22 @@ msgstr "نيلي"
 msgctxt "undyed light wool"
 msgid "Wool"
 msgstr "صوف"
+
+msgctxt "brown natural dye"
+msgid "Walnut"
+msgstr "جوز"
+
+msgctxt "yellow natural dye"
+msgid "Saffron"
+msgstr "زعفران"
+
+msgctxt "green natural dye"
+msgid "Olive"
+msgstr "زيتوني"
+
+msgctxt "color of wool"
+msgid "Turquoise"
+msgstr "فيروزي"
 
 msgctxt "woven pattern"
 msgid "Diamonds"
@@ -558,12 +580,6 @@ msgstr "التباين"
 
 msgid "Color strength"
 msgstr "قوة الألوان"
-
-msgid "Slow it down further"
-msgstr "أبطئه أكثر"
-
-msgid "Share of normal speed"
-msgstr "نسبة من السرعة العادية"
 
 msgid "Slow and soft, with large cells. For a calm background."
 msgstr "بطيء وناعم بخلايا كبيرة. لخلفية هادئة."

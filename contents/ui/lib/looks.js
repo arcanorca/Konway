@@ -5,7 +5,6 @@ var styles = ["Classic", "Flow", "Kilim"];
 // Palettes of Flow and Kilim: the ground and five colors. Kilim uses them as its yarns, Flow
 // as lights that follow each other across the screen, without the fourth. The first, third and
 // fifth are the most different ones, because rival families wear them.
-// The first eight were made for the two looks; the others come from the themes of SunReactor.
 var palettes = ({
     "Aurora": { "ground": "#111A24", "colors": ["#FDB26E", "#A9D87A", "#5FDDE0", "#FF9DB8", "#D7B3FE"] },
     "Ember": { "ground": "#1C1014", "colors": ["#FFD08A", "#FF9E6B", "#F2727F", "#E05A4F", "#C98BD9"] },
@@ -15,52 +14,34 @@ var palettes = ({
     "Madder": { "ground": "#5A1F1B", "colors": ["#E8D9B5", "#E0A23C", "#4A7DB0", "#7BA36A", "#EA8A62"] },
     "Indigo": { "ground": "#17304F", "colors": ["#EDE2C8", "#D9553F", "#E6AC42", "#74AD80", "#74B6DC"] },
     "Wool": { "ground": "#E8DEC8", "colors": ["#5C3B2B", "#BC4230", "#2F5F94", "#5F8F50", "#D4912C"] },
-    "Adwaita": { "ground": "#222226", "colors": ["#3584E4", "#81D0FF", "#78E9AB", "#FF938C", "#FFC252"] },
-    "Ayu Dark": { "ground": "#0F1419", "colors": ["#FFB454", "#F07178", "#36A3D9", "#E6E1CF", "#91B55C"] },
-    "Braun": { "ground": "#161616", "colors": ["#FF5500", "#F0B01E", "#248A3D", "#D97706", "#F2F2F0"] },
-    "Breeze": { "ground": "#202326", "colors": ["#3DAEE9", "#B47CCC", "#27AE60", "#DA4453", "#F67400"] },
+    "Walnut": { "ground": "#4A3222", "colors": ["#EAD9B5", "#C2553A", "#6E9DB8", "#8E9A58", "#E0A54A"] },
+    "Saffron": { "ground": "#C48A2E", "colors": ["#FFF1D0", "#3F5A32", "#1F3F5C", "#5A2F4A", "#8E2F22"] },
+    "Olive": { "ground": "#4B5030", "colors": ["#F0E4C0", "#9FB56A", "#C4573C", "#7FB0B5", "#E3A93F"] },
+    "Turquoise": { "ground": "#1F5A5C", "colors": ["#F2E6CC", "#E58A5A", "#E3B04B", "#8CC7BC", "#C9485B"] },
     "Catppuccin": { "ground": "#1E1E2E", "colors": ["#89B4FA", "#CBA6F7", "#A6E3A1", "#F9E2AF", "#F38BA8"] },
-    "Classic Macintosh": { "ground": "#121212", "colors": ["#009DDC", "#61BB46", "#963D97", "#E03A3E", "#FDB827"] },
     "Cyberpunk": { "ground": "#090622", "colors": ["#FCEE0A", "#00FF99", "#00FFFF", "#FFCC00", "#FF003C"] },
     "Dracula": { "ground": "#282A36", "colors": ["#FF79C6", "#BD93F9", "#50FA7B", "#FF5555", "#F1FA8C"] },
     "Dreamcast": { "ground": "#1F2440", "colors": ["#E8792A", "#FFB96D", "#61E0FF", "#FF6B6B", "#5AFF91"] },
     "Everforest": { "ground": "#2D353B", "colors": ["#DBBC7F", "#A7C080", "#E67E80", "#83C092", "#7FBBB3"] },
-    "Fluent": { "ground": "#202020", "colors": ["#60CDFF", "#99EBFF", "#FCE100", "#6CCB5F", "#FF99A4"] },
-    "Grayscale": { "ground": "#141414", "colors": ["#FFFFFF", "#C8C8C8", "#B4B4B4", "#E6E6E6", "#646464"] },
     "Gruvbox": { "ground": "#282828", "colors": ["#FABD2F", "#B8BB26", "#FB4934", "#8EC07C", "#83A598"] },
-    "Hacker Green": { "ground": "#000000", "colors": ["#00FF00", "#00C800", "#C8FF00", "#33FF00", "#FF3232"] },
     "Kanagawa": { "ground": "#1F1F28", "colors": ["#7E9CD8", "#957FB2", "#76946A", "#C0A36E", "#C34043"] },
-    "macOS": { "ground": "#1E1E1E", "colors": ["#0A84FF", "#BF5AF2", "#30D158", "#FF453A", "#FFD60A"] },
-    "Material 3": { "ground": "#141218", "colors": ["#D0BCFF", "#EFB8C8", "#9CD67D", "#E6E0E9", "#F2C04C"] },
     "Material Ocean": { "ground": "#0F111A", "colors": ["#82AAFF", "#C792EA", "#C3E88D", "#FFCB6B", "#F07178"] },
-    "Monokai": { "ground": "#272822", "colors": ["#A6E22E", "#FD971F", "#66D9EF", "#F8F8F2", "#F92672"] },
     "Night Owl": { "ground": "#011627", "colors": ["#82AAFF", "#C792EA", "#22DA6E", "#FFCB8B", "#EF5350"] },
-    "Nintendo DS": { "ground": "#EEF1F5", "colors": ["#2F6FDB", "#F2B01E", "#F08A24", "#E04545", "#43B05C"] },
-    "Nintendo Wii": { "ground": "#F3F6F9", "colors": ["#00A9E0", "#8BD1EC", "#5BC236", "#F7B500", "#E5484D"] },
     "Nord": { "ground": "#2E3440", "colors": ["#88C0D0", "#81A1C1", "#EBCB8B", "#A3BE8C", "#BF616A"] },
-    "Nothing": { "ground": "#000000", "colors": ["#D71921", "#E6E6E6", "#B3B3B3", "#FFFFFF", "#F5C400"] },
-    "One Dark": { "ground": "#282C34", "colors": ["#61AFEF", "#E5C07B", "#C678DD", "#E06C75", "#98C379"] },
-    "Oxygen": { "ground": "#262423", "colors": ["#F79F52", "#E0B23C", "#FFD9BE", "#FF8A80", "#5CC97A"] },
-    "Phosphor Blue": { "ground": "#000000", "colors": ["#00FFFF", "#00C8FF", "#C8FF00", "#00FF96", "#FF3232"] },
     "PlayStation 3": { "ground": "#050B1E", "colors": ["#3D9BFF", "#9FD4FF", "#FF5A5A", "#5BE0A0", "#FFFFFF"] },
     "Rose Pine": { "ground": "#191724", "colors": ["#EBBCBA", "#C4A7E7", "#9CCFD8", "#F6C177", "#EB6F92"] },
     "Solarized Dark": { "ground": "#002B36", "colors": ["#268BD2", "#2AA198", "#859900", "#B58900", "#DC322F"] },
     "Sweet": { "ground": "#181B28", "colors": ["#00D3A7", "#00F7D2", "#71F79F", "#FF5C78", "#FF8A3D"] },
     "Synthwave 84": { "ground": "#262335", "colors": ["#FF7EDB", "#72F1B8", "#36F9F6", "#FE4450", "#FEDA33"] },
-    "ThinkPad": { "ground": "#121212", "colors": ["#E42022", "#F1C21B", "#4589FF", "#FA4D56", "#42BE65"] },
     "Tokyo Night": { "ground": "#1A1B26", "colors": ["#7AA2F7", "#BB9AF7", "#9ECE6A", "#E0AF68", "#F7768E"] },
-    "Windows XP": { "ground": "#ECE9D8", "colors": ["#245EDB", "#E8A317", "#3C9A2C", "#000000", "#CC2200"] },
-    "Yaru": { "ground": "#2C2C2C", "colors": ["#E95420", "#FF8A5C", "#3EC455", "#F99B11", "#F7F7F7"] },
     "Zenburn": { "ground": "#3F3F3F", "colors": ["#8CD0D3", "#C0BED0", "#F0DFAF", "#7F9F7F", "#CC9393"] }
 });
-var flowPalettes = ["Aurora", "Ember", "Lagoon", "Meadow", "Moonlight"];
-var kilimDyes = ["Madder", "Indigo", "Wool"];
 
-// All palettes, those made for the look first.
-function paletteNames(style) {
-    const first = style === "Kilim" ? kilimDyes.concat(flowPalettes) : flowPalettes.concat(kilimDyes);
-    return first.concat(Object.keys(palettes).filter(name => first.indexOf(name) < 0));
-}
+// Each look offers what suits it: Flow clear lights on a dark ground, Kilim the muted colors of
+// dyed wool on a ground that still shows the woven pattern. Those made for the look come first,
+// the others are from the themes of SunReactor.
+var flowPalettes = ["Aurora", "Ember", "Lagoon", "Meadow", "Moonlight", "Catppuccin", "Cyberpunk", "Dracula", "Dreamcast", "Material Ocean", "Night Owl", "Nord", "PlayStation 3", "Rose Pine", "Sweet", "Synthwave 84", "Tokyo Night"];
+var kilimDyes = ["Madder", "Indigo", "Wool", "Walnut", "Saffron", "Olive", "Turquoise", "Everforest", "Gruvbox", "Kanagawa", "Nord", "Solarized Dark", "Zenburn"];
 
 // Name of the palette that follows the colors of the system, see systemColors().
 var SYSTEM = "System";

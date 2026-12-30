@@ -169,6 +169,16 @@ msgctxt "speed"
 msgid "Fast"
 msgstr "Rapide"
 
+msgid "Slower than one step per second"
+msgstr "Malpli rapide ol unu paŝo en sekundo"
+
+msgid "Time between steps"
+msgstr "Tempo inter paŝoj"
+
+msgctxt "seconds"
+msgid "%1 s"
+msgstr "%1 s"
+
 msgid "Keeping the world alive"
 msgstr "Teni la mondon viva"
 
@@ -209,10 +219,6 @@ msgstr "Ie ajn"
 
 msgid "Check every"
 msgstr "Kontroli ĉiujn"
-
-msgctxt "seconds"
-msgid "%1 s"
-msgstr "%1 s"
 
 msgid "Refill below"
 msgstr "Replenigi sub"
@@ -346,6 +352,22 @@ msgstr "Indigo"
 msgctxt "undyed light wool"
 msgid "Wool"
 msgstr "Lano"
+
+msgctxt "brown natural dye"
+msgid "Walnut"
+msgstr "Juglando"
+
+msgctxt "yellow natural dye"
+msgid "Saffron"
+msgstr "Safrano"
+
+msgctxt "green natural dye"
+msgid "Olive"
+msgstr "Olivo"
+
+msgctxt "color of wool"
+msgid "Turquoise"
+msgstr "Turkiso"
 
 msgctxt "woven pattern"
 msgid "Diamonds"
@@ -554,12 +576,6 @@ msgstr "Kontrasto"
 
 msgid "Color strength"
 msgstr "Forteco de koloroj"
-
-msgid "Slow it down further"
-msgstr "Eĉ pli malrapidigi"
-
-msgid "Share of normal speed"
-msgstr "Parto de la normala rapido"
 
 msgid "Slow and soft, with large cells. For a calm background."
 msgstr "Malrapida kaj mola, kun grandaj ĉeloj. Por trankvila fono."

@@ -169,6 +169,16 @@ msgctxt "speed"
 msgid "Fast"
 msgstr "Shpejt"
 
+msgid "Slower than one step per second"
+msgstr "Më ngadalë se një hap në sekondë"
+
+msgid "Time between steps"
+msgstr "Koha mes hapave"
+
+msgctxt "seconds"
+msgid "%1 s"
+msgstr "%1 s"
+
 msgid "Keeping the world alive"
 msgstr "Mbajtja gjallë e botës"
 
@@ -209,10 +219,6 @@ msgstr "Kudo"
 
 msgid "Check every"
 msgstr "Kontrollo çdo"
-
-msgctxt "seconds"
-msgid "%1 s"
-msgstr "%1 s"
 
 msgid "Refill below"
 msgstr "Mbush nën"
@@ -346,6 +352,22 @@ msgstr "Indigo"
 msgctxt "undyed light wool"
 msgid "Wool"
 msgstr "Lesh"
+
+msgctxt "brown natural dye"
+msgid "Walnut"
+msgstr "Arrë"
+
+msgctxt "yellow natural dye"
+msgid "Saffron"
+msgstr "Shafran"
+
+msgctxt "green natural dye"
+msgid "Olive"
+msgstr "Ulli"
+
+msgctxt "color of wool"
+msgid "Turquoise"
+msgstr "Bruz"
 
 msgctxt "woven pattern"
 msgid "Diamonds"
@@ -554,12 +576,6 @@ msgstr "Kontrasti"
 
 msgid "Color strength"
 msgstr "Fortësia e ngjyrave"
-
-msgid "Slow it down further"
-msgstr "Ngadalësoje edhe më"
-
-msgid "Share of normal speed"
-msgstr "Pjesë e shpejtësisë normale"
 
 msgid "Slow and soft, with large cells. For a calm background."
 msgstr "E ngadaltë dhe e butë, me qeliza të mëdha. Për një sfond të qetë."

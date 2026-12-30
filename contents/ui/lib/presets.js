@@ -13,6 +13,8 @@ var defaults = {
     clockWhilePaused: true,
     cellSize: 10,
     tps: 3,
+    slowPace: false,
+    slowStepSeconds: 2,
     stepsPerFrame: 1,
     wrapEdges: true,
     ruleString: "B3/S23",
@@ -52,8 +54,6 @@ var defaults = {
     photosensitiveSafe: false,
     safeContrast: 0.78,
     safeSaturation: 0.50,
-    safeUltraLowTpsEnabled: false,
-    safeUltraLowTps: 0.50,
     simDownscale: 1,
     syncFpsWithTps: true,
     maxFps: 60,
@@ -78,6 +78,7 @@ var practicalPresets = {
     "Zen": {
         cellSize: 12,
         tps: 2,
+        slowPace: false,
         stepsPerFrame: 1,
         initialDensity: 0.30,
         injectIntervalMs: 3000,
@@ -94,6 +95,7 @@ var practicalPresets = {
     "Balanced": {
         cellSize: 10,
         tps: 3,
+        slowPace: false,
         stepsPerFrame: 1,
         initialDensity: 0.50,
         liveliness: 0.50,
@@ -110,6 +112,7 @@ var practicalPresets = {
     "Lively": {
         cellSize: 8,
         tps: 6,
+        slowPace: false,
         stepsPerFrame: 1,
         initialDensity: 0.65,
         liveliness: 0.75,

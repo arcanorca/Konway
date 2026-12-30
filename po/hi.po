@@ -169,6 +169,16 @@ msgctxt "speed"
 msgid "Fast"
 msgstr "तेज़"
 
+msgid "Slower than one step per second"
+msgstr "प्रति सेकंड एक कदम से धीमा"
+
+msgid "Time between steps"
+msgstr "कदमों के बीच का समय"
+
+msgctxt "seconds"
+msgid "%1 s"
+msgstr "%1 से."
+
 msgid "Keeping the world alive"
 msgstr "दुनिया को जीवित रखना"
 
@@ -209,10 +219,6 @@ msgstr "कहीं भी"
 
 msgid "Check every"
 msgstr "हर बार जाँच"
-
-msgctxt "seconds"
-msgid "%1 s"
-msgstr "%1 से."
 
 msgid "Refill below"
 msgstr "इससे कम पर भरें"
@@ -346,6 +352,22 @@ msgstr "नील"
 msgctxt "undyed light wool"
 msgid "Wool"
 msgstr "ऊन"
+
+msgctxt "brown natural dye"
+msgid "Walnut"
+msgstr "अखरोट"
+
+msgctxt "yellow natural dye"
+msgid "Saffron"
+msgstr "केसर"
+
+msgctxt "green natural dye"
+msgid "Olive"
+msgstr "जैतून"
+
+msgctxt "color of wool"
+msgid "Turquoise"
+msgstr "फ़िरोज़ी"
 
 msgctxt "woven pattern"
 msgid "Diamonds"
@@ -554,12 +576,6 @@ msgstr "कंट्रास्ट"
 
 msgid "Color strength"
 msgstr "रंग की तीव्रता"
-
-msgid "Slow it down further"
-msgstr "और धीमा करें"
-
-msgid "Share of normal speed"
-msgstr "सामान्य गति का हिस्सा"
 
 msgid "Slow and soft, with large cells. For a calm background."
 msgstr "धीमा और नरम, बड़ी कोशिकाओं के साथ। शांत पृष्ठभूमि के लिए।"

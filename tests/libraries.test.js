@@ -31,7 +31,7 @@ const miniLife = load("contents/ui/lib/miniLife.js", ["createWorld", "sprinkle",
 const ruleBook = load("contents/ui/lib/ruleBook.js", ["presets", "presetFor"]);
 const presets = load("contents/ui/lib/presets.js", ["defaults", "practicalPresets", "practicalPresetOrder"]);
 const languages = load("contents/ui/lib/languages.js", ["list", "rightToLeft", "codeFor", "systemLanguage"]);
-const looks = load("contents/ui/lib/looks.js", ["hexCode", "colorList", "joinColors", "dyeSet", "flowSet", "chosen", "familyColors", "palettes", "paletteNames"]);
+const looks = load("contents/ui/lib/looks.js", ["hexCode", "colorList", "joinColors", "dyeSet", "flowSet", "chosen", "familyColors", "palettes", "flowPalettes", "kilimDyes"]);
 const clock = load("contents/ui/lib/clockFace.js", ["sizes", "digitRows", "build", "faceFor", "choices", "covered", "around", "placed", "LINE", "TOOTH", "GAP", "KNOT"]);
 const patterns = load("contents/patterns/patternData.js", ["patternIndex", "patternCellsById"]);
 
@@ -93,9 +93,7 @@ test("looks: own colors are read, tidied and never half used", () => {
     }
     // Rival families must be easy to tell apart in every ready-made palette.
     const names = Object.keys(looks.palettes);
-    for (const look of ["Flow", "Kilim"]) {
-        assert.deepStrictEqual(looks.paletteNames(look).sort(), names.slice().sort());
-    }
+    assert.deepStrictEqual([...new Set([...looks.flowPalettes, ...looks.kilimDyes])].sort(), names.slice().sort());
     for (const palette of names) {
         const { ground, colors } = looks.palettes[palette];
         assert.deepStrictEqual(looks.colorList([ground, ...colors].join(","), 6), [ground, ...colors], palette);

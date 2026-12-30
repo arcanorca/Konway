@@ -169,6 +169,16 @@ msgctxt "speed"
 msgid "Fast"
 msgstr "Raskt"
 
+msgid "Slower than one step per second"
+msgstr "Saktare enn eitt steg i sekundet"
+
+msgid "Time between steps"
+msgstr "Tid mellom steg"
+
+msgctxt "seconds"
+msgid "%1 s"
+msgstr "%1 s"
+
 msgid "Keeping the world alive"
 msgstr "Hald verda i live"
 
@@ -209,10 +219,6 @@ msgstr "Kvar som helst"
 
 msgid "Check every"
 msgstr "Sjekk kvart"
-
-msgctxt "seconds"
-msgid "%1 s"
-msgstr "%1 s"
 
 msgid "Refill below"
 msgstr "Fyll opp under"
@@ -346,6 +352,22 @@ msgstr "Indigo"
 msgctxt "undyed light wool"
 msgid "Wool"
 msgstr "Ull"
+
+msgctxt "brown natural dye"
+msgid "Walnut"
+msgstr "Valnøtt"
+
+msgctxt "yellow natural dye"
+msgid "Saffron"
+msgstr "Safran"
+
+msgctxt "green natural dye"
+msgid "Olive"
+msgstr "Oliven"
+
+msgctxt "color of wool"
+msgid "Turquoise"
+msgstr "Turkis"
 
 msgctxt "woven pattern"
 msgid "Diamonds"
@@ -554,12 +576,6 @@ msgstr "Kontrast"
 
 msgid "Color strength"
 msgstr "Fargestyrke"
-
-msgid "Slow it down further"
-msgstr "Senk farten endå meir"
-
-msgid "Share of normal speed"
-msgstr "Del av normal fart"
 
 msgid "Slow and soft, with large cells. For a calm background."
 msgstr "Sakte og mjukt, med store celler. For ein roleg bakgrunn."

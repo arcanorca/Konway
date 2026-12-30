@@ -169,6 +169,16 @@ msgctxt "speed"
 msgid "Fast"
 msgstr "Rapid"
 
+msgid "Slower than one step per second"
+msgstr "Mai lent de un pas pe secundă"
+
+msgid "Time between steps"
+msgstr "Timpul dintre pași"
+
+msgctxt "seconds"
+msgid "%1 s"
+msgstr "%1 s"
+
 msgid "Keeping the world alive"
 msgstr "Menținerea lumii în viață"
 
@@ -209,10 +219,6 @@ msgstr "Oriunde"
 
 msgid "Check every"
 msgstr "Verifică la fiecare"
-
-msgctxt "seconds"
-msgid "%1 s"
-msgstr "%1 s"
 
 msgid "Refill below"
 msgstr "Repopulează sub"
@@ -346,6 +352,22 @@ msgstr "Indigo"
 msgctxt "undyed light wool"
 msgid "Wool"
 msgstr "Lână"
+
+msgctxt "brown natural dye"
+msgid "Walnut"
+msgstr "Nuc"
+
+msgctxt "yellow natural dye"
+msgid "Saffron"
+msgstr "Șofran"
+
+msgctxt "green natural dye"
+msgid "Olive"
+msgstr "Măslină"
+
+msgctxt "color of wool"
+msgid "Turquoise"
+msgstr "Turcoaz"
 
 msgctxt "woven pattern"
 msgid "Diamonds"
@@ -555,12 +577,6 @@ msgstr "Contrast"
 
 msgid "Color strength"
 msgstr "Intensitatea culorilor"
-
-msgid "Slow it down further"
-msgstr "Încetinește și mai mult"
-
-msgid "Share of normal speed"
-msgstr "Parte din viteza normală"
 
 msgid "Slow and soft, with large cells. For a calm background."
 msgstr "Lent și lin, cu celule mari. Pentru un fundal calm."

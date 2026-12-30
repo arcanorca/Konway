@@ -23,7 +23,7 @@ ColumnLayout {
     signal ownPicked()
 
     readonly property bool kilim: look === "Kilim"
-    readonly property var order: Looks.paletteNames(look)
+    readonly property var order: kilim ? Looks.kilimDyes : Looks.flowPalettes
     // The first rows, always including the palette in use.
     readonly property var shown: {
         if (showAll) {

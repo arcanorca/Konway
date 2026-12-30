@@ -169,6 +169,16 @@ msgctxt "speed"
 msgid "Fast"
 msgstr "Brzo"
 
+msgid "Slower than one step per second"
+msgstr "Sporije od jednog koraka u sekundi"
+
+msgid "Time between steps"
+msgstr "Vrijeme između koraka"
+
+msgctxt "seconds"
+msgid "%1 s"
+msgstr "%1 s"
+
 msgid "Keeping the world alive"
 msgstr "Održavanje svijeta u životu"
 
@@ -209,10 +219,6 @@ msgstr "Bilo gdje"
 
 msgid "Check every"
 msgstr "Provjera na svakih"
-
-msgctxt "seconds"
-msgid "%1 s"
-msgstr "%1 s"
 
 msgid "Refill below"
 msgstr "Dopuni ispod"
@@ -346,6 +352,22 @@ msgstr "Indigo"
 msgctxt "undyed light wool"
 msgid "Wool"
 msgstr "Vuna"
+
+msgctxt "brown natural dye"
+msgid "Walnut"
+msgstr "Orah"
+
+msgctxt "yellow natural dye"
+msgid "Saffron"
+msgstr "Šafran"
+
+msgctxt "green natural dye"
+msgid "Olive"
+msgstr "Maslina"
+
+msgctxt "color of wool"
+msgid "Turquoise"
+msgstr "Tirkizna"
 
 msgctxt "woven pattern"
 msgid "Diamonds"
@@ -555,12 +577,6 @@ msgstr "Kontrast"
 
 msgid "Color strength"
 msgstr "Jačina boja"
-
-msgid "Slow it down further"
-msgstr "Uspori još više"
-
-msgid "Share of normal speed"
-msgstr "Dio uobičajene brzine"
 
 msgid "Slow and soft, with large cells. For a calm background."
 msgstr "Sporo i meko, s velikim ćelijama. Za mirnu pozadinu."

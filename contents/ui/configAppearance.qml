@@ -29,7 +29,11 @@ PageScroll {
     readonly property var dyeNames: ({
         "Madder": L10n.trc("dark red natural dye", "Madder"),
         "Indigo": L10n.trc("dark blue natural dye", "Indigo"),
-        "Wool": L10n.trc("undyed light wool", "Wool")
+        "Wool": L10n.trc("undyed light wool", "Wool"),
+        "Walnut": L10n.trc("brown natural dye", "Walnut"),
+        "Saffron": L10n.trc("yellow natural dye", "Saffron"),
+        "Olive": L10n.trc("green natural dye", "Olive"),
+        "Turquoise": L10n.trc("color of wool", "Turquoise")
     })
     readonly property var patternNames: ({
         "Diamond": L10n.trc("woven pattern", "Diamonds"),
@@ -312,6 +316,7 @@ PageScroll {
         }
 
         SettingRow {
+            id: shapeRow
             visible: page.look === "Classic"
             title: L10n.tr("Shape")
 
@@ -329,6 +334,7 @@ PageScroll {
         SwitchRow {
             visible: page.look === "Classic"
             title: L10n.tr("Leave a trail")
+            controlWidth: shapeRow.contentWidth
             description: L10n.tr("Cells fade away when they die instead of vanishing.")
             checked: page.cfg.cfg_dyingFadeEnabled
             onToggled: on => page.cfg.cfg_dyingFadeEnabled = on

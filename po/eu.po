@@ -169,6 +169,16 @@ msgctxt "speed"
 msgid "Fast"
 msgstr "Azkarra"
 
+msgid "Slower than one step per second"
+msgstr "Segundoko urrats bat baino motelago"
+
+msgid "Time between steps"
+msgstr "Urratsen arteko denbora"
+
+msgctxt "seconds"
+msgid "%1 s"
+msgstr "%1 s"
+
 msgid "Keeping the world alive"
 msgstr "Mundua bizirik mantentzea"
 
@@ -209,10 +219,6 @@ msgstr "Edonon"
 
 msgid "Check every"
 msgstr "Egiaztatu tarte honetan"
-
-msgctxt "seconds"
-msgid "%1 s"
-msgstr "%1 s"
 
 msgid "Refill below"
 msgstr "Bete honen azpitik"
@@ -346,6 +352,22 @@ msgstr "Indigoa"
 msgctxt "undyed light wool"
 msgid "Wool"
 msgstr "Artilea"
+
+msgctxt "brown natural dye"
+msgid "Walnut"
+msgstr "Intxaurra"
+
+msgctxt "yellow natural dye"
+msgid "Saffron"
+msgstr "Azafraia"
+
+msgctxt "green natural dye"
+msgid "Olive"
+msgstr "Oliba"
+
+msgctxt "color of wool"
+msgid "Turquoise"
+msgstr "Turkesa"
 
 msgctxt "woven pattern"
 msgid "Diamonds"
@@ -554,12 +576,6 @@ msgstr "Kontrastea"
 
 msgid "Color strength"
 msgstr "Koloreen indarra"
-
-msgid "Slow it down further"
-msgstr "Moteldu are gehiago"
-
-msgid "Share of normal speed"
-msgstr "Abiadura arruntaren zatia"
 
 msgid "Slow and soft, with large cells. For a calm background."
 msgstr "Motela eta leuna, zelula handiekin. Hondo lasai baterako."

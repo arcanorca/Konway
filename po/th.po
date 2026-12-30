@@ -169,6 +169,16 @@ msgctxt "speed"
 msgid "Fast"
 msgstr "เร็ว"
 
+msgid "Slower than one step per second"
+msgstr "ช้ากว่าหนึ่งก้าวต่อวินาที"
+
+msgid "Time between steps"
+msgstr "เวลาระหว่างก้าว"
+
+msgctxt "seconds"
+msgid "%1 s"
+msgstr "%1 วิ"
+
 msgid "Keeping the world alive"
 msgstr "ทำให้โลกมีชีวิตต่อไป"
 
@@ -209,10 +219,6 @@ msgstr "ที่ใดก็ได้"
 
 msgid "Check every"
 msgstr "ตรวจทุก"
-
-msgctxt "seconds"
-msgid "%1 s"
-msgstr "%1 วิ"
 
 msgid "Refill below"
 msgstr "เติมเมื่อต่ำกว่า"
@@ -346,6 +352,22 @@ msgstr "คราม"
 msgctxt "undyed light wool"
 msgid "Wool"
 msgstr "ขนแกะ"
+
+msgctxt "brown natural dye"
+msgid "Walnut"
+msgstr "วอลนัต"
+
+msgctxt "yellow natural dye"
+msgid "Saffron"
+msgstr "หญ้าฝรั่น"
+
+msgctxt "green natural dye"
+msgid "Olive"
+msgstr "มะกอก"
+
+msgctxt "color of wool"
+msgid "Turquoise"
+msgstr "เทอร์ควอยซ์"
 
 msgctxt "woven pattern"
 msgid "Diamonds"
@@ -553,12 +575,6 @@ msgstr "ความต่างของสี"
 
 msgid "Color strength"
 msgstr "ความเข้มของสี"
-
-msgid "Slow it down further"
-msgstr "ทำให้ช้าลงอีก"
-
-msgid "Share of normal speed"
-msgstr "สัดส่วนของความเร็วปกติ"
 
 msgid "Slow and soft, with large cells. For a calm background."
 msgstr "ช้าและนุ่มนวล มีเซลล์ขนาดใหญ่ เหมาะเป็นพื้นหลังที่สงบ"

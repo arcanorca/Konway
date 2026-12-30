@@ -169,6 +169,16 @@ msgctxt "speed"
 msgid "Fast"
 msgstr "Тез"
 
+msgid "Slower than one step per second"
+msgstr "Сусттар аз як қадам дар сония"
+
+msgid "Time between steps"
+msgstr "Вақти байни қадамҳо"
+
+msgctxt "seconds"
+msgid "%1 s"
+msgstr "%1 с"
+
 msgid "Keeping the world alive"
 msgstr "Зинда нигоҳ доштани ҷаҳон"
 
@@ -209,10 +219,6 @@ msgstr "Дар ҳар ҷо"
 
 msgid "Check every"
 msgstr "Фосилаи санҷиш"
-
-msgctxt "seconds"
-msgid "%1 s"
-msgstr "%1 с"
 
 msgid "Refill below"
 msgstr "Пур кардан, агар камтар бошад"
@@ -346,6 +352,22 @@ msgstr "Нил"
 msgctxt "undyed light wool"
 msgid "Wool"
 msgstr "Пашм"
+
+msgctxt "brown natural dye"
+msgid "Walnut"
+msgstr "Чормағз"
+
+msgctxt "yellow natural dye"
+msgid "Saffron"
+msgstr "Заъфарон"
+
+msgctxt "green natural dye"
+msgid "Olive"
+msgstr "Зайтун"
+
+msgctxt "color of wool"
+msgid "Turquoise"
+msgstr "Фирӯза"
 
 msgctxt "woven pattern"
 msgid "Diamonds"
@@ -554,12 +576,6 @@ msgstr "Тазод"
 
 msgid "Color strength"
 msgstr "Қувваи ранг"
-
-msgid "Slow it down further"
-msgstr "Боз ҳам оҳистатар кардан"
-
-msgid "Share of normal speed"
-msgstr "Ҳиссаи суръати муқаррарӣ"
 
 msgid "Slow and soft, with large cells. For a calm background."
 msgstr "Оҳиста ва мулоим, бо ҳуҷайраҳои калон. Барои заминаи ором."

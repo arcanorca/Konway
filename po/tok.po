@@ -169,6 +169,16 @@ msgctxt "speed"
 msgid "Fast"
 msgstr "mute"
 
+msgid "Slower than one step per second"
+msgstr "tawa lili mute"
+
+msgid "Time between steps"
+msgstr "tenpo lon insa pi tawa tu"
+
+msgctxt "seconds"
+msgid "%1 s"
+msgstr "%1 s"
+
 msgid "Keeping the world alive"
 msgstr "o awen e ali ma"
 
@@ -209,10 +219,6 @@ msgstr "ma ali"
 
 msgid "Check every"
 msgstr "tenpo alasa"
-
-msgctxt "seconds"
-msgid "%1 s"
-msgstr "%1 s"
 
 msgid "Refill below"
 msgstr "o pana lon anpa"
@@ -346,6 +352,22 @@ msgstr "kule laso"
 msgctxt "undyed light wool"
 msgid "Wool"
 msgstr "len soweli"
+
+msgctxt "brown natural dye"
+msgid "Walnut"
+msgstr "kasi pimeja"
+
+msgctxt "yellow natural dye"
+msgid "Saffron"
+msgstr "kasi jelo"
+
+msgctxt "green natural dye"
+msgid "Olive"
+msgstr "kasi laso"
+
+msgctxt "color of wool"
+msgid "Turquoise"
+msgstr "laso telo"
 
 msgctxt "woven pattern"
 msgid "Diamonds"
@@ -553,12 +575,6 @@ msgstr "ante kule"
 
 msgid "Color strength"
 msgstr "wawa kule"
-
-msgid "Slow it down further"
-msgstr "o lili mute e tawa"
-
-msgid "Share of normal speed"
-msgstr "kipisi pi tawa pona"
 
 msgid "Slow and soft, with large cells. For a calm background."
 msgstr "tawa lili. leko suli. pona tawa supa awen."

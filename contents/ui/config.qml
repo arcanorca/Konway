@@ -35,6 +35,8 @@ Item {
 
     property int cfg_cellSize
     property int cfg_tps
+    property bool cfg_slowPace
+    property double cfg_slowStepSeconds
     property bool cfg_wrapEdges
     property string cfg_ruleString
     property double cfg_initialDensity
@@ -87,8 +89,6 @@ Item {
     property bool cfg_photosensitiveSafe
     property double cfg_safeContrast
     property double cfg_safeSaturation
-    property bool cfg_safeUltraLowTpsEnabled
-    property double cfg_safeUltraLowTps
 
     property int cfg_simDownscale
     property bool cfg_syncFpsWithTps
@@ -138,8 +138,8 @@ Item {
         { source: "configGeneral.qml", icon: "go-home", keys: ["reseedRequest", "clockMode", "clockHourFormat", "clockShowAmPm", "clockLeadingZero", "clockWhilePaused", "clockScale", "language"] },
         { source: "configAppearance.qml", icon: "preferences-desktop-color", keys: ["visualStyle", "flowColorSource", "flowPalette", "flowColors", "kilimDye", "kilimColors", "kilimPattern", "familyColors", "smoothMotion", "palette", "aliveColor", "deadColor", "backgroundColor", "cellShape", "cellSize", "dyingFadeEnabled", "dyingFadeTicks"] },
         { source: "configRules.qml", icon: "view-grid", advanced: true, keys: ["ruleString"] },
-        { source: "configActivity.qml", icon: "media-playback-start", advanced: true, keys: ["tps", "wrapEdges", "initialDensity", "autoInject", "injectionStyle", "liveliness", "injectIntervalMs", "minAliveRatio", "rarePatternChance", "forcedInjectChance", "injectorMode", "categoryWeights", "enabledCategories", "maxPatternSize", "allowLargePatterns", "previewPatternId", "cursorDrawEnabled", "cursorBrushSize"] },
-        { source: "configComfort.qml", icon: "weather-clear-night", keys: ["chillMode", "chillBreathing", "chillSoftFade", "chillGentleInjection", "chillDimEnabled", "chillDimLevel", "chillDimStart", "chillDimEnd", "photosensitiveSafe", "safeContrast", "safeSaturation", "safeUltraLowTpsEnabled", "safeUltraLowTps"] },
+        { source: "configActivity.qml", icon: "media-playback-start", advanced: true, keys: ["tps", "slowPace", "slowStepSeconds", "wrapEdges", "initialDensity", "autoInject", "injectionStyle", "liveliness", "injectIntervalMs", "minAliveRatio", "rarePatternChance", "forcedInjectChance", "injectorMode", "categoryWeights", "enabledCategories", "maxPatternSize", "allowLargePatterns", "previewPatternId", "cursorDrawEnabled", "cursorBrushSize"] },
+        { source: "configComfort.qml", icon: "weather-clear-night", keys: ["chillMode", "chillBreathing", "chillSoftFade", "chillGentleInjection", "chillDimEnabled", "chillDimLevel", "chillDimStart", "chillDimEnd", "photosensitiveSafe", "safeContrast", "safeSaturation"] },
         { source: "configPerformance.qml", icon: "battery-profile-powersave", advanced: true, keys: ["pauseWhenCovered", "pauseCoverPercent", "pauseWhenHidden", "simDownscale", "syncFpsWithTps", "maxFps", "debugLogging"] }
     ]
     // Apart from `tabs`, so that another language does not rebuild the tab bar.
@@ -205,7 +205,7 @@ Item {
 
     // Everything a profile decides. Safety and pause settings are the user's own.
     readonly property var profileKeys: [
-        "cellSize", "tps", "initialDensity", "injectIntervalMs", "minAliveRatio", "rarePatternChance",
+        "cellSize", "tps", "slowPace", "slowStepSeconds", "initialDensity", "injectIntervalMs", "minAliveRatio", "rarePatternChance",
         "forcedInjectChance", "liveliness", "chillMode", "simDownscale", "syncFpsWithTps", "maxFps", "clockScale"
     ]
 
@@ -323,9 +323,8 @@ Item {
             contrast: root.cfg_safeContrast
             saturation: root.cfg_safeSaturation
             cellSize: Math.max(2, root.cfg_cellSize) * Math.max(1, root.cfg_simDownscale)
-            stepsPerSecond: root.cfg_photosensitiveSafe
-                ? Math.min(12, root.cfg_tps * (root.cfg_safeUltraLowTpsEnabled ? root.cfg_safeUltraLowTps : 1))
-                : root.cfg_tps
+            stepsPerSecond: Math.min(root.cfg_photosensitiveSafe ? 12 : 20,
+                root.cfg_slowPace ? 1 / root.cfg_slowStepSeconds : root.cfg_tps)
             rule: root.rule
             wrap: root.cfg_wrapEdges
             liveliness: !root.cfg_autoInject ? -1 : (root.cfg_photosensitiveSafe ? Math.min(0.45, root.cfg_liveliness) : root.cfg_liveliness)

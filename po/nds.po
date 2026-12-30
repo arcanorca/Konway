@@ -169,6 +169,16 @@ msgctxt "speed"
 msgid "Fast"
 msgstr "Gau"
 
+msgid "Slower than one step per second"
+msgstr "Langsamer as een Schritt de Sekunn"
+
+msgid "Time between steps"
+msgstr "Tiet twüschen de Schreed"
+
+msgctxt "seconds"
+msgid "%1 s"
+msgstr "%1 s"
+
 msgid "Keeping the world alive"
 msgstr "De Welt an’t Leven holen"
 
@@ -209,10 +219,6 @@ msgstr "Överall"
 
 msgid "Check every"
 msgstr "Nakieken all"
-
-msgctxt "seconds"
-msgid "%1 s"
-msgstr "%1 s"
 
 msgid "Refill below"
 msgstr "Opfüllen ünner"
@@ -346,6 +352,22 @@ msgstr "Indigo"
 msgctxt "undyed light wool"
 msgid "Wool"
 msgstr "Wull"
+
+msgctxt "brown natural dye"
+msgid "Walnut"
+msgstr "Walnutt"
+
+msgctxt "yellow natural dye"
+msgid "Saffron"
+msgstr "Safran"
+
+msgctxt "green natural dye"
+msgid "Olive"
+msgstr "Oliev"
+
+msgctxt "color of wool"
+msgid "Turquoise"
+msgstr "Türkis"
 
 msgctxt "woven pattern"
 msgid "Diamonds"
@@ -554,12 +576,6 @@ msgstr "Kontrast"
 
 msgid "Color strength"
 msgstr "Klöörkraft"
-
-msgid "Slow it down further"
-msgstr "Noch langsamer maken"
-
-msgid "Share of normal speed"
-msgstr "Deel vun de normale Gauheit"
 
 msgid "Slow and soft, with large cells. For a calm background."
 msgstr "Langsam un week, mit grote Zellen. För en sinnigen Achtergrund."

@@ -169,6 +169,16 @@ msgctxt "speed"
 msgid "Fast"
 msgstr "სწრაფად"
 
+msgid "Slower than one step per second"
+msgstr "წამში ერთ ნაბიჯზე ნელა"
+
+msgid "Time between steps"
+msgstr "დრო ნაბიჯებს შორის"
+
+msgctxt "seconds"
+msgid "%1 s"
+msgstr "%1 წმ"
+
 msgid "Keeping the world alive"
 msgstr "სამყაროს სიცოცხლის შენარჩუნება"
 
@@ -209,10 +219,6 @@ msgstr "ყველგან"
 
 msgid "Check every"
 msgstr "შემოწმება ყოველ"
-
-msgctxt "seconds"
-msgid "%1 s"
-msgstr "%1 წმ"
 
 msgid "Refill below"
 msgstr "შევსება, თუ ნაკლებია"
@@ -346,6 +352,22 @@ msgstr "ინდიგო"
 msgctxt "undyed light wool"
 msgid "Wool"
 msgstr "მატყლი"
+
+msgctxt "brown natural dye"
+msgid "Walnut"
+msgstr "კაკალი"
+
+msgctxt "yellow natural dye"
+msgid "Saffron"
+msgstr "ზაფრანა"
+
+msgctxt "green natural dye"
+msgid "Olive"
+msgstr "ზეთისხილი"
+
+msgctxt "color of wool"
+msgid "Turquoise"
+msgstr "ფირუზი"
 
 msgctxt "woven pattern"
 msgid "Diamonds"
@@ -554,12 +576,6 @@ msgstr "კონტრასტი"
 
 msgid "Color strength"
 msgstr "ფერის სიმძლავრე"
-
-msgid "Slow it down further"
-msgstr "კიდევ უფრო შენელება"
-
-msgid "Share of normal speed"
-msgstr "ჩვეულებრივი სიჩქარის წილი"
 
 msgid "Slow and soft, with large cells. For a calm background."
 msgstr "ნელი და რბილი, დიდი უჯრედებით. მშვიდი ფონისთვის."

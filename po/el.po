@@ -169,6 +169,16 @@ msgctxt "speed"
 msgid "Fast"
 msgstr "Γρήγορα"
 
+msgid "Slower than one step per second"
+msgstr "Πιο αργά από ένα βήμα το δευτερόλεπτο"
+
+msgid "Time between steps"
+msgstr "Χρόνος μεταξύ των βημάτων"
+
+msgctxt "seconds"
+msgid "%1 s"
+msgstr "%1 δ"
+
 msgid "Keeping the world alive"
 msgstr "Να μένει ζωντανός ο κόσμος"
 
@@ -209,10 +219,6 @@ msgstr "Οπουδήποτε"
 
 msgid "Check every"
 msgstr "Έλεγχος κάθε"
-
-msgctxt "seconds"
-msgid "%1 s"
-msgstr "%1 δ"
 
 msgid "Refill below"
 msgstr "Συμπλήρωση κάτω από"
@@ -346,6 +352,22 @@ msgstr "Λουλάκι"
 msgctxt "undyed light wool"
 msgid "Wool"
 msgstr "Μαλλί"
+
+msgctxt "brown natural dye"
+msgid "Walnut"
+msgstr "Καρυδιά"
+
+msgctxt "yellow natural dye"
+msgid "Saffron"
+msgstr "Σαφράν"
+
+msgctxt "green natural dye"
+msgid "Olive"
+msgstr "Ελιά"
+
+msgctxt "color of wool"
+msgid "Turquoise"
+msgstr "Τιρκουάζ"
 
 msgctxt "woven pattern"
 msgid "Diamonds"
@@ -554,12 +576,6 @@ msgstr "Αντίθεση"
 
 msgid "Color strength"
 msgstr "Ένταση χρωμάτων"
-
-msgid "Slow it down further"
-msgstr "Ακόμη πιο αργά"
-
-msgid "Share of normal speed"
-msgstr "Μέρος της κανονικής ταχύτητας"
 
 msgid "Slow and soft, with large cells. For a calm background."
 msgstr "Αργά και απαλά, με μεγάλα κύτταρα. Για ήρεμο φόντο."

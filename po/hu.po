@@ -169,6 +169,16 @@ msgctxt "speed"
 msgid "Fast"
 msgstr "Gyors"
 
+msgid "Slower than one step per second"
+msgstr "Lassabban, mint másodpercenként egy lépés"
+
+msgid "Time between steps"
+msgstr "A lépések közti idő"
+
+msgctxt "seconds"
+msgid "%1 s"
+msgstr "%1 mp"
+
 msgid "Keeping the world alive"
 msgstr "A világ életben tartása"
 
@@ -209,10 +219,6 @@ msgstr "Bárhol"
 
 msgid "Check every"
 msgstr "Ellenőrzés gyakorisága"
-
-msgctxt "seconds"
-msgid "%1 s"
-msgstr "%1 mp"
 
 msgid "Refill below"
 msgstr "Feltöltés ez alatt"
@@ -346,6 +352,22 @@ msgstr "Indigó"
 msgctxt "undyed light wool"
 msgid "Wool"
 msgstr "Gyapjú"
+
+msgctxt "brown natural dye"
+msgid "Walnut"
+msgstr "Dió"
+
+msgctxt "yellow natural dye"
+msgid "Saffron"
+msgstr "Sáfrány"
+
+msgctxt "green natural dye"
+msgid "Olive"
+msgstr "Olíva"
+
+msgctxt "color of wool"
+msgid "Turquoise"
+msgstr "Türkiz"
 
 msgctxt "woven pattern"
 msgid "Diamonds"
@@ -554,12 +576,6 @@ msgstr "Kontraszt"
 
 msgid "Color strength"
 msgstr "Színerősség"
-
-msgid "Slow it down further"
-msgstr "További lassítás"
-
-msgid "Share of normal speed"
-msgstr "A normál sebesség hányada"
 
 msgid "Slow and soft, with large cells. For a calm background."
 msgstr "Lassú és lágy, nagy sejtekkel. Nyugodt háttérnek."

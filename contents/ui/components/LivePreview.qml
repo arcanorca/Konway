@@ -101,7 +101,7 @@ Rectangle {
     Component.onCompleted: restart()
 
     Timer {
-        interval: 1000 / Math.max(0.2, preview.stepsPerSecond)
+        interval: 1000 / Math.max(0.1, preview.stepsPerSecond)
         repeat: true
         running: preview.canDraw && preview.windowOpen && preview.visible && preview.width > 8 && preview.height > 8
         onTriggered: preview.step()

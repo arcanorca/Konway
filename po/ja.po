@@ -169,6 +169,16 @@ msgctxt "speed"
 msgid "Fast"
 msgstr "速い"
 
+msgid "Slower than one step per second"
+msgstr "1 秒に 1 ステップより遅くする"
+
+msgid "Time between steps"
+msgstr "ステップの間隔"
+
+msgctxt "seconds"
+msgid "%1 s"
+msgstr "%1 秒"
+
 msgid "Keeping the world alive"
 msgstr "世界を生かし続ける"
 
@@ -209,10 +219,6 @@ msgstr "どこでも"
 
 msgid "Check every"
 msgstr "確認の間隔"
-
-msgctxt "seconds"
-msgid "%1 s"
-msgstr "%1 秒"
 
 msgid "Refill below"
 msgstr "補充する基準"
@@ -346,6 +352,22 @@ msgstr "藍"
 msgctxt "undyed light wool"
 msgid "Wool"
 msgstr "羊毛"
+
+msgctxt "brown natural dye"
+msgid "Walnut"
+msgstr "くるみ"
+
+msgctxt "yellow natural dye"
+msgid "Saffron"
+msgstr "サフラン"
+
+msgctxt "green natural dye"
+msgid "Olive"
+msgstr "オリーブ"
+
+msgctxt "color of wool"
+msgid "Turquoise"
+msgstr "ターコイズ"
 
 msgctxt "woven pattern"
 msgid "Diamonds"
@@ -553,12 +575,6 @@ msgstr "コントラスト"
 
 msgid "Color strength"
 msgstr "色の強さ"
-
-msgid "Slow it down further"
-msgstr "さらに遅くする"
-
-msgid "Share of normal speed"
-msgstr "通常の速さに対する割合"
 
 msgid "Slow and soft, with large cells. For a calm background."
 msgstr "大きなセルでゆっくりやわらかく。落ち着いた背景に。"

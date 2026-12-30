@@ -169,6 +169,16 @@ msgctxt "speed"
 msgid "Fast"
 msgstr "Tapa"
 
+msgid "Slower than one step per second"
+msgstr "Níos moille ná céim amháin sa soicind"
+
+msgid "Time between steps"
+msgstr "Am idir céimeanna"
+
+msgctxt "seconds"
+msgid "%1 s"
+msgstr "%1 s"
+
 msgid "Keeping the world alive"
 msgstr "An domhan a choinneáil beo"
 
@@ -209,10 +219,6 @@ msgstr "Áit ar bith"
 
 msgid "Check every"
 msgstr "Seiceáil gach"
-
-msgctxt "seconds"
-msgid "%1 s"
-msgstr "%1 s"
 
 msgid "Refill below"
 msgstr "Líon nuair atá níos lú ná"
@@ -346,6 +352,22 @@ msgstr "Plúirín"
 msgctxt "undyed light wool"
 msgid "Wool"
 msgstr "Olann"
+
+msgctxt "brown natural dye"
+msgid "Walnut"
+msgstr "Gallchnó"
+
+msgctxt "yellow natural dye"
+msgid "Saffron"
+msgstr "Cróch"
+
+msgctxt "green natural dye"
+msgid "Olive"
+msgstr "Ológ"
+
+msgctxt "color of wool"
+msgid "Turquoise"
+msgstr "Turcaid"
 
 msgctxt "woven pattern"
 msgid "Diamonds"
@@ -557,12 +579,6 @@ msgstr "Codarsnacht"
 
 msgid "Color strength"
 msgstr "Neart na ndathanna"
-
-msgid "Slow it down further"
-msgstr "Moilligh níos mó"
-
-msgid "Share of normal speed"
-msgstr "Sciar den ghnáthluas"
 
 msgid "Slow and soft, with large cells. For a calm background."
 msgstr "Mall agus bog, le cealla móra. Do chúlra ciúin."
